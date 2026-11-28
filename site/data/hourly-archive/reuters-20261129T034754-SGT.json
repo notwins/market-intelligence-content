@@ -1,0 +1,97 @@
+{
+  "id": "reuters-20261129T034754-SGT",
+  "report_at": "2026-11-29T03:49:38+08:00",
+  "cutoff": "2026-11-29T03:47:54+08:00",
+  "window_start": "2026-11-29T00:05:04+08:00",
+  "coverage": "partial",
+  "summary": "Three reviewed catch-up previews cover Iran’s currency pressure, the World Liberty token selloff and Saab’s Ukraine radar order. The repeated Zodia breach is already in history. Full detail remains held.",
+  "limitations": [
+    "Partial targeted source report: cutoff 29 November 2026 03:47:54 SGT; completed 03:49:38. Recovery window begins 00:05:04; primary initial hour 02:47:54–03:47:54. Earlier coverage gaps remain; no complete-scan cutoff is established.",
+    "Three new-to-retained-history catch-up previews are included. The source’s fourth item repeats the 26 November Zodia breach already retained as R-20261126-STANCHART-ZODIA-DATA-BREACH v1. Its alternate source ID was not imported or treated as a new follow-up.",
+    "Only original Reuters publication dates were independently corroborated; original/revision clocks and precise market observation times remain unverified. Development times are null and all freshness labels remain catch-up. No executable FX prices or isolated share-price reactions were established.",
+    "Iran’s exact rial quotations differ between the original dashboard and the accessible Reuters carrier. This preview uses only near 3 million per USD; disputed exact quotes and their chart remain held. October CPI is a historical year-on-year figure, not a fresh consensus surprise. Saab’s order is separate from 2027 delivery, realised revenue and cash flow.",
+    "Metadata is a preview. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identity and matching discoverable full-report/card/search links. The original full report and matching attachment are retained privately. Native presentation assets, disputed/unsupported details and full desktop/mobile completeness/rights approval remain held.",
+    "Existing source-schedule state is retained without a fresh schedule verification. Publication does not imply complete Reuters wire coverage or recovery of earlier missing intervals; the earlier Black Friday predecessor gap also remains."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+      "published_at": null,
+      "published_date": "2026-11-28",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.arabnews.pk/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3008369"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+      "published_at": null,
+      "published_date": "2026-11-28",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356"
+    },
+    {
+      "url": "https://www.reuters.com/business/aerospace-defense/swedens-saab-lands-492-million-radar-order-ukraine-2026-11-28/",
+      "title": "Sweden's Saab lands $492 million radar order from Ukraine",
+      "published_at": null,
+      "published_date": "2026-11-28",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://uk.marketscreener.com/news/sweden-s-saab-lands-492-million-radar-order-from-ukraine-ce7851ded98ef321"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261128-IRAN-RIAL-RECORD-LOW",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "IRAN / USD / FX / INFLATION / SANCTIONS / ENERGY",
+      "headline": "Iran’s unofficial rial rate approaches 3 million per US dollar",
+      "body": "Reuters reported a record unofficial-market rial low near 3 million per US dollar on Saturday, 28 November, amid sanctions and economic pressure. October consumer prices were 88.7% above a year earlier. The central-bank governor said hard currency was available for essential goods and medicine for months. These are dated observations and statements, not executable FX quotes.",
+      "analysis": "Domestic currency stress does not by itself establish a change in oil supply, sanctions or global bond yields.",
+      "watch_next": "Sanctions enforcement, actual energy exports and shipping conditions.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261128-WLFI-TOKEN-SELLOFF",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "US / DONALD TRUMP / WORLD LIBERTY FINANCIAL / WLFI / BINANCE / CRYPTO / LIQUIDITY / LEVERAGE",
+      "headline": "World Liberty cryptocurrency token loses about half its value overnight",
+      "body": "Reuters reported that the Trump family-backed World Liberty token lost roughly 50% overnight, trading near US$0.018 on Saturday morning versus US$0.039 a day earlier. World Liberty said Binance had settled and closed related perpetual futures positions; Binance said it was reviewing activity and execution data. The cause remains unconfirmed.",
+      "analysis": "Leverage and market liquidity can magnify losses; political links provide no capital guarantee. This token move alone does not establish a broader banking event.",
+      "watch_next": "Binance’s review and independently observed liquidity conditions.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261128-SAAB-UKRAINE-RADAR-ORDER",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "SWEDEN / EUROPE / UKRAINE / SAAB / EQUITIES / DEFENCE / CORPORATE ORDERS",
+      "headline": "Saab receives €450 million Ukraine radar order for 2027 delivery",
+      "body": "Saab said it received a €450 million order, equivalent to US$492 million in the Reuters report, from the Ukrainian armed forces for Giraffe 1X radars. Deliveries are scheduled for 2027. No separate share-price reaction was verified.",
+      "analysis": "An order supports future revenue visibility; delivery, costs, margins and cash collection determine the realised benefit.",
+      "watch_next": "Contract execution and subsequent company earnings disclosures.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/aerospace-defense/swedens-saab-lands-492-million-radar-order-ukraine-2026-11-28/"
+      ],
+      "development_at": null
+    }
+  ]
+}
