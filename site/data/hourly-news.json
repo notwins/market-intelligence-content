@@ -2,13 +2,61 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-11-29T16:21:35+08:00",
+  "publisher_checked_at": "2026-11-29T21:16:05+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261129T202211-SGT",
+      "cutoff": "2026-11-29T20:22:11+08:00",
+      "report_at": "2026-11-29T20:25:28+08:00",
+      "window_start": "2026-11-29T16:22:11+08:00",
+      "coverage": "partial",
+      "summary": "Reviewed follow-up: crew are safe and a seized cargo vessel off Yemen is proceeding to its next port. Norse bankruptcy and US trade data repeat retained history. Oil v15 is held for a missing predecessor; full detail remains held.",
+      "limitations": [
+        "Partial targeted source report: cutoff 29 November 2026 20:22:11 SGT; completed 20:25:28. Target window 16:22:11–20:22:11; primary initial hour 19:22:11–20:22:11; discovery overlap from 16:07:11 with selective older recovery. Earlier coverage gaps remain; no complete-scan cutoff is established.",
+        "One original follow-up is included: Yemen cargo-vessel resolution v2 connected to retained v1. Reuters reported this resolution on Saturday, 28 November. Its exact update and development time remains unverified; it is catch-up and must not be read as a new Sunday seizure or a precisely timed development inside this report window.",
+        "Only the original Reuters publication date is independently corroborated. The source report’s 16:00 SGT original clock and syndication created/updated headers are not substituted for a verified original or revision time. Public published_at and development_at are null.",
+        "Oil follow-up v15 remains held because retained v14 and its earlier prerequisite chain are absent. The new source’s OPEC+ target expectation, port threats and conditional peace statements are not repackaged as an initial event. At the source cutoff the 21:00 SGT meeting and any formal production decision were still pending; no ceasefire or new output loss was established.",
+        "Norse Atlantic INSOLVENCY v1 repeats the event already retained as NORSE-ATLANTIC-LIQUIDITY v3, including the Norwegian subsidiary’s bankruptcy. The listed parent is excluded from that filing; no quantified BOC Aviation loss is established. The US OCTOBER-GOODS alias repeats retained US-OCT-GOODS-TRADE-DEFICIT v1. Neither is added as new or renumbered.",
+        "Metadata is a preview only. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities for multiple daily editions and matching discoverable full-report/card/search links. Complete original text, matching JSON, source SVG diagrams and review HTML/checklist are retained privately; no full completeness, visual or rights approval is claimed.",
+        "Prior Black Friday and oil-chain gaps remain. The source’s continuity checks were limited; this publisher compared current retained hourly history and relevant daily reports without filling missing scan intervals. No fresh executable FX quote, market-price response, sovereign-yield move or new Fed/MAS/SNB decision is asserted. Saved source-schedule state is retained without a fresh status check."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/armed-group-boards-cargo-ship-off-yemen-takes-control-ukmto-says-2026-11-28/",
+          "title": "Armed individuals exit ship off Yemen with crew safe, says UK agency",
+          "published_at": null,
+          "published_date": "2026-11-28",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.devdiscourse.com/article/international/4013467-armed-individuals-exit-ship-off-yemen-with-crew-safe-says-uk-agency"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261128-YEMEN-CARGO-SHIP-SEIZURE",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "Yemen / Maritime security / Shipping / Trade",
+          "headline": "Shipping update: crew safe after armed group leaves cargo ship off Yemen",
+          "body": "UKMTO said the armed people who took control of a cargo vessel off Yemen had departed, its crew were safe and the ship was continuing to its next port. Reuters reported the resolution on Saturday, 28 November; those responsible remained unidentified. The report does not establish a fresh Sunday attack or an oil-supply disruption.",
+          "analysis": "Resolution of one incident eases that vessel’s immediate risk. Wider shipping and insurance risks remain; no attributable freight, insurance or market-price reaction was verified.",
+          "watch_next": "Confirmed maritime advisories and any separately verified disruption to commercial shipping.",
+          "earlier": "28 November 16:26:16 SGT report, original v1: armed people had boarded and taken control of the cargo vessel. This v2 retains the same event identity.",
+          "source_urls": [
+            "https://www.reuters.com/world/middle-east/armed-group-boards-cargo-ship-off-yemen-takes-control-ukmto-says-2026-11-28/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261129T155029-SGT",
       "cutoff": "2026-11-29T15:50:29+08:00",
