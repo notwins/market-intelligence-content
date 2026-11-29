@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Global Markets &amp; Credit Research · 29 November 2026</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:light}body{margin:0;background:#f4f6f3;color:#26383c;font:15px/1.65 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1160px;margin:auto;padding:clamp(12px,3vw,34px)}header{border-bottom:1px solid #c7d4cf;padding:22px 0}h1{font-size:clamp(30px,4vw,42px);line-height:1.12;letter-spacing:-.04em;margin:6px 0 14px;color:#284f43}h2{font-size:clamp(19px,2.6vw,25px);line-height:1.2;color:#284f43;margin:0 0 16px}h3{font-size:19px;line-height:1.3;margin:24px 0 10px}h4{font-size:16px;margin:0 0 8px}p{margin:8px 0 14px}small,.source,figcaption{font-size:12px;color:#53666b}a{color:#0f766e;overflow-wrap:anywhere}nav{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;position:sticky;top:0;background:#f4f6f3ed;z-index:2}nav a{font-size:12px;padding:5px 9px;border:1px solid #d5ded9;border-radius:6px;text-decoration:none;background:white}section{background:#fff;border:1px solid #dce3de;border-radius:14px;padding:clamp(12px,2.3vw,26px);margin:16px 0;scroll-margin-top:90px}strong{color:#263d37}.tiles,.outputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.tile{min-width:0;padding:13px;border:1px solid #dce2dd;border-radius:10px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}.tile span{font-size:13px}.tile b{font-size:clamp(20px,3vw,30px);line-height:1.13;letter-spacing:-.035em}.bond{background:#eaf1eb;color:#166534}.credit{background:#f6efe3;color:#92400e}.macro{background:#eaf0f3;color:#334155}.risk{background:#f8eaea;color:#9d174d}.tablewrap{overflow:auto;margin:15px 0;border:1px solid #dce3de;border-radius:8px}table{border-collapse:collapse;width:100%;font-size:13px;min-width:450px}td,th{text-align:left;padding:10px;border-bottom:1px solid #e3e9e5;vertical-align:top}th{background:#e7eeea;color:#284f43}tbody tr:nth-child(even){background:#f7f9f7}figure{border:1px solid #dce3de;border-radius:10px;padding:16px;margin:14px 0;background:#fafbf9}svg{width:100%;height:auto;max-height:360px}svg text{fill:#53666b}.barrow{margin:12px 0}.barrow>div:first-child{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.track{background:#e6ebe8;height:16px;border-radius:4px;overflow:hidden}.track i{display:block;height:100%;border-radius:4px}.flow{display:grid;gap:4px;max-width:600px;margin:auto;text-align:center}.flow div{background:#edf2f0;border:1px solid #d7e0dc;padding:12px;border-radius:8px;font-weight:600}.arrow{color:#72857c;font-size:20px}.sim{display:grid;grid-template-columns:1fr 1.4fr;gap:20px}.inputs label{display:block;margin:8px 0;font-weight:600;font-size:13px}.inputs input{display:block;width:100%;accent-color:#547969}.inputs output{font-size:14px;color:#334155}.outputs{grid-template-columns:repeat(2,minmax(0,1fr))}.outputs .tile b{font-size:clamp(16px,2vw,24px)}button{padding:10px;border:1px solid #527665;background:#eef4ef;color:#254d3c;border-radius:8px;cursor:pointer}.ref{border-top:1px solid #e3e9e5;padding:8px 0}.ref small{display:block}.ref p{margin:0;font-size:13px}:focus-visible{outline:3px solid #92713c;outline-offset:2px}@media(max-width:650px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.sim{grid-template-columns:1fr}.tile{padding:10px}.tile b{font-size:21px}nav{position:static}section{scroll-margin-top:10px}}@media(max-width:350px){.tile b{font-size:18px}.outputs .tile b{font-size:16px}}@media print{nav,button,input{display:none}body,section{background:white}section{break-inside:auto}.tile,figure{break-inside:avoid}.tablewrap{overflow:visible}table{min-width:0;font-size:9px}td,th{padding:3px}}</style><style>
+main,.wrap{min-width:0}svg{max-width:100%;height:auto}
+.pub-exhibit{margin:1.35rem 0;min-width:0}
+.pub-exhibit h3{margin:.35rem 0}
+.pub-meta{display:flex;flex-wrap:wrap;gap:.25rem .8rem;margin:.55rem 0;font-size:.88em}
+.pub-meta span,.pub-meta a{overflow-wrap:anywhere}
+.pub-table{max-width:100%;overflow:auto}
+.pub-bars{list-style:none;padding:0;display:grid;gap:.6rem}
+.pub-bars li{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(4rem,2fr) 5rem;gap:.4rem;align-items:center}
+.pub-track{display:block;position:relative;height:.85rem;background:#e3e8ed}
+.pub-track i{display:block;position:absolute;height:100%;background:#236384}
+.pub-track i[data-negative]{background:#935230}
+.pub-exhibit .chart{min-width:0;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:1.6rem}
+.pub-exhibit .chart .bar span{white-space:normal}
+@media(max-width:600px){
+  .pub-bars li{grid-template-columns:minmax(5rem,1.2fr) minmax(3rem,1fr) 4rem}
+  .pub-exhibit .chart{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:0;gap:.65rem;border:0;margin-bottom:0;padding:0}
+  .pub-exhibit .chart .bar{height:auto!important;padding:.65rem;background:#eaf0f7;border-radius:.4rem;text-align:left}
+  .pub-exhibit .chart .bar b{margin:0}
+  .pub-exhibit .chart .bar span{position:static}
+}
+</style><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><main><header><small>MARKET INTEL · SUNDAY RESEARCH · PORTABLE CANDIDATE</small><h1 id="edition-title">Global Markets &amp; Credit Research</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.fixed_income_bonds" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Fixed%20income%20%2F%20bonds%22">Fixed income / bonds</a><a id="mih-auto-tag-2" data-mih-semantic="macro.treasury_yields_rates" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Treasury%20yields%20%2F%20rates%22">Treasury yields / rates</a><a id="mih-auto-tag-3" data-mih-semantic="geo.global_cross_border" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Global%20%2F%20cross-border%22">Global / cross-border</a><a id="mih-auto-tag-4" data-mih-semantic="macro.money_supply_liquidity" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Money%20supply%20%2F%20liquidity%22">Money supply / liquidity</a><a id="mih-auto-tag-5" data-mih-semantic="ticker.bank_of_america_bac" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Bank%20of%20America%20%2F%20BAC%22">Bank of America / BAC</a></div><p id="verified-cutoff">29 November 2026 · 08:01:25 SGT cutoff<time datetime="2026-11-29T08:01:25+08:00"> · 2026-11-29T08:01:25+08:00</time></p><p>Official Friday Treasury yields now available; bank liquidity and loan stocks show mixed movements. Partial source coverage; not live market prices.</p></header><nav aria-label="Report sections"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#global">Global / JPM</a><a href="#curve">Yields</a><a href="#issuance">Issuance</a><a href="#stress">Credit stress</a><a href="#sim">Simulator</a><a href="#watch">Strategy</a><a href="#sources">Sources</a></nav><section id="overview"><h2>01 · What changed since 28 November</h2><p id="edition-takeaway-1"><strong>Friday’s official Treasury curve is now available.</strong> The 10-year yield is 4.94%, not yesterday’s 4.90% intraday indication. The 30-year yield is 5.33%. Both rose 9bp from Wednesday. No Sunday price is implied.</p><div class="tiles"><div class="tile bond"><span>UST 10Y</span><b>4.94%</b><small>27 Nov · +9bp</small></div><div class="tile bond"><span>UST 30Y</span><b>5.33%</b><small>27 Nov · +9bp</small></div><div class="tile macro"><span>SOFR</span><b>3.95%</b><small>25 Nov · +1bp</small></div><div class="tile macro"><span>Fed reserve balances</span><b>$2.963667tn</b><small>Weekly average to 25 Nov</small></div><div class="tile credit"><span>Bank C&amp;I loans</span><b>$3,007.5bn</b><small>18 Nov · −$10.8bn</small></div><div class="tile risk"><span>US private-credit defaults</span><b>6.3%</b><small>BoE/Fitch · 12m to Sep</small></div></div><p class="source">Sources: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202611" id="edition-source-1">T · US Treasury</a> · <a href="https://fred.stlouisfed.org/data/SOFR" id="edition-source-2">SOFR · NY Fed via FRED</a> · <a href="https://www.federalreserve.gov/releases/h41/20261127/" id="edition-source-3">H41 · Federal Reserve</a> · <a href="https://www.federalreserve.gov/releases/h8/current/" id="edition-source-4">H8 · Federal Reserve</a> · <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="edition-source-5">BOE · Bank of England</a></p><p id="edition-takeaway-2"><strong>Three developments worth monitoring.</strong> The Fed’s H.8 shows little aggregate loan growth for the latest week but different sector movements; H.4.1 shows lower reserve balances; an alternative official JPM US PDF resolves the prior cover discrepancy for that specific document. The ICE <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="ticker.bank_of_america_bac" class="mih-colour-term" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Bank%20of%20America%20%2F%20BAC%22">BofA</a> Friday observation is still unavailable, so an equity rebound cannot be equated with a credit recovery.</p></section><section id="research"><h2>02 · Four research and evidence deep dives</h2><h3>1 · Federal Reserve H.8: bank lending diverges</h3><p><strong>Corporate loans fell while CRE and revolving consumer credit rose.</strong> Released 27 November, Table 2, week ending 18 November. All amounts are US$bn, seasonally adjusted. The prior week is revised relative to earlier editions. Outstanding balances reflect originations, repayments, transfers and estimation; not gross issuance or new defaults.</p><div id="credit-exhibit-1" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-1-title">Commercial-bank loan stocks</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Commercial-bank loan stocks"><table><thead><tr><th scope="col">Loan stock · USD bn</th><th scope="col">11 Nov</th><th scope="col">18 Nov</th><th scope="col">Change</th></tr></thead><tbody><tr><td>All loans and leases</td><td>14,265.5</td><td>14,267.3</td><td>+1.8</td></tr><tr><td>C&amp;I</td><td>3,018.3</td><td>3,007.5</td><td>-10.8</td></tr><tr><td>CRE</td><td>3,163.1</td><td>3,168.3</td><td>+5.2</td></tr><tr><td>HELOC</td><td>292.3</td><td>293.2</td><td>+0.9</td></tr><tr><td>Card/revolving plans</td><td>1,100.3</td><td>1,104.3</td><td>+4.0</td></tr><tr><td>Auto</td><td>524.9</td><td>523.7</td><td>-1.2</td></tr><tr><td>Nondepository financial institutions</td><td>2,136.7</td><td>2,137.6</td><td>+0.9</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-1-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-1-units">USD billions</span><span id="credit-exhibit-1-instrument">Commercial-bank loan stocks</span><span id="credit-exhibit-1-finding">Total loans changed little despite a decline in commercial and industrial loans.</span><span id="credit-exhibit-1-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-1-limitations">Weekly outstanding balances; changes do not measure origination or arrears.</span><a href="https://www.federalreserve.gov/releases/h8/current/" id="credit-exhibit-1-source">Source</a></p></div><div id="credit-exhibit-11" class="pub-exhibit" data-mih-visual=""><figure><h4>Weekly movement by loan type</h4><div class="barrow"><div><span>C&amp;I</span><b>-10.80 USD bn</b></div><div class="track"><i style="width:100.0000%;background:#9b6570"></i></div></div><div class="barrow"><div><span>CRE</span><b>5.20 USD bn</b></div><div class="track"><i style="width:48.1481%;background:#638b78"></i></div></div><div class="barrow"><div><span>HELOC</span><b>0.90 USD bn</b></div><div class="track"><i style="width:8.3333%;background:#638b78"></i></div></div><div class="barrow"><div><span>Card/revolving plans</span><b>4.00 USD bn</b></div><div class="track"><i style="width:37.0370%;background:#638b78"></i></div></div><div class="barrow"><div><span>Auto</span><b>-1.20 USD bn</b></div><div class="track"><i style="width:11.1111%;background:#9b6570"></i></div></div><div class="barrow"><div><span>Nondepository financial institutions</span><b>0.90 USD bn</b></div><div class="track"><i style="width:8.3333%;background:#638b78"></i></div></div><figcaption id="credit-exhibit-11-title">Fed H.8 Table 2, 11–18 Nov. Categories selected; do not add to total. Bars show absolute magnitude; sign is in label.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-11-date">Week through 18 November 2026</span><span id="credit-exhibit-11-units">USD billions</span><span id="credit-exhibit-11-instrument">Fed H.8 Table 2, 11–18 Nov. Categories selected; do not add to total. Bars show absolute magnitude; sign is in label.</span><span id="credit-exhibit-11-finding">Commercial and industrial loans fell while commercial real estate and revolving credit rose.</span><span id="credit-exhibit-11-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-11-limitations">Weekly outstanding stock, without gross originations.</span><a href="https://www.federalreserve.gov/releases/h8/current/" id="credit-exhibit-11-source">Source</a></p></div><p><strong>Positioning / client point:</strong> A lender can increase credit to one sector while reducing another. Look at cash interest coverage and loan quality instead of interpreting balance growth as proof of health.</p><p class="source">Sources: <a href="https://www.federalreserve.gov/releases/h8/current/" id="edition-source-6">H8 · Federal Reserve</a></p><h3>2 · Federal Reserve H.4.1: reserve balances decline</h3><p><strong><a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="macro.money_supply_liquidity" class="mih-colour-term" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Money%20supply%20%2F%20liquidity%22">Liquidity</a> readings depend on the measurement window.</strong> The 27 November release, Table 1, reports weekly averages through 25 November; Table 5 gives a point-in-time Wednesday balance. Treasury holdings are face value, not current market value or newly issued government debt.</p><div id="credit-exhibit-2" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-2-title">Federal Reserve balances and assets</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Federal Reserve balances and assets"><table><thead><tr><th scope="col">Measure · USD bn</th><th scope="col">Week average</th><th scope="col">Weekly change</th></tr></thead><tbody><tr><td>Reserve balances</td><td>2,963.667</td><td>−15.989</td></tr><tr><td>Treasury securities</td><td>4,589.732</td><td>+2.793</td></tr><tr><td>Treasury bills</td><td>582.917</td><td>+2.257</td></tr><tr><td>Treasury General Account</td><td>902.038</td><td>−14.575</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-2-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-2-units">USD billions</span><span id="credit-exhibit-2-instrument">Federal Reserve balances and assets</span><span id="credit-exhibit-2-finding">Reserve balances declined in the weekly average.</span><span id="credit-exhibit-2-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-2-limitations">Timing and balance-sheet definitions differ across the rows.</span><a href="https://www.federalreserve.gov/releases/h41/20261127/" id="credit-exhibit-2-source">Source</a></p></div><div class="tiles"><div class="tile macro"><span>Wednesday reserve balances</span><b>$2,928.659bn</b><small>25 Nov · −$73.131bn vs 18 Nov</small></div><div class="tile macro"><span>Wednesday TGA</span><b>$923.563bn</b><small>25 Nov · +$31.253bn</small></div></div><div id="credit-exhibit-12" class="pub-exhibit" data-mih-visual=""><figure><h4>Liquidity transmission</h4><div class="flow"><div>Treasury cash flows / reserve factors</div><span class="arrow" aria-hidden="true">↓</span><div>Bank settlement balances change</div><span class="arrow" aria-hidden="true">↓</span><div>Funding markets and collateral capacity may adjust</div></div><figcaption id="credit-exhibit-12-title">Conceptual only; a weekly reserve decline does not establish a funding crisis.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-12-date">27 November 2026 release</span><span id="credit-exhibit-12-units">Qualitative transmission</span><span id="credit-exhibit-12-instrument">Conceptual only; a weekly reserve decline does not establish a funding crisis.</span><span id="credit-exhibit-12-finding">Settlement balances can affect funding capacity.</span><span id="credit-exhibit-12-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-12-limitations">Illustrative structure with no projected market move.</span><a href="https://www.federalreserve.gov/releases/h41/20261127/" id="credit-exhibit-12-source">Source</a></p></div><p><strong>Positioning / client point:</strong> Track SOFR and available cash together. A secure bond can still be difficult to finance if market liquidity deteriorates.</p><p class="source">Sources: <a href="https://www.federalreserve.gov/releases/h41/20261127/" id="edition-source-7">H41 · Federal Reserve</a> · <a href="https://fred.stlouisfed.org/data/SOFR" id="edition-source-8">SOFR · NY Fed via FRED</a> · <a href="https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html" id="edition-source-9">REPO · Federal Reserve</a></p><h3>3 · Bank of Canada holdings: distinguish holdings from issuance</h3><p><strong>The 27 November settlement snapshot separates government bonds, bills and mortgage bonds.</strong> Par-value holdings adjusted for securities lending and repo as defined by the publisher; these are central-bank holdings, not Canada’s total debt or fresh purchases. Rolling page, as of 06:01 ET for government securities and 06:15 ET for mortgage bonds.</p><div id="credit-exhibit-3" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-3-title">Bank of Canada asset holdings</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Bank of Canada asset holdings"><table><thead><tr><th scope="col">Asset</th><th scope="col">CAD bn</th></tr></thead><tbody><tr><td>Government bonds</td><td>144.911809</td></tr><tr><td>Treasury bills</td><td>4.714</td></tr><tr><td>Canada Mortgage Bonds</td><td>4.106</td></tr><tr><td>Government bonds on repo/loan</td><td>3.928</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-3-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-3-units">CAD billions</span><span id="credit-exhibit-3-instrument">Bank of Canada asset holdings</span><span id="credit-exhibit-3-finding">Government bonds accounted for most of the holdings shown.</span><span id="credit-exhibit-3-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-3-limitations">Dated par values and institutional definitions apply.</span><a href="https://www.bankofcanada.ca/markets/government-securities-auctions/bank-of-canada-holdings/" id="credit-exhibit-3-source">Source</a></p></div><div id="credit-exhibit-13" class="pub-exhibit" data-mih-visual=""><figure><h4>Bank of Canada holdings by instrument</h4><div class="barrow"><div><span>Government bonds</span><b>144.91 CAD bn</b></div><div class="track"><i style="width:100.0000%;background:#638b78"></i></div></div><div class="barrow"><div><span>Treasury bills</span><b>4.71 CAD bn</b></div><div class="track"><i style="width:3.2530%;background:#638b78"></i></div></div><div class="barrow"><div><span>Mortgage bonds</span><b>4.11 CAD bn</b></div><div class="track"><i style="width:2.8334%;background:#638b78"></i></div></div><figcaption id="credit-exhibit-13-title">27 Nov, par values; chart rounded to two decimals for display, exact table above. Bars show absolute magnitude; sign is in label.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-13-date">27 November 2026</span><span id="credit-exhibit-13-units">CAD billions at par</span><span id="credit-exhibit-13-instrument">27 Nov, par values; chart rounded to two decimals for display, exact table above. Bars show absolute magnitude; sign is in label.</span><span id="credit-exhibit-13-finding">Government bonds dominate the holdings shown.</span><span id="credit-exhibit-13-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-13-limitations">See the source for coverage and valuation conventions.</span><a href="https://www.bankofcanada.ca/markets/government-securities-auctions/bank-of-canada-holdings/" id="credit-exhibit-13-source">Source</a></p></div><p><strong>Positioning / client point:</strong> Central-bank holdings and securities-lending operations affect market liquidity, but are not a substitute for auction or issuer-level debt terms.</p><p class="source">Sources: <a href="https://www.bankofcanada.ca/markets/government-securities-auctions/bank-of-canada-holdings/" id="edition-source-10">CA · Bank of Canada</a></p><h3>4 · Bank of England stability report: incremental refinancing interpretation</h3><p><strong>Earlier research, not a new Sunday release.</strong> 26 November FSR, section 2, notes 6–11% of outstanding market-based corporate debt matures by end-2027, 13–20% by end-2028 across main instruments, then 39% of private credit and 36% of leveraged loans by end-2029. This is UK corporate market-based debt, not <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="geo.global_cross_border" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Global%20%2F%20cross-border%22">global</a> debt. The Fitch US private-credit trailing default estimate rose from 5.4% in September 2025 to 6.3% in September 2026; underlying Fitch data not available independently.</p><div id="credit-exhibit-14" class="pub-exhibit" data-mih-visual=""><figure><h4>UK corporate debt maturing by end-2029</h4><div class="barrow"><div><span>Private credit</span><b>39.00 %</b></div><div class="track"><i style="width:100.0000%;background:#638b78"></i></div></div><div class="barrow"><div><span>Leveraged loans</span><b>36.00 %</b></div><div class="track"><i style="width:92.3077%;background:#638b78"></i></div></div><figcaption id="credit-exhibit-14-title">BoE FSR 26 Nov, section 2. Distinct populations. Bars show absolute magnitude; sign is in label.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-14-date">November 2026</span><span id="credit-exhibit-14-units">Share maturing by end-2029 (%)</span><span id="credit-exhibit-14-instrument">BoE FSR 26 Nov, section 2. Distinct populations. Bars show absolute magnitude; sign is in label.</span><span id="credit-exhibit-14-finding">The estimate is 39% for private credit and 36% for leveraged loans.</span><span id="credit-exhibit-14-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-14-limitations">Separate categories of UK corporate debt.</span><a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="credit-exhibit-14-source">Source</a></p></div><p><strong>Positioning / client point:</strong> A maturity extension postpones the repayment deadline; it does not guarantee affordable refinancing or cash generation. Earlier BIS work on bank/NBFI connections provides context, not a second fresh release.</p><p class="source">Sources: <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="edition-source-11">BOE · Bank of England</a> · <a href="https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector" id="edition-source-12">BIS · BIS</a> · <a href="https://www.federalreserve.gov/releases/cp/yrend.htm" id="edition-source-13">CP · Federal Reserve</a></p></section><section id="global"><h2>03 · Global macro and JPM Guide</h2><p><strong>China / equities.</strong> Reuters on 27 November reported a call for greater participation by state-backed investors, including Central Huijin, to stabilise equities. This is liquidity support, not a guarantee of corporate debt repayment.</p><p><strong>Indonesia / fiscal and inflation.</strong> Reuters reported officials considering higher subsidised fuel prices in early 2027, with no decision. The reported subsidy budget estimate is IDR500tn and official deficit estimate 2.85% of GDP. Lower subsidies may ease fiscal costs but raise household prices and weaken disposable income. The underlying source is anonymous reporting, not a confirmed policy change.</p><p><strong>India / FX.</strong> Reuters reported a 92.99 INR/USD Friday close and a strategy of allowing rupee appreciation, based partly on unnamed sources. This is a useful reminder that foreign-currency borrowing risks can change even without a policy-rate move.</p><p class="source">Sources: <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" id="edition-source-14">R1 · Reuters</a> · <a href="https://www.reuters.com/world/china-strengthen-defense-against-imported-risks-capital-markets-2026-11-27/" id="edition-source-15">R2 · Reuters</a> · <a href="https://www.reuters.com/business/energy/indonesia-considers-subsidised-fuel-price-hike-fiscal-pressure-mounts-sources-2026-11-27/" id="edition-source-16">R3 · Reuters</a> · <a href="https://www.reuters.com/world/india/indian-central-bank-lets-rupee-rise-break-one-way-bets-depreciation-2026-11-27/" id="edition-source-17">R4 · Reuters</a> · <a href="https://www.reuters.com/world/asia-pacific/binance-gets-preliminary-approval-establish-asia-hub-bhutan-2026-11-28/" id="edition-source-18">R5 · Reuters</a></p><p><strong>Global research context.</strong> ECB October adjusted corporate loan growth increased to 4.5% from 4.3%; household growth was 3.1%. RBA’s November financial-conditions chapter described restrictive conditions, weaker housing finance but strong business credit; older official assessments, not Sunday releases. No new verified broad employment, productivity, earnings or valuation release is included.</p><p class="source">Sources: <a href="https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html" id="edition-source-19">ECB · ECB</a> · <a href="https://www.rba.gov.au/publications/smp/2026/nov/financial-conditions.html" id="edition-source-20">RBA · RBA</a></p><h3>J.P. Morgan Guide to the Markets audit</h3><p><strong>US 4Q 2026 verified for a different official PDF.</strong> The rendered cover and parsed text both show 30 September 2026. Rendered slide 37 (Hyperscalers in credit markets) compares leverage using Q2 2026 net debt / trailing EBITDA and includes current and committed leases; the right-hand chart has forecast years 2026F and 2027F. The source notes cite Bloomberg, FactSet, J.P. Morgan Global Research and J.P. Morgan Asset Management. The forecast share of the IG index must not be described as actual issuance. The exact release day remains unknown; this is not a new November edition. No restricted figures or charts copied.</p><p><strong>EMEA document version still inconsistent.</strong> The parsed PDF cover says 4Q / 30 September 2026; rendered cover says 2Q / 31 March 2026. Rendered slide 66 is global fixed-income spreads, dated 30 November 2025, with multiple index providers and different benchmark definitions. No current numerical comparison is authenticated. Singapore page provides themes only; matching full slide book not obtained. US and Swiss landing pages were reviewed separately.</p><p class="source">Sources: <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/mod/pdfs/insights/MI-GTM-ML.pdf" id="edition-source-21">JUS · J.P. Morgan Asset Management</a> · <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-eu-monthly.pdf" id="edition-source-22">JEM · J.P. Morgan Asset Management</a> · <a href="https://am.jpmorgan.com/sg/en/asset-management/per/insights/market-insights/guide-to-the-markets/" id="edition-source-23">JSG · J.P. Morgan Asset Management</a> · <a href="https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/" id="edition-source-24">JUL · J.P. Morgan Asset Management</a> · <a href="https://am.jpmorgan.com/ch/en/asset-management/per/insights/market-insights/guide-to-the-markets/" id="edition-source-25">JCH · J.P. Morgan Asset Management</a></p></section><section id="curve"><h2>04 · Treasury duration and corporate spreads</h2><div id="credit-exhibit-15" class="pub-exhibit" data-mih-visual=""><figure><h4>US Treasury par yield curve · % p.a.</h4><p class="source">Grey: 25 Nov · green: 27 Nov</p><svg viewbox="0 0 550 245" role="img" aria-label="Official US Treasury par yields on 25 and 27 November; all tenors rose"><path d="M44 205.0 H505" stroke="#d8dfdc"></path><text x="3" y="209.0" font-size="11">4.4%</text><path d="M44 173.1818181818183 H505" stroke="#d8dfdc"></path><text x="3" y="177.1818181818183" font-size="11">4.6%</text><path d="M44 141.36363636363646 H505" stroke="#d8dfdc"></path><text x="3" y="145.36363636363646" font-size="11">4.8%</text><path d="M44 109.54545454545462 H505" stroke="#d8dfdc"></path><text x="3" y="113.54545454545462" font-size="11">5.0%</text><path d="M44 77.72727272727276 H505" stroke="#d8dfdc"></path><text x="3" y="81.72727272727276" font-size="11">5.2%</text><path d="M44 45.90909090909091 H505" stroke="#d8dfdc"></path><text x="3" y="49.90909090909091" font-size="11">5.4%</text><polyline points="54,171.5909090909091 126,166.81818181818193 198,165.22727272727272 270,150.90909090909093 342,133.40909090909105 414,65.00000000000003 486,71.3636363636364" fill="none" stroke="#8c969b" stroke-width="3"></polyline><circle cx="54" cy="171.5909090909091" r="3.8" fill="#8c969b"></circle><circle cx="126" cy="166.81818181818193" r="3.8" fill="#8c969b"></circle><circle cx="198" cy="165.22727272727272" r="3.8" fill="#8c969b"></circle><circle cx="270" cy="150.90909090909093" r="3.8" fill="#8c969b"></circle><circle cx="342" cy="133.40909090909105" r="3.8" fill="#8c969b"></circle><circle cx="414" cy="65.00000000000003" r="3.8" fill="#8c969b"></circle><circle cx="486" cy="71.3636363636364" r="3.8" fill="#8c969b"></circle><polyline points="54,158.86363636363637 126,154.09090909090918 198,150.90909090909093 270,138.1818181818182 342,119.0909090909091 414,52.27272727272731 486,57.04545454545459" fill="none" stroke="#166534" stroke-width="3"></polyline><circle cx="54" cy="158.86363636363637" r="3.8" fill="#166534"></circle><circle cx="126" cy="154.09090909090918" r="3.8" fill="#166534"></circle><circle cx="198" cy="150.90909090909093" r="3.8" fill="#166534"></circle><circle cx="270" cy="138.1818181818182" r="3.8" fill="#166534"></circle><circle cx="342" cy="119.0909090909091" r="3.8" fill="#166534"></circle><circle cx="414" cy="52.27272727272731" r="3.8" fill="#166534"></circle><circle cx="486" cy="57.04545454545459" r="3.8" fill="#166534"></circle><text x="54" y="228" text-anchor="middle" font-size="11">2Y</text><text x="126" y="228" text-anchor="middle" font-size="11">3Y</text><text x="198" y="228" text-anchor="middle" font-size="11">5Y</text><text x="270" y="228" text-anchor="middle" font-size="11">7Y</text><text x="342" y="228" text-anchor="middle" font-size="11">10Y</text><text x="414" y="228" text-anchor="middle" font-size="11">20Y</text><text x="486" y="228" text-anchor="middle" font-size="11">30Y</text></svg><figcaption id="credit-exhibit-15-title">US Treasury official observations. Equally spaced tenors; not a time axis.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-15-date">25 and 27 November 2026</span><span id="credit-exhibit-15-units">Annual par yield (%)</span><span id="credit-exhibit-15-instrument">US Treasury official observations. Equally spaced tenors; not a time axis.</span><span id="credit-exhibit-15-finding">The 27 November curve lies above the 25 November curve at the selected tenors.</span><span id="credit-exhibit-15-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-15-limitations">The source supplies tenor-based official par observations.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-15-source">Source</a></p></div><div id="credit-exhibit-4" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-4-title">US Treasury exact par yields</h3><div class="tablewrap" tabindex="0" role="region" aria-label="US Treasury exact par yields"><table><thead><tr><th scope="col">Tenor</th><th scope="col">25 Nov</th><th scope="col">27 Nov</th><th scope="col">Change bp</th></tr></thead><tbody><tr><td>2Y</td><td>4.61%</td><td>4.69%</td><td>+8</td></tr><tr><td>3Y</td><td>4.64%</td><td>4.72%</td><td>+8</td></tr><tr><td>5Y</td><td>4.65%</td><td>4.74%</td><td>+9</td></tr><tr><td>7Y</td><td>4.74%</td><td>4.82%</td><td>+8</td></tr><tr><td>10Y</td><td>4.85%</td><td>4.94%</td><td>+9</td></tr><tr><td>20Y</td><td>5.28%</td><td>5.36%</td><td>+8</td></tr><tr><td>30Y</td><td>5.24%</td><td>5.33%</td><td>+9</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-4-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-4-units">Annual yield (%) and change (bp)</span><span id="credit-exhibit-4-instrument">US Treasury exact par yields</span><span id="credit-exhibit-4-finding">The 10-year and 30-year yields both increased by nine basis points.</span><span id="credit-exhibit-4-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-4-limitations">The rows use published daily par yields.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-4-source">Source</a></p></div><div class="tiles"><div class="tile bond"><span>2Y–10Y</span><b>25bp</b><small>Previously 24bp</small></div><div class="tile bond"><span>10Y–30Y</span><b>39bp</b><small>Unchanged</small></div><div class="tile bond"><span>20Y above 30Y</span><b>3bp</b><small>Previously 4bp</small></div></div><p><strong>Duration implication.</strong> Long-end yields rose, with a 1bp steepening of the 2Y–10Y segment. A hypothetical duration-16 convexity-300 instrument would decline 1.42785% for a +9bp parallel shock. This is not an actual security return. Compare executable YTM, DV01, convexity, coupon and liquidity before switching maturities.</p><p><strong>Corporate OAS: source-only public treatment.</strong> The latest ICE BofA/FRED observations are 26 November, with no Friday update. No licensed values, history or graph reproduced in this public-safe candidate; direct series links below. Fresh aggregate IG/HY issuance volumes not independently established. SOFR 3.95% is a secured overnight reference, not the Fed target or an actual CHF borrowing rate.</p><p class="source">Sources: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202611" id="edition-source-26">T · US Treasury</a> · <a href="https://fred.stlouisfed.org/data/BAMLC0A0CM" id="edition-source-27">IG · ICE Data Indices via FRED</a> · <a href="https://fred.stlouisfed.org/data/BAMLH0A0HYM2" id="edition-source-28">HY · ICE Data Indices via FRED</a> · <a href="https://fred.stlouisfed.org/data/SOFR" id="edition-source-29">SOFR · NY Fed via FRED</a></p></section><section id="issuance"><h2>05 · New issuance and borrowing monitor</h2><p><strong>No new completed weekend borrowing independently verified.</strong> The fresh angle is a final structured-note pricing supplement with scheduled Friday issuance; completion is not independently established. Prior issues retain original dates; commitments and pipeline are not cash raised. N/V = not verified; N/A = not applicable. Amounts are native currency.</p><div id="credit-exhibit-5" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-5-title">Bond issuance and financing events</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Bond issuance and financing events"><table><thead><tr><th scope="col">Borrower</th><th scope="col">Pricing / status</th><th scope="col">Type</th><th scope="col">Principal</th><th scope="col">Maturity</th><th scope="col">Coupon / rate</th><th scope="col">Price per 100</th><th scope="col">Issue YTM</th><th scope="col">Benchmark / spread</th><th scope="col">Rating</th><th scope="col">Purpose</th><th scope="col">Source key</th></tr></thead><tbody><tr><td>BofA Finance (BAC guarantee)</td><td>23 Nov; scheduled 27 Nov</td><td>Buffered digital note</td><td>USD 1.123m</td><td>29 Nov 2028</td><td>None; contingent 15.2% total payoff</td><td>100 standard</td><td>N/A</td><td>N/A</td><td>N/V</td><td>Purpose N/V; equity-linked, not earmarked AI</td><td>BUF</td></tr><tr><td>Bank of America</td><td>24 Nov; scheduled 27 Nov</td><td>Senior unsecured callable</td><td>USD 60m</td><td>27 Nov 2029</td><td>5.50%</td><td>100</td><td>N/V</td><td>N/V</td><td>N/V</td><td>Purpose N/V; no dedicated AI evidence</td><td>BAC</td></tr><tr><td>Türkiye</td><td>18 Nov; scheduled 25 Nov</td><td>Sovereign</td><td>EUR 1.25bn</td><td>25 Nov 2034</td><td>5.850%</td><td>98.301</td><td>6.125%</td><td>DBR 2034 3.291%; +283.4bp; swap 3.400% +272.5bp</td><td>N/V</td><td>Sovereign funding; detailed use N/V</td><td>TRK</td></tr><tr><td>Alphabet</td><td>19 Nov; closed 24 Nov</td><td>Corporate notes</td><td>CAD 2bn</td><td>2029</td><td>4.100%</td><td>99.754</td><td>4.188%</td><td>GoC 3.419%; +76.9bp</td><td>Expected Aa2/AA+</td><td>General corporate, AI exposed not dedicated</td><td>ALP / ALPC</td></tr><tr><td>Alphabet</td><td>19 Nov; closed 24 Nov</td><td>Corporate notes</td><td>CAD 1.25bn</td><td>2034</td><td>4.800%</td><td>99.626</td><td>4.857%</td><td>GoC 3.684%; +117.3bp</td><td>Expected Aa2/AA+</td><td>General corporate, AI exposed not dedicated</td><td>ALP / ALPC</td></tr><tr><td>Alphabet</td><td>19 Nov; closed 24 Nov</td><td>Corporate notes</td><td>CAD 1.5bn</td><td>2038</td><td>5.325%</td><td>99.781</td><td>5.350%</td><td>GoC 3.846%; +150.4bp</td><td>Expected Aa2/AA+</td><td>General corporate, AI exposed not dedicated</td><td>ALP / ALPC</td></tr><tr><td>Alphabet</td><td>19 Nov; closed 24 Nov</td><td>Corporate notes</td><td>CAD 1.25bn</td><td>2066</td><td>6.000%</td><td>99.985</td><td>6.001%</td><td>GoC 4.151%; +185bp</td><td>Expected Aa2/AA+</td><td>General corporate, AI exposed not dedicated</td><td>ALP / ALPC</td></tr><tr><td>Peloton</td><td>10 Nov; closed 20 Nov</td><td>Senior secured</td><td>USD 700m</td><td>15 Feb 2032</td><td>8.625%</td><td>N/V</td><td>N/V</td><td>N/V</td><td>N/V</td><td>Refinance term debt; non-AI</td><td>PEL</td></tr><tr><td>Peloton</td><td>20 Nov close</td><td>Revolver commitment</td><td>USD 200m</td><td>2031</td><td>SOFR +300bp</td><td>N/A</td><td>N/A</td><td>SOFR +300bp</td><td>N/V</td><td>Liquidity; not assumed drawn</td><td>PEL</td></tr><tr><td>SpaceX GPU finance</td><td>20 Nov priced</td><td>Equipment financing</td><td>USD ~44bn</td><td>Aggregate N/V</td><td>N/V</td><td>N/V</td><td>N/V</td><td>N/V</td><td>N/V</td><td>Direct GPU infrastructure; settlement N/V</td><td>SPX</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-5-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-5-units">Price, yield, coupon and issue terms</span><span id="credit-exhibit-5-instrument">Bond issuance and financing events</span><span id="credit-exhibit-5-finding">The ledger distinguishes verified terms from proposed or unverified transactions.</span><span id="credit-exhibit-5-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-5-limitations">Each issue has its own source and status.</span><a href="https://www.sec.gov/Archives/edgar/data/70858/000191870426036988/form424b2.htm" id="credit-exhibit-5-source">Source</a></p></div><p><strong>Do not confuse coupon, contingent payoff and yield.</strong> The structured note’s USD 152 per USD 1,000 conditional payment at maturity is not annual interest. Below its 90% threshold it exposes principal to equity losses. The callable BAC note may be redeemed from 27 Nov 2027. Alphabet’s 2066 bond references a 2057 government benchmark. Peloton’s annual coupon is USD60.375m on unchanged USD700m face; a successful refinancing can still be expensive.</p><p class="source">Sources: <a href="https://www.sec.gov/Archives/edgar/data/70858/000191870426036988/form424b2.htm" id="edition-source-30">BUF · BofA Finance / SEC</a> · <a href="https://www.sec.gov/Archives/edgar/data/70858/000191870426036972/form424b2.htm" id="edition-source-31">BAC · Bank of America / SEC</a> · <a href="https://www.sec.gov/Archives/edgar/data/869687/000119312526466934/d179528dfwp.htm" id="edition-source-32">TRK · Türkiye / SEC</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/d21316dfwp.htm" id="edition-source-33">ALP · Alphabet / SEC</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm" id="edition-source-34">ALPC · Alphabet / SEC</a> · <a href="https://www.sec.gov/Archives/edgar/data/1639825/000163982526000052/pton-20261120.htm" id="edition-source-35">PEL · Peloton / SEC</a> · <a href="https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion" id="edition-source-36">SPX · Apollo</a></p></section><section id="stress"><h2>06 · Loan and credit stress watch</h2><p><strong>Household arrears remain mixed.</strong> NY Fed Q3 release dated 10 November: any-stage delinquency rose from 4.7% to 5.0% of outstanding household debt. The following are annualised transitions into 90+ day delinquency, not stock ratios. Separate 30–59 and 60–89 day balances and stocks of 90+ days were not independently verified.</p><div id="credit-exhibit-6" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-6-title">US household loan balances and transitions</h3><div class="tablewrap" tabindex="0" role="region" aria-label="US household loan balances and transitions"><table><thead><tr><th scope="col">Loan</th><th scope="col">30–59 stock</th><th scope="col">60–89 stock</th><th scope="col">90+ stock</th><th scope="col">Q3 2025 90+ flow</th><th scope="col">Q3 2026 90+ flow</th></tr></thead><tbody><tr><td>Mortgage</td><td>N/V</td><td>N/V</td><td>N/V</td><td>1.28%</td><td>1.60%</td></tr><tr><td>Card</td><td>N/V</td><td>N/V</td><td>N/V</td><td>7.05%</td><td>6.87%</td></tr><tr><td>Auto</td><td>N/V</td><td>N/V</td><td>N/V</td><td>2.99%</td><td>3.02%</td></tr><tr><td>HELOC</td><td>N/V</td><td>N/V</td><td>N/V</td><td>1.27%</td><td>1.17%</td></tr><tr><td>Student</td><td>N/V</td><td>N/V</td><td>N/V</td><td>14.26%</td><td>7.72%</td></tr><tr><td>All</td><td>N/V</td><td>N/V</td><td>N/V</td><td>3.03%</td><td>2.64%</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-6-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-6-units">Percentages by loan type</span><span id="credit-exhibit-6-instrument">US household loan balances and transitions</span><span id="credit-exhibit-6-finding">Stocks and new delinquency flows measure different things.</span><span id="credit-exhibit-6-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-6-limitations">Unavailable cells retain the original label.</span><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="credit-exhibit-6-source">Source</a></p></div><div id="credit-exhibit-16" class="pub-exhibit" data-mih-visual=""><figure><h4>Change in annualised serious-delinquency transitions</h4><div class="barrow"><div><span>Mortgage</span><b>0.32 pp</b></div><div class="track"><i style="width:4.8930%;background:#638b78"></i></div></div><div class="barrow"><div><span>Card</span><b>-0.18 pp</b></div><div class="track"><i style="width:2.7523%;background:#9b6570"></i></div></div><div class="barrow"><div><span>Auto</span><b>0.03 pp</b></div><div class="track"><i style="width:0.4587%;background:#638b78"></i></div></div><div class="barrow"><div><span>HELOC</span><b>-0.10 pp</b></div><div class="track"><i style="width:1.5291%;background:#9b6570"></i></div></div><div class="barrow"><div><span>Student</span><b>-6.54 pp</b></div><div class="track"><i style="width:100.0000%;background:#9b6570"></i></div></div><figcaption id="credit-exhibit-16-title">NY Fed Q3 2025 vs Q3 2026; negative indicates lower flow, not negative delinquency. Bars show absolute magnitude; sign is in label.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-16-date">Q3 2025 and Q3 2026</span><span id="credit-exhibit-16-units">Percentage-point change</span><span id="credit-exhibit-16-instrument">NY Fed Q3 2025 vs Q3 2026; negative indicates lower flow, not negative delinquency. Bars show absolute magnitude; sign is in label.</span><span id="credit-exhibit-16-finding">Student loan transitions fell sharply and mortgage transitions rose.</span><span id="credit-exhibit-16-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-16-limitations">Annualised new flows rather than the stock of serious arrears.</span><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="credit-exhibit-16-source">Source</a></p></div><p class="source">Sources: <a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="edition-source-37">NY · New York Fed</a></p><div id="credit-exhibit-7" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-7-title">Commercial and market-based credit stress</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Commercial and market-based credit stress"><table><thead><tr><th scope="col">Credit metric</th><th scope="col">Prior</th><th scope="col">Latest</th><th scope="col">Period / source</th></tr></thead><tbody><tr><td>Bank all-loan delinquency</td><td>1.45%</td><td>1.42%</td><td>Q1–Q2 2026 / DEL</td></tr><tr><td>Bank C&amp;I delinquency</td><td>1.33%</td><td>1.27%</td><td>Q1–Q2 / DEL</td></tr><tr><td>Bank CRE delinquency</td><td>1.56%</td><td>1.53%</td><td>Q1–Q2 / DEL</td></tr><tr><td>Bank credit card delinquency</td><td>2.91%</td><td>2.85%</td><td>Q1–Q2 / DEL</td></tr><tr><td>All net charge-offs</td><td>0.56%</td><td>0.55%</td><td>Q1–Q2 annualised / CHG</td></tr><tr><td>Card net charge-offs</td><td>3.82%</td><td>3.82%</td><td>Q1–Q2 annualised / CHG</td></tr><tr><td>C&amp;I net charge-offs</td><td>0.59%</td><td>0.58%</td><td>Q1–Q2 annualised / CHG</td></tr><tr><td>Office CMBS delinquency</td><td>12.16%</td><td>12.33%</td><td>Sep–Oct / TREPP</td></tr><tr><td>Retail CMBS delinquency</td><td>6.58%</td><td>7.21%</td><td>Sep–Oct / TREPP</td></tr><tr><td>EU bank NPL</td><td>1.96%</td><td>1.99%</td><td>Jun 2025–Jun 2026 / NPL</td></tr><tr><td>US private-credit defaults</td><td>5.4%</td><td>6.3%</td><td>12m to Sep 2025–2026 / BOE/Fitch</td></tr><tr><td>Corporate revolvers / term loans</td><td>N/V</td><td>N/V</td><td>Product-specific arrears and drawn amounts unavailable</td></tr><tr><td>Syndicated leveraged loans</td><td>N/V</td><td>N/V</td><td>Separate default rate not verified</td></tr><tr><td>Consumer ABS / other ABS</td><td>N/V</td><td>N/V</td><td>Separate vintage buckets not verified</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-7-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-7-units">Percentages by period and market</span><span id="credit-exhibit-7-instrument">Commercial and market-based credit stress</span><span id="credit-exhibit-7-finding">Credit deterioration is uneven across sectors.</span><span id="credit-exhibit-7-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-7-limitations">Dates, denominators and sources vary by row.</span><a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="credit-exhibit-7-source">Source</a></p></div><p><strong>Different denominators cannot be combined.</strong> CMBS is securitised property credit, bank CRE is bank-book lending, EU NPL is a regulatory measure, private-credit defaults use an agency definition. Rating actions, distressed exchanges and bankruptcy are not synonymous. Moody’s October landing page was accessed but numerical text unavailable today; no fresh rating/default count asserted. S&amp;P and Fitch research indexes checked, no newly authenticated issuer action used.</p><div id="credit-exhibit-17" class="pub-exhibit" data-mih-visual=""><figure><h4>Possible deterioration path</h4><div class="flow"><div>30-day arrears</div><span class="arrow" aria-hidden="true">↓</span><div>60-day arrears</div><span class="arrow" aria-hidden="true">↓</span><div>90+ serious arrears</div><span class="arrow" aria-hidden="true">↓</span><div>Cure, restructuring or default</div><span class="arrow" aria-hidden="true">↓</span><div>Potential charge-off or bankruptcy</div></div><figcaption id="credit-exhibit-17-title">Illustrative, not automatic; distressed exchange may be a rating default before missed payments.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-17-date">29 November 2026 edition</span><span id="credit-exhibit-17-units">Qualitative arrears stages</span><span id="credit-exhibit-17-instrument">Illustrative, not automatic; distressed exchange may be a rating default before missed payments.</span><span id="credit-exhibit-17-finding">Delinquency can lead to cure, restructuring or default.</span><span id="credit-exhibit-17-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-17-limitations">The path is illustrative and the stages are distinct.</span><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="credit-exhibit-17-source">Source</a></p></div><p class="source">Sources: <a href="https://www.federalreserve.gov/releases/chargeoff/delallsa.htm" id="edition-source-38">DEL · Federal Reserve</a> · <a href="https://www.federalreserve.gov/Releases/chargeoff/chgallsa.htm" id="edition-source-39">CHG · Federal Reserve</a> · <a href="https://www.trepp.com/trepptalk/cmbs-delinquency-rate-drops-15-basis-points-in-october-2026" id="edition-source-40">TREPP · Trepp</a> · <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html" id="edition-source-41">NPL · ECB</a> · <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="edition-source-42">BOE · Bank of England</a> · <a href="https://www.federalreserve.gov/data/sloos/sloos-202610.htm" id="edition-source-43">SLOOS · Federal Reserve</a> · <a href="https://www.moodys.com/web/en/us/insights/data-stories/1502494-default-trends-october-2026.html" id="edition-source-44">MOOD · Moody’s</a></p><div id="credit-exhibit-19" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-19-title">US private-credit default estimates</h3><div><ul class="pub-bars" aria-hidden="true"><li><span>September 2025</span><span class="pub-track"><i style="width:85.714%;left:0.000%"></i></span><span>5.4</span></li><li><span>June 2026</span><span class="pub-track"><i style="width:95.238%;left:0.000%"></i></span><span>6</span></li><li><span>September 2026</span><span class="pub-track"><i style="width:100.000%;left:0.000%"></i></span><span>6.3</span></li></ul><div class="pub-table" role="region" tabindex="0" aria-label="Exact values"><table><thead><tr><th scope="col">Observation</th><th scope="col">Trailing default rate (%)</th></tr></thead><tbody><tr><td>September 2025</td><td>5.4</td></tr><tr><td>June 2026</td><td>6.0</td></tr><tr><td>September 2026</td><td>6.3</td></tr></tbody></table></div></div><p class="pub-meta"><span id="credit-exhibit-19-date">September 2025, June and September 2026</span><span id="credit-exhibit-19-units">Trailing default rate (%)</span><span id="credit-exhibit-19-instrument">US private-credit default estimates</span><span id="credit-exhibit-19-finding">The rate increased to 6.3% in the latest period.</span><span id="credit-exhibit-19-how_to_read">Compare bar lengths within this set of observations.</span><span id="credit-exhibit-19-limitations">Fitch estimates as reported by the Bank of England.</span><a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="credit-exhibit-19-source">Source</a></p></div><div id="credit-exhibit-20" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-20-title">Newly serious delinquency by loan type</h3><div><ul class="pub-bars" aria-hidden="true"><li><span>Mortgage · 2025</span><span class="pub-track"><i style="width:8.533%;left:0"></i></span><span>1.28%</span></li><li><span>Mortgage · 2026</span><span class="pub-track"><i style="width:10.667%;left:0"></i></span><span>1.60%</span></li><li><span>Card · 2025</span><span class="pub-track"><i style="width:47.000%;left:0"></i></span><span>7.05%</span></li><li><span>Card · 2026</span><span class="pub-track"><i style="width:45.800%;left:0"></i></span><span>6.87%</span></li><li><span>Auto · 2025</span><span class="pub-track"><i style="width:19.933%;left:0"></i></span><span>2.99%</span></li><li><span>Auto · 2026</span><span class="pub-track"><i style="width:20.133%;left:0"></i></span><span>3.02%</span></li><li><span>HELOC · 2025</span><span class="pub-track"><i style="width:8.467%;left:0"></i></span><span>1.27%</span></li><li><span>HELOC · 2026</span><span class="pub-track"><i style="width:7.800%;left:0"></i></span><span>1.17%</span></li><li><span>Student · 2025</span><span class="pub-track"><i style="width:95.067%;left:0"></i></span><span>14.26%</span></li><li><span>Student · 2026</span><span class="pub-track"><i style="width:51.467%;left:0"></i></span><span>7.72%</span></li></ul><div class="pub-table" role="region" tabindex="0" aria-label="Exact values"><table><thead><tr><th scope="col">Loan</th><th scope="col">Q3 2025 (%)</th><th scope="col">Q3 2026 (%)</th></tr></thead><tbody><tr><td>Mortgage</td><td>1.28</td><td>1.6</td></tr><tr><td>Card</td><td>7.05</td><td>6.87</td></tr><tr><td>Auto</td><td>2.99</td><td>3.02</td></tr><tr><td>HELOC</td><td>1.27</td><td>1.17</td></tr><tr><td>Student</td><td>14.26</td><td>7.72</td></tr></tbody></table></div></div><p class="pub-meta"><span id="credit-exhibit-20-date">Q3 2025 and Q3 2026</span><span id="credit-exhibit-20-units">Balance transitioning to 90+ days delinquent (%)</span><span id="credit-exhibit-20-instrument">Newly serious delinquency by loan type</span><span id="credit-exhibit-20-finding">Mortgage and auto transitions rose.</span><span id="credit-exhibit-20-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-20-limitations">Compare like-for-like series; reporting changes affect interpretation of student loans.</span><a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="credit-exhibit-20-source">Source</a></p></div></section><section id="sim"><h2>07 · Interactive duration, FX and collateral simulation</h2><p><strong>Hypothetical portfolio, not client holdings.</strong> USD1m initial gross value, duration 16, convexity 300; loan USD700,000 equivalent; maximum LTV 75%. Rate and spread durations assumed equal; ignore coupons, fees, defaults, hedging and changes in contractual terms. Price change = −16 × dy + 150 × dy²; dy = (rate + spread)/10,000. Debt = original loan × (1 + FX/100); equity = value − debt; headroom = LTV × value − debt. External repayment = max(0, −headroom); required sale = repayment/(1−LTV), if feasible. Additional annual interest = debt × funding shock/10,000.</p><div class="sim"><div id="credit-exhibit-21" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-21-title">Interactive duration, FX and collateral calculator</h3><div class="inputs"><label>Treasury shock (bp)<input id="rate" type="range" min="-150" max="150" step="1" value="100"><output id="rateo">100</output></label><label>Spread shock (bp)<input id="spread" type="range" min="-50" max="150" step="1" value="0"><output id="spreado">0</output></label><label>Starting borrowing (USD)<input id="loan" type="range" min="0" max="850000" step="5000" value="700000"><output id="loano">700000</output></label><label>Maximum LTV (%)<input id="ltv" type="range" min="50" max="90" step="1" value="75"><output id="ltvo">75</output></label><label>Liability FX change (%)<input id="fx" type="range" min="-10" max="20" step="0.1" value="0"><output id="fxo">0</output></label><label>Funding cost increase (bp)<input id="fund" type="range" min="0" max="200" step="1" value="100"><output id="fundo">100</output></label><button id="reset">Reset reference scenario</button></div><p class="pub-meta"><span id="credit-exhibit-21-date">29 November 2026 synthetic reference</span><span id="credit-exhibit-21-units">Basis points, percentages and USD</span><span id="credit-exhibit-21-instrument">Interactive duration, FX and collateral calculator</span><span id="credit-exhibit-21-finding">Inputs change portfolio value, collateral and funding costs.</span><span id="credit-exhibit-21-how_to_read">Move the labelled sliders and use Reset reference scenario to return to the original inputs.</span><span id="credit-exhibit-21-limitations">The example uses a hypothetical portfolio and lender terms. The source link supplies rate context.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-21-source">Source</a></p></div><div class="outputs" aria-live="polite"><div class="tile macro"><span>Bond value</span><b id="asset">—</b></div><div class="tile macro"><span>Net equity</span><b id="eq">—</b></div><div class="tile macro"><span>Loan liability</span><b id="debt">—</b></div><div class="tile macro"><span>Headroom</span><b id="head">—</b></div><div class="tile macro"><span>External repayment</span><b id="cash">—</b></div><div class="tile macro"><span>Collateral sale</span><b id="sale">—</b></div><div class="tile macro"><span>Annual added funding cost</span><b id="int">—</b></div></div></div><script>const ids=['rate','spread','loan','ltv','fx','fund'],defaults=[100,0,700000,75,0,100],$=id=>document.getElementById(id),usd=v=>v.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2});function calc(){const vals=ids.map(id=>Number($(id).value));ids.forEach((id,i)=>$(id+'o').textContent=vals[i]);let [r,s,l,m,f,c]=vals,dy=(r+s)/10000,a=1e6*(1-16*dy+150*dy*dy),d=l*(1+f/100),h=m/100*a-d,k=Math.max(0,-h),z=k/(1-m/100);for(const [id,v] of Object.entries({asset:a,eq:a-d,debt:d,head:h,cash:k,int:d*c/10000}))$(id).textContent=usd(v);$('sale').textContent=z>a||z>d?'Not feasible':usd(z);$('head').style.color=h<0?'#b91c1c':'#166534';}ids.forEach(id=>$(id).addEventListener('input',calc));$('reset').addEventListener('click',()=>{ids.forEach((id,i)=>$(id).value=defaults[i]);calc()});calc();</script><div id="credit-exhibit-8" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-8-title">Synthetic yield shock comparison</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Synthetic yield shock comparison"><table><thead><tr><th scope="col">Yield shock</th><th scope="col">Bond value</th><th scope="col">Net equity</th><th scope="col">Headroom</th></tr></thead><tbody><tr><td>-100bp</td><td>$1,175,000.00</td><td>$475,000.00</td><td>$181,250.00</td></tr><tr><td>-50bp</td><td>$1,083,750.00</td><td>$383,750.00</td><td>$112,812.50</td></tr><tr><td>+0bp</td><td>$1,000,000.00</td><td>$300,000.00</td><td>$50,000.00</td></tr><tr><td>+50bp</td><td>$923,750.00</td><td>$223,750.00</td><td>$-7,187.50</td></tr><tr><td>+100bp</td><td>$855,000.00</td><td>$155,000.00</td><td>$-58,750.00</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-8-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-8-units">Basis points and USD</span><span id="credit-exhibit-8-instrument">Synthetic yield shock comparison</span><span id="credit-exhibit-8-finding">A rise in yields can reduce financed borrowing headroom.</span><span id="credit-exhibit-8-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-8-limitations">Illustrative portfolio and financing assumptions.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-8-source">Source</a></p></div><div id="credit-exhibit-9" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-9-title">Combined financing stress</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Combined financing stress"><table><thead><tr><th scope="col">Combined stress</th><th scope="col">Headroom</th></tr></thead><tbody><tr><td>Base</td><td>+$50,000</td></tr><tr><td>+100bp rates</td><td>−$58,750</td></tr><tr><td>LTV reduced to 70%</td><td>−$101,500</td></tr><tr><td>Loan FX increases 5%</td><td>−$136,500</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-9-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-9-units">Simulated headroom in USD</span><span id="credit-exhibit-9-instrument">Combined financing stress</span><span id="credit-exhibit-9-finding">Rate, haircut and FX moves compound the cash calls in the example.</span><span id="credit-exhibit-9-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-9-limitations">The scenario does not describe an actual lender’s terms.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-9-source">Source</a></p></div><div id="credit-exhibit-18" class="pub-exhibit" data-mih-visual=""><figure><h4>Alternative collateral restoration methods</h4><div class="barrow"><div><span>External cash</span><b>136,500.00 USD</b></div><div class="track"><i style="width:30.0000%;background:#638b78"></i></div></div><div class="barrow"><div><span>Collateral sale with loan repayment</span><b>455,000.00 USD</b></div><div class="track"><i style="width:100.0000%;background:#638b78"></i></div></div><figcaption id="credit-exhibit-18-title">Synthetic combined stress. Sale = 136,500 / (1−0.70). Not additive losses. Bars show absolute magnitude; sign is in label.</figcaption></figure><p class="pub-meta"><span id="credit-exhibit-18-date">29 November 2026 synthetic example</span><span id="credit-exhibit-18-units">USD</span><span id="credit-exhibit-18-instrument">Synthetic combined stress. Sale = 136,500 / (1−0.70). Not additive losses. Bars show absolute magnitude; sign is in label.</span><span id="credit-exhibit-18-finding">A collateral sale can require larger gross proceeds than an external cash repayment.</span><span id="credit-exhibit-18-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-18-limitations">Only the displayed synthetic financing assumptions apply.</span><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&amp;type=daily_treasury_yield_curve" id="credit-exhibit-18-source">Source</a></p></div><p><strong>Separate corporate bond example.</strong> Duration 7, convexity 60; +50bp rates and +100bp credit spread = −7×0.015 + 30×0.015² = −9.825%; USD98,250 price loss per USD1m initial value. +100bp funding on unchanged USD700k adds USD7,000 annually. CHF appreciation can raise translated debt even if its local interest rate stays low.</p></section><section id="watch"><h2>08 · Positioning and actionable watchlist</h2><div id="credit-exhibit-10" class="pub-exhibit" data-mih-visual=""><h3 id="credit-exhibit-10-title">Positioning watchlist</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Positioning watchlist"><table><thead><tr><th scope="col">Exposure</th><th scope="col">Signal</th><th scope="col">Action</th></tr></thead><tbody><tr><td>UST 10–30Y+</td><td>Yields and auction demand</td><td>Stagger duration, compare actual DV01 and convexity</td></tr><tr><td>IG/HY</td><td>OAS, rating migration, cash coverage</td><td>Check fresh credit close before claiming a recovery</td></tr><tr><td>AI infrastructure</td><td>Lease obligations, GPU values, customer concentration</td><td>Identify ultimate payer and guarantees</td></tr><tr><td>Corporate revolvers / term loans</td><td>Drawdowns, covenants, refinancing</td><td>Separate commitments from drawings</td></tr><tr><td>Private credit / leveraged loans</td><td>PIK, nonaccrual, maturity wall</td><td>Assess cash income and lender leverage</td></tr><tr><td>Consumer / CRE / ABS</td><td>Arrears, cures, vintages and collateral</td><td>Do not conflate bank and securitised measures</td></tr><tr><td>Funding / CHF</td><td>FX, renewal, haircuts, SOFR</td><td>Hold unencumbered cash; stress simultaneous shocks</td></tr></tbody></table></div><p class="pub-meta"><span id="credit-exhibit-10-date">Observation dates and periods shown in the report</span><span id="credit-exhibit-10-units">Qualitative risk indicators</span><span id="credit-exhibit-10-instrument">Positioning watchlist</span><span id="credit-exhibit-10-finding">Each exposure has a monitoring signal.</span><span id="credit-exhibit-10-how_to_read">Read each labelled observation in its stated units.</span><span id="credit-exhibit-10-limitations">This is a research framework.</span><a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" id="credit-exhibit-10-source">Source</a></p></div><p><strong>Next week.</strong> Recheck Friday OAS and SOFR on the next available business release; monitor December funding rollover and Canada’s scheduled Q3 GDP release on 30 November (per Statistics Canada’s prior GDP release; not yet observed). Avoid a directional certainty claim based solely on a holiday-shortened session.</p></section><section id="sources"><h2>09 · Source register and coverage limits</h2><p id="edition-limits"><strong>Partial weekend coverage.</strong> Fresh primary material is concentrated in Fed H.8, H.4.1 and BoC holdings; BoE is an earlier incremental interpretation. No three newly released academic papers were independently established. Research/discovery pages checked: BIS research hub, BOJ worldwide directory, BoE, BoC, RBNZ, PBoC, RBI, SNB, MAS, HKMA, RBA search, S&amp;P, Moody’s and Fitch; NY Fed and FRED datasets, ECB and SEC original documents. Africa, Middle East, Latin America, national euro-area banks and regional Feds outside NY were not comprehensively examined; IMF/OFR/FDIC and other government/regulator reports not exhaustively checked. Public catalogue retrieval failed; repository seeds were accessible but generated catalogue returned empty. No new bookmark suggestions without full comparison.</p><p><strong>Timing and rights.</strong> Research cutoff 29 Nov 2026 08:01:25 SGT; observation dates shown independently. Some rolling pages may change. No restricted JPM chart or licensed ICE dataset reproduced. Trepp/Fitch/Moody’s underlying datasets unavailable; selected attributed observations only. Local candidate, not verified live publication. The original website release checks could not be completed.</p><h3>Primary and institutional sources</h3><div class="ref"><b>T · <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202611" id="edition-source-45">Daily Treasury Par Yield Curve Rates</a></b><small>US Treasury · 27 Nov 2026 observations</small><p>Benchmark curve; public official table</p></div><div class="ref"><b>H8 · <a href="https://www.federalreserve.gov/releases/h8/current/" id="edition-source-46">Assets and Liabilities of Commercial Banks in the United States (H.8)</a></b><small>Federal Reserve · 27 Nov; week ended 18 Nov</small><p>Table 2, seasonally adjusted loan stocks; rolling URL</p></div><div class="ref"><b>H41 · <a href="https://www.federalreserve.gov/releases/h41/20261127/" id="edition-source-47">Factors Affecting Reserve Balances of Depository Institutions (H.4.1)</a></b><small>Federal Reserve · 27 Nov; week ended 25 Nov</small><p>Table 1 and 5; weekly averages and Wednesday snapshots</p></div><div class="ref"><b>CA · <a href="https://www.bankofcanada.ca/markets/government-securities-auctions/bank-of-canada-holdings/" id="edition-source-48">Bank of Canada holdings</a></b><small>Bank of Canada · 27 Nov 2026 snapshot</small><p>Par-value holdings and securities loaned; rolling page</p></div><div class="ref"><b>CP · <a href="https://www.federalreserve.gov/releases/cp/yrend.htm" id="edition-source-49">Year-end Commercial Paper Outstanding</a></b><small>Federal Reserve · 27 Nov; 25 Nov observations</small><p>Funding maturity distribution; prior briefing background</p></div><div class="ref"><b>BOE · <a href="https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026" id="edition-source-50">Financial Stability Report – November 2026</a></b><small>Bank of England · 26 Nov 2026</small><p>Sections 1–2; default and maturity exposures; Fitch dataset not independently available</p></div><div class="ref"><b>BIS · <a href="https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector" id="edition-source-51">Banking across borders: where to lend from differs by sector</a></b><small>BIS · 27 Nov 2026</small><p>Publisher summary; unchanged background; no new full-text claim</p></div><div class="ref"><b>ECB · <a href="https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html" id="edition-source-52">Monetary developments in the euro area: October 2026</a></b><small>ECB · 26 Nov 2026</small><p>Lending and monetary aggregates; prior briefing</p></div><div class="ref"><b>REPO · <a href="https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html" id="edition-source-53">The Surprising Stability of Hedge Fund Repo Haircuts</a></b><small>Federal Reserve · 25 Nov 2026</small><p>Earlier research; repo haircuts not wealth financing rules</p></div><div class="ref"><b>NY · <a href="https://www.newyorkfed.org/newsevents/news/research/2026/20261110" id="edition-source-54">Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat</a></b><small>New York Fed · 10 Nov; Q3 2026</small><p>Consumer Credit Panel; flow table</p></div><div class="ref"><b>DEL · <a href="https://www.federalreserve.gov/releases/chargeoff/delallsa.htm" id="edition-source-55">Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks: Delinquency Rates</a></b><small>Federal Reserve · Q2 2026; release date not established</small><p>All banks, SA; quarterly data</p></div><div class="ref"><b>CHG · <a href="https://www.federalreserve.gov/Releases/chargeoff/chgallsa.htm" id="edition-source-56">Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks: Charge-Off Rates</a></b><small>Federal Reserve · Q2 2026; release date not established</small><p>All banks, SA annualised net charge-offs</p></div><div class="ref"><b>NPL · <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261106~356f2fc73a.en.html" id="edition-source-57">ECB publishes consolidated banking data for end-June 2026</a></b><small>ECB · 6 Nov; June 2026</small><p>EU bank NPL ratio, older background</p></div><div class="ref"><b>TREPP · <a href="https://www.trepp.com/trepptalk/cmbs-delinquency-rate-drops-15-basis-points-in-october-2026" id="edition-source-58">CMBS Delinquency Rate Drops 15 Basis Points in October 2026</a></b><small>Trepp · October 2026 data; 2 Nov reported in prior edition</small><p>Public summary; detailed report access limited</p></div><div class="ref"><b>SLOOS · <a href="https://www.federalreserve.gov/data/sloos/sloos-202610.htm" id="edition-source-59">The October 2026 Senior Loan Officer Opinion Survey on Bank Lending Practices</a></b><small>Federal Reserve · October survey; Q3 conditions</small><p>Qualitative lending standards; not defaults</p></div><div class="ref"><b>MOOD · <a href="https://www.moodys.com/web/en/us/insights/data-stories/1502494-default-trends-october-2026.html" id="edition-source-60">Corporate defaults remained low globally in October; rate will decline by year end</a></b><small>Moody’s · 19 Nov per prior edition; October data</small><p>Landing page accessible; numerical full text unavailable today</p></div><div class="ref"><b>IG · <a href="https://fred.stlouisfed.org/data/BAMLC0A0CM" id="edition-source-61">ICE BofA US Corporate Index Option-Adjusted Spread</a></b><small>ICE Data Indices via FRED · 26 Nov; updated 27 Nov</small><p>Licensed; source-only for public dashboard</p></div><div class="ref"><b>HY · <a href="https://fred.stlouisfed.org/data/BAMLH0A0HYM2" id="edition-source-62">ICE BofA US High Yield Index Option-Adjusted Spread</a></b><small>ICE Data Indices via FRED · 26 Nov; updated 27 Nov</small><p>Licensed; source-only for public dashboard</p></div><div class="ref"><b>SOFR · <a href="https://fred.stlouisfed.org/data/SOFR" id="edition-source-63">Secured Overnight Financing Rate</a></b><small>NY Fed via FRED · 25 Nov observation</small><p>Overnight secured USD reference</p></div><div class="ref"><b>BAC · <a href="https://www.sec.gov/Archives/edgar/data/70858/000191870426036972/form424b2.htm" id="edition-source-64">Fixed Rate Callable Notes due November 27, 2029</a></b><small>Bank of America / SEC · 24 Nov pricing</small><p>Final pricing; settlement not confirmed</p></div><div class="ref"><b>BUF · <a href="https://www.sec.gov/Archives/edgar/data/70858/000191870426036988/form424b2.htm" id="edition-source-65">Buffered Digital Return Notes Linked to the S&amp;P 500 Index due November 29, 2028</a></b><small>BofA Finance / SEC · 23 Nov pricing</small><p>Final terms, conditional payoff; scheduled issuance 27 Nov</p></div><div class="ref"><b>TRK · <a href="https://www.sec.gov/Archives/edgar/data/869687/000119312526466934/d179528dfwp.htm" id="edition-source-66">Final pricing terms of the Republic of Türkiye 5.850% notes due 2034</a></b><small>Türkiye / SEC · 18 Nov pricing</small><p>Sovereign benchmark and swap spread</p></div><div class="ref"><b>ALP · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526469213/d21316dfwp.htm" id="edition-source-67">Pricing Term Sheet: 4.100%, 4.800%, 5.325% and 6.000% Notes</a></b><small>Alphabet / SEC · 19 Nov pricing</small><p>Four CAD tranches</p></div><div class="ref"><b>ALPC · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm" id="edition-source-68">Form 8-K: Canadian Notes</a></b><small>Alphabet / SEC · 24 Nov</small><p>Completion disclosure</p></div><div class="ref"><b>PEL · <a href="https://www.sec.gov/Archives/edgar/data/1639825/000163982526000052/pton-20261120.htm" id="edition-source-69">Form 8-K: Global refinancing</a></b><small>Peloton / SEC · 23 Nov; 20 Nov close</small><p>Secured debt and revolver</p></div><div class="ref"><b>SPX · <a href="https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion" id="edition-source-70">Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing</a></b><small>Apollo · 20 Nov 2026</small><p>Direct AI equipment financing; aggregate announced pricing</p></div><div class="ref"><b>JUS · <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/americas/us/en/mod/pdfs/insights/MI-GTM-ML.pdf" id="edition-source-71">Guide to the Markets – US, 4Q 2026</a></b><small>J.P. Morgan Asset Management · 30 Sep data; exact release day not established</small><p>Rendered cover and slide 37 agree; no copied graphic</p></div><div class="ref"><b>JEM · <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-eu-monthly.pdf" id="edition-source-72">Guide to the Markets – Europe</a></b><small>J.P. Morgan Asset Management · Version conflict</small><p>Parsed 4Q vs rendered 2Q; slide 66 older date; not authenticated</p></div><div class="ref"><b>JSG · <a href="https://am.jpmorgan.com/sg/en/asset-management/per/insights/market-insights/guide-to-the-markets/" id="edition-source-73">Guide to the Markets – Singapore</a></b><small>J.P. Morgan Asset Management · 4Q themes; exact document date unverified</small><p>Landing page only</p></div><div class="ref"><b>JUL · <a href="https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/" id="edition-source-74">Guide to the Markets – US</a></b><small>J.P. Morgan Asset Management · 4Q themes; date not stated</small><p>Publisher commentary</p></div><div class="ref"><b>JCH · <a href="https://am.jpmorgan.com/ch/en/asset-management/per/insights/market-insights/guide-to-the-markets/" id="edition-source-75">Guide to the Markets – Switzerland/EMEA</a></b><small>J.P. Morgan Asset Management · 4Q themes; date not stated</small><p>Publisher commentary</p></div><div class="ref"><b>RBA · <a href="https://www.rba.gov.au/publications/smp/2026/nov/financial-conditions.html" id="edition-source-76">Statement on Monetary Policy – November 2026: Financial Conditions</a></b><small>RBA · November 2026; older background</small><p>Publisher assessment, not newly released today</p></div><h3>Reuters reporting</h3><div class="ref"><b>R1 · <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/" id="edition-source-77">Global markets rally as end of bruising month approaches</a></b><small>Reuters · 27 Nov 2026</small><p>Friday risk appetite; previously covered</p></div><div class="ref"><b>R2 · <a href="https://www.reuters.com/world/china-strengthen-defense-against-imported-risks-capital-markets-2026-11-27/" id="edition-source-78">China cabinet calls for greater role by national team investors to steady sinking markets</a></b><small>Reuters · 27 Nov 2026</small><p>State-backed equity liquidity; not debt repayment guarantee</p></div><div class="ref"><b>R3 · <a href="https://www.reuters.com/business/energy/indonesia-considers-subsidised-fuel-price-hike-fiscal-pressure-mounts-sources-2026-11-27/" id="edition-source-79">Indonesia considers subsidised fuel price hike as fiscal pressure mounts, sources say</a></b><small>Reuters · 27 Nov 2026</small><p>Conditional fiscal and inflation risk, unnamed sources</p></div><div class="ref"><b>R4 · <a href="https://www.reuters.com/world/india/indian-central-bank-lets-rupee-rise-break-one-way-bets-depreciation-2026-11-27/" id="edition-source-80">Indian central bank lets rupee rise to break one-way bets on depreciation</a></b><small>Reuters · 27 Nov 2026</small><p>FX, reserve management; attributed strategy</p></div><div class="ref"><b>R5 · <a href="https://www.reuters.com/world/asia-pacific/binance-gets-preliminary-approval-establish-asia-hub-bhutan-2026-11-28/" id="edition-source-81">Binance gets preliminary approval to establish Asia hub in Bhutan</a></b><small>Reuters · 28 Nov 2026</small><p>Weekend regulatory news, no verified new borrowing</p></div></section></main><script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-008",
+  "route_rationale": "Sunday credit research with the official Friday Treasury curve, Fed lending and liquidity statistics, issuance, loan stress and financing scenarios.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-11-29T08:01:25+08:00",
+  "cutoff_id": "verified-cutoff",
+  "title_id": "edition-title",
+  "takeaways": [
+    "edition-takeaway-1",
+    "edition-takeaway-2"
+  ],
+  "source_ids": [
+    "credit-exhibit-1-source",
+    "credit-exhibit-2-source",
+    "credit-exhibit-3-source",
+    "credit-exhibit-4-source",
+    "credit-exhibit-5-source",
+    "credit-exhibit-6-source",
+    "credit-exhibit-7-source",
+    "credit-exhibit-8-source",
+    "credit-exhibit-9-source",
+    "credit-exhibit-10-source",
+    "credit-exhibit-11-source",
+    "credit-exhibit-12-source",
+    "credit-exhibit-13-source",
+    "credit-exhibit-14-source",
+    "credit-exhibit-15-source",
+    "credit-exhibit-16-source",
+    "credit-exhibit-17-source",
+    "credit-exhibit-18-source",
+    "credit-exhibit-19-source",
+    "credit-exhibit-20-source",
+    "credit-exhibit-21-source",
+    "edition-source-1",
+    "edition-source-2",
+    "edition-source-3",
+    "edition-source-4",
+    "edition-source-5",
+    "edition-source-6",
+    "edition-source-7",
+    "edition-source-8",
+    "edition-source-9",
+    "edition-source-10",
+    "edition-source-11",
+    "edition-source-12",
+    "edition-source-13",
+    "edition-source-14",
+    "edition-source-15",
+    "edition-source-16",
+    "edition-source-17",
+    "edition-source-18",
+    "edition-source-19",
+    "edition-source-20",
+    "edition-source-21",
+    "edition-source-22",
+    "edition-source-23",
+    "edition-source-24",
+    "edition-source-25",
+    "edition-source-26",
+    "edition-source-27",
+    "edition-source-28",
+    "edition-source-29",
+    "edition-source-30",
+    "edition-source-31",
+    "edition-source-32",
+    "edition-source-33",
+    "edition-source-34",
+    "edition-source-35",
+    "edition-source-36",
+    "edition-source-37",
+    "edition-source-38",
+    "edition-source-39",
+    "edition-source-40",
+    "edition-source-41",
+    "edition-source-42",
+    "edition-source-43",
+    "edition-source-44",
+    "edition-source-45",
+    "edition-source-46",
+    "edition-source-47",
+    "edition-source-48",
+    "edition-source-49",
+    "edition-source-50",
+    "edition-source-51",
+    "edition-source-52",
+    "edition-source-53",
+    "edition-source-54",
+    "edition-source-55",
+    "edition-source-56",
+    "edition-source-57",
+    "edition-source-58",
+    "edition-source-59",
+    "edition-source-60",
+    "edition-source-61",
+    "edition-source-62",
+    "edition-source-63",
+    "edition-source-64",
+    "edition-source-65",
+    "edition-source-66",
+    "edition-source-67",
+    "edition-source-68",
+    "edition-source-69",
+    "edition-source-70",
+    "edition-source-71",
+    "edition-source-72",
+    "edition-source-73",
+    "edition-source-74",
+    "edition-source-75",
+    "edition-source-76",
+    "edition-source-77",
+    "edition-source-78",
+    "edition-source-79",
+    "edition-source-80",
+    "edition-source-81"
+  ],
+  "limitations_id": "edition-limits",
+  "semantic_tags": [
+    {
+      "id": "asset.fixed_income_bonds",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "macro.treasury_yields_rates",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "geo.global_cross_border",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "macro.money_supply_liquidity",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "ticker.bank_of_america_bac",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "ticker.bank_of_america_bac",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "macro.money_supply_liquidity",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "geo.global_cross_border",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "credit-exhibit-1",
+      "kind": "table",
+      "title_id": "credit-exhibit-1-title",
+      "date_id": "credit-exhibit-1-date",
+      "units_id": "credit-exhibit-1-units",
+      "source_id": "credit-exhibit-1-source",
+      "finding_id": "credit-exhibit-1-finding",
+      "limitations_id": "credit-exhibit-1-limitations",
+      "instrument_id": "credit-exhibit-1-instrument",
+      "how_to_read_id": "credit-exhibit-1-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-2",
+      "kind": "table",
+      "title_id": "credit-exhibit-2-title",
+      "date_id": "credit-exhibit-2-date",
+      "units_id": "credit-exhibit-2-units",
+      "source_id": "credit-exhibit-2-source",
+      "finding_id": "credit-exhibit-2-finding",
+      "limitations_id": "credit-exhibit-2-limitations",
+      "instrument_id": "credit-exhibit-2-instrument",
+      "how_to_read_id": "credit-exhibit-2-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-3",
+      "kind": "table",
+      "title_id": "credit-exhibit-3-title",
+      "date_id": "credit-exhibit-3-date",
+      "units_id": "credit-exhibit-3-units",
+      "source_id": "credit-exhibit-3-source",
+      "finding_id": "credit-exhibit-3-finding",
+      "limitations_id": "credit-exhibit-3-limitations",
+      "instrument_id": "credit-exhibit-3-instrument",
+      "how_to_read_id": "credit-exhibit-3-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-4",
+      "kind": "table",
+      "title_id": "credit-exhibit-4-title",
+      "date_id": "credit-exhibit-4-date",
+      "units_id": "credit-exhibit-4-units",
+      "source_id": "credit-exhibit-4-source",
+      "finding_id": "credit-exhibit-4-finding",
+      "limitations_id": "credit-exhibit-4-limitations",
+      "instrument_id": "credit-exhibit-4-instrument",
+      "how_to_read_id": "credit-exhibit-4-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-5",
+      "kind": "table",
+      "title_id": "credit-exhibit-5-title",
+      "date_id": "credit-exhibit-5-date",
+      "units_id": "credit-exhibit-5-units",
+      "source_id": "credit-exhibit-5-source",
+      "finding_id": "credit-exhibit-5-finding",
+      "limitations_id": "credit-exhibit-5-limitations",
+      "instrument_id": "credit-exhibit-5-instrument",
+      "how_to_read_id": "credit-exhibit-5-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-6",
+      "kind": "table",
+      "title_id": "credit-exhibit-6-title",
+      "date_id": "credit-exhibit-6-date",
+      "units_id": "credit-exhibit-6-units",
+      "source_id": "credit-exhibit-6-source",
+      "finding_id": "credit-exhibit-6-finding",
+      "limitations_id": "credit-exhibit-6-limitations",
+      "instrument_id": "credit-exhibit-6-instrument",
+      "how_to_read_id": "credit-exhibit-6-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-7",
+      "kind": "table",
+      "title_id": "credit-exhibit-7-title",
+      "date_id": "credit-exhibit-7-date",
+      "units_id": "credit-exhibit-7-units",
+      "source_id": "credit-exhibit-7-source",
+      "finding_id": "credit-exhibit-7-finding",
+      "limitations_id": "credit-exhibit-7-limitations",
+      "instrument_id": "credit-exhibit-7-instrument",
+      "how_to_read_id": "credit-exhibit-7-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-8",
+      "kind": "table",
+      "title_id": "credit-exhibit-8-title",
+      "date_id": "credit-exhibit-8-date",
+      "units_id": "credit-exhibit-8-units",
+      "source_id": "credit-exhibit-8-source",
+      "finding_id": "credit-exhibit-8-finding",
+      "limitations_id": "credit-exhibit-8-limitations",
+      "instrument_id": "credit-exhibit-8-instrument",
+      "how_to_read_id": "credit-exhibit-8-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-9",
+      "kind": "table",
+      "title_id": "credit-exhibit-9-title",
+      "date_id": "credit-exhibit-9-date",
+      "units_id": "credit-exhibit-9-units",
+      "source_id": "credit-exhibit-9-source",
+      "finding_id": "credit-exhibit-9-finding",
+      "limitations_id": "credit-exhibit-9-limitations",
+      "instrument_id": "credit-exhibit-9-instrument",
+      "how_to_read_id": "credit-exhibit-9-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-10",
+      "kind": "table",
+      "title_id": "credit-exhibit-10-title",
+      "date_id": "credit-exhibit-10-date",
+      "units_id": "credit-exhibit-10-units",
+      "source_id": "credit-exhibit-10-source",
+      "finding_id": "credit-exhibit-10-finding",
+      "limitations_id": "credit-exhibit-10-limitations",
+      "instrument_id": "credit-exhibit-10-instrument",
+      "how_to_read_id": "credit-exhibit-10-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-11",
+      "kind": "chart",
+      "title_id": "credit-exhibit-11-title",
+      "date_id": "credit-exhibit-11-date",
+      "units_id": "credit-exhibit-11-units",
+      "source_id": "credit-exhibit-11-source",
+      "finding_id": "credit-exhibit-11-finding",
+      "limitations_id": "credit-exhibit-11-limitations",
+      "instrument_id": "credit-exhibit-11-instrument",
+      "how_to_read_id": "credit-exhibit-11-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-12",
+      "kind": "diagram",
+      "title_id": "credit-exhibit-12-title",
+      "date_id": "credit-exhibit-12-date",
+      "units_id": "credit-exhibit-12-units",
+      "source_id": "credit-exhibit-12-source",
+      "finding_id": "credit-exhibit-12-finding",
+      "limitations_id": "credit-exhibit-12-limitations",
+      "instrument_id": "credit-exhibit-12-instrument",
+      "how_to_read_id": "credit-exhibit-12-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-13",
+      "kind": "chart",
+      "title_id": "credit-exhibit-13-title",
+      "date_id": "credit-exhibit-13-date",
+      "units_id": "credit-exhibit-13-units",
+      "source_id": "credit-exhibit-13-source",
+      "finding_id": "credit-exhibit-13-finding",
+      "limitations_id": "credit-exhibit-13-limitations",
+      "instrument_id": "credit-exhibit-13-instrument",
+      "how_to_read_id": "credit-exhibit-13-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-14",
+      "kind": "chart",
+      "title_id": "credit-exhibit-14-title",
+      "date_id": "credit-exhibit-14-date",
+      "units_id": "credit-exhibit-14-units",
+      "source_id": "credit-exhibit-14-source",
+      "finding_id": "credit-exhibit-14-finding",
+      "limitations_id": "credit-exhibit-14-limitations",
+      "instrument_id": "credit-exhibit-14-instrument",
+      "how_to_read_id": "credit-exhibit-14-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-15",
+      "kind": "chart",
+      "title_id": "credit-exhibit-15-title",
+      "date_id": "credit-exhibit-15-date",
+      "units_id": "credit-exhibit-15-units",
+      "source_id": "credit-exhibit-15-source",
+      "finding_id": "credit-exhibit-15-finding",
+      "limitations_id": "credit-exhibit-15-limitations",
+      "instrument_id": "credit-exhibit-15-instrument",
+      "how_to_read_id": "credit-exhibit-15-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-16",
+      "kind": "chart",
+      "title_id": "credit-exhibit-16-title",
+      "date_id": "credit-exhibit-16-date",
+      "units_id": "credit-exhibit-16-units",
+      "source_id": "credit-exhibit-16-source",
+      "finding_id": "credit-exhibit-16-finding",
+      "limitations_id": "credit-exhibit-16-limitations",
+      "instrument_id": "credit-exhibit-16-instrument",
+      "how_to_read_id": "credit-exhibit-16-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-17",
+      "kind": "diagram",
+      "title_id": "credit-exhibit-17-title",
+      "date_id": "credit-exhibit-17-date",
+      "units_id": "credit-exhibit-17-units",
+      "source_id": "credit-exhibit-17-source",
+      "finding_id": "credit-exhibit-17-finding",
+      "limitations_id": "credit-exhibit-17-limitations",
+      "instrument_id": "credit-exhibit-17-instrument",
+      "how_to_read_id": "credit-exhibit-17-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-18",
+      "kind": "chart",
+      "title_id": "credit-exhibit-18-title",
+      "date_id": "credit-exhibit-18-date",
+      "units_id": "credit-exhibit-18-units",
+      "source_id": "credit-exhibit-18-source",
+      "finding_id": "credit-exhibit-18-finding",
+      "limitations_id": "credit-exhibit-18-limitations",
+      "instrument_id": "credit-exhibit-18-instrument",
+      "how_to_read_id": "credit-exhibit-18-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-19",
+      "kind": "chart",
+      "title_id": "credit-exhibit-19-title",
+      "date_id": "credit-exhibit-19-date",
+      "units_id": "credit-exhibit-19-units",
+      "source_id": "credit-exhibit-19-source",
+      "finding_id": "credit-exhibit-19-finding",
+      "limitations_id": "credit-exhibit-19-limitations",
+      "instrument_id": "credit-exhibit-19-instrument",
+      "how_to_read_id": "credit-exhibit-19-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-20",
+      "kind": "chart",
+      "title_id": "credit-exhibit-20-title",
+      "date_id": "credit-exhibit-20-date",
+      "units_id": "credit-exhibit-20-units",
+      "source_id": "credit-exhibit-20-source",
+      "finding_id": "credit-exhibit-20-finding",
+      "limitations_id": "credit-exhibit-20-limitations",
+      "instrument_id": "credit-exhibit-20-instrument",
+      "how_to_read_id": "credit-exhibit-20-how_to_read"
+    },
+    {
+      "id": "credit-exhibit-21",
+      "kind": "diagram",
+      "title_id": "credit-exhibit-21-title",
+      "date_id": "credit-exhibit-21-date",
+      "units_id": "credit-exhibit-21-units",
+      "source_id": "credit-exhibit-21-source",
+      "finding_id": "credit-exhibit-21-finding",
+      "limitations_id": "credit-exhibit-21-limitations",
+      "instrument_id": "credit-exhibit-21-instrument",
+      "how_to_read_id": "credit-exhibit-21-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Key observations and their basis appear beside the exhibits and in the narrative.",
+  "editorial_review": {
+    "reviewer": "Codex research editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></body></html>
