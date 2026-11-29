@@ -1,0 +1,73 @@
+{
+  "id": "reuters-20261129T155029-SGT",
+  "cutoff": "2026-11-29T15:50:29+08:00",
+  "report_at": "2026-11-29T15:54:02+08:00",
+  "window_start": "2026-11-29T11:50:29+08:00",
+  "coverage": "partial",
+  "summary": "Reviewed previews cover India’s rebuttal in Volkswagen’s contested tax case and Samsung’s reported humanoid-robot debut plan. Turkey’s funding stress and Australia’s gas-reservation law repeat retained reports. Full detail remains held.",
+  "limitations": [
+    "Partial targeted report: cutoff 29 November 2026 15:50:29 SGT; completed 15:54:02. Target window 11:50:29–15:50:29; primary initial hour 14:50:29–15:50:29; discovery overlap from 11:35:29 with selective older recovery. Earlier gaps remain and no complete-scan cutoff is established.",
+    "Two reviewed previews are included: Volkswagen original v2 connected to retained v1, and Samsung humanoid prototype original v1. Turkey’s fund-crisis and Australia’s LNG-reservation original v1 stories repeat the 27 November retained editions and are omitted without aliases or invented follow-ups.",
+    "Original Reuters publication dates were independently corroborated; precise original publication, update and development clocks remain unverified. Carrier display times and URL dates are not substituted for original clocks. Development times are null and both previews are labelled catch-up.",
+    "Volkswagen’s US$1.2bn demand and the authority’s tariff claims are disputed allegations, not a final judgment, confirmed loss or default. Samsung’s January showcase and 2030 factory objective are plans, not evidence of profitable mass production, confirmed orders or an attributable share-price response.",
+    "The original report’s recovered Turkey issue counts, IPO backlog and equity comparison are historical, not a new Sunday default. Australia’s law starts in 2028 and does not establish an immediate 20% export reduction. The original source’s continuity checks were limited; this publisher compared current retained history and relevant daily reports without filling the source’s scan gaps.",
+    "Metadata is only a preview. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities for multiple daily editions and discoverable matching full-report/card/search links. Complete original text, matching JSON and held HTML/assets/checklist are retained privately. Missing native visuals and full desktop/mobile completeness/rights approval remain held.",
+    "No fresh executable FX quotation, new sovereign-yield move above 10bp, fresh Fed/MAS/SNB policy or OPEC+ decision was verified by the source cutoff. Prior oil v14 missing-predecessor and Black Friday gaps remain. Existing source-schedule state is retained without a fresh status check."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
+      "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
+      "published_at": null,
+      "published_date": "2026-11-29",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.devdiscourse.com/article/international/4013568-india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading"
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "published_at": null,
+      "published_date": "2026-11-29",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.streetinsider.com/Reuters/Samsung%2BElectronics%2Bgears%2Bup%2Bfor%2Bdebut%2Bof%2Bits%2Bfirst%2Bhumanoid%2Brobot/27409632.html"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261127-VOLKSWAGEN-INDIA-TAX-DISPUTE",
+      "version": 2,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "India / Germany / Volkswagen / Corporate credit / Automotive equities / Tax litigation",
+      "headline": "India rebuts Volkswagen’s tariff arguments in US$1.2bn dispute",
+      "body": "India’s tax authority rejected Volkswagen’s comparison with rivals in a filing reviewed by Reuters. It alleges kit imports attracted 30–35% duties, against 5–15% paid over 12 years; Volkswagen denies the charges and contests the US$1.2bn demand. The authority identifies Mercedes and Hyundai as compliant. A Monday ruling is expected on the permissible assessment period.",
+      "analysis": "A disputed liability can weaken cash flow if upheld. This is not a final judgment or a confirmed loss.",
+      "watch_next": "Mumbai court’s 30 November ruling on the 12-year assessment period.",
+      "earlier": "29 November 8:29 AM SGT report, v1: VW argued that rival automakers use comparable import practices.",
+      "source_urls": [
+        "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261129-SAMSUNG-HUMANOID-PROTOTYPE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "South Korea / Samsung Electronics / AI / Robotics / Equities",
+      "headline": "Samsung Electronics reportedly plans humanoid debut as equity investors assess commercial prospects",
+      "body": "A person familiar with the matter told Reuters that Samsung presented a humanoid prototype to its board last week and plans a January CES unveiling. Samsung declined comment. Its previously announced 2030 artificial intelligence factory goal remains a target.",
+      "analysis": "A new robotics business could diversify revenue, but commercial reliability, costs and actual orders will matter more than a demonstration.",
+      "watch_next": "January 2027 CES presentation and confirmed commercialisation milestones.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+      ],
+      "development_at": null
+    }
+  ]
+}
