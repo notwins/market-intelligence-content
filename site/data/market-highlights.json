@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "through": "2026-11-28T20:00:00+08:00",
+  "through": "2026-11-29T08:00:00+08:00",
   "entries": [
+    {
+      "id": "R-20261127-FED-JANUARY-HIKE-PRICING-FX",
+      "version": 1,
+      "headline": "Friday FX report adds January Fed tightening probability",
+      "href": "https://www.reuters.com/world/africa/dollar-lingers-near-22-month-peak-ai-worries-simmer-2026-11-27/",
+      "topic": "US / Federal Reserve / UST / Rates / FX / USD / EUR / JPY",
+      "cutoff": "2026-11-28T20:15:26+08:00",
+      "published": "2026-11-27",
+      "selected": "2026-11-29T08:00:00+08:00",
+      "reasons": [
+        "Fed, SNB or MAS policy"
+      ],
+      "score": 10
+    },
+    {
+      "id": "R-20261128-SPACEX-GOOGLE-COMPUTE-INTEREST",
+      "version": 1,
+      "headline": "Google may rent additional SpaceX computing capacity",
+      "href": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
+      "topic": "US / AI infrastructure / Alphabet / Google / GOOGL / Nvidia / NVDA / SpaceX / Elon Musk / Credit",
+      "cutoff": "2026-11-28T20:15:26+08:00",
+      "published": "2026-11-28",
+      "selected": "2026-11-29T08:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA, GOOGL"
+      ],
+      "score": 8
+    },
     {
       "id": "R-20261127-TAIWAN-GDP-FORECAST-AI",
       "version": 1,
