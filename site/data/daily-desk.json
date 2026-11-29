@@ -2,25 +2,184 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-11-28",
-      "cutoff": "2026-11-28T09:33:58+08:00",
+      "date": "2026-11-29",
+      "cutoff": "2026-11-29T09:29:43+08:00",
       "reports": {
         "news": {
-          "summary": "US equities rose in the shortened Friday session. The S&P 500 added 1.60% to finish a week in which it gained 5.6%. The Nasdaq Composite led the three major indexes on Friday even as Treasury yields rose.",
-          "coverage": "The cash market closed at 13:00 New York time on Friday, 02:00 Saturday in Singapore. All quoted levels are closing observations. The weekly S&P figure is from AP’s closing report.",
+          "summary": "Mastercard’s first estimate put US Black Friday retail spending 5.8% above last year. In Taiwan, the completed count backed a change in nuclear policy. In Saudi Arabia, renewed security alerts left energy operators’ status in focus.",
+          "coverage": "Covers releases from 00:00 to 09:29 SGT on Sunday. Taiwan voted on Saturday. The commission posted the completed table at 00:20 Sunday. The Saudi item is Reuters’ 06:43 SGT dispatch.",
           "happened": [
-            "The S&P 500 closed at 7,297.49, up 114.71 points from Wednesday. The Nasdaq Composite gained 543.70 points, or 2.31%, to 24,129.50.",
-            "The Dow Jones Industrial Average rose 591.99 points, or 1.18%, to 50,774.94. All three comparisons use Wednesday’s close because the exchanges observed Thanksgiving on Thursday.",
-            "The 10-year Treasury par yield reached 4.94%, up from 4.85% on Wednesday. Equities and benchmark yields both ended the holiday week higher than at Wednesday’s close."
+            "US online spending grew 13.4% and in-store spending grew 3.8% in Mastercard’s survey of Black Friday retail activity. The figures cover payment methods beyond Mastercard cards.",
+            "Taiwan’s completed referendum count showed 7,434,677 votes in favour of using nuclear power and ending the nuclear-free policy, and 4,557,768 against. The election commission’s nationwide table showed all 18,248 polling stations counted.",
+            "Across Taiwan’s 22 city and county leadership races, the KMT won 11, the DPP ten and an independent one. The DPP gained Taichung while the KMT retained Taipei and New Taipei.",
+            "Reuters reported that the Saudi-led coalition confirmed interceptions and that the Houthis claimed attacks on energy facilities. The report supplied no verified figure for a new production loss on Saturday."
           ],
           "key_points": [
-            "The Nasdaq outpaced the Dow by about 1.13 percentage points on Friday. These index moves show how differently the two benchmarks participated in the rebound.",
-            "The S&P 500’s 5.6% weekly rise includes the earlier sessions. Friday alone accounted for a 1.60% gain."
+            "Taiwan’s vote changes the policy debate over how to meet electricity demand. A start date, capacity addition and electricity tariff would each require separate decisions.",
+            "Saudi authorities had reported temporary disruption on Thursday. Whether Saturday’s developments caused an additional outage matters more for supply than the number of claims."
           ],
           "watch": [
-            "At the next full US session, compare the Nasdaq and Dow with these closing levels to see whether the rally broadens."
+            "Look for Taiwan’s reactor licensing and safety decisions and any operator timetable.",
+            "Check refinery operating statements and shipment updates before revising Saudi supply estimates."
           ],
           "sources": [
+            {
+              "title": "Mastercard · preliminary Black Friday SpendingPulse figures, released 28 November US time",
+              "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html"
+            },
+            {
+              "title": "Taiwan Central Election Commission · Case 22, Votes, nationwide table stamped 00:20 on 29 November",
+              "url": "https://vote.cec.gov.tw/2026-ref/en/indexP.html"
+            },
+            {
+              "title": "Central News Agency (Taiwan) · 22 local election results, 00:23 on 29 November",
+              "url": "https://focustaiwan.tw/politics/202611290003"
+            },
+            {
+              "title": "Radio Taiwan International · local election count by city and county",
+              "url": "https://election2026.rti.org.tw/en/results.html"
+            },
+            {
+              "title": "Reuters · Saudi coalition account and Houthi claims, 17:43 EST on 28 November",
+              "url": "https://new.streetinsider.com/Reuters/Saudi%2BArabia%2Bintercepts%2Bmissiles%2Bas%2BHouthis%2Bclaim%2Battacks%2Bon%2BRiyadh%2Bairport%2C%2Benergy%2Bsites/27409618.html"
+            }
+          ]
+        },
+        "bonds": {
+          "summary": "World Liberty Financial said it sold part of its ether holdings and paid down borrowing during a sharp fall in its own token. The disclosure concerns a single crypto borrower. US Treasury and broad corporate-spread series still point to the prior reporting week.",
+          "coverage": "World Liberty posted at 04:09 SGT and The Block published its analysis at 04:33 SGT. Loan terms are issuer-reported. No new US Treasury curve or broad corporate spread observation was verified in this Sunday window.",
+          "happened": [
+            "World Liberty said it combined three lending positions into two and used proceeds from sales of ETH and mETH to reduce debt. It said it retained its WLFI tokens.",
+            "The borrower put its revised liquidation threshold near $0.00631 per WLFI token, down from above $0.02. The Block reported that the token traded near $0.0171 at 15:00 EST on Saturday, down about 52% over 24 hours."
+          ],
+          "key_points": [
+            "The liquidation threshold is the borrower’s estimate of when the lending position could be closed. It is distinct from the token’s market price and from a realised creditor loss.",
+            "For comparison at the next US session, Friday’s official 10-year Treasury par yield was 4.94%. ICE corporate option-adjusted spreads last verified for 26 November were 99 bp for investment grade and 377 bp for high yield."
+          ],
+          "watch": [
+            "Track subsequent collateral and loan-balance disclosures for evidence of repayment or liquidation.",
+            "Compare the next US corporate spread release with those dated starting points before drawing conclusions about broader credit stress."
+          ],
+          "sources": [
+            {
+              "title": "World Liberty Financial · issuer statement at 15:09 EST on 28 November",
+              "url": "https://x.com/worldlibertyfi/status/2126770483752325494"
+            },
+            {
+              "title": "The Block · issuer response and independent lending-position analysis, 15:33 EST on 28 November",
+              "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+            },
+            {
+              "title": "US Treasury · daily par yield curve, 25 and 27 November",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+            },
+            {
+              "title": "ICE BofA US Corporate Index · option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "ICE BofA US High Yield Index · option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            }
+          ]
+        },
+        "earnings": {
+          "summary": "Holiday box-office estimates give an early demand signal for Lionsgate and Disney. Lionsgate’s Hunger Games sequel led the Thanksgiving period. Disney’s new animated release was tracking behind it. No fresh quarterly earnings filing was verified in this window.",
+          "coverage": "TheWrap first published at 01:40 SGT on Sunday and updated at 02:51. All film figures refer to the North American box office in US dollars. Marvell’s call is an upcoming event announced earlier.",
+          "happened": [
+            "TheWrap reported $22.5m in Friday domestic ticket sales for Lionsgate’s Sunrise on the Reaping. It estimated $83.5m across the five-day Thanksgiving period.",
+            "The same report put Disney’s Hexed on course for about $34m over five days and Focker-in-Law at about $40m. Both amounts were estimates before the weekend ended."
+          ],
+          "key_points": [
+            "Friday sales cover one day. Five-day estimates include the weekend and can change with the remaining screenings.",
+            "Box-office gross is paid by cinemagoers before the exhibitor’s share and film costs. It provides a demand indicator, while quarterly filings provide studio revenue and profit."
+          ],
+          "watch": [
+            "Compare the final five-day totals with these estimates and follow the second weekend for the pace of the fall in ticket sales.",
+            "Marvell has scheduled its fiscal third-quarter earnings call for 1:30 p.m. Pacific on 1 December, or 05:30 SGT on 2 December."
+          ],
+          "sources": [
+            {
+              "title": "TheWrap · Jeremy Fuster’s North American theatrical update, 28 November",
+              "url": "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/"
+            },
+            {
+              "title": "Marvell investor relations · scheduled fiscal Q3 results call",
+              "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+            }
+          ]
+        },
+        "economy": {
+          "summary": "Mastercard estimated a 5.8% year-on-year increase in US Black Friday retail sales excluding gasoline and autos. Internet purchases grew much faster than in-store purchases. Taiwan’s completed referendum count also clarified the mandate on nuclear energy.",
+          "coverage": "Mastercard’s release went out at 02:00 SGT, covering US Black Friday. Taiwan’s nationwide table was stamped 00:20 SGT. The Cabinet’s response on Saturday evening is background to the completed count.",
+          "happened": [
+            "Mastercard’s preliminary estimates put US e-commerce spending up 13.4% and in-store spending up 3.8% from Black Friday 2025. Electronics and software spending rose 7.9%.",
+            "In Taiwan, 37.17% of all eligible voters voted yes on the nuclear-policy referendum. That exceeded the required 25%, and yes votes also outnumbered no votes. Turnout was 62.79%."
+          ],
+          "key_points": [
+            "SpendingPulse measures nominal sales across payment types. Price changes and the mix of goods purchased can raise sales dollars without an equivalent rise in units.",
+            "Taiwan’s Cabinet identified safety, waste management and public consensus as conditions for action. The vote by itself supplies no megawatts and sets no new industrial electricity price."
+          ],
+          "watch": [
+            "Compare the full holiday period and retailers’ reported margins with the one-day sales increase. Discounts can lift sales while reducing earnings per dollar of revenue.",
+            "For energy-intensive chipmakers, watch for a licensed source of extra electricity, its delivery date and the price utilities propose to charge."
+          ],
+          "sources": [
+            {
+              "title": "Mastercard · preliminary Black Friday SpendingPulse figures, released 28 November US time",
+              "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html"
+            },
+            {
+              "title": "Taiwan Central Election Commission · Case 22, Votes, nationwide table stamped 00:20 on 29 November",
+              "url": "https://vote.cec.gov.tw/2026-ref/en/indexP.html"
+            },
+            {
+              "title": "Central News Agency (Taiwan) · completed referendum count, 00:30 on 29 November",
+              "url": "https://www.cna.com.tw/news/aipl/202611290009.aspx"
+            },
+            {
+              "title": "Central News Agency (Taiwan) · preliminary threshold and Cabinet response, 22:29 on 28 November",
+              "url": "https://focustaiwan.tw/politics/202611280030"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "cutoff": "2026-11-28T23:59:59+08:00",
+      "reports": {
+        "news": {
+          "summary": "US regulators closed United Fidelity Bank and arranged a sale to First Citizens. Earlier, the S&P 500 finished the Thanksgiving week up 5.6%. Later on Saturday, a maritime tribunal rejected Argentina’s bid to suspend oil activity off the Falklands, and Taiwan’s nuclear referendum passed its voting threshold.",
+          "coverage": "Full Singapore day through 23:59. The FDIC bulletin arrived at 08:22 SGT and was missed in the morning edition. The tribunal delivered its order at noon in Hamburg, 19:00 SGT. Taiwan’s post-midnight nationwide tally appears in the next edition.",
+          "happened": [
+            "The US Office of the Comptroller of the Currency closed United Fidelity. The FDIC, appointed receiver, arranged for First Citizens to take substantially all assets and deposits. The FDIC estimated a $1.83bn cost to the Deposit Insurance Fund.",
+            "The S&P 500 closed at 7,297.49, up 114.71 points from Wednesday. The Nasdaq Composite gained 543.70 points, or 2.31%, to 24,129.50.",
+            "The Dow Jones Industrial Average rose 591.99 points, or 1.18%, to 50,774.94. All three comparisons use Wednesday’s close because the exchanges observed Thanksgiving on Thursday.",
+            "The International Tribunal for the Law of the Sea rejected Argentina’s request for provisional measures over offshore hydrocarbon activities. It found no sufficient initial basis for the proposed arbitral tribunal’s jurisdiction under the provisions Argentina invoked.",
+            "Taiwan’s vote in favour of ending the nuclear-free policy crossed the statutory threshold on Saturday evening. The Cabinet restated its conditions on nuclear safety, waste and public consensus."
+          ],
+          "key_points": [
+            "The current US equity close preceded the bank announcement. The closing index gains cannot establish a market response to the receivership.",
+            "The offshore oil order concerned an interim request. Ownership of the islands and the economics of the Sea Lion project were outside the ruling."
+          ],
+          "watch": [
+            "Watch the first trading session after the bank announcement for changes in regional bank funding conditions.",
+            "For Sea Lion, follow operator disclosures on project execution and financing after the interim ruling."
+          ],
+          "sources": [
+            {
+              "title": "FDIC · United Fidelity receivership bulletin sent at 19:22 EST on 27 November",
+              "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"
+            },
+            {
+              "title": "International Tribunal for the Law of the Sea · hydrocarbon case, 28 November order",
+              "url": "https://www.itlos.org/fileadmin/itlos/documents/press_releases_english/PR_406_en.pdf"
+            },
+            {
+              "title": "Central News Agency (Taiwan) · preliminary threshold and Cabinet response, 22:29 on 28 November",
+              "url": "https://focustaiwan.tw/politics/202611280030"
+            },
             {
               "title": "Associated Press · Friday’s daily and weekly US index changes",
               "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
@@ -40,30 +199,36 @@
             {
               "title": "NYSE · holiday schedule and 13:00 early close",
               "url": "https://www.nyse.com/markets/hours-calendars"
-            },
-            {
-              "title": "US Treasury · daily par yield curve, 25 and 27 November",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
             }
           ]
         },
         "bonds": {
-          "summary": "Treasury yields rose across the two- to thirty-year maturities after Thanksgiving. The 10-year rose nine basis points to 4.94%. The latest verified corporate spreads cover an earlier observation date.",
-          "coverage": "Treasury figures come from the dated official XML curve. The ICE figures come from FRED’s 11:46 US Central time refresh on Friday. A 27 November corporate spread observation was unavailable at cutoff.",
+          "summary": "The FDIC put the expected insurance-fund cost of United Fidelity’s failure at $1.83bn. First Citizens disclosed a separate $2.6bn asset discount in its winning bid. In rates, the US 10-year Treasury par yield ended Friday at 4.94%.",
+          "coverage": "Full-day recap. United Fidelity’s balance sheet is dated 30 September. The acquisition figures are estimates subject to closing adjustments. Treasury yields are dated 27 November and the latest verified ICE spreads cover 26 November.",
           "happened": [
+            "United Fidelity had $5.9bn in assets and $5.4bn in deposits at 30 September. The FDIC arranged for its 22 branches to reopen under First Citizens during normal business hours.",
+            "First Citizens estimated that the transaction included $3.1bn of loans and $4.5bn of deposits. It paid no deposit premium and bid at an asset discount of about $2.6bn. Certain brokered deposits and other excluded accounts were outside its assumption.",
             "The two-year Treasury par yield reached 4.69%, up eight basis points from Wednesday. The five-year reached 4.74%, up nine basis points.",
             "The 10-year rose from 4.85% to 4.94%, and the 30-year rose from 5.24% to 5.33%. The 10-year premium over the two-year edged up from 24 to 25 basis points.",
             "In its 27 November update, FRED showed ICE investment-grade and high-yield option-adjusted spreads of 99 bp and 377 bp for both 25 and 26 November. On 24 November they were 98 bp and 372 bp."
           ],
           "key_points": [
-            "The larger recent widening was in high yield, at five basis points from Tuesday to Wednesday, versus one basis point for investment grade. The holiday-dated rows repeated Wednesday’s levels.",
-            "Treasury par yields measure the benchmark rate at specific maturities. Corporate option-adjusted spreads measure the extra yield over a benchmark and have a different reporting lag."
+            "The $1.83bn is the FDIC’s estimate of the cost to the insurance fund. The $2.6bn is a purchase-price discount on the assets. Each answers a different question and neither is a final realised loss.",
+            "The larger recent widening was in high yield, at five basis points from Tuesday to Wednesday, versus one basis point for investment grade. The holiday-dated rows repeated Wednesday’s levels."
           ],
           "watch": [
-            "Check the first published 27 November corporate observations before attributing a widening or tightening in spreads to Friday’s equity rebound.",
-            "Track whether the 10-year sustains its rise alongside the two-year at the next Treasury observation."
+            "Check the final closing balance sheet and FDIC settlement for changes to First Citizens’ acquired balances.",
+            "Check the first corporate-spread observation dated after the failure before drawing a conclusion about broader credit stress."
           ],
           "sources": [
+            {
+              "title": "FDIC · United Fidelity receivership bulletin sent at 19:22 EST on 27 November",
+              "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523"
+            },
+            {
+              "title": "First Citizens BancShares · acquired assets, loans, deposits and purchase terms",
+              "url": "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx"
+            },
             {
               "title": "US Treasury · daily par yield curve, 25 and 27 November",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
@@ -80,7 +245,7 @@
         },
         "earnings": {
           "summary": "Mountain Province Diamonds sold more than twice as many carats as a year earlier, yet its quarterly net loss widened to C$371.7m. The fall in its realised diamond price and the subsequent transfer of its mine interest are central to reading the result.",
-          "coverage": "The Canadian issuer released its September-quarter figures at 16:30 EST on Friday, 05:30 Saturday in Singapore. Coverage is limited to this verified result. Amounts are Canadian dollars.",
+          "coverage": "The Canadian issuer released its September-quarter figures at 16:30 EST on Friday, 05:30 Saturday in Singapore. Coverage is limited to this verified result. Amounts are Canadian dollars. The full-day review found no further substantiated quarterly result to add.",
           "happened": [
             "For the quarter ended 30 September, sales rose to C$49.8m from C$29.2m. The company sold 913,255 carats against 409,081 a year earlier, while its average realised price fell to C$55 from C$71 per carat.",
             "The loss from mine operations widened to C$38.4m from C$3.7m. The net loss was C$371.7m, against C$55.9m a year earlier, and included a derecognition and impairment charge.",
@@ -101,22 +266,26 @@
           ]
         },
         "economy": {
-          "summary": "US shoppers spent $9.7bn online by early Friday evening, up 12.8% from the comparable period last year. Separately, the Federal Reserve released weekly data on bank credit and reserve balances.",
-          "coverage": "Adobe’s 18:30 EST reading corresponds to 07:30 SGT. Reuters published the update at 08:06 SGT. The Fed scheduled H.8 and H.4.1 for 05:15 and 05:30 SGT respectively. The US retail day was still in progress at cutoff.",
+          "summary": "US consumers spent $13.1bn online on Black Friday, an 11% year-on-year rise, according to Adobe’s full-day figures. The total came in within its Friday evening projection. The Fed also published separate weekly readings on bank credit and reserve balances.",
+          "coverage": "Full-day recap. Reuters’ full-day report was carried at 22:12 SGT and updated at 23:52. It supersedes the morning spending estimate. The Fed’s H.8 release covers 18 November and its H.4.1 release covers the week to 25 November.",
           "happened": [
-            "Adobe Analytics tracked $9.7bn of US online purchases by 18:30 EST on Black Friday. Reuters reported Adobe’s full-day forecast range of $13.0bn to $13.4bn.",
+            "The completed US retail day brought $13.1bn in online spending. At 18:30 EST on Friday, Adobe had counted $9.7bn and projected $13.0bn–$13.4bn for the full day. Both readings reached Singapore on Saturday.",
             "For the week to 25 November, reserve balances at the Fed averaged $2.964tn, down $16.0bn from the preceding weekly average. The single Wednesday observation was $2.929tn.",
             "Seasonally adjusted commercial bank credit rose from $20,134.7bn to $20,147.4bn between 11 and 18 November. Loans and leases increased by $1.8bn over that week."
           ],
           "key_points": [
-            "The spending figure covers online transactions through a specified hour. It gives an early read on sales dollars, with in-store purchases and retailer margins outside its scope.",
+            "The completed estimate covers US online spending. It does not measure in-store sales, units or retailers’ profit margins.",
             "The two Fed releases describe different weeks. The bank-credit observation is dated 18 November and the reserves observation is dated 25 November."
           ],
           "watch": [
-            "Compare Adobe’s final total with the $13.0bn–$13.4bn forecast when full-day data arrive.",
+            "Compare Cyber Monday’s actual sales with Adobe’s $15.1bn forecast when the day is complete.",
             "In the next weekly releases, check whether loans take a larger share of bank-credit growth and whether the reserve decline persists."
           ],
           "sources": [
+            {
+              "title": "Reuters via The Straits Times · full-day Adobe Analytics reading, 22:12 SGT on 28 November",
+              "url": "https://www.straitstimes.com/world/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows"
+            },
             {
               "title": "Reuters · Adobe Analytics spending update, 19:06 EST on 27 November",
               "url": "https://new.streetinsider.com/Reuters/US%2BBlack%2BFriday%2Bonline%2Bsales%2Bto%2Bcross%2B%2413%2Bbillion%2C%2BAdobe%2Bsays/27409474.html"
@@ -132,168 +301,6 @@
             {
               "title": "Federal Reserve · November release calendar and scheduled times",
               "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "cutoff": "2026-11-27T23:59:59+08:00",
-      "reports": {
-        "news": {
-          "summary": "The US goods deficit widened sharply as imports outpaced exports. EU leaders nominated Pablo Hernández de Cos to head the ECB. In Norway, the operating subsidiary of Norse Atlantic resolved to file for bankruptcy.",
-          "coverage": "Full Singapore day, reconstructed with releases through 23:59 SGT. Norse announced the petition decision at 21:00 SGT and Census published at 21:30 SGT. Friday’s New York stock close fell in Saturday’s edition.",
-          "happened": [
-            "The US Census Bureau’s advance report put the October goods deficit at $149.5bn, up from $135.1bn in September. Imports rose $21.1bn over the month and exports rose $6.7bn.",
-            "The European Council proposed Hernández de Cos to succeed Christine Lagarde, who is due to leave on 7 February 2027. Leaders also proposed Laurence Boone and Markus Brunnermeier for the ECB’s executive board.",
-            "Norse Atlantic said its Norwegian operator would petition the Agder District Court. Flights were cancelled and ticket sales stopped. The listed parent and its UK subsidiary were pursuing a solution for their remaining business.",
-            "Imperial’s board said it had received no approach and had held no talks about Altria’s possible bid. Altria had already disclosed that it was considering a cash offer and discussing a possible disposal of part of the business with a third party."
-          ],
-          "key_points": [
-            "The European Council still has to consult the European Parliament and the ECB Governing Council before a formal appointment. The presidency carries an eight-year term.",
-            "Altria has yet to announce a firm bid or a price. Imperial’s response adds the target board’s account of contacts."
-          ],
-          "watch": [
-            "Watch for the two consultations and the European Council’s formal decision.",
-            "Altria faces a 17:00 London deadline on 24 December to declare its intentions, unless the UK Takeover Panel grants an extension."
-          ],
-          "sources": [
-            {
-              "title": "US Census Bureau · advance October goods trade and inventories, 27 November",
-              "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
-            },
-            {
-              "title": "Norse Atlantic ASA · Norwegian subsidiary bankruptcy petition, 14:00 CET, 27 November",
-              "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy,c4430282"
-            },
-            {
-              "title": "European Council · leadership nominations, 26 November at 23:50 Brussels time",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
-            },
-            {
-              "title": "Associated Press · EU leaders’ selection",
-              "url": "https://apnews.com/article/d308b6cfbe6399b131255f2a678b10e4"
-            },
-            {
-              "title": "Imperial Brands · board statement distributed through RNS",
-              "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9896479"
-            },
-            {
-              "title": "Imperial Brands RNS · London release times",
-              "url": "https://www.investegate.co.uk/company/IMB"
-            },
-            {
-              "title": "Altria · 26 November statement on a possible offer",
-              "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Response-to-Media-Speculation-on-Possible-Offer-for-Imperial-Brands-plc/default.aspx"
-            }
-          ]
-        },
-        "bonds": {
-          "summary": "Norse Atlantic’s Norwegian operating company decided to file for bankruptcy after failing to secure a path to continued operations. Earlier, Kiwibank priced NZ$200m of subordinated notes with a 5.17% initial coupon.",
-          "coverage": "The recap includes Kiwibank’s final terms at 07:40 SGT and Norse’s announcement at 21:00 SGT. Friday’s US Treasury close and the FRED spread refresh both fell after Singapore midnight.",
-          "happened": [
-            "The board of Norse Atlantic Airways AS resolved to file a bankruptcy petition. The group said the court would appoint a trustee. The announcement concerned the Norwegian operating subsidiary.",
-            "Kiwibank allocated the full NZ$200m at a margin of 120 basis points over the swap rate. The issuer reported about 1.7 times coverage at that margin, excluding lead managers’ trading interest.",
-            "Interest is fixed at 5.17% per year until 4 June 2032. If the notes remain outstanding, the coupon resets quarterly to the three-month bank bill rate plus 120 basis points.",
-            "The final terms set maturity for 4 June 2037. Kiwibank expects issuance on 4 December 2026 and NZX quotation under KWB3T2 on 7 December."
-          ],
-          "key_points": [
-            "The Norwegian operator, listed parent and UK subsidiary are separate legal entities. The petition decision alone does not establish a recovery rate for claims against any of them.",
-            "The 5.17% figure is the initial contractual coupon. Secondary-market yields will depend on traded prices.",
-            "A holder could remain invested beyond June 2032 because redemption at the first call date is optional."
-          ],
-          "watch": [
-            "Follow the court process and separate statements on the parent and UK business before assessing creditor recoveries.",
-            "Check settlement on 4 December and the first eligible traded price after quotation."
-          ],
-          "sources": [
-            {
-              "title": "Norse Atlantic ASA · Norwegian subsidiary bankruptcy petition, 14:00 CET, 27 November",
-              "url": "https://news.cision.com/norse-atlantic-airways-as/r/norse-atlantic-asa--norwegian-operating-subsidiary-filing-for-bankruptcy,c4430282"
-            },
-            {
-              "title": "Kiwibank via NZX · allocation and bookbuild",
-              "url": "https://announcements.nzx.com/announcement/484616"
-            },
-            {
-              "title": "Kiwibank via NZX · initial interest rate",
-              "url": "https://announcements.nzx.com/announcement/484618"
-            },
-            {
-              "title": "Kiwibank · final Tier 2 terms sheet, 27 November",
-              "url": "https://announcements.nzx.com/attachment/482685.pdf"
-            }
-          ]
-        },
-        "earnings": {
-          "summary": "Meituan returned to a quarterly profit as core local commerce recovered. In New Zealand, disposals at Green Cross Health and Burger Fuel affected otherwise comparable half-year results.",
-          "coverage": "Full-day recap using Meituan’s 27 November Hong Kong filing for the three months to September and the two NZX releases for the six months to September. Meituan reports in renminbi. Both New Zealand companies report in NZ dollars.",
-          "happened": [
-            "Meituan’s third-quarter revenue rose 21.6% year on year to RMB115.56bn. It earned RMB2.07bn after a loss of RMB18.63bn a year earlier. Operating profit reached RMB2.74bn after a RMB19.76bn operating loss.",
-            "Green Cross Health reported NZ$196.7m in profit attributable to shareholders, including a NZ$188.1m gain on its medical division sale, completed on 31 July.",
-            "In its continuing pharmacy business, revenue rose 9% to NZ$197.7m and operating profit rose 3% to NZ$7.0m. The company cited pressure on margins from a shift toward high-value, lower-margin medicines.",
-            "Burger Fuel reported NZ$948,749 in profit after tax, up 11.7%. Operating revenue excluding IFRS 16 interest income fell 3.9% to NZ$11.8m after the Ponsonby store passed to a franchisee."
-          ],
-          "key_points": [
-            "At Meituan, core local commerce moved from a RMB14.07bn operating loss to a RMB5.70bn operating profit. New initiatives still recorded a RMB1.31bn operating loss.",
-            "Green Cross’s pharmacy operating profit offers a baseline for assessing the continuing business after the disposal.",
-            "Burger Fuel said operating revenue would have grown excluding the ownership change. It ended September debt-free with NZ$5.26m cash."
-          ],
-          "watch": [
-            "Track whether Meituan’s core commerce profit can cover new-initiative losses as well as unallocated costs.",
-            "Track pharmacy operating profit alongside sales in Green Cross’s first full half following the sale.",
-            "Compare Burger Fuel’s next half-year revenue with a period that also excludes company-operated Ponsonby sales."
-          ],
-          "sources": [
-            {
-              "title": "Meituan · September-quarter earnings filed with HKEX on 27 November",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700341.pdf"
-            },
-            {
-              "title": "Green Cross Health via NZX · continuing pharmacy operations and medical disposal",
-              "url": "https://announcements.nzx.com/announcement/484544"
-            },
-            {
-              "title": "Burger Fuel Group via NZX · half-year results and store transfer",
-              "url": "https://announcements.nzx.com/announcement/484621"
-            }
-          ]
-        },
-        "economy": {
-          "summary": "The US goods deficit widened to $149.5bn in October. Taiwan estimated third-quarter growth at 14.39% year on year. Earlier Friday releases showed faster Chinese industrial profit growth and a divergence between two Tokyo inflation measures.",
-          "coverage": "The full-day recap includes Friday’s official releases from Japan, China, Taiwan and the US. The Census figures were released at 21:30 Singapore time. The US spending and weekly Federal Reserve updates published after midnight belong to Saturday.",
-          "happened": [
-            "US October goods imports reached $365.3bn and goods exports $215.8bn. Imports rose $21.1bn from September while exports rose $6.7bn, widening the deficit by $14.4bn.",
-            "Taiwan raised third-quarter real GDP growth to 14.39% year on year, 0.03 percentage point above its advance estimate. Real exports of goods and services grew 21.65% and gross capital formation rose 26.74%.",
-            "China’s statistics bureau reported RMB6.737tn of profits for industrial enterprises above its reporting threshold in January–October, up 16.0% year on year on a comparable basis. October alone rose 20.1%.",
-            "Preliminary Tokyo ward CPI rose 2.8% year on year in November after 2.7% in October. Excluding fresh food, inflation rose to 2.9% from 2.6%. Excluding both fresh food and energy, it eased to 2.5% from 2.6%."
-          ],
-          "key_points": [
-            "The US advance estimate covers goods. Services enter the broader trade balance in a separate release.",
-            "Taiwan’s 13.28% growth for 2026 and 6.51% for 2027 are forecasts. The 14.39% third-quarter rate is a preliminary measured outcome.",
-            "The two Tokyo measures moved in opposite directions. The figures cover Tokyo’s wards and offer an early indication ahead of the national November release."
-          ],
-          "watch": [
-            "Compare the advance US goods figures with the subsequent goods-and-services release and check revisions to imports.",
-            "Check the national Japanese CPI release for whether the divergence seen in Tokyo also appears across Japan."
-          ],
-          "sources": [
-            {
-              "title": "US Census Bureau · advance October goods trade and inventories, 27 November",
-              "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
-            },
-            {
-              "title": "Taiwan DGBAS · preliminary third-quarter GDP and economic outlook, 27 November",
-              "url": "https://eng.dgbas.gov.tw/News_Content.aspx?n=4438&s=236907"
-            },
-            {
-              "title": "China National Bureau of Statistics · January–October industrial enterprise profits",
-              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html"
-            },
-            {
-              "title": "Statistics Bureau of Japan via e-Stat · November Tokyo CPI tables",
-              "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=2&statInfId=000040525998"
             }
           ]
         }
