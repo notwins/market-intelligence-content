@@ -1,0 +1,98 @@
+{
+  "id": "reuters-20261129T113236-SGT",
+  "cutoff": "2026-11-29T11:32:36+08:00",
+  "report_at": "2026-11-29T11:35:08+08:00",
+  "window_start": "2026-11-29T07:32:36+08:00",
+  "coverage": "partial",
+  "summary": "Reviewed previews cover Beijing and Taipei’s responses to Taiwan’s election, the arrest of Banco Master’s former CEO and the Sea Lion interim ruling. Indonesia’s repeated fuel-price proposal remains in history. Full detail remains held.",
+  "limitations": [
+    "Partial targeted report: cutoff 29 November 2026 11:32:36 SGT; completed 11:35:08. Target window 07:32:36–11:32:36; primary initial hour 10:32:36–11:32:36; discovery overlap from 07:17:36, with selective older catch-up. This overlaps the prior partial report and does not fill earlier gaps. No complete-scan cutoff is established.",
+    "Three reviewed previews are included: Taiwan original v4 connected to retained v3, plus Banco Master arrest and Sea Lion ruling original v1. The source’s Indonesia PRICE-PROPOSAL alias repeats the 27 November Reuters event already retained as R-20261127-INDONESIA-SUBSIDISED-FUEL-FISCAL-PRESSURE v1. The repeat was omitted without creating an alias or new version.",
+    "Only original Reuters publication dates were independently corroborated. Original/revision clocks and precise development times remain unverified; development times are null and all three are catch-up. Banco Master’s article has a 28 November Reuters dateline despite its 29 November URL and Singapore-time display. URL dates are not treated as original publication clocks.",
+    "Banco Master’s arrest concerns an existing investigation and 2025 liquidation. Allegations are not convictions, a fresh bank failure or systemic stress. Taiwan political statements do not establish new export restrictions or semiconductor production loss. Sea Lion interim relief was rejected 18 to 3; arbitration and project risks remain, and current global production has not increased.",
+    "The source’s claim of five additional sanctioned fund managers and 65 total was not independently established in accessible Reuters syndication and is withheld from this preview. Original supplied detail remains privately unapproved. Indonesia’s historical FX and fiscal estimates are not fresh quotations or a new inflation surprise.",
+    "Metadata is only a preview. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities and matching discoverable full-report/card/search links. Complete original text, matching JSON, supplied SVG and held HTML/checklist are retained privately. Native visuals, unsupported details and full desktop/mobile completeness/rights approval remain held.",
+    "The oil v14 missing-predecessor and earlier Black Friday gaps remain. Existing source-schedule state is retained without fresh verification. No exhaustive wire coverage or recovery of earlier missing intervals is claimed."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+      "title": "China responds to Taiwan local elections with new call for 'reunification'",
+      "published_at": null,
+      "published_date": "2026-11-29",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://new.streetinsider.com/Reuters/China%2Bresponds%2Bto%2BTaiwan%2Blocal%2Belections%2Bwith%2Bnew%2Bcall%2Bfor%2Breunification/27409627.html"
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/brazil-police-arrest-former-banco-master-ceo-sources-say-2026-11-29/",
+      "title": "Brazil police arrest former Banco Master CEO, sources say",
+      "published_at": null,
+      "published_date": "2026-11-28",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
+      "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+      "published_at": null,
+      "published_date": "2026-11-28",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261128-TAIWAN-LOCAL-ELECTION",
+      "version": 4,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "China / Taiwan / Semiconductors / Geopolitics / Equities",
+      "headline": "Beijing issues first response to Taiwan local elections",
+      "body": "Beijing reiterated its unification objective following the DPP’s local-election gains. Taiwan’s Mainland Affairs Council urged respect for the democratic result and dialogue without preconditions.",
+      "analysis": "Political risk remains relevant to semiconductor valuations; watch actual changes in trade policy and operations rather than treating statements as a supply interruption.",
+      "watch_next": "Further cross-strait policy statements and Monday’s Taiwan equity-market reaction.",
+      "earlier": "29 November, 12:05 AM SGT report, v3: the DPP had won at least nine jurisdictions and the KMT retained Taipei.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261129-BANCO-MASTER-FORMER-CEO-ARREST",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Brazil / Banking / Corporate credit / Governance / Legal risk",
+      "headline": "Brazilian police arrest former Banco Master CEO, sources say",
+      "body": "Two police sources identified Augusto Lima as the suspect arrested in the Banco Master investigation. Police and the Supreme Court confirmed an arrest without naming the suspect; Lima’s lawyer declined comment. The central bank had liquidated the lender in 2025.",
+      "analysis": "The case highlights governance and asset-quality risks. An arrest in an existing investigation is not a new bank failure or evidence of systemic stress.",
+      "watch_next": "Court proceedings, creditor recoveries and any new regulator disclosures.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/brazil-police-arrest-former-banco-master-ceo-sources-say-2026-11-29/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261128-FALKLANDS-SEA-LION-PROVISIONAL-RULING",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Argentina / UK / Energy / Sanctions / Legal risk / Equities",
+      "headline": "Court rejects Argentina’s request to halt Sea Lion oil project",
+      "body": "The International Tribunal for the Law of the Sea rejected Argentina’s application for provisional suspension of the Sea Lion oil project near the Falkland Islands by 18 votes to 3. The underlying arbitration continues. This is an interim-measures ruling, not a final settlement of sovereignty or a current increase in oil output.",
+      "analysis": "The ruling removes one immediate legal obstacle, but arbitration and sanctions risk remain. It is not an increase in current oil supply.",
+      "watch_next": "Arbitration, financing and project milestones.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/"
+      ],
+      "development_at": null
+    }
+  ]
+}
