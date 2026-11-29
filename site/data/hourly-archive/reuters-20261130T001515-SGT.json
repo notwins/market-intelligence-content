@@ -1,0 +1,74 @@
+{
+  "id": "reuters-20261130T001515-SGT",
+  "cutoff": "2026-11-30T00:15:15+08:00",
+  "report_at": "2026-11-30T00:18:00+08:00",
+  "window_start": "2026-11-29T20:15:15+08:00",
+  "coverage": "partial",
+  "summary": "Reviewed previews cover SP Group’s proposed Tata Sons stake monetisation and BRICS+ Thinking’s long-term economic-weight projections. Taiwan’s forecast repeats retained history; oil v16 and full-detail publication remain held.",
+  "limitations": [
+    "Partial targeted report: cutoff 30 November 2026 00:15:15 SGT; completed 00:18:00. Target window29November20:15:15–30November00:15:15; primaryinitialhour29November23:15:15–00:15:15; discoveryoverlapfrom20:00:15 withselectiveolderrecovery. The window overlaps the priorpartialedition; missingintervals remain and no complete-scan cutoff is established.",
+    "Two original v1 previews are included: SP Group/Tata Sons stake-sale request and BRICS+Thinking long-term projection. Original Reuters publication dates are corroborated; displayed article/carrier headers are not asserted as exact original or revision clocks. Both previews use date-only publication, null development_at and conservative catch-up labels.",
+    "SP Group’s INR250bn target is proposed proceeds against over INR500bn high-interest debt; it is not cash received, agreed debt reduction or a newly established contractual default. TCS is a Tata Sons holding, not the issuer undertaking the requested buyback.",
+    "BRICS+Thinking figures are long-term conditional projections in real2021USD at market exchange rates; not IMF forecasts, PPP shares, realised GDP or promised investment returns. The current estimates are not assigned an invented annual observation period.",
+    "Taiwan GDP originalv1 repeats the identical27November release already retained in the28November00:24 edition and is omitted without a new version. Oil originalv16 remains held because retainedv15 and earlier prerequisite chain are absent; no new event ID or reset version is used. A final full-group production decision was unverified at the source cutoff.",
+    "The original report’s Saudi/Qatar/Egypt Sunday equity figures are withheld from this preview because an independent attributed Reuters body for those values was not retrieved. Source supplied values remain private and unapproved; no causal reaction to a completed OPEC+ decision is claimed.",
+    "Metadata is only a preview. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities for multiple daily editions and matching discoverable full-report/card/search links. Complete original text, matching JSON and private HTML/assets/checklist are retained; missing native visuals and full factual/desktop-mobile/accessibility/rights approval remain held.",
+    "Prior oil-chain, Black Friday and source coverage gaps remain. The source’s history checks were limited; this publisher compared current retained hourly history and relevant daily reports without filling scan intervals. No fresh executable FX quotation or new verified scenario trigger is asserted. Existing saved source-schedule state is retained without a fresh status check."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/india/sp-group-letter-calls-tata-sons-buyback-allow-stake-sale-2026-11-29/",
+      "title": "SP Group letter calls for Tata Sons buyback to allow stake sale",
+      "published_at": null,
+      "published_date": "2026-11-29",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.reuters.com/world/india/sp-group-letter-calls-tata-sons-buyback-allow-stake-sale-2026-11-29/"
+    },
+    {
+      "url": "https://www.reuters.com/world/china/emerging-markets-will-overtake-developed-economies-by-2034-report-says-2026-11-29/",
+      "title": "Emerging markets will overtake developed economies by 2034, report says",
+      "published_at": null,
+      "published_date": "2026-11-29",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.aol.com/articles/emerging-markets-overtake-developed-economies-150319000.html"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261129-SP-GROUP-TATA-STAKE-SALE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "INDIA / CORPORATE CREDIT / TATA SONS / TCS / EQUITIES",
+      "headline": "India’s SP Group requests Tata Sons buyback to reduce secured debt",
+      "body": "A letter seen by Reuters asks Tata Sons to buy back part of SP Group’s 18.4% holding, targeting INR250 billion (US$2.69 billion). SP Group has over INR500 billion of high-interest debt and wants proceeds to reduce share-secured borrowing. It prefers a buyback to a potentially lengthy capital reduction; no agreement or cash receipt is established. Tata Sons controls listed TCS; this is not a TCS share buyback.",
+      "analysis": "A valuable asset may still be hard to monetise. Approval and payment timing matter for refinancing; a request is not debt repayment.",
+      "watch_next": "30 November Tata Sons board meeting, approved terms and actual proceeds.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/india/sp-group-letter-calls-tata-sons-buyback-allow-stake-sale-2026-11-29/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261129-EM-GDP-SHARE-2034-PROJECTION",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "EMERGING MARKETS / MACRO / GDP / FX / BRICS+",
+      "headline": "Think tank projects emerging economies will exceed half of global output by 2034",
+      "body": "Economic growth projections from BRICS+ Thinking put emerging economies’ share of global GDP rising from a current estimate of 39% to 53% by 2050, passing 50% in 2034. Its BRICS+ grouping rises from 28% to 40%. The estimates use real 2021 US dollars at market exchange rates and assume productivity gains and real currency appreciation. They are third-party projections, not IMF forecasts or observed future outcomes.",
+      "analysis": "Economic size and growth do not translate directly into shareholder returns. Valuation, corporate earnings, governance and exchange rates still matter.",
+      "watch_next": "Actual productivity, investment, demographics and real exchange-rate trends against the report’s assumptions.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/china/emerging-markets-will-overtake-developed-economies-by-2034-report-says-2026-11-29/"
+      ],
+      "development_at": null
+    }
+  ]
+}
