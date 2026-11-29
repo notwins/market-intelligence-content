@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "through": "2026-11-29T08:00:00+08:00",
+  "through": "2026-11-29T20:00:00+08:00",
   "entries": [
+    {
+      "id": "R-20261129-SAMSUNG-HUMANOID-PROTOTYPE",
+      "version": 1,
+      "headline": "Samsung Electronics reportedly plans humanoid debut as equity investors assess commercial prospects",
+      "href": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "topic": "South Korea / Samsung Electronics / AI / Robotics / Equities",
+      "cutoff": "2026-11-29T15:50:29+08:00",
+      "published": "2026-11-29",
+      "selected": "2026-11-29T20:00:00+08:00",
+      "reasons": [
+        "Major companies"
+      ],
+      "score": 7
+    },
+    {
+      "id": "R-20261127-VOLKSWAGEN-INDIA-TAX-DISPUTE",
+      "version": 2,
+      "headline": "India rebuts Volkswagen’s tariff arguments in US$1.2bn dispute",
+      "href": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/",
+      "topic": "India / Germany / Volkswagen / Corporate credit / Automotive equities / Tax litigation",
+      "cutoff": "2026-11-29T15:50:29+08:00",
+      "published": "2026-11-29",
+      "selected": "2026-11-29T20:00:00+08:00",
+      "reasons": [
+        "Major companies"
+      ],
+      "score": 7
+    },
     {
       "id": "R-20261127-FED-JANUARY-HIKE-PRICING-FX",
       "version": 1,
