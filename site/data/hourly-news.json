@@ -2,13 +2,221 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-11-30T21:27:24+08:00",
+  "publisher_checked_at": "2026-12-01T00:19:24+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261130T233150-SGT",
+      "cutoff": "2026-11-30T23:31:50+08:00",
+      "report_at": "2026-11-30T23:34:56+08:00",
+      "window_start": "2026-11-30T19:31:50+08:00",
+      "coverage": "partial",
+      "summary": "Reviewed previews add Vistry’s proposed fundraising and loss warning, Chinese wealth-product stress research, IFC credit insurance, UK inflation expectations and AWS Quick tools. Connected follow-ups cover Nvidia compliance measures and Germany’s actual inflation release with Lagarde’s growth assessment. Full detailed publication remains held.",
+      "limitations": [
+        "Partial targeted report: cutoff30November2026 23:31:50SGT; completed23:34:56. Target window19:31:50–23:31:50, primary initial hour22:31:50–23:31:50 and discovery overlap from19:16:50. This is a30November edition checked after Singapore midnight; no1December source edition is invented. Earlier coverage gaps remain unfilled and last complete cutoff is not established.",
+        "Five new event previews and two connected follow-ups are included. Nvidia v3 retains its original scrutiny event and European inflation v2 follows the retained regional/Italy v1. Upcoming congressional interviews and earlier China cabinet support remain background; no new hearing or cabinet event is counted.",
+        "German inflation is a preliminary actual matching expectations. ECB and BOE probabilities are dated market pricing, not confirmed decisions or matched changes within this window. Lagarde’s growth assessment, Nomura’s GDP projection and household inflation expectations are distinct from released actual growth or CPI.",
+        "Vistry fundraising is proposed, debt refinancing continues and reported intraday share performance is not a closing return. The source’s65.5p record-low detail was not independently established here and is excluded from the preview. Below-face-value wealth products do not establish contractual default. IFC new facility, total capacity and potential additional lending are different measures; no disbursement is asserted.",
+        "Original Reuters publication dates were corroborated through attributed syndication; exact original and revision clocks were not independently settled. Sources retain date-only precision, null development times and conservative catch-up labels. Market observations are dated, not live executable quotations.",
+        "Metadata is a preview only. Full detailed publication remains held: the approved process lacks an hourly channel, immutable exact-cutoff identity for multiple editions per day and matching full-report card/search links. Complete original, matching35229byteattachment, private HTML/assets and source-to-output inventory are retained. Native visuals/logos and full factual/rights/accessibility/desktop-mobile approval remain unapproved.",
+        "The original producer had limited prior-history access. This publisher compared retained hourly versions and relevant daily/standalone reports without filling historical gaps. Source-schedule status remains unchanged without fresh direct attestation."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+          "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.aol.com/articles/nvidia-deploy-tracking-tools-curb-140610000.html"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+          "title": "German inflation eases slightly in November on slower energy price rises",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://new.streetinsider.com/Reuters/German%2Binflation%2Bslows%2Bslightly%2Bin%2BNovember%2Bon%2Blower%2Benergy%2Bprices/27411327.html"
+        },
+        {
+          "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/",
+          "title": "Euro zone growth likely above forecasts this year, Lagarde says",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://hk.marketscreener.com/news/euro-zone-growth-likely-above-forecasts-this-year-lagarde-says-ce7851dede8cfe2c"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/uks-vistry-raise-655-million-warns-annual-loss-will-exceed-prior-forecast-2026-11-30/",
+          "title": "UK housebuilder Vistry's shares slump after surprise cash call, bigger loss warning",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://uk.marketscreener.com/news/uk-housebuilder-vistry-s-shares-slump-after-it-launches-655-million-cash-call-warns-of-bigger-loss-ce7851deda81f22c"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/why-beijing-is-starting-worry-about-sliding-stocks-2026-11-30/",
+          "title": "Why Beijing is starting to worry about sliding stocks",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://uk.marketscreener.com/news/why-beijing-is-starting-to-worry-about-sliding-stocks-ce7851dedd8bf621"
+        },
+        {
+          "url": "https://www.reuters.com/legal/transactional/world-banks-ifc-sets-up-7-billion-credit-insurance-facility-with-22-global-firms-2026-11-30/",
+          "title": "World Bank's IFC sets up $7 billion credit insurance facility with 22 global firms",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://ae.marketscreener.com/news/world-bank-s-ifc-sets-up-7-billion-credit-insurance-facility-with-22-global-firms-ce7851dede8aff2c"
+        },
+        {
+          "url": "https://www.reuters.com/world/uk/uk-publics-inflation-expectations-rise-november-citiyougov-survey-shows-2026-11-30/",
+          "title": "UK public's inflation expectations rise in November, Citi/YouGov survey shows",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://malaysia.news.yahoo.com/uk-publics-inflation-expectations-rise-125415099.html"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/",
+          "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://ca.marketscreener.com/news/amazon-s-aws-adds-tools-to-quick-productivity-software-to-rival-google-microsoft-ce7851deda8ef620"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+          "version": 3,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "US / China / NVDA / AI / Semiconductors / Export controls / Governance",
+          "headline": "Nvidia announces chip tracking and new security leadership",
+          "body": "Nvidia said it will require non-US neocloud providers to use Fleet Intelligence, a verification tool covering more than 100,000 data-centre GPUs that supports hardware identity and location checks for US export-control audits. It also announced additional senior compliance and intelligence leadership and elevated its chief security officer to report directly to CEO Jensen Huang. These are company-announced compliance measures following the retained congressional-scrutiny and Gigabyte shipment-trace reports. Their effectiveness remains to be demonstrated; no finding that previous allegations are resolved, quantified revenue loss or independent audit outcome is established.",
+          "analysis": "Greater traceability may reduce diversion risk if independently effective, but reporting directly to the CEO raises questions about oversight independence. The announcement does not establish that prior allegations have been resolved.",
+          "watch_next": "Congressional interviews on 1 December and Senate hearing on 3 December; independent audit results and implementation.",
+          "earlier": "30 November 15:36 SGT, v2: congressional hearings scheduled and Gigabyte traced restricted-chip server shipments to a Malaysian customer.",
+          "source_urls": [
+            "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "Germany / Eurozone / ECB / Lagarde / HICP / Bonds / EUR",
+          "headline": "German inflation eases; Lagarde sees stronger growth",
+          "body": "Germany’s preliminary November annual HICP eased to 2.7% from 2.8%, matching the Reuters poll. Core inflation was 2.2%; energy inflation slowed to 9.6% from 12.7%. Temporary fuel-tax relief runs through December. Reuters cited LSEG pricing of a 98% chance of a 25-basis-point ECB increase in December, a market expectation rather than a policy decision or a newly measured probability change. Separately, Christine Lagarde said euro-zone 2026 growth should exceed the ECB’s September projection; most forecasters expected 1.3–1.4%. Companies’ margins helped absorb costs, but higher borrowing costs and energy prices remain headwinds. This updates the retained regional/Italy report with the national actual release.",
+          "analysis": "Headline disinflation does not guarantee easier policy. Margin absorption may limit inflation pass-through while hurting profits. Temporary German fuel tax relief ends in December.",
+          "watch_next": "Eurozone inflation on 1 December; ECB guidance and actual sovereign yields.",
+          "earlier": "30 November 19:42 SGT, v1: regional German inflation eased; Italy’s core inflation fell.",
+          "source_urls": [
+            "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+            "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-VISTRY-EQUITY-RAISE-LOSS-WARNING",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "UK / VTYV / Housing / Credit / Equity issuance",
+          "headline": "Vistry seeks £500 million as housing downturn deepens",
+          "body": "Vistry proposed about GBP500 million in new equity to reduce debt and warned that its 2026 pre-tax loss would exceed the earlier GBP345 million forecast. Its second-half average daily net debt was expected to be slightly above the prior roughly GBP800 million estimate. Refinancing discussions continued. Reuters reported an almost 70% intraday share-price fall without an exact observation clock established here; it is not a closing return. The fundraising reverses management’s September view that additional equity was unnecessary. Neither successful fundraising nor a contractual default has been established.",
+          "analysis": "A recapitalisation may protect creditors while diluting shareholders. This is issuer-specific stress, not proof of a banking crisis or contractual default.",
+          "watch_next": "Final capital-raise terms, lender agreements and realised cash proceeds.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/europe/uks-vistry-raise-655-million-warns-annual-loss-will-exceed-prior-forecast-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-CHINA-WEALTH-PRODUCT-REDEMPTION-STRESS",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "China / Credit / Wealth management / Equities / Liquidity / GDP",
+          "headline": "China market selloff spreads to wealth products",
+          "body": "Reuters analysis cited Guosheng Securities estimating that 13% of Chinese wealth-management products were below face value, a four-year high, amid pressure across bonds and equities and increased redemptions. Nomura cut its fourth-quarter China GDP growth forecast to 4.4% from 4.6%; these are forecasts, not released growth data. Reuters described the CSI300 about 20% below June highs and STAR50 nearly 40% below its peak, not one-day declines. The 27 November cabinet/Central Huijin support announcement is retained background, not newly reissued news. Below-face-value products do not by themselves establish contractual defaults or a measured systemic redemption total.",
+          "analysis": "Correlated equity and bond losses can amplify redemptions and forced selling. Below-face-value products are not necessarily defaults. Policy support must translate into durable confidence and earnings.",
+          "watch_next": "Redemptions, asset liquidity and actual state-backed support.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/china/why-beijing-is-starting-worry-about-sliding-stocks-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-IFC-CREDIT-INSURANCE-FACILITY",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Emerging markets / IFC / World Bank / Credit / Insurance",
+          "headline": "IFC establishes $7 billion credit-risk sharing facility",
+          "body": "The World Bank’s IFC announced a new US$7 billion credit-insurance facility involving 22 insurers, including Allianz Trade, Munich Re and The Hartford. Its managing director expected the arrangement could enable more than US$10 billion of additional lending. Total insurance capacity across the programme would reach US$22.5 billion. The new facility, cumulative programme capacity and potential lending are separate measures and must not be added together. Potential lending is not money already disbursed, and risk transfer does not eliminate the underlying borrowers’ credit risk.",
+          "analysis": "Sharing risk can free balance-sheet capacity and expand financing, but shifts rather than eliminates credit exposure. The potential additional lending is not already disbursed.",
+          "watch_next": "Actual loan deployment, risk allocation and performance.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/legal/transactional/world-banks-ifc-sets-up-7-billion-credit-insurance-facility-with-22-global-firms-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-UK-HOUSEHOLD-INFLATION-EXPECTATIONS",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "UK / BoE / GBP / Gilts / Inflation expectations",
+          "headline": "UK household inflation expectations rise",
+          "body": "The November Citi/YouGov survey put UK year-ahead inflation expectations at 4.3%, versus 4.2% in October, and expectations for five or more years at 4.2%, versus 4.0%. These are household expectations rather than actual CPI readings. Reuters reported markets assigning more than an 80% chance to a quarter-point Bank of England increase in December. That pricing is not a confirmed decision or evidence of a newly matched probability shift within this report window.",
+          "analysis": "Persistent expectations could complicate easing even if output weakens. The survey is not observed CPI or a policy decision.",
+          "watch_next": "Actual inflation, wage data and December BoE decision.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/uk/uk-publics-inflation-expectations-rise-november-citiyougov-survey-shows-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-AWS-QUICK-AGENTIC-PRODUCTIVITY",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "US / AMZN / MSFT / GOOGL / Cloud / AI / Software",
+          "headline": "AWS expands agentic productivity tools",
+          "body": "AWS announced agent-enabled spreadsheets, documents and presentations for its Quick workplace-productivity service, alongside specialised AI software for industries including financial services, legal, telecoms and automotive. Availability was expected to begin in the coming weeks. Reuters framed the launch as competition with Microsoft and Google’s productivity software. Announced functionality and a rollout plan do not establish paid adoption, incremental profits or realised software margins.",
+          "analysis": "The competition is moving from infrastructure toward applications and monetisation. New features are not evidence of customer adoption, incremental revenue or profitability.",
+          "watch_next": "Actual deployment, paid adoption and software/cloud margins.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261130T194200-SGT",
       "cutoff": "2026-11-30T19:42:00+08:00",
