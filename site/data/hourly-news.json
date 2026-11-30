@@ -2,13 +2,162 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-01T00:19:24+08:00",
+  "publisher_checked_at": "2026-12-01T05:20:41+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261201T041843-SGT",
+      "report_at": "2026-12-01T04:21:38+08:00",
+      "cutoff": "2026-12-01T04:18:43+08:00",
+      "window_start": "2026-12-01T00:18:43+08:00",
+      "coverage": "partial",
+      "summary": "Reviewed previews add Nvidia's planned Israel AI deployment and reported EU cloud gatekeeper obligations. Connected follow-ups cover France's conditional ECB backstop, Norse Atlantic's parent bankruptcy and Nvidia compliance reporting. The full detailed edition remains held.",
+      "limitations": [
+        "Partial targeted source report: cutoff 1 December 2026 04:18:43 SGT; completed 04:21:38. Target window 00:18:43–04:18:43, primary initial hour 03:18:43–04:18:43, recovery overlap from 30 November 23:16:50. Earlier coverage gaps remain unfilled and no complete-scan cutoff is established.",
+        "Five reviewed previews: two initial events and three connected follow-ups. The 27 November United Fidelity closure and its US$1.83bn estimated insurance-fund cost already exist as UNITED-FIDELITY-BANK-FAILURE v1 and are not counted again. New Breakingviews concentration/funding details are held because the complete supporting body was not independently retrieved.",
+        "Norse's INSOLVENCY alias is reconciled to the retained NORSE-ATLANTIC-LIQUIDITY event: v4 follows the existing v3 operating-subsidiary filing and adds the distinct parent-company filing decision. Earlier versions remain unchanged; no quantified lessor recovery or loss is established.",
+        "The source's oil follow-up v20 remains held because the required retained v19 and its prerequisite chain are absent. It is not renamed or restarted at v1. No OPEC departure, approved higher quota or additional production is asserted.",
+        "Reuters publication dates were corroborated through attributed syndication. Exact original/revision clocks were not independently resolved, so sources retain date-only precision, null development times and conservative catch-up labels. No precise intra-window claim is made for the same-URL Nvidia revision.",
+        "Nvidia deployment totals and SDS AI's 2027 plan are announced future capacity, not recognised revenue, firm orders or collected cash. EU cloud designation is source-reported and pending; Q1 2026 market shares are a separate historical measure. ECB support conditions are not an activation decision.",
+        "Metadata is a preview only. Full detailed publication remains held: the approved process lacks an hourly channel, immutable exact-cutoff identity for several daily editions and matching full-report/card/search links. Original text, exact 34689-byte attachment, private review HTML/assets and source-to-output inventory are retained. Missing native visual data and full factual/rights/accessibility/desktop-mobile approval remain unapproved.",
+        "Source coverage is targeted, not a full Reuters wire scan. The original producer reported incomplete historical access. Existing archives and relevant daily report records were checked without filling those gaps. Source-schedule status remains unchanged without fresh direct attestation."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+          "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.streetinsider.com/Reuters/Nvidia%2Bsays%2Bmore%2Bthan%2B200%2C000%2BGPUs%2Bto%2Bbe%2Bdeployed%2Bat%2BAI%2Bsites%2Bin%2BIsrael%2Bby%2B2030/27413308.html"
+        },
+        {
+          "url": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/",
+          "title": "Lagarde pushes back on idea of helping France with bond scheme",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.marketscreener.com/news/lagarde-pushes-back-on-idea-of-helping-france-with-bond-scheme-ce7851ded189f426"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+          "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/airline-norse-atlantic-declares-bankruptcy-after-failing-secure-financing-2026-11-30/",
+          "title": "Airline group Norse Atlantic files for bankruptcy",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://uk.marketscreener.com/news/airline-group-norse-atlantic-files-for-bankruptcy-ce7851ded088f22c"
+        },
+        {
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+          "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://bluewaterhealthyliving.com/news/business-and-economy/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns/"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261130-NVDA-ISRAEL-AI-INFRASTRUCTURE",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Israel / US / NVDA / AI / Semiconductors / Capex",
+          "headline": "Nvidia outlines planned Israel deployment of more than 200,000 GPUs",
+          "body": "Nvidia announced an Israel AI infrastructure buildout with Crusoe, Highrise AI, Nebius and SDS AI, scheduled to come online in phases through 2030 with more than 200,000 GPUs in aggregate. SDS AI plans 30,240 Rubin GPUs during 2027. Work is underway; Nvidia did not disclose the cost. Announced capacity is distinct from firm orders, recognised revenue and cash receipts.",
+          "analysis": "The plan supports the demand pipeline, but financing and delivery execution still matter.",
+          "watch_next": "Purchase commitments, installation dates, customer financing and cash-flow conversion.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261127-FRANCE-SP-NEGATIVE-OUTLOOK",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "France / ECB / Lagarde / EUR / Sovereign bonds / Credit",
+          "headline": "Lagarde reiterates conditions for French bond-market support",
+          "body": "Lagarde said ECB crisis tools must follow their eligibility rules and address disorderly markets rather than an individual economy's fundamentals. Reuters reported that France does not fully meet the Transmission Protection Instrument conditions. No activation or unconditional French bond backstop was announced.",
+          "analysis": "Separate benchmark duration risk from country-specific sovereign credit spreads.",
+          "watch_next": "French budget decisions, OAT–Bund spreads and ECB eligibility guidance.",
+          "earlier": "Retained v1 covered S&P's 27 November outlook revision from stable to negative while maintaining France's A+/A-1 ratings.",
+          "source_urls": [
+            "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-EU-CLOUD-DMA-GATEKEEPERS",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "EU / US / AMZN / MSFT / GOOGL / Cloud / AI / Regulation",
+          "headline": "EU reportedly preparing gatekeeper obligations for AWS and Azure",
+          "body": "Two people told Reuters that EU regulators are preparing Digital Markets Act designations for AWS and Azure, with additional conditions whose details remain undisclosed. A final decision is pending; the Commission declined comment. Existing DMA obligations cover interoperability, data portability and self-preferencing. Separately, Reuters cited Statista's Q1 2026 global shares of 28% for AWS, 21% for Azure and 14% for Google Cloud.",
+          "analysis": "Switching barriers and compliance costs could change; no financial benefit to Google or quantified earnings impact is established.",
+          "watch_next": "Final Commission decision and detailed obligations.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261126-NORSE-ATLANTIC-LIQUIDITY",
+          "version": 4,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "Norway / Singapore relevance / Aviation / Corporate credit / Bankruptcy",
+          "headline": "Norse Atlantic parent decides to file for bankruptcy",
+          "body": "Norse Atlantic ASA's board decided to file for bankruptcy after weekend efforts to finance the remaining group failed. This is the listed parent, following the earlier bankruptcy declaration by its Norwegian operating subsidiary. Reuters also reported unhedged jet-fuel exposure. The development does not establish a quantified loss for an aircraft lessor or creditor.",
+          "analysis": "Creditor claims, seniority and aircraft recovery depend on the specific legal entity.",
+          "watch_next": "Court filings, aircraft recovery and creditor distributions.",
+          "earlier": "Retained v3, cutoff 28 November 00:24:10 SGT, established the operating subsidiary's filing while excluding the listed parent. This v4 adds the subsequent parent decision; the source's INSOLVENCY alias refers to the same retained group event.",
+          "source_urls": [
+            "https://www.reuters.com/legal/litigation/airline-norse-atlantic-declares-bankruptcy-after-failing-secure-financing-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+          "version": 4,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "US / NVDA / Corporate governance / Export controls",
+          "headline": "Nvidia clarifies compliance chief reporting to CEO and board",
+          "body": "The revised Reuters account says Nvidia's new chief compliance officer will report to both CEO Jensen Huang and the board, replacing an earlier committee-based reporting plan. The change adds a governance question to the retained chip-tracking and security-leadership announcement. The exact Reuters revision time was not independently established.",
+          "analysis": "Dual reporting does not itself prove independent oversight; actual decision-making authority matters.",
+          "watch_next": "Final compliance mandate and congressional scrutiny.",
+          "earlier": "Retained v3, cutoff 30 November 23:31:50 SGT, covered new chip-tracking requirements and security executives reporting directly to the CEO. This version adds the clarified CEO-and-board compliance line.",
+          "source_urls": [
+            "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261130T233150-SGT",
       "cutoff": "2026-11-30T23:31:50+08:00",
