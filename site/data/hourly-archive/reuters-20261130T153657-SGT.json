@@ -1,0 +1,159 @@
+{
+  "id": "reuters-20261130T153657-SGT",
+  "cutoff": "2026-11-30T15:36:57+08:00",
+  "report_at": "2026-11-30T15:40:33+08:00",
+  "window_start": "2026-11-30T11:36:57+08:00",
+  "coverage": "partial",
+  "summary": "Reviewed previews add a specific Gigabyte shipment trace to retained Nvidia scrutiny, US AI-equity issuance research, China’s interbank deposit-rate change, banks’ sovereign-data spending projections and Dangote’s IPO. Repeated Fed pricing is withheld; the full detailed report remains held.",
+  "limitations": [
+    "Partial targeted source report: cutoff 30 November 2026 15:36:57 SGT; completed 15:40:33. Target window 11:36:57–15:36:57, discovery overlap from 11:21:57 and primary initial hour 14:36:57–15:36:57. Earlier intervals remain unfilled; last complete scan cutoff is not established.",
+    "Four new event previews and one Nvidia follow-up are included. The specific Gigabyte shipment trace continues the original retained congressional-scrutiny event at version 2. House/Senate hearing plans already present in retained history remain context, rather than another new hearing event. Allegations, company statements, rating watch and proven misconduct remain separate.",
+    "The source Fed-pricing story is withheld as repeated background: 99% December pricing was already retained in the 28 November report. The 89%-to-99% comparison spans one week and is not evidence of a new move within this four-hour window. Payroll figures remain forecasts versus the earlier actual; no new payroll release or policy decision is asserted.",
+    "Original Reuters publication dates were corroborated through attributed syndication, but exact original or revision clocks were not independently settled. Sources retain date-only precision, null development times and conservative catch-up labels. No live or executable quote is provided.",
+    "US issuance figures refer to separate 2026 quarters and calendar 2023. They are not added or netted. GMO’s 15–20% estimate is a conditional 30-month forecast. Bank data-repatriation estimates are vendor projections, not named-bank spending commitments.",
+    "China’s 15-basis-point interbank deposit change is source-reported and due 1 December, not a newly announced PBOC rate decision. The attachment’s overnight-repo alignment and Q2/Q3 bank-margin figure were not independently established here and are excluded from the preview.",
+    "Metadata is only a preview. The full detailed edition remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities for multiple editions per day and discoverable matching full-report/card/search links. The complete original, exact attachment, private HTML/assets and source-to-output checklist are retained. Native visuals, factual/rights/accessibility and desktop/mobile completeness approval remain unapproved.",
+    "The producer’s prior-history access was limited. This publisher compared retained hourly versions and relevant daily/30-day reports; it did not fill historical gaps or reissue their background. Saved source-schedule status remains unchanged without a fresh direct status attestation."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
+      "title": "Morning Bid: Mr Huang goes to Washington",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.933thedrive.com/2026/11/29/morning-bid-mr-huang-goes-to-washington/"
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+      "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://new.streetinsider.com/Reuters/Taiwans%2BGigabyte%2Btraces%2Bbanned%2BNvidia%2Bchips%2Breportedly%2Bin%2BChina%2Bto%2BMalaysian%2Bcustomer/27409747.html"
+    },
+    {
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
+      "title": "Giant AI stock listings undercut key source of support for US stocks",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://in.marketscreener.com/news/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks-ce7851dedb8ef521"
+    },
+    {
+      "url": "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/",
+      "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.brecorder.com/news/amp/40451274"
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
+      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://uk.marketscreener.com/news/european-asian-banks-to-boost-spending-on-data-repatriation-to-loosen-dependence-on-us-providers-ce7851dedb8ef621"
+    },
+    {
+      "url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/",
+      "title": "Nigeria's Dangote oil refinery raises $2.05 billion in one of Africa's biggest IPOs",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.marketscreener.com/news/nigeria-s-dangote-oil-refinery-raises-2-05-billion-in-one-of-africa-s-biggest-ipos-ce7851deda8bf127"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+      "version": 2,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "US / China / Taiwan / Malaysia / Singapore / NVDA / AI / export controls / corporate governance / credit",
+      "headline": "Gigabyte shipment trace adds evidence to retained Nvidia export-compliance scrutiny",
+      "body": "Gigabyte said it traced serial numbers of AI servers with restricted Nvidia chips reportedly found in Shanghai to shipments made to a Malaysian customer in late 2025. It said it did not know how the equipment reached China and would halt shipments if it found a contractual breach. Reuters relayed Bloomberg’s report of a system containing 72 Blackwell chips; that count is not an independently verified measure of Nvidia-wide revenue exposure. Reuters’ Morning Bid also described congressional interviews this week and existing S&P downgrade watch, which is not a rating downgrade. No finding of accounting fraud, enforcement penalty or quantified Nvidia loss is established.",
+      "analysis": "The oversight has progressed beyond a request. Export compliance, creditworthiness and accounting quality are separate risks. No quantified Nvidia revenue exposure or proof of accounting fraud follows from this incident.",
+      "watch_next": "1 December House interviews; 3 December Senate hearing; 10-Q disclosures and any official enforcement decision.",
+      "earlier": "Retained v1 covered House committee requests for a briefing concerning China-related allegations. Separate retained hearing-event versions already recorded the planned 1 December House interviews and an agreement to Senate testimony; that calendar is background, not another new event.",
+      "source_urls": [
+        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
+        "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-US-AI-NET-EQUITY-ISSUANCE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "US / AI / equities / IPO / capital markets / Treasury supply",
+      "headline": "AI listings reverse the equity buyback supply tailwind",
+      "body": "Reuters analysis of Federal Reserve data reported US net equity issuance of US$205.1 billion in Q1 2026 and US$612.8 billion in Q2. Net issuance in calendar 2023 was negative US$602.9 billion; that annual figure is not directly comparable with a single quarter. GMO estimated additional equity supply could depress stocks by 15–20% over 30 months, depending on the pace of share sales after IPO lockups. This is a third-party conditional forecast, not a realised loss or a guaranteed market outcome.",
+      "analysis": "New equity supply and Treasury issuance compete for capital. Lockup expiries can magnify selling pressure, but issuance alone cannot time a correction. The GMO figure is a conditional estimate, not a realised loss.",
+      "watch_next": "Lockup expirations, buyback activity, new issuance and AI cash-flow conversion.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-CHINA-INTERBANK-DEPOSIT-RATE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "China / PBOC / banks / funding / NIM / CNH",
+      "headline": "Chinese banks reportedly lower interbank deposit benchmark",
+      "body": "Sources told Reuters that some major Chinese banks would lower the benchmark rate paid on demand deposits from other financial institutions from 1.40% to 1.25%, effective 1 December. The 15-basis-point reduction is calculated from those reported rates. The PBOC did not immediately respond. This is a reported bank funding-rate change, not a newly announced PBOC policy-rate cut, a retail deposit promotion or a sovereign-yield move.",
+      "analysis": "Reduced funding expense could support margins and lending, but loan demand and asset quality still matter. This is not a new PBOC policy-rate cut or a retail deposit-rate announcement.",
+      "watch_next": "Implementation on 1 December, lending rates and bank NIM.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/chinese-banks-cut-rate-interbank-demand-deposits-sources-say-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-BANK-SOVEREIGN-DATA-SPENDING",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Singapore / Asia / Europe / banks / cloud / AI / operational risk",
+      "headline": "Asian and European banks plan more sovereign data infrastructure",
+      "body": "Reuters reported Everpure estimating data-repatriation spending at large European and Asian banks could increase 51% per year to an average US$196 million per bank by 2029. Its work combined a survey of 371 executives with revenue and IT-spending analysis covering markets including Singapore. The estimated IT-budget allocation rises from 8.7% to 13.24%. These are vendor estimates of planned spending, not realised expenditure or confirmed commitments by DBS, OCBC or UOB.",
+      "analysis": "Local infrastructure may benefit, while bank technology costs and provider concentration risks warrant scrutiny. These are vendor estimates, not committed budgets for individual Singapore banks.",
+      "watch_next": "Actual spending disclosures, cloud contracts and local data-centre capacity.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-DANGOTE-REFINERY-IPO",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Nigeria / emerging markets / energy / equities / IPO",
+      "headline": "Dangote refinery raises $2.05bn in major African IPO",
+      "body": "Dangote Petroleum Refinery said its IPO raised NGN2.798 trillion, about US$2.05 billion at the report’s conversion, and was 271.9% subscribed. A 30% overallotment option increased allocated shares to 5.33 billion. Trading was expected to begin on the Nigerian Exchange on Tuesday, 1 December. Reported fundraising and subscription are distinct from an observed first-day share price or a broad recovery in emerging-market finance.",
+      "analysis": "A large completed fundraising demonstrates demand for this offering, not a general recovery in emerging-market equity liquidity or oil supply.",
+      "watch_next": "1 December listing, subsequent valuation and refinery cash flow.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/"
+      ],
+      "development_at": null
+    }
+  ]
+}
