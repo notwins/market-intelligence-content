@@ -1,0 +1,150 @@
+{
+  "id": "reuters-20261130T114739-SGT",
+  "cutoff": "2026-11-30T11:47:39+08:00",
+  "report_at": "2026-11-30T11:50:26+08:00",
+  "window_start": "2026-11-30T07:47:39+08:00",
+  "coverage": "partial",
+  "summary": "Reviewed previews cover China’s released November PMI, Korean market-support funding, Japan’s factory-output miss, the RBA’s AI operational-risk warning and contrasting historical gold demand. China continues its retained poll event; BOJ v2 and the full detailed report remain held.",
+  "limitations": [
+    "Partial targeted report: cutoff 30 November 2026 11:47:39 SGT; completed 11:50:26. Target window 07:47:39–11:47:39, discovery overlap from 07:32:39 and primary initial hour 10:47:39–11:47:39. Earlier scan intervals remain unfilled and no complete-scan cutoff is established.",
+    "Four new event previews and one substantive follow-up are included. China’s actual November PMI continues the retained 27 November poll event at version 2; the source’s new alias is not duplicated. PMI values are index levels, not output-growth percentages. Private-survey forecasts remain separate from these official results.",
+    "The source’s BOJ v2 remains held because the preceding v1 from its 08:29 report is not in retained public history. It is not renamed or reset. No new BOJ rate decision, market-implied probability change or yield move greater than 10 basis points is asserted.",
+    "Original Reuters publication dates are corroborated, but current article and syndication headers do not independently settle exact original or revision clocks. Sources use date-only precision, null development times and conservative catch-up labels. Later peripheral revisions are not imported as pre-cutoff developments.",
+    "Korea’s fund size is the existing 2020 commitment, not newly deployed cash or an approved expanded target. The two- to fourfold suggestion is analyst opinion. Monday intraday, Friday daily and June-peak comparisons have different bases and no invented intraday timestamp.",
+    "Japan’s October production is an actual monthly release; November and December figures are manufacturers’ forecasts. The RBA warning concerns operational resilience and does not establish a current systemic crisis.",
+    "Gold ETF flows refer to the week ended 20 November; official buying refers to Q3 and includes estimates. They cannot be netted or presented as current-week flows. The reported spot price is not an executable live quotation. The 42% figure is retained as a reported increase without inventing an unspecified comparison basis.",
+    "Metadata is only a preview. The full detailed edition remains held: the approved process lacks an hourly channel, immutable exact-cutoff identities for multiple editions per day and matching discoverable full-report/card/search links. Complete original text, matching attachment and private HTML/assets/checklist are retained. Missing native visual assets and full factual, rights, accessibility and desktop/mobile approval are explicitly held.",
+    "The source’s history checks were limited. This publisher checked retained hourly events and relevant daily/30-day reports without filling gaps or reissuing their background. Earlier oil-chain and other source gaps remain. No fresh executable FX rates were verified; saved source-schedule state is unchanged without a fresh status attestation."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/",
+      "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://theedgemalaysia.com/node/827828"
+    },
+    {
+      "url": "https://www.reuters.com/world/south-korea-expand-stock-stabilisation-fund-after-market-slump-2026-11-30/",
+      "title": "South Korea to increase size of stock stabilisation fund after market slump",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://au.marketscreener.com/news/south-korea-to-increase-size-of-stock-stabilisation-fund-after-market-slump-ce7851dedb88f622"
+    },
+    {
+      "url": "https://www.reuters.com/markets/asia/japan-october-factory-output-falls-16-month-on-month-2026-11-30/",
+      "title": "Japan October factory output falls 1.6% month-on-month",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.investing.com/news/economic-indicators/japan-october-factory-output-falls-16-monthonmonth-5054784"
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/",
+      "title": "Australia's financial system faces rising risks from AI, central banker says",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.investing.com/news/economy-news/australias-financial-system-faces-rising-risks-from-ai-central-banker-says-5054826"
+    },
+    {
+      "url": "https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/",
+      "title": "Gold's bullish outlook remains bright, but rebound likely to be slow",
+      "published_at": null,
+      "published_date": "2026-11-30",
+      "publication_precision": "date",
+      "updated_at": null,
+      "verification_url": "https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/"
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261127-CHINA-NOVEMBER-PMI-POLL",
+      "version": 2,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "China / PMI / macro / equities / CNH",
+      "headline": "China’s official November manufacturing PMI matches the poll but remains below 50",
+      "body": "The November official manufacturing PMI was 49.4, up from October’s 49.3 and equal to the Reuters poll. Non-manufacturing stayed at 49.7; the composite moved from 49.7 to 50.0. New orders and export orders weakened for a second month. PMI readings are index levels, not percentage growth rates.",
+      "analysis": "A marginal manufacturing improvement does not establish recovery. Weak demand and higher costs could pressure earnings in traditional sectors.",
+      "watch_next": "December Central Economic Work Conference and subsequent demand indicators.",
+      "earlier": "The retained 27 November v1 reported a Reuters poll forecasting November manufacturing PMI at 49.4, versus October’s actual 49.3. The official November result has now been released.",
+      "source_urls": [
+        "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-KOREA-STOCK-STABILISATION-FUND",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "South Korea / KOSPI / Samsung Electronics / SK Hynix / equities / AI / market stability",
+      "headline": "South Korea starts raising capital for equity stabilisation",
+      "body": "Financial firms will raise capital to enlarge South Korea’s securities market stabilisation fund, arranged in 2020 with KRW10.76 trillion (about US$8.1 billion). No final expanded size was announced; a two- to fourfold increase was an analyst’s suggestion. Reuters reported KOSPI gains of more than 3% in Monday trading after Friday’s 4.3% rise, while the index remained over 40% below its June peak. Chipmakers Samsung Electronics and SK Hynix led the earlier first-half equities rally. The intraday observation time is unverified; these are different comparison periods.",
+      "analysis": "Policy support may improve liquidity, but it cannot ensure that earnings or equity valuations recover.",
+      "watch_next": "Final fund commitments, any actual deployment and semiconductor earnings.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/south-korea-expand-stock-stabilisation-fund-after-market-slump-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-JAPAN-OCTOBER-FACTORY-OUTPUT",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Japan / industrial production / macro / BOJ",
+      "headline": "Japan factory output surprises on the downside",
+      "body": "Japan’s October factory output fell 1.6% from September, against the Reuters median forecast of a 2.2% rise. Manufacturers surveyed by the economy ministry projected a 3.9% increase in November and a 1.1% decline in December. The October figure is an actual release; the November and December numbers are survey forecasts.",
+      "analysis": "The industrial weakness complicates the growth outlook as the BOJ considers tightening. The manufacturer projections are not realised output.",
+      "watch_next": "November production and BOJ guidance.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/markets/asia/japan-october-factory-output-falls-16-month-on-month-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-RBA-AI-OPERATIONAL-RISK",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Australia / RBA / banking / AI / financial stability / operational risk",
+      "headline": "Australia’s RBA warns of AI-related operational risks",
+      "body": "RBA financial stability official Clare Noone warned that AI-enabled cyber incidents and large technology-modernisation projects could transmit operational disruption into broader financial stress. AI can also improve cyber protection. She said domestic cyclical factors are not currently a source of systemic financial stability risk.",
+      "analysis": "Operational resilience deserves attention separately from credit quality; this warning is not a report of a current systemic crisis.",
+      "watch_next": "Financial institutions’ resilience measures and future regulatory disclosures.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/australias-financial-system-faces-rising-risks-ai-central-banker-says-2026-11-30/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-GOLD-ETF-OFFICIAL-DEMAND-DIVERGENCE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Gold / XAU / central banks / ETF flows / USD / UST",
+      "headline": "Gold research highlights contrasting ETF outflows and central-bank purchases",
+      "body": "Reuters’ 30 November analysis reports gold ETF outflows of 20.4 metric tonnes in the week ended 20 November, against 321 tonnes of official-sector buying, including estimates, in Q3. The reported increase in Q3 buying was 42%. These periods differ and cannot be netted. The article describes spot gold near US$3,665 per troy ounce, more than 34% below January’s US$5,594.82 record; the spot observation time is unverified. These are historical demand data and a reported snapshot, not fresh flows or a live quote.",
+      "analysis": "Official purchases may support long-term demand, but high yields and liquidation-related selling can outweigh that support over shorter horizons.",
+      "watch_next": "US yields, subsequent ETF flows and central-bank purchases.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/india/golds-bullish-outlook-remains-bright-rebound-likely-be-slow-2026-11-30/"
+      ],
+      "development_at": null
+    }
+  ]
+}
