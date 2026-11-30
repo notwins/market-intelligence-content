@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA: the risk beneath the low P/E | Market Intelligence</title>
+<meta name="description" content="A complete forensic review of NVIDIA earnings, cash collection, financed AI demand, inventory, pending orders and TSMC dependencies, measured against the whole company.">
+<meta name="mih-content-type" content="research"><meta property="og:type" content="article"><meta property="og:title" content="NVIDIA: the risk beneath the low P/E"><meta property="og:url" content="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-earnings-quality-risk-2026-11-30/index.html">
+<meta name="theme-color" content="#F9FAFC"><meta property="article:section" content="My Thoughts"><meta name="mih-research-cutoff" content="2026-11-30T15:07:00+08:00">
+<style>:root {
+  color-scheme: light;
+  --canvas:#F9FAFC; --card:#FFFFFF; --panel:#F0F9F8; --focus-panel:#FAF5F0;
+  --border:#DCE2ED; --ink:#122B57; --secondary-ink:#456078;
+  --chart-original:#1C4286; --chart-recommended:#1C4286;
+  --body:#334155; --status:#475569; --violet:#6D28D9; --violet-panel:#F5F3FF;
+  --risk:#B91C1C; --credit:#92400E; --data:#0E7490;
+  --radius:20px; --header-height:79px;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; }
+body { margin:0; background:var(--canvas); color:var(--body); font-family:Inter,"Noto Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; font-size:17px; line-height:1.68; -webkit-font-smoothing:antialiased; }
+a { color:var(--violet); text-underline-offset:3px; }
+a:hover { text-decoration-thickness:2px; }
+button,a { -webkit-tap-highlight-color:transparent; }
+button { font:inherit; cursor:pointer; }
+:focus-visible { outline:3px solid var(--violet); outline-offset:4px; }
+.skip-link { position:fixed; top:8px; left:12px; z-index:100; padding:12px 18px; background:white; transform:translateY(-180%); border:2px solid var(--violet); border-radius:12px; }
+.skip-link:focus { transform:translateY(0); }
+.sitebar { min-height:var(--header-height); position:sticky; top:0; z-index:30; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:14px max(24px,calc((100vw - 1600px)/2)); background:rgba(255,255,255,.96); border-bottom:1px solid var(--border); backdrop-filter:blur(14px); }
+.brand { font-size:14px; font-weight:800; letter-spacing:.1em; color:var(--ink); text-decoration:none; line-height:1.45; }
+.brand span { display:block; color:var(--status); font-size:14px; font-weight:500; letter-spacing:0; }
+.controls { display:flex; gap:10px; align-items:center; flex-wrap:wrap; justify-content:flex-end; }
+.controls button,.data-tools button { min-height:44px; padding:10px 15px; border:1px solid var(--border); background:white; color:var(--ink); border-radius:10px; font-weight:700; font-size:14px; line-height:1.4; }
+.controls button:hover,.data-tools button:hover { border-color:var(--violet); background:var(--violet-panel); }
+.reader-layout { display:grid; grid-template-columns:220px minmax(0,1fr); gap:34px; max-width:1600px; margin:0 auto; padding:32px 28px 72px; }
+.section-nav { position:sticky; top:calc(var(--header-height) + 24px); align-self:start; max-height:calc(100vh - var(--header-height) - 48px); overflow:auto; scrollbar-width:thin; padding:6px 6px 12px 0; }
+.nav-title { font-size:14px; letter-spacing:.12em; font-weight:800; color:var(--status); margin:0 0 12px 10px; }
+.section-nav nav { display:flex; flex-direction:column; gap:3px; }
+.toc-link { display:flex; gap:10px; align-items:center; padding:9px 10px; min-height:44px; border:1px solid transparent; border-radius:10px; color:var(--body); text-decoration:none; font-size:14px; font-weight:650; line-height:1.4; }
+.toc-link span { color:var(--status); font-size:14px; font-variant-numeric:tabular-nums; font-weight:500; }
+.toc-link:hover { background:white; border-color:var(--border); }
+.toc-link[aria-current="location"] { background:var(--violet-panel); color:var(--violet); border-color:#DDD6FE; }
+.nav-note { font-size:14px; color:var(--status); padding:15px 10px 0; margin:12px 0; border-top:1px solid var(--border); }
+.back-top { font-size:14px; font-weight:650; margin:0 10px; }
+main { min-width:0; max-width:1280px; }
+h1,h2,h3 { color:var(--ink); font-weight:750; line-height:1.23; letter-spacing:-.025em; }
+h1 { font-size:clamp(36px,3.9vw,62px); max-width:1100px; margin:20px 0 20px; text-wrap:balance; }
+h2 { font-size:clamp(26px,2.6vw,37px); margin:54px 0 12px; scroll-margin-top:110px; text-wrap:balance; }
+h3 { font-size:23px; margin:0 0 15px; text-wrap:balance; }
+p { margin:0 0 16px; }
+p:last-child { margin-bottom:0; }
+strong { font-weight:750; }
+.hero { padding:clamp(28px,3.5vw,50px); border:1px solid var(--border); border-radius:26px; background:linear-gradient(140deg,#FFFFFF 0%,#F5F3FF 100%); }
+.eyebrow { color:var(--status); font-size:14px; font-weight:800; letter-spacing:.11em; margin-bottom:18px; }
+.tag-row { display:flex; flex-wrap:wrap; gap:9px; }
+.topic-chip { display:inline-flex; align-items:center; min-height:36px; padding:6px 11px; border:1px solid rgba(51,65,85,.12); border-radius:999px; font-size:14px; font-weight:750; line-height:1.4; text-decoration:none; }
+.hero-subtitle { max-width:1000px; font-size:20px; line-height:1.65; }
+.hero .takeaway { font-size:18px; line-height:1.7; margin-top:24px; }
+.hero-dates { font-size:14px; padding-top:22px; margin-top:24px; border-top:1px solid var(--border); }
+.hero-dates p { margin:0 0 8px; }
+.report-limits { background:var(--panel); border:1px solid var(--border); padding:20px 24px; margin:22px 0; border-radius:14px; font-size:16px; }
+.stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin:24px 0; }
+.card { min-width:0; padding:28px; border:1px solid var(--border); border-radius:var(--radius); background:var(--card); box-shadow:0 3px 14px rgba(18,43,87,.025); }
+.stats .card { padding:24px; }
+.materiality-card h3 { font-size:19px; margin:0 0 10px; }
+.materiality-card .card-meta { gap:5px; margin-bottom:16px; }
+.materiality-card .card-meta > span { background:transparent; padding:0; border:0; }
+.materiality-card .card-meta > .evidence-label { font-weight:750; }
+.kpi { display:block; margin:14px 0 12px; font-size:clamp(25px,2.15vw,34px); color:var(--violet); line-height:1.2; letter-spacing:-.04em; font-variant-numeric:tabular-nums; font-weight:800; overflow-wrap:anywhere; }
+.materiality-card > p { font-size:16px; }
+.materiality-card .card-foot { margin-top:18px; padding-top:14px; }
+.data-tools { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:23px 26px; margin:22px 0; border:1px solid var(--border); border-radius:16px; background:white; }
+.data-tools h2 { font-size:20px; margin:0 0 8px; }
+.data-tools p { font-size:14px; margin:0; max-width:740px; }
+.data-tools button { flex:0 0 auto; color:var(--violet); border-color:#DDD6FE; }
+.section-intro { font-size:17px; max-width:1050px; color:var(--secondary-ink); margin-bottom:24px; }
+.section-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; align-items:start; }
+.wide { grid-column:1 / -1; }
+.answer-card { background:white; }
+.answer-card h3 { font-size:23px; }
+.card-meta { display:flex; gap:7px 12px; flex-wrap:wrap; align-items:center; margin:0 0 20px; color:var(--status); font-size:14px; line-height:1.5; }
+.card-meta > span { display:inline-block; }
+.evidence-label { padding:3px 9px; border:1px solid var(--border); border-radius:6px; background:var(--panel); color:var(--status); font-weight:750; }
+.card-foot { padding-top:17px; margin-top:22px; border-top:1px solid var(--border); font-size:14px; line-height:1.55; color:var(--status); }
+.card-foot p { margin:0 0 10px; }
+.primary-link { font-weight:700; }
+.takeaway { padding:18px 20px; margin:20px 0; background:var(--violet-panel); border-left:3px solid var(--violet); border-radius:0 12px 12px 0; }
+.formula { padding:17px 19px; border:1px solid #DDD6FE; border-radius:12px; color:var(--violet); background:var(--violet-panel); font:15px/1.75 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace; white-space:normal; overflow-wrap:anywhere; margin:20px 0; font-variant-numeric:tabular-nums; }
+.note { padding:16px 18px; background:#F8FAFC; color:var(--status); border:1px solid var(--border); border-radius:12px; font-size:14px; line-height:1.7; margin:20px 0; }
+.source { font-size:14px; color:var(--status); margin:20px 0 0; line-height:1.6; }
+.table-wrap { width:100%; max-width:100%; overflow:auto; scrollbar-width:thin; margin:17px 0 20px; border:1px solid var(--border); border-radius:12px; }
+table { border-collapse:collapse; width:100%; font-size:16px; line-height:1.6; text-align:left; font-variant-numeric:tabular-nums; }
+th { font-size:14px; font-weight:750; color:var(--ink); background:var(--panel); }
+th,td { border-bottom:1px solid var(--border); padding:14px 16px; vertical-align:top; min-width:95px; }
+td { color:var(--body); }
+tbody tr:nth-child(even) { background:#FAFBFD; }
+tr:last-child td { border-bottom:0; }
+table:has(th:nth-child(4)) { min-width:740px; }
+table:has(th:nth-child(6)) { min-width:850px; }
+table:has(th:nth-child(8)) { min-width:940px; }
+blockquote { margin:20px 0; padding:17px 20px; background:var(--focus-panel); border-left:3px solid var(--credit); border-radius:0 12px 12px 0; font-size:17px; }
+ol,ul { padding-left:25px; margin:14px 0 20px; }
+li { margin-bottom:12px; padding-left:5px; }
+.chart-card img { display:block; width:100%; max-width:1100px; height:auto; margin:8px auto 16px; border-radius:8px; }
+.chart-finding { font-weight:650; color:var(--ink); }
+.source-entry { min-width:0; background:white; border:1px solid var(--border); border-radius:16px; padding:24px; }
+.source-entry h3 { font-size:20px; }
+.source-entry p { font-size:16px; }
+.source-entry p:nth-of-type(1) { font-size:14px; color:var(--status); }
+.source-url a { font-size:14px; overflow-wrap:anywhere; word-break:break-word; }
+.report-end { margin-top:36px; padding:24px 0 0; border-top:1px solid var(--border); color:var(--status); font-size:16px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+body[data-formulas-hidden="true"] .formula { display:none; }
+@media (max-width:1350px) {
+ .reader-layout { grid-template-columns:190px minmax(0,1fr); gap:26px; padding-left:22px; padding-right:22px; }
+ .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .toc-link { padding-left:7px; padding-right:7px; }
+}
+@media (max-width:1100px) {
+ .reader-layout { display:block; padding:0 24px 54px; }
+ .section-nav { position:sticky; z-index:20; top:var(--header-height); max-height:none; margin:0 -24px 26px; padding:9px 24px; background:rgba(249,250,252,.97); border-bottom:1px solid var(--border); overflow:visible; }
+ .section-nav nav { flex-direction:row; gap:5px; overflow-x:auto; scrollbar-width:thin; padding-bottom:3px; }
+ .toc-link { flex:0 0 auto; white-space:nowrap; }
+ .nav-title,.nav-note,.back-top { display:none; }
+ h2 { scroll-margin-top:160px; }
+}
+@media (max-width:760px) {
+ body { font-size:16px; }
+ .sitebar { padding:12px 16px; align-items:flex-start; }
+ .brand { max-width:190px; }
+ .controls { gap:6px; }
+ .controls button { padding:9px 11px; }
+ #formula-toggle { display:none; }
+ .reader-layout { padding:0 16px 42px; }
+ .section-nav { margin:0 -16px 22px; padding:8px 16px; }
+ .hero { padding:28px 23px; border-radius:20px; }
+ h1 { font-size:37px; line-height:1.17; }
+ h2 { font-size:28px; margin-top:42px; }
+ h3 { font-size:23px; }
+ .hero-subtitle { font-size:18px; }
+ .hero .takeaway { font-size:17px; }
+ .section-grid { grid-template-columns:minmax(0,1fr); gap:18px; }
+ .card { padding:24px 21px; border-radius:17px; }
+ .stats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+ .stats .card { padding:20px; }
+ .kpi { font-size:27px; }
+ .data-tools { flex-direction:column; align-items:flex-start; gap:18px; padding:23px; }
+ .data-tools button { width:100%; }
+ .table-wrap { margin-left:0; margin-right:0; }
+ table { min-width:560px; }
+ th,td { padding:12px 13px; }
+ .note,.card-meta,.source,.card-foot,.hero-dates,.source-url a { font-size:14px; }
+ .formula { font-size:14px; }
+ .report-limits { padding:19px 21px; }
+}
+@media (max-width:520px) {
+ :root { --header-height:83px; }
+ .brand { max-width:160px; font-size:14px; letter-spacing:.05em; }
+ .brand span { font-size:14px; }
+ .stats { grid-template-columns:minmax(0,1fr); }
+ .kpi { font-size:32px; }
+ .hero { padding:26px 20px; }
+ .eyebrow { letter-spacing:.07em; }
+ .hero h1 { font-size:34px; }
+ .hero .takeaway { padding:17px 17px; }
+ .sitebar .controls { flex:0 0 112px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+@media print {
+ @page { size:A4; margin:16mm 15mm 18mm; }
+ :root { --canvas:white; }
+ body { background:white; color:#263445; font-size:10.5pt; line-height:1.5; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+ .sitebar,.section-nav,.skip-link,.data-tools { display:none!important; }
+ .reader-layout { display:block; padding:0; margin:0; max-width:none; }
+ main { max-width:none; }
+ .hero { padding:22pt; border-radius:13pt; break-inside:avoid; }
+ h1 { font-size:29pt; line-height:1.14; }
+ h2 { font-size:20pt; margin:28pt 0 12pt; break-after:avoid; }
+ h3 { font-size:14pt; margin-bottom:10pt; }
+ .hero-subtitle,.hero .takeaway { font-size:11pt; }
+ .eyebrow,.topic-chip,.hero-dates { font-size:8.5pt; }
+ .report-limits,.section-intro { font-size:10pt; }
+ .stats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10pt; }
+ .stats .card { padding:14pt; }
+ .kpi { font-size:23pt; }
+ .materiality-card > p { font-size:10pt; }
+ .section-grid { display:block; }
+ .card,.source-entry { padding:16pt; margin:0 0 14pt; border-radius:12pt; box-shadow:none; break-inside:avoid; }
+ .card.long-card { break-inside:auto; }
+ .chart-card { break-inside:avoid; }
+ .chart-card img { max-height:120mm; object-fit:contain; }
+ .card-meta,.source,.note,.card-foot,.source-url a,.source-entry p:nth-of-type(1) { font-size:8.3pt; }
+ .card-meta { margin-bottom:13pt; }
+ .card-foot { margin-top:14pt; padding-top:10pt; }
+ .source-entry h3 { font-size:13pt; }
+ .source-entry p { font-size:9.5pt; }
+ .takeaway,.note { padding:11pt 13pt; margin:12pt 0; }
+ .formula,body[data-formulas-hidden="true"] .formula { display:block!important; font-size:8.5pt; padding:10pt 12pt; margin:12pt 0; }
+ .table-wrap { overflow:visible; border-radius:0; margin:12pt 0; }
+ table,table:has(th:nth-child(4)),table:has(th:nth-child(6)),table:has(th:nth-child(8)) { min-width:0!important; width:100%; font-size:8.4pt; }
+ th { font-size:8pt; }
+ th,td { min-width:0; padding:7pt 8pt; overflow-wrap:anywhere; }
+ thead { display:table-header-group; }
+ tr,img { break-inside:avoid; }
+ blockquote { font-size:10pt; }
+ .report-end { font-size:10pt; }
+}
+</style><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body>
+<a class="skip-link" href="#article-title">Skip to the full research</a>
+<header class="sitebar"><a class="brand" href="https://notwins.github.io/market-intelligence-hub/index.html">MARKET INTELLIGENCE<span>My Thoughts · Complete research</span></a><div class="controls"><button type="button" id="formula-toggle" aria-pressed="false">Hide calculations</button><button type="button" id="print-report">Print / save PDF</button></div></header>
+<div class="reader-layout"><aside class="section-nav" aria-label="Research sections"><p class="nav-title">IN THIS REPORT</p><nav><a href="#verdict" class="toc-link"><span>01</span>Risk priorities</a><a href="#evidence" class="toc-link"><span>02</span>Evidence</a><a href="#valuation" class="toc-link"><span>03</span>Valuation</a><a href="#cash" class="toc-link"><span>04</span>Cash conversion</a><a href="#circular" class="toc-link"><span>05</span>Financed demand</a><a href="#inventory" class="toc-link"><span>06</span>Inventory</a><a href="#orders" class="toc-link"><span>07</span>Pending orders</a><a href="#commitments" class="toc-link"><span>08</span>Supply commitments</a><a href="#tsmc" class="toc-link"><span>09</span>TSMC dependence</a><a href="#exports" class="toc-link"><span>10</span>Export controls</a><a href="#stress" class="toc-link"><span>11</span>Impact scenarios</a><a href="#actions" class="toc-link"><span>12</span>What to monitor</a><a href="#method" class="toc-link"><span>13</span>Method</a><a href="#sources" class="toc-link"><span>14</span>Source register</a></nav><p class="nav-note">Evidence · Analysis · Disclosure gaps<br>All figures retain their stated periods.</p><a class="back-top" href="#article-title">Back to the top ↑</a></aside>
+<main id="report"><header class="hero"><p class="eyebrow">MY THOUGHTS · COMPANY RESEARCH · 30 NOVEMBER 2026</p><div class="tag-row"><a class="topic-chip mih-colour-chip" id="topic-1" data-mih-semantic="ticker.nvidia_nvda" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22" style="color:#6D28D9;background-color:#F5F3FF;--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065">NVIDIA · NVDA</a><a class="topic-chip mih-colour-chip" id="topic-2" data-mih-semantic="ticker.tsmc_tsm" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22TSMC%20%2F%20TSM%22" style="color:#6D28D9;background-color:#F5F3FF;--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065">TSMC · TSM</a><a class="topic-chip mih-colour-chip" id="topic-3" data-mih-semantic="geo.united_states" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22" style="color:#1D4ED8;background-color:#EFF6FF;--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554">United States</a><a class="topic-chip mih-colour-chip" id="topic-4" data-mih-semantic="asset.equities_shares" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22" style="color:#0E7490;background-color:#ECFEFF;--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344">Equities</a><a class="topic-chip mih-colour-chip" id="topic-5" data-mih-semantic="sector.artificial_intelligence" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22" style="color:#6D28D9;background-color:#F5F3FF;--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065">AI infrastructure</a><span data-mih-auto="row"><a id="mih-auto-tag-1" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a></span></div><h1 id="article-title">NVIDIA: the risk beneath the low P/E</h1><p class="hero-subtitle">Cash conversion, financed demand, inventory, pending orders and the supply chain — measured against the whole company.</p><p class="takeaway" id="thesis"><strong>My assessment:</strong> NVIDIA reports substantial operating profit and cash generation. The strongest risks are the collectibility and durability of demand, the capital NVIDIA puts behind that demand, and a large procurement plan that depends on continuing growth. The public evidence does not establish a percentage of false revenue. Current accounting and governance uncertainty raises the burden of proof.</p><div class="hero-dates"><p id="research-cutoff"><strong>Research cutoff:</strong> 2026-11-30T15:07:00+08:00 · Singapore time</p><p><strong>Financial period:</strong> 25 October 2026 · <strong>Latest price observation:</strong> 27 November 2026</p><p>Latest full 10-Q located: 26 July 2026. October figures come from the November 17 unaudited 8-K earnings and supplemental material. Evidence is fixed at the research cutoff; later presentation does not refresh it.</p></div></header>
+<p id="research-limits" class="report-limits"><strong>Evidence boundary:</strong> this is company-level disclosure analysis, not an invoice or contract audit. The company-wide financed-revenue share, overdue-receivable share, hardware fill rate and TSMC-attributed revenue loss are not disclosed. Gross exposures overlap and must not be added into a forecast loss.</p><div class="stats six"><article class="stat card materiality-card" id="materiality-1" data-mih-card=""><h3 id="materiality-1-title">Operating cash / profit</h3><div class="card-meta"><span class="evidence-label">Calculated from reported figures</span><span id="materiality-1-date">25 Oct 2026</span><span id="materiality-1-units">%</span></div><strong class="kpi" id="materiality-1-finding">66.926900…%</strong><p>9M CFO $122.675bn / net income $183.297bn</p><div class="card-foot"><p id="materiality-1-limits" class="card-limit"><strong>Limits:</strong> CFO is after operating payments; this is not the share of invoices paid.</p><p class="primary-link"><a id="materiality-1-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article><article class="stat card materiality-card" id="materiality-2" data-mih-card=""><h3 id="materiality-2-title">Receivables / assets</h3><div class="card-meta"><span class="evidence-label">Calculated from reported figures</span><span id="materiality-2-date">25 Oct 2026</span><span id="materiality-2-units">%</span></div><strong class="kpi" id="materiality-2-finding">21.772061…%</strong><p>$81.033bn outstanding; overdue share undisclosed</p><div class="card-foot"><p id="materiality-2-limits" class="card-limit"><strong>Limits:</strong> Outstanding receivables are not a disclosed overdue or impaired balance.</p><p class="primary-link"><a id="materiality-2-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="stat card materiality-card" id="materiality-3" data-mih-card=""><h3 id="materiality-3-title">Inventory / assets</h3><div class="card-meta"><span class="evidence-label">Calculated from reported figures</span><span id="materiality-3-date">25 Oct 2026</span><span id="materiality-3-units">%</span></div><strong class="kpi" id="materiality-3-finding">10.673100…%</strong><p>$39.724bn; finished goods only $6.155bn</p><div class="card-foot"><p id="materiality-3-limits" class="card-limit"><strong>Limits:</strong> Inventory includes raw materials, work in process and finished goods.</p><p class="primary-link"><a id="materiality-3-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="stat card materiality-card" id="materiality-4" data-mih-card=""><h3 id="materiality-4-title">Guarantee ceiling / assets</h3><div class="card-meta"><span class="evidence-label">Calculated from reported figures</span><span id="materiality-4-date">25 Oct 2026</span><span id="materiality-4-units">%</span></div><strong class="kpi" id="materiality-4-finding">31.704407…%</strong><p>$118bn gross, contingent and spread over years</p><div class="card-foot"><p id="materiality-4-limits" class="card-limit"><strong>Limits:</strong> The gross maximum is contingent, phased and spread over years.</p><p class="primary-link"><a id="materiality-4-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article><article class="stat card materiality-card" id="materiality-5" data-mih-card=""><h3 id="materiality-5-title">Net equity buying / CFO</h3><div class="card-meta"><span class="evidence-label">Calculated from reported figures</span><span id="materiality-5-date">25 Oct 2026</span><span id="materiality-5-units">%</span></div><strong class="kpi" id="materiality-5-finding">39.622579…%</strong><p>9M purchases $58.100bn less sales $9.493bn</p><div class="card-foot"><p id="materiality-5-limits" class="card-limit"><strong>Limits:</strong> Net equity investment is outside company-defined free cash flow.</p><p class="primary-link"><a id="materiality-5-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="stat card materiality-card" id="materiality-6" data-mih-card=""><h3 id="materiality-6-title">Order fulfilment rate</h3><div class="card-meta"><span class="evidence-label">Disclosure gap</span><span id="materiality-6-date">25 Oct 2026</span><span id="materiality-6-units">Disclosure status</span></div><strong class="kpi" id="materiality-6-finding">Not disclosed</strong><p>No complete hardware order / delivery roll-forward</p><div class="card-foot"><p id="materiality-6-limits" class="card-limit"><strong>Limits:</strong> Customer orders, deliveries and cancellations cannot be fully reconciled publicly.</p><p class="primary-link"><a id="materiality-6-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article></div><section class="data-tools" aria-label="Exact calculation data"><div><h2>Exact calculations, available to inspect</h2><p>The downloadable JSON contains the reported public inputs, exact fractions, unrounded decimal prefixes, chart data and source URLs. The visible report retains the full workings.</p></div><button type="button" id="download-data">Download exact calculations · JSON</button><p id="download-status" class="sr-only" role="status"></p></section><p class="source">Sources: <a href="#S07">S07</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p>
+<p class="note"><strong>Precision:</strong> source amounts retain their reported precision. Calculated ratios use exact fractions: short terminating decimals are shown in full; … denotes continuing decimal digits, displayed without rounding. Neither inputs nor calculated outputs are rounded here. Visible workings and the data file preserve each exact ratio. A stock/flow comparison shows scale, not a probability or forecast loss. Do not add overlapping exposures.</p>
+<section aria-labelledby="verdict"><h2 id="verdict">01 / What deserves the most attention</h2><p class="section-intro">Materiality comes before dramatic headlines. These are analytical rankings, not default probabilities.</p><div class="section-grid"><article class="card answer-card" id="answer-1" data-mih-card=""><h3 id="answer-1-title">Are reported earnings real?</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="answer-1-date">Evidence through 30 Nov 2026</span><span id="answer-1-units">Reported USD figures / ratios</span></div><p id="answer-1-finding">There is substantial reported operating activity and cash generation. Public statements cannot independently confirm every invoice, contract or bank receipt. The reported SEC inquiry remains unresolved.</p><p class="source">Sources: <a href="#S07">S07</a>, <a href="#S09">S09</a>, <a href="#S12">S12</a>.</p><div class="card-foot"><p class="primary-link"><a id="answer-1-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article><article class="card answer-card" id="answer-2" data-mih-card=""><h3 id="answer-2-title">Is financing circular?</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="answer-2-date">Evidence through 30 Nov 2026</span><span id="answer-2-units">Reported USD figures / ratios</span></div><p id="answer-2-finding">There are explicitly disclosed arrangements in which NVIDIA supports a customer’s funding or capacity demand while selling it infrastructure. The percentage of revenue linked to all such arrangements is not disclosed.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="answer-2-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card answer-card" id="answer-3" data-mih-card=""><h3 id="answer-3-title">Has revenue been booked before cash?</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="answer-3-date">Evidence through 30 Nov 2026</span><span id="answer-3-units">Reported USD figures / ratios</span></div><p id="answer-3-finding">Yes: credit sales produce receivables. That is normal accrual accounting when control has transferred and recognition tests are met. Longer terms, rising balances and linked financial support require closer scrutiny.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>.</p><div class="card-foot"><p id="answer-3-limits" class="card-limit"><strong>Limits:</strong> Analytical ranking; no default probability is assigned.</p><p class="primary-link"><a id="answer-3-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card answer-card" id="answer-4" data-mih-card=""><h3 id="answer-4-title">How much future demand is pending?</h3><div class="card-meta"><span class="evidence-label">Disclosure gap</span><span id="answer-4-date">Evidence through 30 Nov 2026</span><span id="answer-4-units">Reported USD figures / ratios</span></div><p id="answer-4-finding">No complete hardware order book is public. Long-contract RPO, supplier obligations and management demand forecasts are different quantities.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S11">S11</a>.</p><div class="card-foot"><p class="primary-link"><a id="answer-4-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card answer-card" id="answer-5" data-mih-card=""><h3 id="answer-5-title">Is inventory excessive?</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="answer-5-date">Evidence through 30 Nov 2026</span><span id="answer-5-units">Reported USD figures / ratios</span></div><p id="answer-5-finding">The balance is material, but the increase is upstream: raw materials and work in process. Finished goods declined. Aging and firm-order coverage are missing.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="answer-5-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card answer-card" id="answer-6" data-mih-card=""><h3 id="answer-6-title">How does TSMC matter?</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="answer-6-date">Evidence through 30 Nov 2026</span><span id="answer-6-units">Reported USD figures / ratios</span></div><p id="answer-6-finding">It is a critical fabrication and packaging dependency. Its share of NVIDIA revenue at risk is undisclosed; a component’s purchase cost does not cap the revenue it can block.</p><p class="source">Sources: <a href="#S17">S17</a>, <a href="#S18">S18</a>, <a href="#S19">S19</a>.</p><div class="card-foot"><p class="primary-link"><a id="answer-6-source" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx" rel="noopener">S17 · Primary source ↗</a></p></div></article><p class="source wide">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>, <a href="#S12">S12</a>, <a href="#S17">S17</a>.</p><article class="card wide" id="finding-07" data-mih-card=""><h3 id="finding-07-title">Risk ranking and affected financial line</h3><div class="card-meta"><span class="evidence-label">Analysis</span><span id="finding-07-date">Evidence through 30 Nov 2026</span><span id="finding-07-units">Reported USD figures / ratios</span></div><div class="table-wrap" id="finding-07-finding" tabindex="0" role="region" aria-label="Risk ranking and affected financial line — scroll table horizontally when needed"><table><thead><tr><th scope="col">Priority</th><th scope="col">Exposure</th><th scope="col">Where damage would appear</th></tr></thead><tbody><tr><td>High / measurable scale</td><td>Customer and ecosystem financing, guarantees, concentration</td><td>A/R impairment; investment losses in Other income; cash outflows; future revenue.</td></tr><tr><td>High / measurable scale</td><td>Supply commitments versus flexible customer demand</td><td>Inventory and purchase-obligation provisions in cost of revenue; lower margin; CFO.</td></tr><tr><td>High / incomplete attribution</td><td>Accounting, governance and export-control uncertainty</td><td>Potential corrections, costs, delayed orders and multiple compression; amount not disclosed.</td></tr><tr><td>Material / observable</td><td>Receivable growth and long payment terms</td><td>Working capital today; bad debt if collection deteriorates.</td></tr><tr><td>Material / observable</td><td>Investment gains in reported profit</td><td>Other income and GAAP EPS; these are outside product revenue.</td></tr><tr><td>Smaller current charge</td><td>Q3 inventory provision $0.680bn</td><td>Cost of revenue: 0.586996…% of quarterly revenue. It should not dominate the whole thesis.</td></tr></tbody></table></div><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S07">S07</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p id="finding-07-limits" class="card-limit"><strong>Limits:</strong> Analytical ranking; no default probability is assigned.</p><p class="primary-link"><a id="finding-07-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="evidence"><h2 id="evidence">02 / Evidence quality and current uncertainty</h2><p class="section-intro">The filing date and the type of document matter as much as the headline number.</p><div class="section-grid"><article class="card wide" id="finding-08" data-mih-card=""><h3 id="finding-08-title">What has actually been filed</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="finding-08-date">Filings and events through 30 Nov 2026</span><span id="finding-08-units">Document status / qualitative evidence</span></div><div class="table-wrap" id="finding-08-finding" tabindex="0" role="region" aria-label="What has actually been filed — scroll table horizontally when needed"><table><thead><tr><th scope="col">Evidence layer</th><th scope="col">What it establishes</th><th scope="col">What it does not establish</th></tr></thead><tbody><tr><td>FY2026 10-K</td><td>Audited annual statements; PwC opinions on the statements and internal control.</td><td>An audit is not assurance about every subsequent transaction.</td></tr><tr><td>July 2026 10-Q</td><td>Detailed filed interim notes and management representations.</td><td>Interim statements are unaudited.</td></tr><tr><td>October 2026 earnings package</td><td>More recent reported figures and supplemental notes furnished with an 8-K.</td><td>It is not the missing complete Q3 10-Q.</td></tr><tr><td>SEC submissions checked Nov 30</td><td>Latest full 10-Q located remains July; November 17 and 23 8-Ks are present.</td><td>Absence from the materials located does not establish a statutory filing violation.</td></tr></tbody></table></div><blockquote>“We plan to file our 10-Q in the coming weeks.”</blockquote><p class="note">NVIDIA CFO commentary, November 17. The ordinary same-day filing pattern and the legal deadline are separate questions.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S10">S10</a>.</p><div class="card-foot"><p id="finding-08-limits" class="card-limit"><strong>Limits:</strong> Document status does not independently verify every contract or receipt.</p><p class="primary-link"><a id="finding-08-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-09" data-mih-card=""><h3 id="finding-09-title">Current accounting and governance facts</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="finding-09-date">Filings and events through 30 Nov 2026</span><span id="finding-09-units">Document status / qualitative evidence</span></div><p id="finding-09-finding">Reuters reported an SEC inquiry into potential accounting issues on November 20, citing two people briefed on the matter. Its exact focus was not established. An inquiry establishes uncertainty; it does not establish fabricated sales.</p><p>NVIDIA reinstated Jensen Huang on November 23. The board’s separate independent review continued. S&amp;P placed its AA ratings on CreditWatch Negative on November 25; the ratings remained AA. Keep these events separate from the accounting allegation.</p><p class="takeaway">The relevant investment consequence is a higher required confidence in contract substance, collections and controls. A low multiple can reflect uncertainty about the denominator as well as slower growth.</p><p class="source">Sources: <a href="#S12">S12</a>, <a href="#S13">S13</a>, <a href="#S14">S14</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-09-source" href="https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/" rel="noopener">S12 · Primary source ↗</a></p></div></article><article class="card" id="finding-10" data-mih-card=""><h3 id="finding-10-title">What would constitute stronger evidence</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="finding-10-date">Filings and events through 30 Nov 2026</span><span id="finding-10-units">Document status / qualitative evidence</span></div><p id="finding-10-finding">Evidence of improper recognition would require specifics such as undisclosed side agreements, missing transfer of control, non-commercial transactions, unsupported collectibility, improper pricing between linked contracts, or a restatement. The reviewed disclosures do not identify a quantified population of such sales.</p><p id="finding-10-limits">Evidence supporting quality would include subsequent cash collection, normal receivable aging, independently supported customer funding, transparent contract linkage and consistent disclosures. Reported aggregate CFO is helpful, but cannot answer all of those transaction-level questions.</p><p class="takeaway">The report distinguishes a verified disclosure from an independently verified economic outcome.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S25">S25</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-10-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="valuation"><h2 id="valuation">03 / Why the P/E is low — first audit its denominator</h2><p class="section-intro">The Market Intelligence Hub’s NVDA history page contains dated market inputs and a consensus forecast that require separate interpretation.</p><div class="section-grid"><article class="card wide" id="finding-11" data-mih-card=""><h3 id="finding-11-title">Reconcile the NVDA history page’s valuation figures</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-11-date">Market observations: 19–27 Nov 2026</span><span id="finding-11-units">USD / EPS / price multiples</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Reconcile the NVDA history page’s valuation figures — scroll table horizontally when needed"><table><thead><tr><th scope="col">Measure</th><th scope="col">Observed input</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><td>Page trailing P/E</td><td>15.9029×; price $149.30 on Nov 25; estimated market cap $3,598.13007bn</td><td>Market-cap / reported net-income approach; share-count source dated Aug 21.</td></tr><tr><td>Page BOS forward P/E</td><td>9.6× at BOS price $145.98; quote Nov 19; report Nov 20</td><td>A forecast-based multiple at a separate price/date. The page is not a live consensus feed.</td></tr><tr><td>Fresh diluted-EPS cross-check</td><td>$150.49 regular close Nov 27; TTM diluted EPS $9.31</td><td>150.49 / 9.31 = 16.164339…×. Uses reported diluted EPS, rather than the page’s point-in-time share-count basis.</td></tr></tbody></table></div><div class="formula">TTM reported diluted EPS = FY2026 $4.90 − first 9M FY2026 $3.14 + first 9M FY2027 $7.55 = $9.31.</div><p id="finding-11-finding">The small difference between the page’s multiple and the diluted-EPS calculation has identifiable date and share-basis effects. It does not explain away the broad low-multiple observation. Forward EPS remains a forecast whose period and adjustment basis must be checked before comparing providers.</p><p class="source">Sources: <a href="#S01">S01</a>, <a href="#S02">S02</a>, <a href="#S05">S05</a>, <a href="#S07">S07</a>, <a href="#S26">S26</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-11-source" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html" rel="noopener">S01 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-12" data-mih-card=""><h3 id="finding-12-title">At the same market value, cash multiples are higher</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-12-date">Market observations: 19–27 Nov 2026</span><span id="finding-12-units">USD / EPS / price multiples</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="At the same market value, cash multiples are higher — scroll table horizontally when needed"><table><thead><tr><th scope="col">Use the page’s Nov 25 market cap: $3,598.13007bn</th><th scope="col">TTM denominator, USD bn</th><th scope="col">Multiple</th></tr></thead><tbody><tr><td>Reported net income, four-quarter sum</td><td>226.256</td><td>15.902915…×</td></tr><tr><td>Operating cash flow, annual/YTD bridge</td><td>158.863</td><td>22.649264…×</td></tr><tr><td>Company-defined free cash flow, annual/YTD bridge</td><td>148.572</td><td>24.218090…×</td></tr></tbody></table></div><p id="finding-12-finding">This holds the dated market capitalization constant. The cash-flow multiples exceed the reported earnings multiple at the same market value. Faster collections would narrow the difference; persistent support investments still sit outside reported free cash flow.</p><p class="note">TTM CFO = 102.718 − 66.530 + 122.675 = $158.863bn. TTM FCF = 158.863 − 10.140 capital purchases − 0.151 related principal = $148.572bn. The income bridge gives $226.257bn versus the quarter sum’s $226.256bn; the $1m difference is consistent with presentation precision.</p><p class="source">Sources: <a href="#S01">S01</a>, <a href="#S02">S02</a>, <a href="#S05">S05</a>, <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p id="finding-12-limits" class="card-limit"><strong>Limits:</strong> Trailing measures and forecasts use different periods and adjustment bases.</p><p class="primary-link"><a id="finding-12-source" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html" rel="noopener">S01 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-13" data-mih-card=""><h3 id="finding-13-title">Investment gains improve GAAP profit, not sales</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-13-date">Market observations: 19–27 Nov 2026</span><span id="finding-13-units">USD / EPS / price multiples</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Investment gains improve GAAP profit, not sales — scroll table horizontally when needed"><table><thead><tr><th scope="col">Period</th><th scope="col">Net equity gains / pretax income</th><th scope="col">Scale</th></tr></thead><tbody><tr><td>First 6M FY2027</td><td>$23.707bn / $141.410bn</td><td>16.764726…%</td></tr><tr><td>First 9M FY2027</td><td>$25.474bn / $220.427bn</td><td>11.556660…%</td></tr><tr><td>Q3 FY2027 alone</td><td>$1.767bn / $79.017bn</td><td>2.236227…%</td></tr></tbody></table></div><p id="finding-13-finding">These gains appear below operating income. Some are unrealized valuation gains; the total also includes other equity gains. Calling the entire amount non-cash would be inaccurate. Investment sales produce investing cash flows, rather than operating cash flows.</p><p>The Q3 operating profit is $77.520bn. Portfolio gains therefore do not explain most of that quarter’s profit. A clean normalized EPS needs the corresponding tax effects; subtracting pretax gains directly from after-tax EPS overstates the adjustment.</p><p id="finding-13-limits">The latest non-marketable equity roll-forward also records $1.846bn of impairments and unrealized losses against $0.804bn of unrealized gains: a net $1.042bn reduction through Other income. That net valuation effect is 1.318703…% of Q3 pretax income and 0.279966…% of assets. It is not the total equity result: overall Q3 net equity gains were still $1.767bn. Non-marketable equities ended at $61.650bn within the broader $65.528bn non-marketable-securities balance.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-13-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card" id="finding-14" data-mih-card=""><h3 id="finding-14-title">The valuation question is sustainability</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-14-date">Market observations: 19–27 Nov 2026</span><span id="finding-14-units">USD / EPS / price multiples</span></div><p class="takeaway" id="finding-14-finding">A lower P/E improves the starting price only if a sufficiently large share of earnings survives the risks being priced.</p><p>Three mechanisms can make a low multiple misleading: investment gains fade, margins normalize, or customers’ future infrastructure budgets weaken. Those mechanisms are economically different from fictitious past sales.</p><p>Cash valuation helps: compare a consistent market capitalization with trailing operating cash and free cash flow, then inspect what the company invests to support future demand. Reported free cash flow does not deduct purchases of equity stakes.</p><p class="note" id="finding-14-limits">Beginning FY2027, NVIDIA’s non-GAAP measures include stock-based compensation. The displayed historical non-GAAP comparatives were recast. Do not join an old adjusted EPS series that excluded SBC with the current series.</p><p class="source">Sources: <a href="#S07">S07</a>, <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-14-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="cash"><h2 id="cash">04 / Does profit turn into cash?</h2><p class="section-intro">Separate credit sales, working-capital timing, non-operating gains and actual non-collection.</p><div class="section-grid"><article class="card wide chart-card" id="finding-15" data-mih-visual="chart"><h3 id="finding-15-title">Cash generation recovered in Q3, after a weak Q2</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-15-date">Quarterly periods from Q3 FY2026 to Q3 FY2027</span><span id="finding-15-units">USD billion</span><span id="finding-15-instrument">NVIDIA / NVDA</span></div><p class="chart-finding" id="finding-15-finding">Cash generation recovered in Q3, after a weak Q2.</p><img src="cash-conversion.png" alt="Cash generation recovered in Q3, after a weak Q2" loading="lazy" decoding="async"><p class="note" id="finding-15-limits"><strong>How to read:</strong> Each pair compares reported net income with operating cash flow, in USD billions. Q4 FY26 income/cash and Q2 FY27 cash are derived from cumulative statements (asterisks). Zero baseline. The exact table follows. This measures cash conversion, not the percentage of invoices paid.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S04">S04</a>, <a href="#S05">S05</a>, <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-15-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-16" data-mih-card=""><h3 id="finding-16-title">The cash-conversion trend</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-16-date">Financial periods as labelled through 25 Oct 2026</span><span id="finding-16-units">USD bn / % / days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="The cash-conversion trend — scroll table horizontally when needed"><table><thead><tr><th scope="col">Period</th><th scope="col">Net income, $bn</th><th scope="col">Operating cash flow, $bn</th><th scope="col">CFO / net income</th></tr></thead><tbody><tr><td>FY2026 full year</td><td>120.067</td><td>102.718</td><td>85.550567…%</td></tr><tr><td>9M FY2026</td><td>77.107</td><td>66.530</td><td>86.282698…%</td></tr><tr><td>H1 FY2027</td><td>118.010</td><td>74.421</td><td>63.063299…%</td></tr><tr><td>Q2 FY2027 alone</td><td>59.688</td><td>24.077</td><td>40.338091…%</td></tr><tr><td>Q3 FY2027 alone</td><td>65.287</td><td>48.253</td><td>73.909047…%</td></tr><tr><td>9M FY2027</td><td>183.297</td><td>122.675</td><td>66.926900…%</td></tr></tbody></table></div><p id="finding-16-finding"><strong>Reading:</strong> cash conversion weakened materially compared with the prior year, then improved in Q3 from Q2. A single quarter is sensitive to tax and shipment timing. These ratios do not measure the percentage of sales collected: CFO is after operating payments, not gross customer receipts.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S05">S05</a>, <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-16-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-17" data-mih-card=""><h3 id="finding-17-title">An exact bridge from profit to operating cash</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-17-date">Financial periods as labelled through 25 Oct 2026</span><span id="finding-17-units">USD bn / % / days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="An exact bridge from profit to operating cash — scroll table horizontally when needed"><table><thead><tr><th scope="col">9M FY2027 reconciliation</th><th scope="col">USD million</th></tr></thead><tbody><tr><td>Net income</td><td>183,297</td></tr><tr><td>Remove net gains on equity securities</td><td>−25,474</td></tr><tr><td>Other non-cash adjustments, net</td><td>+11,609</td></tr><tr><td>Accounts receivable movement</td><td>−42,642</td></tr><tr><td>Inventory movement</td><td>−18,352</td></tr><tr><td>Other operating working-capital movements, net</td><td>+14,237</td></tr><tr><td><strong>Operating cash flow</strong></td><td><strong>122,675</strong></td></tr></tbody></table></div><div class="formula">183,297 − 25,474 + 11,609 − 42,642 − 18,352 + 14,237 = 122,675.</div><p id="finding-17-finding">Other non-cash adjustments include share-based compensation, depreciation, deferred taxes and derivatives. The residual working-capital line includes prepaids, payables and accrued liabilities; the source cash-flow statement provides the component detail.</p><p class="takeaway">The shortfall has visible accounting explanations. Whether the receivables subsequently collect on time is a separate evidence test.</p><p class="source">Sources: <a href="#S09">S09</a>.</p><div class="card-foot"><p id="finding-17-limits" class="card-limit"><strong>Limits:</strong> Aggregate cash flow does not disclose invoice-level collection or aging.</p><p class="primary-link"><a id="finding-17-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="card" id="finding-18" data-mih-card=""><h3 id="finding-18-title">Receivables: money owed is not automatically bad debt</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-18-date">Financial periods as labelled through 25 Oct 2026</span><span id="finding-18-units">USD bn / % / days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Receivables: money owed is not automatically bad debt — scroll table horizontally when needed"><table><thead><tr><th scope="col">Measure</th><th scope="col">Calculation / result</th></tr></thead><tbody><tr><td>Outstanding A/R</td><td>$81.033bn = 21.772061…% of $372.188bn assets</td></tr><tr><td>Growth since January</td><td>$81.033bn − $38.466bn = $42.567bn; 110.661363…%</td></tr><tr><td>Growth versus July</td><td>$81.033bn − $63.059bn = $17.974bn; 28.503465…%</td></tr><tr><td>Management DSO</td><td>64 days, versus 60 in Q2</td></tr><tr><td>Concentration</td><td>Two direct customers: 18% + 17% = 35% of A/R</td></tr></tbody></table></div><p id="finding-18-finding">The July filing allows 90-day to one-year terms for certain investment-grade customers’ large builds. Longer collection is partly contractual, not necessarily delinquency. Credit quality can still change after a sale.</p><p id="finding-18-limits">Neither an invoice-aging table nor the overdue fraction is supplied. The latest reserve cannot be assessed from January’s $4m allowance alone. It is a dated audited observation, not a current loss estimate.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-18-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-19" data-mih-card=""><h3 id="finding-19-title">Revenue can precede cash without booking an order early</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-19-date">Financial periods as labelled through 25 Oct 2026</span><span id="finding-19-units">USD bn / % / days</span></div><p id="finding-19-finding">The accounting sequence is an enforceable customer arrangement, performance/control transfer, recognition, then collection if sold on credit. A purchase order by itself does not establish revenue. For services, recognition follows performance over the relevant period.</p><blockquote>“Revenue from product sales is recognized upon transfer of control of products to customers”</blockquote><p class="note">NVIDIA FY2026 revenue policy, Note 1. The complete note addresses obligations, prices, concessions and returns.</p><p id="finding-19-limits">To challenge a sale, ask whether delivery and acceptance conditions were met, whether collection was supportable, and whether a linked subsidy changed the economics. Merely observing receivables does not answer those questions.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S25">S25</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-19-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-20" data-mih-card=""><h3 id="finding-20-title">Free cash flow versus cash reinvested into the ecosystem</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-20-date">Financial periods as labelled through 25 Oct 2026</span><span id="finding-20-units">USD bn / % / days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Free cash flow versus cash reinvested into the ecosystem — scroll table horizontally when needed"><table><thead><tr><th scope="col">9M FY2027 cash allocation</th><th scope="col">USD bn</th></tr></thead><tbody><tr><td>Operating cash</td><td>122.675</td></tr><tr><td>Property/equipment/intangibles cash purchases</td><td>−8.856</td></tr><tr><td>Related principal payments</td><td>−0.147</td></tr><tr><td><strong>Company-defined free cash flow</strong></td><td><strong>113.672</strong></td></tr><tr><td>Equity purchases, less sale proceeds</td><td>−48.607</td></tr><tr><td>Cash remaining after net equity purchases</td><td>65.065</td></tr></tbody></table></div><div class="formula">Net equity purchases = 58.100 − 9.493 = $48.607bn = 39.622579…% of operating cash.</div><p id="finding-20-finding">The last row is an analytical cash-allocation subtotal, not corrected GAAP cash flow and not proof that the investments funded specific invoices. It shows why the amount retained after ecosystem investing differs from reported free cash flow. Acquisitions, dividends, repurchases and debt flows are additional uses or sources.</p><p class="source">Sources: <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-20-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="circular"><h2 id="circular">05 / Circular financing: where the risk actually sits</h2><p class="section-intro">The central distinction is between proper sale recognition and independently sustainable end demand.</p><div class="section-grid"><article class="card wide" id="finding-21" data-mih-card=""><h3 id="finding-21-title">How the economic loop works</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-21-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-21-units">USD bn / % / contingent ceilings</span></div><ol><li><strong>Capital or credit support:</strong> NVIDIA invests in a customer, supports financing, or commits to future compute demand.</li><li><strong>Infrastructure purchase:</strong> the customer or its OEM buys NVIDIA hardware using equity, debt, customer prepayments or other resources.</li><li><strong>Hardware recognition and collection:</strong> NVIDIA records a sale when the applicable conditions are met, and may collect cash.</li><li><strong>Ultimate use:</strong> the cloud operator must rent the capacity economically to users, or NVIDIA may remain a buyer/guarantor/investor exposed to the outcome.</li></ol><p class="takeaway" id="finding-21-finding">Even cash collected from an intermediary does not prove that independent end-user demand will repay the whole financing chain.</p><p>The July 10-Q explicitly describes AI-cloud agreements under which customers buy infrastructure and NVIDIA supports capacity demand. Third-party use can reduce NVIDIA’s commitment; NVIDIA may share revenue. If third-party use disappoints, it may have insufficient own use or resale opportunities.</p><p class="source">Sources: <a href="#S03">S03</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-21-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-22" data-mih-card=""><h3 id="finding-22-title">Size the exposures — keep the categories separate</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-22-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-22-units">USD bn / % / contingent ceilings</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Size the exposures — keep the categories separate — scroll table horizontally when needed"><table><thead><tr><th scope="col">Exposure at Oct 25</th><th scope="col">USD bn</th><th scope="col">Scale</th><th scope="col">Financial meaning</th></tr></thead><tbody><tr><td>Maximum gross guarantees</td><td>118</td><td>31.704407…% of assets</td><td>Contingent ceiling; phased, multi-year; not a booked loss.</td></tr><tr><td>Of which SB Energy / OpenAI</td><td>105</td><td>28.211549…% of assets</td><td>Included in $118bn; do not add again.</td></tr><tr><td>Conditional neocloud agreements</td><td>32</td><td>8.597805…% of assets</td><td>Future compute commitments; not a current revenue balance.</td></tr><tr><td>Future equity commitments</td><td>20</td><td>5.373628…% of assets</td><td>Part of the future-commitment table; not all paid.</td></tr><tr><td>Non-marketable securities on balance sheet</td><td>65.528</td><td>17.606156…% of assets</td><td>Includes private equity and other instruments.</td></tr><tr><td>Public equity including restricted long-term portion</td><td>48.888</td><td>13.135297…% of assets</td><td>44.219 current + 4.669 in other assets; not cash equivalents.</td></tr></tbody></table></div><p id="finding-22-finding"><strong>No grand total of “risk”:</strong> a guarantee, investment, receivable and capacity agreement can relate to the same economic project. Balances, future cash flows and gross default ceilings have different timing and recovery rights.</p><p class="source">Sources: <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-22-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article><article class="card" id="finding-23" data-mih-card=""><h3 id="finding-23-title">The $118bn guarantee ceiling needs a timeline</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-23-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-23-units">USD bn / % / contingent ceilings</span></div><p id="finding-23-finding">The components are $105bn SB Energy support, $3.5bn neocloud land/power/shell support and $9.5bn power/systems support. SB Energy covers approximately 4.25GW across nine buildings, under 20-year OpenAI leases. It becomes effective phase by phase as buildings are ready, first expected FY2029. No guarantee payments had been made in the latest disclosure.</p><div class="formula">118 / 266.666 = 44.250110…% of equity; 118 / 53.512 = 220.511287…% of current cash plus debt securities.</div><p id="finding-23-limits">Those comparisons reveal tail-risk scale; they are not a current funding shortfall. A realistic loss assessment needs phase activation, default likelihood, remaining lease payments, collateral, replacement tenants, recoveries and future cash generation. The $53.512bn liquidity line includes $3.471bn of debt convertible into publicly held equity; excluding that instrument leaves $50.041bn of cash and other marketable debt. A reimbursement claim against a distressed beneficiary may not provide independent protection.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-23-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-24" data-mih-card=""><h3 id="finding-24-title">Named transactions: announcement is not payment</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-24-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-24-units">USD bn / % / contingent ceilings</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Named transactions: announcement is not payment — scroll table horizontally when needed"><table><thead><tr><th scope="col">Counterparty</th><th scope="col">Verified transaction</th><th scope="col">Avoid this error</th></tr></thead><tbody><tr><td>OpenAI</td><td>$30bn NVIDIA participation in the Feb 2026 financing announcement.</td><td>Adding the historic up-to-$100bn LOI as another completed investment, or claiming every dollar was paid on announcement.</td></tr><tr><td>Anthropic</td><td>NVIDIA investment commitment up to $10bn; separate $30bn Azure capacity spend.</td><td>Calling Azure spending NVIDIA revenue or treating the investment ceiling as a current loss.</td></tr><tr><td>CoreWeave</td><td>$2bn equity purchase completed Jan 2026; earlier $6.3bn initial residual-capacity agreement.</td><td>Adding the original contract value to current $32bn aggregate support without reconciling inclusion, usage and dates.</td></tr></tbody></table></div><p id="finding-24-finding">Specific stories illustrate the mechanism. Aggregate exposure and actual cash deployment decide materiality. NVIDIA does not disclose a complete transaction-level map of investment dollars, financed invoices and eventual collections.</p><p class="source">Sources: <a href="#S21">S21</a>, <a href="#S22">S22</a>, <a href="#S23">S23</a>, <a href="#S24">S24</a>, <a href="#S27">S27</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-24-source" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm" rel="noopener">S21 · Primary source ↗</a></p></div></article><article class="card" id="finding-25" data-mih-card=""><h3 id="finding-25-title">Look through a customer: CoreWeave</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-25-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-25-units">USD bn / % / contingent ceilings</span></div><p id="finding-25-finding">CoreWeave’s first nine months of 2026 show $5.638bn operating cash, $23.558bn cash capital expenditure and $21.346bn net financing inflow. Operating cash covers 23.932422…% of cash capex. Its CFO also benefits from customer advances/deferred revenue.</p><p>This establishes a meaningful financing requirement at that customer. It does not identify all of that capex as NVIDIA sales: servers, networking, facilities and other suppliers are included. Neither CoreWeave’s entire order backlog nor its capex can be copied into NVIDIA’s revenue.</p><p class="takeaway" id="finding-25-limits">The useful leading indicators are signed customer demand, collections, rental economics and refinancing capacity — not just announced gigawatts.</p><p class="source">Sources: <a href="#S20">S20</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-25-source" href="https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf" rel="noopener">S20 · Primary source ↗</a></p></div></article><article class="card" id="finding-26" data-mih-card=""><h3 id="finding-26-title">The accounting test for linked deals</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-26-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-26-units">USD bn / % / contingent ceilings</span></div><p id="finding-26-finding">ASC 606 requires analysis of payments to customers in linked commercial arrangements. A purchase of a distinct service at fair value can be accounted for separately; a concession or payment above fair value can reduce the hardware transaction price. Bona fide equity investments have their own accounting. They are not all automatically reductions of revenue.</p><p>To resolve a specific deal, an auditor needs the linked contracts, side letters, standalone prices, acceptance rights and collectibility analysis. Public aggregate statements do not contain those documents.</p><p class="takeaway" id="finding-26-limits">A valid product sale can coexist with a risky capacity backstop. Conversely, genuine cash movement alone cannot establish proper accounting if linked terms have not been assessed.</p><p class="source">Sources: <a href="#S25">S25</a>, <a href="#S03">S03</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-26-source" href="https://storage.fasb.org/ASU%202014-09_Section%20A.pdf" rel="noopener">S25 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-27" data-mih-card=""><h3 id="finding-27-title">Concentration makes the risk larger than one small order</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-27-date">25 Oct 2026 balances; transaction dates as stated</span><span id="finding-27-units">USD bn / % / contingent ceilings</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Concentration makes the risk larger than one small order — scroll table horizontally when needed"><table><thead><tr><th scope="col">Q3 reported concentration</th><th scope="col">Scale</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><td>Three largest direct revenue customers</td><td>14% + 11% + 11% = 36% of quarterly sales</td><td>These are anonymous direct customers, not a disclosed list of the most financially dependent end users.</td></tr><tr><td>Two largest direct A/R customers</td><td>18% + 17% = 35% of receivables</td><td>Concentration can make a payment problem material even when company-wide cash generation is strong.</td></tr><tr><td>Hyperscale platform revenue</td><td>$60.1bn; 51.880114…% of total sales</td><td>A rounded platform total; it is not an independent-credit guarantee.</td></tr><tr><td>AI Clouds, Industrial &amp; Enterprise</td><td>$47.5bn; 41.003418…% of total sales</td><td>A broad category, not the revenue share of weak or NVIDIA-financed customers.</td></tr></tbody></table></div><p id="finding-27-finding">The investor needs a cross-tab between customer revenue, financing, receivables and guarantees. The published category totals do not provide it. Direct OEM and indirect end-user exposures can overlap, so adding those shares would inflate the apparent concentration.</p><p class="source">Sources: <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-27-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="inventory"><h2 id="inventory">06 / Inventory: a production build, with real downside if demand changes</h2><p class="section-intro">Analyze the composition and the cost basis; a dollar of inventory is not a dollar of sales.</p><div class="section-grid"><article class="card wide chart-card" id="finding-28" data-mih-visual="chart"><h3 id="finding-28-title">The inventory build is in materials and production, not finished stock</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-28-date">January, April, July and October 2026</span><span id="finding-28-units">USD billion</span><span id="finding-28-instrument">NVIDIA / NVDA</span></div><p class="chart-finding" id="finding-28-finding">The inventory build is in materials and production, not finished stock.</p><img src="inventory-mix.png" alt="The inventory build is in materials and production, not finished stock" loading="lazy" decoding="async"><p class="note" id="finding-28-limits"><strong>How to read:</strong> Stacked bars show raw materials, work in process and finished goods in USD billions. Totals and component values retain source precision. January to October 2026 observations; source release dates appear in the register. Aging and firm-order coverage are not disclosed.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S04">S04</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-28-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-29" data-mih-card=""><h3 id="finding-29-title">Where the inventory increase actually sits</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-29-date">Oct 2025–Oct 2026, as labelled</span><span id="finding-29-units">USD bn / % / inventory days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Where the inventory increase actually sits — scroll table horizontally when needed"><table><thead><tr><th scope="col">USD bn</th><th scope="col">Oct 2025</th><th scope="col">Jan 2026</th><th scope="col">Apr 2026</th><th scope="col">Jul 2026</th><th scope="col">Oct 2026</th></tr></thead><tbody><tr><td>Raw materials</td><td>4.209</td><td>3.807</td><td>6.647</td><td>11.341</td><td>15.802</td></tr><tr><td>Work in process</td><td>8.735</td><td>8.822</td><td>9.949</td><td>13.377</td><td>17.767</td></tr><tr><td>Finished goods</td><td>6.840</td><td>8.774</td><td>9.201</td><td>6.857</td><td>6.155</td></tr><tr><td><strong>Total</strong></td><td><strong>19.784</strong></td><td><strong>21.403</strong></td><td><strong>25.797</strong></td><td><strong>31.575</strong></td><td><strong>39.724</strong></td></tr></tbody></table></div><div class="formula">Latest raw materials + WIP = 15.802 + 17.767 = $33.569bn = 84.505588…% of inventory.</div><p id="finding-29-finding">Finished goods fell by $2.619bn since January, a 29.849555…% decline. Total inventory grew 100.788515…% year over year while quarterly revenue grew 103.213696…%. Sequential inventory growth nevertheless exceeded sequential sales growth.</p><p class="takeaway">The evidence weakens the “warehouses full of unsold finished GPUs” explanation. It leaves a substantial raw-material and production-commitment exposure if future demand, licenses or product transitions disappoint.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S04">S04</a>, <a href="#S05">S05</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p id="finding-29-limits" class="card-limit"><strong>Limits:</strong> Inventory aging and firm customer-order coverage are not disclosed.</p><p class="primary-link"><a id="finding-29-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-30" data-mih-card=""><h3 id="finding-30-title">Translate inventory into company materiality</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-30-date">Oct 2025–Oct 2026, as labelled</span><span id="finding-30-units">USD bn / % / inventory days</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Translate inventory into company materiality — scroll table horizontally when needed"><table><thead><tr><th scope="col">Measure</th><th scope="col">Exact input ratio</th><th scope="col">Scale</th></tr></thead><tbody><tr><td>All inventory / assets</td><td>39,724 / 372,188</td><td>10.673100…%</td></tr><tr><td>Finished goods / assets</td><td>6,155 / 372,188</td><td>1.653734…%</td></tr><tr><td>Finished goods / inventory</td><td>6,155 / 39,724</td><td>15.494411…%</td></tr><tr><td>Q3 inventory-only provision / sales</td><td>680 / 115,844</td><td>0.586996…%</td></tr><tr><td>Q3 inventory-only provision / pretax income</td><td>680 / 79,017</td><td>0.860574…%</td></tr></tbody></table></div><p id="finding-30-finding">A reported $0.680bn charge is financially relevant, yet much smaller than total earnings. It measures this quarter’s provision expense, not a disclosed amount of all obsolete stock. Inventory is already carried net of write-downs.</p><p class="source">Sources: <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-30-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="card" id="finding-31" data-mih-card=""><h3 id="finding-31-title">Turnover and reserves: useful, but easy to misread</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-31-date">Oct 2025–Oct 2026, as labelled</span><span id="finding-31-units">USD bn / % / inventory days</span></div><div class="formula">Average-stock inventory days = [(31,575 + 39,724) / 2] / 29,168 × 91 = 111.221355… days.<br>Ending-stock equivalent = 39,724 / 29,168 × 91 = 123.933214… days.</div><p id="finding-31-finding">These use cost of revenue and the 91-day quarter. Neither reveals the age of each GPU generation. Using revenue as the turnover denominator would distort this high-margin business.</p><p id="finding-31-limits">Q2’s combined inventory/purchase-obligation provisions were $985m, offset by $177m of releases: $808m net, 0.839733…% of sales. Q3’s $680m disclosure is inventory-only; the full combined bridge is not supplied in the supplemental package. Comparing the two directly would change the scope.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-31-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card" id="finding-32" data-mih-card=""><h3 id="finding-32-title">What would make the inventory risk serious</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-32-date">Oct 2025–Oct 2026, as labelled</span><span id="finding-32-units">USD bn / % / inventory days</span></div><p id="finding-32-finding">The warning combination is growing finished stock, slower turns, inventory aging concentrated in an older architecture, falling rental or resale values, weaker customer financing and persistent procurement obligations. Raw materials can also become stranded or overpriced; unfinished stock is not automatically safe.</p><p>The audited FY2026 critical audit matter specifically concerns inventory and excess purchase commitments. Demand forecasts and realizable values are therefore an identified area of significant judgment.</p><p>A write-down establishes a new cost basis. Selling previously written-down units can improve a later period’s margin; that is different from writing the inventory back up. Track both new provisions and later sales/release effects.</p><p class="takeaway" id="finding-32-limits">The missing evidence is aging by architecture, cancellation protection, recoverable value and firm-order coverage — not just the balance-sheet total.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-32-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="orders"><h2 id="orders">07 / Pending sales and the order-fulfilment percentage</h2><p class="section-intro">There is no defensible single percentage available from the reviewed disclosures.</p><div class="section-grid"><article class="card wide" id="finding-33" data-mih-card=""><h3 id="finding-33-title">Do not mix six different measures</h3><div class="card-meta"><span class="evidence-label">Disclosure gap</span><span id="finding-33-date">July 10-Q and October earnings disclosures</span><span id="finding-33-units">USD bn / USD million, as labelled</span></div><div class="table-wrap" id="finding-33-finding" tabindex="0" role="region" aria-label="Do not mix six different measures — scroll table horizontally when needed"><table><thead><tr><th scope="col">Disclosed item</th><th scope="col">Amount / date</th><th scope="col">What it means</th><th scope="col">Why it is not total pending sales</th></tr></thead><tbody><tr><td>Recognized receivables</td><td>$81.033bn, Oct 25</td><td>Sales/receivables awaiting collection.</td><td>Already recognized; collection is distinct from order fulfilment.</td></tr><tr><td>Long-contract RPO</td><td>$3.2bn, Jul 26</td><td>Remaining performance obligations on contracts longer than one year.</td><td>Excludes much short-term hardware business; no October update located.</td></tr><tr><td>Unbilled RPO subset</td><td>$244m, Jul 26</td><td>Explicitly unrecognized future revenue.</td><td>Not an amount improperly recorded in the income statement.</td></tr><tr><td>Deferred revenue</td><td>$6.412bn, Jul 26</td><td>Contract liabilities including advances; recognition remains outstanding.</td><td>May overlap RPO and includes varied obligations.</td></tr><tr><td>Supplier commitments</td><td>$390bn, Oct 25</td><td>Purchases NVIDIA has committed to make.</td><td>These are inputs/costs, not customer orders.</td></tr><tr><td>Cloud-industry backlog / growth outlook</td><td>$2.5tn cited on call; FY28 growth outlook 75%</td><td>Customer-ecosystem contracts and management expectations.</td><td>Neither is an NVIDIA hardware order book or a fulfilment rate.</td></tr></tbody></table></div><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>, <a href="#S11">S11</a>.</p><div class="card-foot"><p id="finding-33-limits" class="card-limit"><strong>Limits:</strong> No complete company-wide hardware order and delivery roll-forward is disclosed.</p><p class="primary-link"><a id="finding-33-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card" id="finding-34" data-mih-card=""><h3 id="finding-34-title">Why the small unbilled figure does not measure the central risk</h3><div class="card-meta"><span class="evidence-label">Disclosure gap</span><span id="finding-34-date">July 10-Q and October earnings disclosures</span><span id="finding-34-units">USD bn / USD million, as labelled</span></div><blockquote>“$244 million that has not yet been billed or recognized as revenue”</blockquote><p class="note">NVIDIA Q2 FY2027 10-Q, revenue/deferred-revenue note.</p><div class="formula">$244m / $96,221m Q2 revenue = 0.253582…%.</div><p id="finding-34-finding">The quoted amount is a subset of a narrow long-duration contract disclosure. It says future revenue remains unrecognized. This line is not evidence of premature revenue recognition; it does not establish whether recognition issues exist elsewhere, or the proportion of current invoices already collected.</p><p id="finding-34-limits">The July RPO disclosure indicates 39% expected within the next twelve months. That is timing within that specific pool, not the fraction of all NVIDIA orders that will ship.</p><p class="source">Sources: <a href="#S03">S03</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-34-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card" id="finding-35" data-mih-card=""><h3 id="finding-35-title">What a real fill-rate calculation would require</h3><div class="card-meta"><span class="evidence-label">Disclosure gap</span><span id="finding-35-date">July 10-Q and October earnings disclosures</span><span id="finding-35-units">USD bn / USD million, as labelled</span></div><div class="formula">Opening firm orders + valid new orders − cancellations − deliveries = closing unfilled orders.</div><p id="finding-35-finding">Inputs must cover the same products, dates and unit or value basis. Partial deliveries, rescheduling, order conversion and price changes must be treated consistently. Revenue is a value measure and includes mix/services; wafer output or GPU units measure something else.</p><p>A statement that potential demand might grow 100% and management expects revenue growth of 75% does not imply 25% of orders are unfilled. The bases and meanings differ, and neither number is a measured delivery ratio.</p><p class="takeaway" id="finding-35-limits">Report the company-wide hardware backlog, unfilled-order dollars, fill rate and cancellation rate as undisclosed. An invented percentage would be less useful than a clear disclosure gap.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S11">S11</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-35-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="commitments"><h2 id="commitments">08 / The larger inventory risk is the procurement plan</h2><p class="section-intro">NVIDIA takes supply risk in advance of customer deployment and collection.</p><div class="section-grid"><article class="card wide chart-card" id="finding-36" data-mih-visual="chart"><h3 id="finding-36-title">FY2028 is the largest scheduled supply commitment</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-36-date">25 Oct 2026 commitments; fiscal payment periods</span><span id="finding-36-units">USD billion, at source-reported precision</span><span id="finding-36-instrument">NVIDIA / NVDA</span></div><p class="chart-finding" id="finding-36-finding">FY2028 is the largest scheduled supply commitment.</p><img src="supply-timing.png" alt="FY2028 is the largest scheduled supply commitment" loading="lazy" decoding="async"><p class="note" id="finding-36-limits"><strong>How to read:</strong> Bars show supply/capacity commitments by fiscal payment period, in source-rounded USD billions, as of 25 October 2026. They total $390bn and are purchases by NVIDIA. They do not show customer sales backlog or expected losses.</p><p class="source">Sources: <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-36-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-37" data-mih-card=""><h3 id="finding-37-title">Commitments by payment period</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-37-date">Commitments at 25 Oct 2026</span><span id="finding-37-units">USD bn / fiscal payment years / %</span></div><div class="table-wrap" id="finding-37-finding" tabindex="0" role="region" aria-label="Commitments by payment period — scroll table horizontally when needed"><table><thead><tr><th scope="col">USD bn at Oct 25</th><th scope="col">Rest FY27</th><th scope="col">FY28</th><th scope="col">FY29</th><th scope="col">FY30</th><th scope="col">FY31</th><th scope="col">FY32+</th><th scope="col">Total</th></tr></thead><tbody><tr><td>Supply and capacity</td><td>69</td><td>203</td><td>92</td><td>10</td><td>8</td><td>8</td><td>390</td></tr><tr><td>Cloud services</td><td>2</td><td>7</td><td>7</td><td>6</td><td>4</td><td>2</td><td>28</td></tr><tr><td>Uncommenced data-center leases</td><td>0</td><td>1</td><td>2</td><td>4</td><td>4</td><td>63</td><td>74</td></tr><tr><td>Equity investments</td><td>5</td><td>11</td><td>2</td><td>2</td><td>0</td><td>0</td><td>20</td></tr><tr><td>Capital expenditure</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>6</td></tr><tr><td><strong>Main schedule</strong></td><td><strong>82</strong></td><td><strong>222</strong></td><td><strong>103</strong></td><td><strong>22</strong></td><td><strong>16</strong></td><td><strong>73</strong></td><td><strong>518</strong></td></tr><tr><td>Additional neocloud agreements</td><td>0</td><td>6</td><td>7</td><td>6</td><td>5</td><td>8</td><td>32</td></tr></tbody></table></div><p class="note" id="finding-37-limits">The schedule is management’s commitment disclosure, in source-rounded billions. Guarantees are separate contingent exposures. No immediate $550bn payment is implied.</p><p class="source">Sources: <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-37-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article><article class="card" id="finding-38" data-mih-card=""><h3 id="finding-38-title">Compare a consistent perimeter</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-38-date">Commitments at 25 Oct 2026</span><span id="finding-38-units">USD bn / fiscal payment years / %</span></div><div class="formula">July comparable future commitments = $366bn main schedule + $56bn additional = $422bn.<br>October = $518bn main + $32bn additional = $550bn.<br>Increase = $128bn / $422bn = 30.331753…%.</div><p id="finding-38-finding">The cloud/lease comparator also reconciles: July cloud $29bn + own future leases $25bn + third-party future leases $20bn = $74bn. October cloud $28bn + leases $74bn = $102bn.</p><p id="finding-38-limits"><strong>Inference:</strong> the newer presentation appears to consolidate the lease categories. Comparing only $366bn against $518bn would mix perimeters and exaggerate growth. The component arithmetic supports the bridge, while contractual equivalence remains an assumption.</p><p class="source">Sources: <a href="#S03">S03</a>, <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-38-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" rel="noopener">S03 · Primary source ↗</a></p></div></article><article class="card" id="finding-39" data-mih-card=""><h3 id="finding-39-title">Why $390bn is big — and why size alone is incomplete</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-39-date">Commitments at 25 Oct 2026</span><span id="finding-39-units">USD bn / fiscal payment years / %</span></div><p id="finding-39-finding">Supply commitments rose from $95.2bn in January to $119bn in April, $279bn in July and $390bn in October. The latest amount is 104.785753…% of total assets. This is a scale comparison between multi-year commitments and a point-in-time balance sheet, not an expected loss.</p><p>The contractual asymmetry matters: the annual report describes customers’ ability to cancel, change or postpone purchase orders with little notice, while NVIDIA makes long-lead-time and sometimes non-cancelable supply commitments. The quarterly filing also says some arrangements can be adjusted before firm orders, potentially with costs. Treating every dollar as irrevocable would overstate the evidence.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S04">S04</a>, <a href="#S08">S08</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-39-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-40" data-mih-card=""><h3 id="finding-40-title">A balanced cross-check against management’s plan</h3><div class="card-meta"><span class="evidence-label">Management outlook + arithmetic</span><span id="finding-40-date">Commitments at 25 Oct 2026</span><span id="finding-40-units">USD bn / fiscal payment years / %</span></div><div class="formula">FY27 revenue at Q4 midpoint = 293.681 + 130 = $423.681bn.<br>FY28 at the stated 75% growth outlook = 423.681 × 1.75 = $741.44175bn.<br>At the 72.5% midpoint of stated 72–73% gross margin: COGS = 741.44175 × 27.5% = $203.89648125bn.</div><p id="finding-40-finding">FY28 supply commitments are $203bn, near the cost scale implied by that aggressive growth plan. This is <strong>guidance-based arithmetic, not booked demand or an independent earnings forecast</strong>. Procurement cash timing differs from inventory consumption and P&amp;L cost recognition.</p><p class="takeaway">The useful concern is how much procurement can be reduced if final demand misses the plan, and how much cash or margin is lost while adjusting.</p><p class="source">Sources: <a href="#S08">S08</a>, <a href="#S11">S11</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-40-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="tsmc"><h2 id="tsmc">09 / TSMC: a bottleneck can affect more than its purchase-cost share</h2><p class="section-intro">NVIDIA designs the systems; a multi-stage manufacturing and deployment chain determines deliverable output.</p><div class="section-grid"><article class="card wide" id="finding-41" data-mih-card=""><h3 id="finding-41-title">Where a delivery can get blocked</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-41-date">October–November 2026 disclosures</span><span id="finding-41-units">Operating dependencies / USD bn / %</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Where a delivery can get blocked — scroll table horizontally when needed"><table><thead><tr><th scope="col">Stage</th><th scope="col">Failure channel</th><th scope="col">NVIDIA financial effect</th></tr></thead><tbody><tr><td>Advanced wafer fabrication</td><td>TSMC process, yield, capacity, utilities or geographic disruption</td><td>Delayed chips and sales; supplier/capacity commitments may remain.</td></tr><tr><td>HBM and advanced packaging</td><td>Memory shortage, CoWoS bottleneck or package qualification</td><td>Incomplete systems; higher input costs; WIP accumulation.</td></tr><tr><td>Board, rack, networking and cooling</td><td>A small missing component prevents a complete usable system</td><td>Delivery/acceptance delay; mix and margins can change.</td></tr><tr><td>Power, land and data-center readiness</td><td>Customer cannot put the rack into economic use</td><td>Delayed orders/collection; capacity support may become burdensome.</td></tr><tr><td>Export licensing / destination approval</td><td>Legally or operationally blocked delivery</td><td>Different effects depending on whether NVIDIA or an OEM owns the equipment.</td></tr></tbody></table></div><p id="finding-41-finding">A component costing 2% of a system can stop delivery of 100% of that system. Cost share therefore cannot be used as a ceiling on revenue-at-risk. Conversely, a delay can shift sales rather than permanently destroy them. Duration, buffers and recovery capacity decide the outcome.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S17">S17</a>, <a href="#S19">S19</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-41-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-42" data-mih-card=""><h3 id="finding-42-title">What is verified about TSMC dependence</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-42-date">October–November 2026 disclosures</span><span id="finding-42-units">Operating dependencies / USD bn / %</span></div><p id="finding-42-finding">NVIDIA’s November 17 announcement links volume Vera Rubin/Vera shipments to TSMC’s advanced nodes and CoWoS. TSMC’s October call describes demand above capacity after considering customers’ funding, power and component availability. Its quoted 2026 capital-spending plan is $60–64bn.</p><blockquote>“the demand is higher than the supply”</blockquote><p class="note">TSMC Q3 2026 call. A supplier’s capacity assessment does not prove the future economics of every AI customer.</p><p id="finding-42-limits">Arizona expansion and additional packaging partners help over time. TSMC places its second Arizona fab’s 3nm volume production in Q3 2027; prospective capacity is not immediate interchangeable backup. Amkor and SPIL diversification does not by itself replace TSMC’s wafer processes.</p><p class="source">Sources: <a href="#S17">S17</a>, <a href="#S18">S18</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-42-source" href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx" rel="noopener">S17 · Primary source ↗</a></p></div></article><article class="card" id="finding-43" data-mih-card=""><h3 id="finding-43-title">How large is the exposed business?</h3><div class="card-meta"><span class="evidence-label">Evidence + analysis</span><span id="finding-43-date">October–November 2026 disclosures</span><span id="finding-43-units">Operating dependencies / USD bn / %</span></div><p id="finding-43-finding">Data Center revenue was reported at $107.6bn out of $115.844bn total in Q3: 92.883533…% using the rounded platform figure. That shows NVIDIA’s economic concentration in infrastructure.</p><p class="takeaway">This revenue share is not a measured loss scenario if TSMC stops. The filings do not disclose supplier allocation by NVIDIA product, alternative qualified capacity, interruption duration or recoverable delayed sales.</p><p id="finding-43-limits">Taiwan manufacturing concentration introduces correlated geopolitical, utilities and disaster risk. Taiwan customer-headquarters revenue is a different statistic: it cannot measure where NVIDIA chips were fabricated, or where the final servers will run.</p><p class="source">Sources: <a href="#S08">S08</a>, <a href="#S09">S09</a>, <a href="#S19">S19</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-43-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="exports"><h2 id="exports">10 / Current export and shipment risks: do not use the wrong geography</h2><p class="section-intro">This matters directly to Singapore, but no reliable company-wide revenue percentage is disclosed.</p><div class="section-grid"><article class="card" id="finding-44" data-mih-card=""><h3 id="finding-44-title">The late-November developments</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="finding-44-date">Developments: 16–27 Nov 2026</span><span id="finding-44-units">Legal status / USD bn / %</span></div><p id="finding-44-finding">Reuters, relaying FT reporting, described NVIDIA asking partners to halt server shipments to Malaysia, Singapore, Thailand and Indonesia. The duration was unresolved; Reuters’ report did not establish a quantified revenue loss.</p><p>Singapore’s official statement describes a licensing requirement covering those four countries plus Brazil, with a conditional exemption for US-headquartered companies or those with US ultimate parents. The legal rule and a company’s operational shipment restrictions are different layers.</p><p class="takeaway">The measurable questions are affected order value, licensing outcomes, ownership of halted equipment and subsequent collection. None is answered by a headline country list.</p><p class="source">Sources: <a href="#S15">S15</a>, <a href="#S16">S16</a>, <a href="#S28">S28</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-44-source" href="https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/" rel="noopener">S15 · Primary source ↗</a></p></div></article><article class="card" id="finding-45" data-mih-card=""><h3 id="finding-45-title">Why a small geography line cannot cap the risk</h3><div class="card-meta"><span class="evidence-label">Reported evidence</span><span id="finding-45-date">Developments: 16–27 Nov 2026</span><span id="finding-45-units">Legal status / USD bn / %</span></div><p id="finding-45-finding">Q3 geography is based on the headquarters of NVIDIA’s direct customer. An OEM headquartered in Taiwan or the US can ship servers elsewhere. The $1.600bn “Other” geography line therefore cannot be treated as the maximum exposure to the four affected countries.</p><p>Even the separately reported $2.4bn China Hopper shipments are only 2.071751…% of Q3 revenue. That direct-shipment figure does not capture every indirect, remote-compute or channel-control exposure. Q4 guidance assumes no China Data Center compute revenue, but that does not automatically remove wider licensing risk.</p><p id="finding-45-limits">If NVIDIA already transferred control to an OEM, a later OEM shipment halt does not automatically reverse NVIDIA revenue. It can still affect collections, concessions and future orders. If NVIDIA still owns the stock, the effect may instead be delayed recognition and inventory accumulation.</p><p class="source">Sources: <a href="#S08">S08</a>, <a href="#S09">S09</a>, <a href="#S15">S15</a>, <a href="#S16">S16</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-45-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" rel="noopener">S08 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="stress"><h2 id="stress">11 / Translate exposure into a common impact measure</h2><p class="section-intro">These are transparent sensitivities, not predictions, estimates of misstatement or default probabilities.</p><div class="section-grid"><article class="card wide" id="finding-46" data-mih-card=""><h3 id="finding-46-title">A 10% shock to each balance — considered separately</h3><div class="card-meta"><span class="evidence-label">Illustrative scenario</span><span id="finding-46-date">Q3 FY2027 reported base; illustrative shocks</span><span id="finding-46-units">USD bn / % / EPS multiples</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="A 10% shock to each balance — considered separately — scroll table horizontally when needed"><table><thead><tr><th scope="col">Illustrative assumption</th><th scope="col">Gross impact, USD bn</th><th scope="col">% of assets</th><th scope="col">% of Q3 pretax income</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><td>10% of A/R not recovered</td><td>8.1033</td><td>2.177206…%</td><td>10.255134…%</td><td>Pre-tax impairment; collection recoveries/taxes ignored.</td></tr><tr><td>10% further write-down of net inventory</td><td>3.9724</td><td>1.067310…%</td><td>5.027272…%</td><td>Cost-of-revenue charge; not current observed obsolescence.</td></tr><tr><td>10% loss on non-marketable securities</td><td>6.5528</td><td>1.760615…%</td><td>8.292898…%</td><td>Investment/other-income effect; instrument accounting can differ.</td></tr><tr><td>Cash payment equal to 10% of guarantee cap</td><td>11.8</td><td>3.170440…%</td><td>Not a valid automatic earnings charge</td><td>Cash draw is 22.051128…% of current cash + debt securities; recoveries/accounting depend on contract.</td></tr></tbody></table></div><p id="finding-46-finding"><strong>Do not add the rows.</strong> They are isolated unit stresses. A real scenario needs overlapping counterparties, timing, collateral, reserves, tax and recovery assumptions. The guarantee row does not claim that 10% of projects will default, or that an equal P&amp;L charge follows a cash payment.</p><p class="source">Sources: <a href="#S07">S07</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-46-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article><article class="card" id="finding-47" data-mih-card=""><h3 id="finding-47-title">Revenue and margin stress is often the larger equity risk</h3><div class="card-meta"><span class="evidence-label">Illustrative scenario</span><span id="finding-47-date">Q3 FY2027 reported base; illustrative shocks</span><span id="finding-47-units">USD bn / % / EPS multiples</span></div><div class="formula">If Q3 revenue were 10% lower, with the reported gross-profit ratio and operating expenses unchanged:<br>lost gross profit = 10% × $86.676bn = $8.6676bn.<br>$8.6676bn / $79.017bn reported pretax income = 10.969285…%.</div><p id="finding-47-finding">This simplified sensitivity assumes unchanged product mix, unit margins, operating costs and other income. Actual operating leverage, customer concentration and procurement charges could make the result better or worse. It illustrates the risk to recurring earning power, without assigning a fabricated TSMC- or circular-financing revenue share.</p><p class="source">Sources: <a href="#S07">S07</a>.</p><div class="card-foot"><p id="finding-47-limits" class="card-limit"><strong>Limits:</strong> These are isolated sensitivities, not forecasts; do not add overlapping losses.</p><p class="primary-link"><a id="finding-47-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" rel="noopener">S07 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-48" data-mih-card=""><h3 id="finding-48-title">What a lower earnings denominator does to P/E</h3><div class="card-meta"><span class="evidence-label">Illustrative scenario</span><span id="finding-48-date">Q3 FY2027 reported base; illustrative shocks</span><span id="finding-48-units">USD bn / % / EPS multiples</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="What a lower earnings denominator does to P/E — scroll table horizontally when needed"><table><thead><tr><th scope="col">Illustrative sustainable EPS</th><th scope="col">At fixed $150.49 share price</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td>$9.31 reported TTM</td><td>16.164339…×</td><td>Starting GAAP multiple.</td></tr><tr><td>$7.448, a 20% reduction</td><td>20.205424…×</td><td>Same share price, lower earnings denominator.</td></tr><tr><td>$5.586, a 40% reduction</td><td>26.940565…×</td><td>No assumed share-price fall or recovery.</td></tr></tbody></table></div><p id="finding-48-finding">These are arithmetic cases, not earnings forecasts or price targets. They show why confidence in normalized earnings matters more than comparing a single P/E with its past peak.</p><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S05">S05</a>, <a href="#S07">S07</a>, <a href="#S26">S26</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-48-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="actions"><h2 id="actions">12 / What I would monitor before relying on the cheapness thesis</h2><p class="section-intro">Use an evidence checklist tied to financial lines, not a collection of dramatic individual deals.</p><div class="section-grid"><article class="card wide" id="finding-49" data-mih-card=""><h3 id="finding-49-title">The next disclosure should answer these questions</h3><div class="card-meta"><span class="evidence-label">Analysis</span><span id="finding-49-date">Assessment at 30 Nov 2026</span><span id="finding-49-units">Qualitative evidence checkpoints</span></div><div class="table-wrap" id="finding-49-finding" tabindex="0" role="region" aria-label="The next disclosure should answer these questions — scroll table horizontally when needed"><table><thead><tr><th scope="col">Priority</th><th scope="col">Required evidence</th><th scope="col">Why it changes the judgment</th></tr></thead><tbody><tr><td>1 · Accounting confidence</td><td>Full Q3 10-Q; any changed recognition policies, material weaknesses, corrections or expanded investigation disclosures.</td><td>Establishes the complete basis behind the recent earnings denominator.</td></tr><tr><td>2 · Cash collectibility</td><td>Receivable aging, subsequent receipts, extended-term balances, credit losses and concentrations.</td><td>Distinguishes agreed credit timing from financing stress or bad debt.</td></tr><tr><td>3 · Financed-demand share</td><td>Revenue/A/R by invested-in, guaranteed and backstopped customers, without double-counting OEMs.</td><td>Allows an actual percentage of revenue at risk to replace an unavailable estimate.</td></tr><tr><td>4 · Inventory quality</td><td>Architecture aging, finished-stock growth, new provisions, releases and firm-order cover.</td><td>Tests obsolescence and whether supply is running ahead of usable demand.</td></tr><tr><td>5 · Procurement flexibility</td><td>Cancellation costs, memory price commitments and schedule changes against deliverable demand.</td><td>Tests whether $390bn can adjust when customers postpone.</td></tr><tr><td>6 · Ecosystem economics</td><td>Third-party utilization/rental rates, financing terms and reductions in NVIDIA capacity support.</td><td>Tests whether external customers replace NVIDIA’s support over time.</td></tr><tr><td>7 · Deployment and regulation</td><td>Licenses, restarted shipments, power readiness, TSMC/packaging yields and customer acceptance.</td><td>Separates temporary shifts in timing from permanently impaired orders.</td></tr></tbody></table></div><p class="source">Sources: <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S08">S08</a>, <a href="#S09">S09</a>, <a href="#S15">S15</a>, <a href="#S17">S17</a>.</p><div class="card-foot"><p id="finding-49-limits" class="card-limit"><strong>Limits:</strong> This framework does not assess an individual investor’s position or financing.</p><p class="primary-link"><a id="finding-49-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" rel="noopener">S02 · Primary source ↗</a></p></div></article><article class="card" id="finding-50" data-mih-card=""><h3 id="finding-50-title">What would improve the assessment</h3><div class="card-meta"><span class="evidence-label">Analysis</span><span id="finding-50-date">Assessment at 30 Nov 2026</span><span id="finding-50-units">Qualitative evidence checkpoints</span></div><p id="finding-50-finding">Receivables collecting within their agreed terms; cash conversion improving across several quarters; investment gains becoming less important to recurring profit; outside demand reducing capacity backstops; stable finished-stock turnover; and clearer accounting/contract disclosures would all help.</p><p id="finding-50-limits">A lower share price is not evidence for any of those outcomes. Equally, a growing receivable or supplier-commitment balance is not itself proof of abuse during a rapid production ramp. Judge the combination of cash, commercial terms and final customer use.</p><div class="card-foot"><p class="primary-link"><a id="finding-50-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="card" id="finding-51" data-mih-card=""><h3 id="finding-51-title">What would worsen the assessment</h3><div class="card-meta"><span class="evidence-label">Analysis</span><span id="finding-51-date">Assessment at 30 Nov 2026</span><span id="finding-51-units">Qualitative evidence checkpoints</span></div><p id="finding-51-finding">Rising overdue invoices, repeat payment extensions, fresh financing required merely to settle old invoices, asset impairments alongside weak utilization, larger non-cancelable procurement despite delayed deployments, or adverse changes in the full filing would make the low P/E less reassuring.</p><p id="finding-51-limits">The biggest risk is correlation: the same AI demand disappointment could weaken orders, customer credit, private investments and guarantees together. Historical accounting ratios measure one part of that problem; they do not measure its joint probability.</p><div class="card-foot"><p class="primary-link"><a id="finding-51-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article><article class="card wide" id="finding-52" data-mih-card=""><h3 id="finding-52-title">Investment judgment</h3><div class="card-meta"><span class="evidence-label">Analysis</span><span id="finding-52-date">Assessment at 30 Nov 2026</span><span id="finding-52-units">Qualitative evidence checkpoints</span></div><p class="takeaway" id="finding-52-finding">Treat NVIDIA as a highly profitable operating business with increasingly material financing and procurement exposure. Its reported low P/E deserves investigation of sustainable earnings and contractual risk before being used as the reason to buy.</p><p>The evidence does not support dismissing all revenue as unreal. It also does not support an exact claim that a certain percentage of sales is independent of NVIDIA’s support. The quantifiable concern is the size of receivables, financial investments and multi-year obligations relative to the company’s capital and cash generation.</p><p id="finding-52-limits">For a decision today, use a consistent trailing earnings/cash-flow basis, keep forward forecasts visibly separate, and make the unknown financed-revenue share an explicit constraint. This report is company research; it does not assess a particular investor’s position size, suitability or financing terms.</p><div class="card-foot"><p class="primary-link"><a id="finding-52-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" rel="noopener">S09 · Primary source ↗</a></p></div></article></div></section>
+<section aria-labelledby="method"><h2 id="method">13 / Method, checks and source register</h2><p class="section-intro">Every number is attached to a period, unit and evidence type. Full calculations accompany the report.</p><div class="section-grid"><article class="card wide long-card" id="finding-53" data-mih-card=""><h3 id="finding-53-title">Research method and limits</h3><div class="card-meta"><span class="evidence-label">Method</span><span id="finding-53-date">Research cutoff: 30 Nov 2026</span><span id="finding-53-units">Source precision / exact arithmetic / scope</span></div><p id="finding-53-finding">This article reviews NVIDIA’s FY2026 annual filing, quarterly filings through July 2026, and the November 17 earnings package, together with the SEC submissions register, counterparty filings and TSMC materials. The research cutoff is November 30, 2026, Singapore time.</p><p>Current income, balance-sheet, cash-flow, investment roll-forward and commitment subtotals reconcile. Small $1m cross-period differences at the filings’ stated precision are preserved rather than forced to match. This is arithmetic and disclosure analysis, not an audit of contracts or bank accounts.</p><p>Monetary tables are USD billions unless marked millions. Exact source values and exact ratio fractions are retained in the data bundle. Calculated ratios use exact fractions. Short terminating decimals are shown in full; … denotes continuing digits without rounding. Neither source inputs nor calculated outputs are rounded here. A supplier obligation divided by assets shows scale, not a probability of loss. Customer percentages inherit the issuer’s stated precision.</p><p>Sources are classified as reported statements, management forecasts, press reports or our analysis. Exposure totals are not added across overlapping instruments. No public company-wide order fulfilment, overdue-receivable, TSMC-dependent-revenue or financed-revenue percentage was located.</p><p id="finding-53-limits">The NVDA history page’s FCF uses operating cash less capital purchases. NVIDIA also deducts financed-asset principal: Q3 $43.831bn under the page’s definition versus company $43.777bn. This $54m difference is a definition difference, not missing cash. This report uses the company’s definition when labelled company FCF.</p><p class="source">Sources: <a href="#S01">S01</a>, <a href="#S02">S02</a>, <a href="#S03">S03</a>, <a href="#S07">S07</a>, <a href="#S09">S09</a>.</p><div class="card-foot"><p class="primary-link"><a id="finding-53-source" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html" rel="noopener">S01 · Primary source ↗</a></p></div></article></div></section>
+<section class="sources-section" aria-labelledby="sources"><h2 id="sources">14 / Sources and quoted evidence</h2><p class="section-intro">Direct links, dates and the exact role of each source. Short quotations are identified in the relevant cards; the analysis is original.</p><div class="section-grid">
+<article class="source-entry" id="S01"><h3>S01 · Market Intelligence Hub NVDA history and dated data</h3><p><strong>Page reviewed 30 Nov 2026; price observation 25 Nov; BOS quote 19 Nov</strong></p><p>Financial snapshot: 2026-11-27-r2. Market snapshot: 2026-11-27. Individual price and consensus dates are identified above.</p><p class="source-url"><a href="https://notwins.github.io/market-intelligence-hub/nvda-history.html" id="source-link-S01" rel="noopener">https://notwins.github.io/market-intelligence-hub/nvda-history.html</a></p></article>
+<article class="source-entry" id="S02"><h3>S02 · NVIDIA FY2026 Form 10-K</h3><p><strong>Year ended 25 Jan 2026; filed 25 Feb</strong></p><p>SEC filing; income/cash statements, Note 1 revenue and inventory policies, audit opinion and critical audit matter, Schedule II allowance.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm" id="source-link-S02" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm</a></p></article>
+<article class="source-entry" id="S03"><h3>S03 · NVIDIA Q2 FY2027 Form 10-Q</h3><p><strong>Quarter ended 26 Jul 2026; filed 26 Aug</strong></p><p>SEC filing; Notes 7, 8, 10 and 13, MD&amp;A and risk factors. Latest full 10-Q located.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm" id="source-link-S03" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm</a></p></article>
+<article class="source-entry" id="S04"><h3>S04 · NVIDIA Q1 FY2027 Form 10-Q</h3><p><strong>Quarter ended 26 Apr 2026; filed 20 May</strong></p><p>SEC filing; prior-quarter working capital and cash-flow comparisons.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm" id="source-link-S04" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm</a></p></article>
+<article class="source-entry" id="S05"><h3>S05 · NVIDIA Q3 FY2026 Form 10-Q</h3><p><strong>Quarter ended 26 Oct 2025; filed 19 Nov 2025</strong></p><p>SEC filing; prior-year nine-month comparison and inventory mix.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm" id="source-link-S05" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm</a></p></article>
+<article class="source-entry" id="S06"><h3>S06 · NVIDIA Q2 FY2026 Form 10-Q</h3><p><strong>Quarter ended 27 Jul 2025; filed 27 Aug 2025</strong></p><p>SEC filing; prior-year cash conversion and inventory.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm" id="source-link-S06" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm</a></p></article>
+<article class="source-entry" id="S07"><h3>S07 · NVIDIA Q3 FY2027 earnings release</h3><p><strong>17 Nov 2026; quarter ended 25 Oct</strong></p><p>8-K Exhibit 99.1. Unaudited financial statements, actual non-GAAP reconciliation and outlook.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" id="source-link-S07" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm</a></p></article>
+<article class="source-entry" id="S08"><h3>S08 · NVIDIA Q3 FY2027 CFO commentary</h3><p><strong>17 Nov 2026</strong></p><p>8-K Exhibit 99.2. Commitment schedules, maximum guarantees, DSO, neocloud conditions and full 10-Q timing.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm" id="source-link-S08" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm</a></p></article>
+<article class="source-entry" id="S09"><h3>S09 · NVIDIA Q3 FY2027 supplemental financial information</h3><p><strong>17 Nov 2026; quarter ended 25 Oct</strong></p><p>8-K Exhibit 99.3. Unaudited detailed tables, investment movements, inventory composition and concentrations.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" id="source-link-S09" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm</a></p></article>
+<article class="source-entry" id="S10"><h3>S10 · SEC NVIDIA submissions register</h3><p><strong>Retrieved 30 Nov 2026</strong></p><p>Register shows Nov 23 and Nov 17 8-Ks; latest 10-Q located is the July quarter. No later full Q3 10-Q identified.</p><p class="source-url"><a href="https://data.sec.gov/submissions/CIK0001045810.json" id="source-link-S10" rel="noopener">https://data.sec.gov/submissions/CIK0001045810.json</a></p></article>
+<article class="source-entry" id="S11"><h3>S11 · NVIDIA Q3 FY2027 earnings call transcript</h3><p><strong>17 Nov 2026</strong></p><p>Official IR-hosted transcript. Management outlook and demand commentary are forecasts, not firm hardware orders.</p><p class="source-url"><a href="https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf" id="source-link-S11" rel="noopener">https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf</a></p></article>
+<article class="source-entry" id="S12"><h3>S12 · Reuters: SEC inquiry examining possible accounting issues</h3><p><strong>20 Nov 2026</strong></p><p>Reuters cites people briefed on the matter; exact accounting issues and inquiry start not established. </p><p class="source-url"><a href="https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/" id="source-link-S12" rel="noopener">https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/</a></p></article>
+<article class="source-entry" id="S13"><h3>S13 · NVIDIA board reinstatement announcement</h3><p><strong>23 Nov 2026</strong></p><p>Primary 8-K exhibit: Huang reinstated, independent review continues. Separate from the SEC accounting inquiry.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" id="source-link-S13" rel="noopener">https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm</a></p></article>
+<article class="source-entry" id="S14"><h3>S14 · S&amp;P Global Ratings: AA on CreditWatch Negative</h3><p><strong>25 Nov 2026, 13:38 EST / 26 Nov 02:38 SGT</strong></p><p>S&amp;P Global Ratings’ public notice; ratings remained AA. Reuters corroborates the action.</p><p class="source-url"><a href="https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832" id="source-link-S14" rel="noopener">https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832</a></p></article>
+<article class="source-entry" id="S15"><h3>S15 · Reuters: reported server-shipment halt to four Southeast Asian countries</h3><p><strong>26 Nov 2026; updated 27 Nov</strong></p><p>Reuters relays FT reporting; duration unresolved. This is not proof of a global halt or quantified lost NVIDIA revenue.</p><p class="source-url"><a href="https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/" id="source-link-S15" rel="noopener">https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/</a></p></article>
+<article class="source-entry" id="S16"><h3>S16 · Singapore MDDI-METI statement on US semiconductor controls</h3><p><strong>16 Nov 2026</strong></p><p>Official five-country licensing summary and conditional US-parent/headquarters exemption.</p><p class="source-url"><a href="https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/" id="source-link-S16" rel="noopener">https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/</a></p></article>
+<article class="source-entry" id="S17"><h3>S17 · NVIDIA supply-chain commitments announcement</h3><p><strong>17 Nov 2026</strong></p><p>Primary product/foundry/packaging relationships, including TSMC, Amkor and SPIL.</p><p class="source-url"><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx" id="source-link-S17" rel="noopener">https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx</a></p></article>
+<article class="source-entry" id="S18"><h3>S18 · TSMC Q3 2026 earnings call transcript</h3><p><strong>15 Oct 2026</strong></p><p>TSMC-hosted transcript; capacity, funding/power checks, Arizona timing and packaging. Forward plans are management statements.</p><p class="source-url"><a href="https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf" id="source-link-S18" rel="noopener">https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf</a></p></article>
+<article class="source-entry" id="S19"><h3>S19 · TSMC 2025 Form 20-F</h3><p><strong>Year ended 31 Dec 2025; filed 17 Apr 2026</strong></p><p>Primary geographical, utilities, disaster and supply-chain risk disclosures.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm" id="source-link-S19" rel="noopener">https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm</a></p></article>
+<article class="source-entry" id="S20"><h3>S20 · CoreWeave Q3 2026 Form 10-Q</h3><p><strong>Nine months ended 30 Sep 2026</strong></p><p>Primary customer financing example; CFO, capex, financing and customer advances.</p><p class="source-url"><a href="https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf" id="source-link-S20" rel="noopener">https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf</a></p></article>
+<article class="source-entry" id="S21"><h3>S21 · CoreWeave residual-capacity agreement with NVIDIA</h3><p><strong>Agreement 9 Sep 2025; 8-K dated 15 Sep</strong></p><p>Initial $6.3bn agreement, conditional availability/delivery, through 13 Apr 2032. Not a current remaining balance.</p><p class="source-url"><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm" id="source-link-S21" rel="noopener">https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm</a></p></article>
+<article class="source-entry" id="S22"><h3>S22 · NVIDIA completed CoreWeave equity investment</h3><p><strong>26 Jan 2026</strong></p><p>Primary confirmation of $2bn investment at $87.20/share.</p><p class="source-url"><a href="https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories" id="source-link-S22" rel="noopener">https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories</a></p></article>
+<article class="source-entry" id="S23"><h3>S23 · OpenAI financing announcement</h3><p><strong>27 Feb 2026</strong></p><p>$110bn round announcement includes $30bn from NVIDIA; not a counterparty-specific bank-payment ledger.</p><p class="source-url"><a href="https://openai.com/index/scaling-ai-for-everyone/" id="source-link-S23" rel="noopener">https://openai.com/index/scaling-ai-for-everyone/</a></p></article>
+<article class="source-entry" id="S24"><h3>S24 · Anthropic / Microsoft / NVIDIA partnerships</h3><p><strong>18 Nov 2025</strong></p><p>NVIDIA up to $10bn investment and Anthropic $30bn Azure spend are different transactions.</p><p class="source-url"><a href="https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships" id="source-link-S24" rel="noopener">https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships</a></p></article>
+<article class="source-entry" id="S25"><h3>S25 · FASB revenue-recognition guidance</h3><p><strong>ASU 2014-09, Section A</strong></p><p>Relevant ASC 606 paragraphs 25-23 and 32-25/26. Explains accounting tests; not a finding against NVIDIA.</p><p class="source-url"><a href="https://storage.fasb.org/ASU%202014-09_Section%20A.pdf" id="source-link-S25" rel="noopener">https://storage.fasb.org/ASU%202014-09_Section%20A.pdf</a></p></article>
+<article class="source-entry" id="S26"><h3>S26 · NVIDIA closing price and market-data overview</h3><p><strong>27 Nov 2026 regular-session close</strong></p><p>Observed $150.49; vendor trailing EPS $9.31; forward multiples depend on estimates and methodology.</p><p class="source-url"><a href="https://stockanalysis.com/stocks/nvda/" id="source-link-S26" rel="noopener">https://stockanalysis.com/stocks/nvda/</a></p></article>
+<article class="source-entry" id="S27"><h3>S27 · NVIDIA / OpenAI original letter of intent</h3><p><strong>22 Sep 2025</strong></p><p>Historic up-to-$100bn staged investment intention; not a current paid balance and not added to the later $30bn announcement.</p><p class="source-url"><a href="https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems" id="source-link-S27" rel="noopener">https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems</a></p></article>
+<article class="source-entry" id="S28"><h3>S28 · US rule: remote access to advanced semiconductors</h3><p><strong>Effective 19 Nov 2026</strong></p><p>Primary legal text; interpreted here only at a high level with Singapore government corroboration.</p><p class="source-url"><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm" id="source-link-S28" rel="noopener">https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm</a></p></article>
+</div></section>
+<footer class="report-end"><strong>Research conclusion:</strong> cash generation is substantial; the principal unanswered question is how much of the growth remains self-sustaining after NVIDIA’s own financial support and procurement exposure are considered. The answer requires contract-level and collection evidence beyond a low P/E.</footer></main>
+</div>
+<script id="calculation-data" type="application/json">{"report": "NVIDIA: the risk beneath the low P/E", "research_cutoff_sgt": "2026-11-30T15:07:00+08:00", "unit_conventions": "USD millions unless labelled billions; source values retain their reported precision.", "precision": "Exact Fraction calculations. Short terminating decimals are displayed fully; … marks continuing digits without rounding.", "calculations": [{"id": "cfo_to_ni_9m", "numerator": "122675", "denominator": "183297", "operation": "numerator / denominator * 100", "exact_percent_fraction": "12267500/183297", "display_percent": "66.926900…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_assets", "numerator": "81033", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2025825/93047", "display_percent": "21.772061…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inventory_assets", "numerator": "39724", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "993100/93047", "display_percent": "10.673100…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantees_assets", "numerator": "118000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2950000/93047", "display_percent": "31.704407…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "net_equity_cfo", "numerator": "48607", "denominator": "122675", "operation": "numerator / denominator * 100", "exact_percent_fraction": "194428/4907", "display_percent": "39.622579…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inventory_provision_rev", "numerator": "680", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "17000/28961", "display_percent": "0.586996…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "pe_trailing", "numerator": "15049/100", "denominator": "931/100", "operation": "numerator / denominator", "exact_fraction": "15049/931", "display": "16.164339…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "site_pe_cash_compare", "numerator": "359813007/100000", "denominator": "28282/125", "operation": "numerator / denominator", "exact_fraction": "359813007/22625600", "display": "15.902915…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "site_price_cfo", "numerator": "359813007/100000", "denominator": "158863/1000", "operation": "numerator / denominator", "exact_fraction": "359813007/15886300", "display": "22.649264…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "site_price_fcf", "numerator": "359813007/100000", "denominator": "37143/250", "operation": "numerator / denominator", "exact_fraction": "39979223/1650800", "display": "24.218090…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "gains_pretax_h1", "numerator": "23707", "denominator": "141410", "operation": "numerator / denominator * 100", "exact_percent_fraction": "237070/14141", "display_percent": "16.764726…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "gains_pretax_9m", "numerator": "25474", "denominator": "220427", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2547400/220427", "display_percent": "11.556660…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "gains_pretax_q3", "numerator": "1767", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "58900/26339", "display_percent": "2.236227…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "private_net_mark_pretax", "numerator": "1042", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "104200/79017", "display_percent": "1.318703…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "private_net_mark_assets", "numerator": "1042", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "26050/93047", "display_percent": "0.279966…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_fy26", "numerator": "102718", "denominator": "120067", "operation": "numerator / denominator * 100", "exact_percent_fraction": "10271800/120067", "display_percent": "85.550567…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_prior9m", "numerator": "66530", "denominator": "77107", "operation": "numerator / denominator * 100", "exact_percent_fraction": "6653000/77107", "display_percent": "86.282698…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_h1", "numerator": "74421", "denominator": "118010", "operation": "numerator / denominator * 100", "exact_percent_fraction": "744210/11801", "display_percent": "63.063299…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_q2", "numerator": "24077", "denominator": "59688", "operation": "numerator / denominator * 100", "exact_percent_fraction": "601925/14922", "display_percent": "40.338091…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_q3", "numerator": "48253", "denominator": "65287", "operation": "numerator / denominator * 100", "exact_percent_fraction": "4825300/65287", "display_percent": "73.909047…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "conversion_9m", "numerator": "122675", "denominator": "183297", "operation": "numerator / denominator * 100", "exact_percent_fraction": "12267500/183297", "display_percent": "66.926900…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_assets_2", "numerator": "81033", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2025825/93047", "display_percent": "21.772061…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_growth_jan", "numerator": "42567", "denominator": "38466", "operation": "numerator / denominator * 100", "exact_percent_fraction": "709450/6411", "display_percent": "110.661363…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_growth_july", "numerator": "17974", "denominator": "63059", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1797400/63059", "display_percent": "28.503465…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "net_buy_cfo_2", "numerator": "48607", "denominator": "122675", "operation": "numerator / denominator * 100", "exact_percent_fraction": "194428/4907", "display_percent": "39.622579…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantee_asset_table", "numerator": "118000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2950000/93047", "display_percent": "31.704407…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "sb_assets", "numerator": "105000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2625000/93047", "display_percent": "28.211549…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "neo_assets", "numerator": "32000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "800000/93047", "display_percent": "8.597805…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "future_equity_assets", "numerator": "20000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "500000/93047", "display_percent": "5.373628…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "nonmarket_assets", "numerator": "65528", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1638200/93047", "display_percent": "17.606156…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "public_equity_assets", "numerator": "48888", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1222200/93047", "display_percent": "13.135297…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantee_equity", "numerator": "118000", "denominator": "266666", "operation": "numerator / denominator * 100", "exact_percent_fraction": "5900000/133333", "display_percent": "44.250110…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantee_liquidity", "numerator": "118000", "denominator": "53512", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1475000/6689", "display_percent": "220.511287…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "coreweave_cfo_capex", "numerator": "5638", "denominator": "23558", "operation": "numerator / denominator * 100", "exact_percent_fraction": "281900/11779", "display_percent": "23.932422…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "hyperscale_share", "numerator": "60100", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1502500/28961", "display_percent": "51.880114…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "aicloud_industrial_share", "numerator": "47500", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "1187500/28961", "display_percent": "41.003418…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "raw_wip_inventory", "numerator": "33569", "denominator": "39724", "operation": "numerator / denominator * 100", "exact_percent_fraction": "839225/9931", "display_percent": "84.505588…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "fg_fall_jan", "numerator": "2619", "denominator": "8774", "operation": "numerator / denominator * 100", "exact_percent_fraction": "130950/4387", "display_percent": "29.849555…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inventory_yoy", "numerator": "19940", "denominator": "19784", "operation": "numerator / denominator * 100", "exact_percent_fraction": "249250/2473", "display_percent": "100.788515…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "revenue_yoy", "numerator": "58838", "denominator": "57006", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2941900/28503", "display_percent": "103.213696…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inv_assets_table", "numerator": "39724", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "993100/93047", "display_percent": "10.673100…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "fg_assets", "numerator": "6155", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "153875/93047", "display_percent": "1.653734…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "fg_inv", "numerator": "6155", "denominator": "39724", "operation": "numerator / denominator * 100", "exact_percent_fraction": "153875/9931", "display_percent": "15.494411…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inv_charge_sales", "numerator": "680", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "17000/28961", "display_percent": "0.586996…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inv_charge_pretax", "numerator": "680", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "68000/79017", "display_percent": "0.860574…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inventory_days_average", "numerator": "6488209/2", "denominator": "29168", "operation": "numerator / denominator", "exact_fraction": "6488209/58336", "display": "111.221355…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inventory_days_ending", "numerator": "3614884", "denominator": "29168", "operation": "numerator / denominator", "exact_fraction": "903721/7292", "display": "123.933214…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "q2_net_provisions_rev", "numerator": "808", "denominator": "96221", "operation": "numerator / denominator * 100", "exact_percent_fraction": "80800/96221", "display_percent": "0.839733…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "unbilled_rpo_rev", "numerator": "244", "denominator": "96221", "operation": "numerator / denominator * 100", "exact_percent_fraction": "24400/96221", "display_percent": "0.253582…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "commitment_growth", "numerator": "128", "denominator": "422", "operation": "numerator / denominator * 100", "exact_percent_fraction": "6400/211", "display_percent": "30.331753…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "supply_assets", "numerator": "390000", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "9750000/93047", "display_percent": "104.785753…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "dc_total", "numerator": "107600", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "2690000/28961", "display_percent": "92.883533…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "hopper_china_revenue", "numerator": "2400", "denominator": "115844", "operation": "numerator / denominator * 100", "exact_percent_fraction": "60000/28961", "display_percent": "2.071751…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_stress_assets", "numerator": "81033/10", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "405165/186094", "display_percent": "2.177206…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "ar_stress_pretax", "numerator": "81033/10", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "270110/26339", "display_percent": "10.255134…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inv_stress_assets", "numerator": "19862/5", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "99310/93047", "display_percent": "1.067310…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "inv_stress_pretax", "numerator": "19862/5", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "397240/79017", "display_percent": "5.027272…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "private_stress_assets", "numerator": "32764/5", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "163820/93047", "display_percent": "1.760615…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "private_stress_pretax", "numerator": "32764/5", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "655280/79017", "display_percent": "8.292898…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantee_stress_assets", "numerator": "11800", "denominator": "372188", "operation": "numerator / denominator * 100", "exact_percent_fraction": "295000/93047", "display_percent": "3.170440…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "guarantee_stress_cash", "numerator": "11800", "denominator": "53512", "operation": "numerator / denominator * 100", "exact_percent_fraction": "147500/6689", "display_percent": "22.051128…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "revenue_stress_pretax", "numerator": "43338/5", "denominator": "79017", "operation": "numerator / denominator * 100", "exact_percent_fraction": "288920/26339", "display_percent": "10.969285…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "pe_base", "numerator": "15049/100", "denominator": "931/100", "operation": "numerator / denominator", "exact_fraction": "15049/931", "display": "16.164339…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "pe_eps_minus20", "numerator": "15049/100", "denominator": "931/125", "operation": "numerator / denominator", "exact_fraction": "75245/3724", "display": "20.205424…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}, {"id": "pe_eps_minus40", "numerator": "15049/100", "denominator": "2793/500", "operation": "numerator / denominator", "exact_fraction": "75245/2793", "display": "26.940565…", "display_rule": "Exact terminating decimal or unrounded continuing-decimal prefix; … marks additional digits."}], "cash_flow_bridge_usdm": {"net_income": 183297, "equity_gains": -25474, "other_noncash_net": 11609, "receivables": -42642, "inventories": -18352, "other_operating_working_capital": 14237, "cfo": 122675}, "charts": {"cash_conversion": {"units": "USD billion", "periods": ["Q3 FY26", "Q4 FY26*", "Q1 FY27", "Q2 FY27*", "Q3 FY27"], "net_income": [31.91, 42.96, 58.321, 59.688, 65.287], "operating_cash_flow": [23.75, 36.188, 50.344, 24.077, 48.253], "sources": ["S02", "S03", "S04", "S05", "S07", "S09"], "note": "Q4 FY26 and Q2 FY27 quarterly cash flow derived from cumulative periods; Q4 net income derived."}, "inventory_mix": {"units": "USD billion", "periods": ["Jan 2026", "Apr 2026", "Jul 2026", "Oct 2026"], "raw_materials": [3.807, 6.647, 11.341, 15.802], "work_in_process": [8.822, 9.949, 13.377, 17.767], "finished_goods": [8.774, 9.201, 6.857, 6.155], "sources": ["S02", "S03", "S04", "S09"]}, "supply_timing": {"units": "USD billion, source-rounded", "as_of": "2026-10-25", "periods": ["Rest of FY27", "FY28", "FY29", "FY30", "FY31", "FY32+"], "supply_capacity": [69, 203, 92, 10, 8, 8], "sources": ["S08"]}}, "sources": [{"id": "S01", "title": "Market Intelligence Hub NVDA history and dated data", "date": "Page reviewed 30 Nov 2026; price observation 25 Nov; BOS quote 19 Nov", "url": "https://notwins.github.io/market-intelligence-hub/nvda-history.html", "use": "Financial snapshot: 2026-11-27-r2. Market snapshot: 2026-11-27. Individual price and consensus dates are identified above."}, {"id": "S02", "title": "NVIDIA FY2026 Form 10-K", "date": "Year ended 25 Jan 2026; filed 25 Feb", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm", "use": "SEC filing; income/cash statements, Note 1 revenue and inventory policies, audit opinion and critical audit matter, Schedule II allowance."}, {"id": "S03", "title": "NVIDIA Q2 FY2027 Form 10-Q", "date": "Quarter ended 26 Jul 2026; filed 26 Aug", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm", "use": "SEC filing; Notes 7, 8, 10 and 13, MD&A and risk factors. Latest full 10-Q located."}, {"id": "S04", "title": "NVIDIA Q1 FY2027 Form 10-Q", "date": "Quarter ended 26 Apr 2026; filed 20 May", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm", "use": "SEC filing; prior-quarter working capital and cash-flow comparisons."}, {"id": "S05", "title": "NVIDIA Q3 FY2026 Form 10-Q", "date": "Quarter ended 26 Oct 2025; filed 19 Nov 2025", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm", "use": "SEC filing; prior-year nine-month comparison and inventory mix."}, {"id": "S06", "title": "NVIDIA Q2 FY2026 Form 10-Q", "date": "Quarter ended 27 Jul 2025; filed 27 Aug 2025", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm", "use": "SEC filing; prior-year cash conversion and inventory."}, {"id": "S07", "title": "NVIDIA Q3 FY2027 earnings release", "date": "17 Nov 2026; quarter ended 25 Oct", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm", "use": "8-K Exhibit 99.1. Unaudited financial statements, actual non-GAAP reconciliation and outlook."}, {"id": "S08", "title": "NVIDIA Q3 FY2027 CFO commentary", "date": "17 Nov 2026", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm", "use": "8-K Exhibit 99.2. Commitment schedules, maximum guarantees, DSO, neocloud conditions and full 10-Q timing."}, {"id": "S09", "title": "NVIDIA Q3 FY2027 supplemental financial information", "date": "17 Nov 2026; quarter ended 25 Oct", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm", "use": "8-K Exhibit 99.3. Unaudited detailed tables, investment movements, inventory composition and concentrations."}, {"id": "S10", "title": "SEC NVIDIA submissions register", "date": "Retrieved 30 Nov 2026", "url": "https://data.sec.gov/submissions/CIK0001045810.json", "use": "Register shows Nov 23 and Nov 17 8-Ks; latest 10-Q located is the July quarter. No later full Q3 10-Q identified."}, {"id": "S11", "title": "NVIDIA Q3 FY2027 earnings call transcript", "date": "17 Nov 2026", "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf", "use": "Official IR-hosted transcript. Management outlook and demand commentary are forecasts, not firm hardware orders."}, {"id": "S12", "title": "Reuters: SEC inquiry examining possible accounting issues", "date": "20 Nov 2026", "url": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/", "use": "Reuters cites people briefed on the matter; exact accounting issues and inquiry start not established. "}, {"id": "S13", "title": "NVIDIA board reinstatement announcement", "date": "23 Nov 2026", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm", "use": "Primary 8-K exhibit: Huang reinstated, independent review continues. Separate from the SEC accounting inquiry."}, {"id": "S14", "title": "S&P Global Ratings: AA on CreditWatch Negative", "date": "25 Nov 2026, 13:38 EST / 26 Nov 02:38 SGT", "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3667832", "use": "S&P Global Ratings’ public notice; ratings remained AA. Reuters corroborates the action."}, {"id": "S15", "title": "Reuters: reported server-shipment halt to four Southeast Asian countries", "date": "26 Nov 2026; updated 27 Nov", "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/", "use": "Reuters relays FT reporting; duration unresolved. This is not proof of a global halt or quantified lost NVIDIA revenue."}, {"id": "S16", "title": "Singapore MDDI-METI statement on US semiconductor controls", "date": "16 Nov 2026", "url": "https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/", "use": "Official five-country licensing summary and conditional US-parent/headquarters exemption."}, {"id": "S17", "title": "NVIDIA supply-chain commitments announcement", "date": "17 Nov 2026", "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx", "use": "Primary product/foundry/packaging relationships, including TSMC, Amkor and SPIL."}, {"id": "S18", "title": "TSMC Q3 2026 earnings call transcript", "date": "15 Oct 2026", "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf", "use": "TSMC-hosted transcript; capacity, funding/power checks, Arizona timing and packaging. Forward plans are management statements."}, {"id": "S19", "title": "TSMC 2025 Form 20-F", "date": "Year ended 31 Dec 2025; filed 17 Apr 2026", "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm", "use": "Primary geographical, utilities, disaster and supply-chain risk disclosures."}, {"id": "S20", "title": "CoreWeave Q3 2026 Form 10-Q", "date": "Nine months ended 30 Sep 2026", "url": "https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf", "use": "Primary customer financing example; CFO, capex, financing and customer advances."}, {"id": "S21", "title": "CoreWeave residual-capacity agreement with NVIDIA", "date": "Agreement 9 Sep 2025; 8-K dated 15 Sep", "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm", "use": "Initial $6.3bn agreement, conditional availability/delivery, through 13 Apr 2032. Not a current remaining balance."}, {"id": "S22", "title": "NVIDIA completed CoreWeave equity investment", "date": "26 Jan 2026", "url": "https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories", "use": "Primary confirmation of $2bn investment at $87.20/share."}, {"id": "S23", "title": "OpenAI financing announcement", "date": "27 Feb 2026", "url": "https://openai.com/index/scaling-ai-for-everyone/", "use": "$110bn round announcement includes $30bn from NVIDIA; not a counterparty-specific bank-payment ledger."}, {"id": "S24", "title": "Anthropic / Microsoft / NVIDIA partnerships", "date": "18 Nov 2025", "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships", "use": "NVIDIA up to $10bn investment and Anthropic $30bn Azure spend are different transactions."}, {"id": "S25", "title": "FASB revenue-recognition guidance", "date": "ASU 2014-09, Section A", "url": "https://storage.fasb.org/ASU%202014-09_Section%20A.pdf", "use": "Relevant ASC 606 paragraphs 25-23 and 32-25/26. Explains accounting tests; not a finding against NVIDIA."}, {"id": "S26", "title": "NVIDIA closing price and market-data overview", "date": "27 Nov 2026 regular-session close", "url": "https://stockanalysis.com/stocks/nvda/", "use": "Observed $150.49; vendor trailing EPS $9.31; forward multiples depend on estimates and methodology."}, {"id": "S27", "title": "NVIDIA / OpenAI original letter of intent", "date": "22 Sep 2025", "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems", "use": "Historic up-to-$100bn staged investment intention; not a current paid balance and not added to the later $30bn announcement."}, {"id": "S28", "title": "US rule: remote access to advanced semiconductors", "date": "Effective 19 Nov 2026", "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm", "use": "Primary legal text; interpreted here only at a high level with Singapore government corroboration."}], "limitations": ["Company-wide financed revenue, overdue receivables, hardware order fulfilment and TSMC-attributed revenue loss are not disclosed.", "Exposure categories overlap and are not additive forecast losses."]}</script>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "The central research question is semiconductor earnings quality, financed AI infrastructure demand and manufacturing dependencies. Company and asset identities retain their approved semantic colours.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T15:07:00+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "article-title",
+  "takeaways": [
+    "thesis",
+    "answer-2-finding",
+    "answer-4-finding",
+    "answer-5-finding",
+    "answer-6-finding"
+  ],
+  "source_ids": [
+    "materiality-1-source",
+    "materiality-2-source",
+    "materiality-3-source",
+    "materiality-4-source",
+    "materiality-5-source",
+    "materiality-6-source",
+    "answer-1-source",
+    "answer-2-source",
+    "answer-3-source",
+    "answer-4-source",
+    "answer-5-source",
+    "answer-6-source",
+    "finding-07-source",
+    "finding-08-source",
+    "finding-09-source",
+    "finding-10-source",
+    "finding-11-source",
+    "finding-12-source",
+    "finding-13-source",
+    "finding-14-source",
+    "finding-15-source",
+    "finding-16-source",
+    "finding-17-source",
+    "finding-18-source",
+    "finding-19-source",
+    "finding-20-source",
+    "finding-21-source",
+    "finding-22-source",
+    "finding-23-source",
+    "finding-24-source",
+    "finding-25-source",
+    "finding-26-source",
+    "finding-27-source",
+    "finding-28-source",
+    "finding-29-source",
+    "finding-30-source",
+    "finding-31-source",
+    "finding-32-source",
+    "finding-33-source",
+    "finding-34-source",
+    "finding-35-source",
+    "finding-36-source",
+    "finding-37-source",
+    "finding-38-source",
+    "finding-39-source",
+    "finding-40-source",
+    "finding-41-source",
+    "finding-42-source",
+    "finding-43-source",
+    "finding-44-source",
+    "finding-45-source",
+    "finding-46-source",
+    "finding-47-source",
+    "finding-48-source",
+    "finding-49-source",
+    "finding-50-source",
+    "finding-51-source",
+    "finding-52-source",
+    "finding-53-source",
+    "source-link-S01",
+    "source-link-S02",
+    "source-link-S03",
+    "source-link-S04",
+    "source-link-S05",
+    "source-link-S06",
+    "source-link-S07",
+    "source-link-S08",
+    "source-link-S09",
+    "source-link-S10",
+    "source-link-S11",
+    "source-link-S12",
+    "source-link-S13",
+    "source-link-S14",
+    "source-link-S15",
+    "source-link-S16",
+    "source-link-S17",
+    "source-link-S18",
+    "source-link-S19",
+    "source-link-S20",
+    "source-link-S21",
+    "source-link-S22",
+    "source-link-S23",
+    "source-link-S24",
+    "source-link-S25",
+    "source-link-S26",
+    "source-link-S27",
+    "source-link-S28"
+  ],
+  "limitations_id": "research-limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "topic-1",
+      "context": "NVIDIA common equity is the principal company examined.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.tsmc_tsm",
+      "element_id": "topic-2",
+      "context": "TSMC is examined as NVIDIA’s fabrication and advanced-packaging dependency.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "topic-3",
+      "context": "United States issuer, market and export-control context.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "topic-4",
+      "context": "The report assesses NVIDIA common-share valuation and earning power.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "topic-5",
+      "context": "AI infrastructure demand and financing are the sector context.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "finding-15",
+      "title_id": "finding-15-title",
+      "date_id": "finding-15-date",
+      "units_id": "finding-15-units",
+      "source_id": "finding-15-source",
+      "finding_id": "finding-15-finding",
+      "limitations_id": "finding-15-limits",
+      "kind": "chart",
+      "instrument_id": "finding-15-instrument",
+      "how_to_read_id": "finding-15-limits"
+    },
+    {
+      "id": "finding-28",
+      "title_id": "finding-28-title",
+      "date_id": "finding-28-date",
+      "units_id": "finding-28-units",
+      "source_id": "finding-28-source",
+      "finding_id": "finding-28-finding",
+      "limitations_id": "finding-28-limits",
+      "kind": "chart",
+      "instrument_id": "finding-28-instrument",
+      "how_to_read_id": "finding-28-limits"
+    },
+    {
+      "id": "finding-36",
+      "title_id": "finding-36-title",
+      "date_id": "finding-36-date",
+      "units_id": "finding-36-units",
+      "source_id": "finding-36-source",
+      "finding_id": "finding-36-finding",
+      "limitations_id": "finding-36-limits",
+      "kind": "chart",
+      "instrument_id": "finding-36-instrument",
+      "how_to_read_id": "finding-36-limits"
+    }
+  ],
+  "cards": [
+    {
+      "id": "materiality-1",
+      "title_id": "materiality-1-title",
+      "date_id": "materiality-1-date",
+      "units_id": "materiality-1-units",
+      "source_id": "materiality-1-source",
+      "finding_id": "materiality-1-finding",
+      "limitations_id": "materiality-1-limits"
+    },
+    {
+      "id": "materiality-2",
+      "title_id": "materiality-2-title",
+      "date_id": "materiality-2-date",
+      "units_id": "materiality-2-units",
+      "source_id": "materiality-2-source",
+      "finding_id": "materiality-2-finding",
+      "limitations_id": "materiality-2-limits"
+    },
+    {
+      "id": "materiality-3",
+      "title_id": "materiality-3-title",
+      "date_id": "materiality-3-date",
+      "units_id": "materiality-3-units",
+      "source_id": "materiality-3-source",
+      "finding_id": "materiality-3-finding",
+      "limitations_id": "materiality-3-limits"
+    },
+    {
+      "id": "materiality-4",
+      "title_id": "materiality-4-title",
+      "date_id": "materiality-4-date",
+      "units_id": "materiality-4-units",
+      "source_id": "materiality-4-source",
+      "finding_id": "materiality-4-finding",
+      "limitations_id": "materiality-4-limits"
+    },
+    {
+      "id": "materiality-5",
+      "title_id": "materiality-5-title",
+      "date_id": "materiality-5-date",
+      "units_id": "materiality-5-units",
+      "source_id": "materiality-5-source",
+      "finding_id": "materiality-5-finding",
+      "limitations_id": "materiality-5-limits"
+    },
+    {
+      "id": "materiality-6",
+      "title_id": "materiality-6-title",
+      "date_id": "materiality-6-date",
+      "units_id": "materiality-6-units",
+      "source_id": "materiality-6-source",
+      "finding_id": "materiality-6-finding",
+      "limitations_id": "materiality-6-limits"
+    },
+    {
+      "id": "answer-1",
+      "title_id": "answer-1-title",
+      "date_id": "answer-1-date",
+      "units_id": "answer-1-units",
+      "source_id": "answer-1-source",
+      "finding_id": "answer-1-finding",
+      "limitations_id": "answer-1-finding"
+    },
+    {
+      "id": "answer-2",
+      "title_id": "answer-2-title",
+      "date_id": "answer-2-date",
+      "units_id": "answer-2-units",
+      "source_id": "answer-2-source",
+      "finding_id": "answer-2-finding",
+      "limitations_id": "answer-2-finding"
+    },
+    {
+      "id": "answer-3",
+      "title_id": "answer-3-title",
+      "date_id": "answer-3-date",
+      "units_id": "answer-3-units",
+      "source_id": "answer-3-source",
+      "finding_id": "answer-3-finding",
+      "limitations_id": "answer-3-limits"
+    },
+    {
+      "id": "answer-4",
+      "title_id": "answer-4-title",
+      "date_id": "answer-4-date",
+      "units_id": "answer-4-units",
+      "source_id": "answer-4-source",
+      "finding_id": "answer-4-finding",
+      "limitations_id": "answer-4-finding"
+    },
+    {
+      "id": "answer-5",
+      "title_id": "answer-5-title",
+      "date_id": "answer-5-date",
+      "units_id": "answer-5-units",
+      "source_id": "answer-5-source",
+      "finding_id": "answer-5-finding",
+      "limitations_id": "answer-5-finding"
+    },
+    {
+      "id": "answer-6",
+      "title_id": "answer-6-title",
+      "date_id": "answer-6-date",
+      "units_id": "answer-6-units",
+      "source_id": "answer-6-source",
+      "finding_id": "answer-6-finding",
+      "limitations_id": "answer-6-finding"
+    },
+    {
+      "id": "finding-07",
+      "title_id": "finding-07-title",
+      "date_id": "finding-07-date",
+      "units_id": "finding-07-units",
+      "source_id": "finding-07-source",
+      "finding_id": "finding-07-finding",
+      "limitations_id": "finding-07-limits"
+    },
+    {
+      "id": "finding-08",
+      "title_id": "finding-08-title",
+      "date_id": "finding-08-date",
+      "units_id": "finding-08-units",
+      "source_id": "finding-08-source",
+      "finding_id": "finding-08-finding",
+      "limitations_id": "finding-08-limits"
+    },
+    {
+      "id": "finding-09",
+      "title_id": "finding-09-title",
+      "date_id": "finding-09-date",
+      "units_id": "finding-09-units",
+      "source_id": "finding-09-source",
+      "finding_id": "finding-09-finding",
+      "limitations_id": "finding-09-finding"
+    },
+    {
+      "id": "finding-10",
+      "title_id": "finding-10-title",
+      "date_id": "finding-10-date",
+      "units_id": "finding-10-units",
+      "source_id": "finding-10-source",
+      "finding_id": "finding-10-finding",
+      "limitations_id": "finding-10-limits"
+    },
+    {
+      "id": "finding-11",
+      "title_id": "finding-11-title",
+      "date_id": "finding-11-date",
+      "units_id": "finding-11-units",
+      "source_id": "finding-11-source",
+      "finding_id": "finding-11-finding",
+      "limitations_id": "finding-11-finding"
+    },
+    {
+      "id": "finding-12",
+      "title_id": "finding-12-title",
+      "date_id": "finding-12-date",
+      "units_id": "finding-12-units",
+      "source_id": "finding-12-source",
+      "finding_id": "finding-12-finding",
+      "limitations_id": "finding-12-limits"
+    },
+    {
+      "id": "finding-13",
+      "title_id": "finding-13-title",
+      "date_id": "finding-13-date",
+      "units_id": "finding-13-units",
+      "source_id": "finding-13-source",
+      "finding_id": "finding-13-finding",
+      "limitations_id": "finding-13-limits"
+    },
+    {
+      "id": "finding-14",
+      "title_id": "finding-14-title",
+      "date_id": "finding-14-date",
+      "units_id": "finding-14-units",
+      "source_id": "finding-14-source",
+      "finding_id": "finding-14-finding",
+      "limitations_id": "finding-14-limits"
+    },
+    {
+      "id": "finding-16",
+      "title_id": "finding-16-title",
+      "date_id": "finding-16-date",
+      "units_id": "finding-16-units",
+      "source_id": "finding-16-source",
+      "finding_id": "finding-16-finding",
+      "limitations_id": "finding-16-finding"
+    },
+    {
+      "id": "finding-17",
+      "title_id": "finding-17-title",
+      "date_id": "finding-17-date",
+      "units_id": "finding-17-units",
+      "source_id": "finding-17-source",
+      "finding_id": "finding-17-finding",
+      "limitations_id": "finding-17-limits"
+    },
+    {
+      "id": "finding-18",
+      "title_id": "finding-18-title",
+      "date_id": "finding-18-date",
+      "units_id": "finding-18-units",
+      "source_id": "finding-18-source",
+      "finding_id": "finding-18-finding",
+      "limitations_id": "finding-18-limits"
+    },
+    {
+      "id": "finding-19",
+      "title_id": "finding-19-title",
+      "date_id": "finding-19-date",
+      "units_id": "finding-19-units",
+      "source_id": "finding-19-source",
+      "finding_id": "finding-19-finding",
+      "limitations_id": "finding-19-limits"
+    },
+    {
+      "id": "finding-20",
+      "title_id": "finding-20-title",
+      "date_id": "finding-20-date",
+      "units_id": "finding-20-units",
+      "source_id": "finding-20-source",
+      "finding_id": "finding-20-finding",
+      "limitations_id": "finding-20-finding"
+    },
+    {
+      "id": "finding-21",
+      "title_id": "finding-21-title",
+      "date_id": "finding-21-date",
+      "units_id": "finding-21-units",
+      "source_id": "finding-21-source",
+      "finding_id": "finding-21-finding",
+      "limitations_id": "finding-21-finding"
+    },
+    {
+      "id": "finding-22",
+      "title_id": "finding-22-title",
+      "date_id": "finding-22-date",
+      "units_id": "finding-22-units",
+      "source_id": "finding-22-source",
+      "finding_id": "finding-22-finding",
+      "limitations_id": "finding-22-finding"
+    },
+    {
+      "id": "finding-23",
+      "title_id": "finding-23-title",
+      "date_id": "finding-23-date",
+      "units_id": "finding-23-units",
+      "source_id": "finding-23-source",
+      "finding_id": "finding-23-finding",
+      "limitations_id": "finding-23-limits"
+    },
+    {
+      "id": "finding-24",
+      "title_id": "finding-24-title",
+      "date_id": "finding-24-date",
+      "units_id": "finding-24-units",
+      "source_id": "finding-24-source",
+      "finding_id": "finding-24-finding",
+      "limitations_id": "finding-24-finding"
+    },
+    {
+      "id": "finding-25",
+      "title_id": "finding-25-title",
+      "date_id": "finding-25-date",
+      "units_id": "finding-25-units",
+      "source_id": "finding-25-source",
+      "finding_id": "finding-25-finding",
+      "limitations_id": "finding-25-limits"
+    },
+    {
+      "id": "finding-26",
+      "title_id": "finding-26-title",
+      "date_id": "finding-26-date",
+      "units_id": "finding-26-units",
+      "source_id": "finding-26-source",
+      "finding_id": "finding-26-finding",
+      "limitations_id": "finding-26-limits"
+    },
+    {
+      "id": "finding-27",
+      "title_id": "finding-27-title",
+      "date_id": "finding-27-date",
+      "units_id": "finding-27-units",
+      "source_id": "finding-27-source",
+      "finding_id": "finding-27-finding",
+      "limitations_id": "finding-27-finding"
+    },
+    {
+      "id": "finding-29",
+      "title_id": "finding-29-title",
+      "date_id": "finding-29-date",
+      "units_id": "finding-29-units",
+      "source_id": "finding-29-source",
+      "finding_id": "finding-29-finding",
+      "limitations_id": "finding-29-limits"
+    },
+    {
+      "id": "finding-30",
+      "title_id": "finding-30-title",
+      "date_id": "finding-30-date",
+      "units_id": "finding-30-units",
+      "source_id": "finding-30-source",
+      "finding_id": "finding-30-finding",
+      "limitations_id": "finding-30-finding"
+    },
+    {
+      "id": "finding-31",
+      "title_id": "finding-31-title",
+      "date_id": "finding-31-date",
+      "units_id": "finding-31-units",
+      "source_id": "finding-31-source",
+      "finding_id": "finding-31-finding",
+      "limitations_id": "finding-31-limits"
+    },
+    {
+      "id": "finding-32",
+      "title_id": "finding-32-title",
+      "date_id": "finding-32-date",
+      "units_id": "finding-32-units",
+      "source_id": "finding-32-source",
+      "finding_id": "finding-32-finding",
+      "limitations_id": "finding-32-limits"
+    },
+    {
+      "id": "finding-33",
+      "title_id": "finding-33-title",
+      "date_id": "finding-33-date",
+      "units_id": "finding-33-units",
+      "source_id": "finding-33-source",
+      "finding_id": "finding-33-finding",
+      "limitations_id": "finding-33-limits"
+    },
+    {
+      "id": "finding-34",
+      "title_id": "finding-34-title",
+      "date_id": "finding-34-date",
+      "units_id": "finding-34-units",
+      "source_id": "finding-34-source",
+      "finding_id": "finding-34-finding",
+      "limitations_id": "finding-34-limits"
+    },
+    {
+      "id": "finding-35",
+      "title_id": "finding-35-title",
+      "date_id": "finding-35-date",
+      "units_id": "finding-35-units",
+      "source_id": "finding-35-source",
+      "finding_id": "finding-35-finding",
+      "limitations_id": "finding-35-limits"
+    },
+    {
+      "id": "finding-37",
+      "title_id": "finding-37-title",
+      "date_id": "finding-37-date",
+      "units_id": "finding-37-units",
+      "source_id": "finding-37-source",
+      "finding_id": "finding-37-finding",
+      "limitations_id": "finding-37-limits"
+    },
+    {
+      "id": "finding-38",
+      "title_id": "finding-38-title",
+      "date_id": "finding-38-date",
+      "units_id": "finding-38-units",
+      "source_id": "finding-38-source",
+      "finding_id": "finding-38-finding",
+      "limitations_id": "finding-38-limits"
+    },
+    {
+      "id": "finding-39",
+      "title_id": "finding-39-title",
+      "date_id": "finding-39-date",
+      "units_id": "finding-39-units",
+      "source_id": "finding-39-source",
+      "finding_id": "finding-39-finding",
+      "limitations_id": "finding-39-finding"
+    },
+    {
+      "id": "finding-40",
+      "title_id": "finding-40-title",
+      "date_id": "finding-40-date",
+      "units_id": "finding-40-units",
+      "source_id": "finding-40-source",
+      "finding_id": "finding-40-finding",
+      "limitations_id": "finding-40-finding"
+    },
+    {
+      "id": "finding-41",
+      "title_id": "finding-41-title",
+      "date_id": "finding-41-date",
+      "units_id": "finding-41-units",
+      "source_id": "finding-41-source",
+      "finding_id": "finding-41-finding",
+      "limitations_id": "finding-41-finding"
+    },
+    {
+      "id": "finding-42",
+      "title_id": "finding-42-title",
+      "date_id": "finding-42-date",
+      "units_id": "finding-42-units",
+      "source_id": "finding-42-source",
+      "finding_id": "finding-42-finding",
+      "limitations_id": "finding-42-limits"
+    },
+    {
+      "id": "finding-43",
+      "title_id": "finding-43-title",
+      "date_id": "finding-43-date",
+      "units_id": "finding-43-units",
+      "source_id": "finding-43-source",
+      "finding_id": "finding-43-finding",
+      "limitations_id": "finding-43-limits"
+    },
+    {
+      "id": "finding-44",
+      "title_id": "finding-44-title",
+      "date_id": "finding-44-date",
+      "units_id": "finding-44-units",
+      "source_id": "finding-44-source",
+      "finding_id": "finding-44-finding",
+      "limitations_id": "finding-44-finding"
+    },
+    {
+      "id": "finding-45",
+      "title_id": "finding-45-title",
+      "date_id": "finding-45-date",
+      "units_id": "finding-45-units",
+      "source_id": "finding-45-source",
+      "finding_id": "finding-45-finding",
+      "limitations_id": "finding-45-limits"
+    },
+    {
+      "id": "finding-46",
+      "title_id": "finding-46-title",
+      "date_id": "finding-46-date",
+      "units_id": "finding-46-units",
+      "source_id": "finding-46-source",
+      "finding_id": "finding-46-finding",
+      "limitations_id": "finding-46-finding"
+    },
+    {
+      "id": "finding-47",
+      "title_id": "finding-47-title",
+      "date_id": "finding-47-date",
+      "units_id": "finding-47-units",
+      "source_id": "finding-47-source",
+      "finding_id": "finding-47-finding",
+      "limitations_id": "finding-47-limits"
+    },
+    {
+      "id": "finding-48",
+      "title_id": "finding-48-title",
+      "date_id": "finding-48-date",
+      "units_id": "finding-48-units",
+      "source_id": "finding-48-source",
+      "finding_id": "finding-48-finding",
+      "limitations_id": "finding-48-finding"
+    },
+    {
+      "id": "finding-49",
+      "title_id": "finding-49-title",
+      "date_id": "finding-49-date",
+      "units_id": "finding-49-units",
+      "source_id": "finding-49-source",
+      "finding_id": "finding-49-finding",
+      "limitations_id": "finding-49-limits"
+    },
+    {
+      "id": "finding-50",
+      "title_id": "finding-50-title",
+      "date_id": "finding-50-date",
+      "units_id": "finding-50-units",
+      "source_id": "finding-50-source",
+      "finding_id": "finding-50-finding",
+      "limitations_id": "finding-50-limits"
+    },
+    {
+      "id": "finding-51",
+      "title_id": "finding-51-title",
+      "date_id": "finding-51-date",
+      "units_id": "finding-51-units",
+      "source_id": "finding-51-source",
+      "finding_id": "finding-51-finding",
+      "limitations_id": "finding-51-limits"
+    },
+    {
+      "id": "finding-52",
+      "title_id": "finding-52-title",
+      "date_id": "finding-52-date",
+      "units_id": "finding-52-units",
+      "source_id": "finding-52-source",
+      "finding_id": "finding-52-finding",
+      "limitations_id": "finding-52-limits"
+    },
+    {
+      "id": "finding-53",
+      "title_id": "finding-53-title",
+      "date_id": "finding-53-date",
+      "units_id": "finding-53-units",
+      "source_id": "finding-53-source",
+      "finding_id": "finding-53-finding",
+      "limitations_id": "finding-53-limits"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Market Intelligence editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<script>(() => {
+  'use strict';
+  const toggle = document.getElementById('formula-toggle');
+  toggle.addEventListener('click', () => {
+    const hidden = document.body.dataset.formulasHidden !== 'true';
+    document.body.dataset.formulasHidden = String(hidden);
+    toggle.setAttribute('aria-pressed', String(hidden));
+    toggle.textContent = hidden ? 'Show calculations' : 'Hide calculations';
+  });
+  document.getElementById('print-report').addEventListener('click', () => window.print());
+  document.getElementById('download-data').addEventListener('click', () => {
+    const data = JSON.parse(document.getElementById('calculation-data').textContent);
+    const blob = new Blob([JSON.stringify(data, null, 2) + '\n'], { type:'application/json;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement('a');
+    anchor.href = url;
+    anchor.download = 'NVDA_Exact_Calculations_2026-11-30.json';
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    document.getElementById('download-status').textContent = 'The exact calculation data has been downloaded.';
+  });
+  const sectionLinks = [...document.querySelectorAll('.toc-link')];
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        sectionLinks.forEach(link => {
+          const active = link.getAttribute('href') === '#' + entry.target.id;
+          if (active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin:'-15% 0px -72% 0px', threshold:0 });
+    sectionLinks.forEach(link => {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target) observer.observe(target);
+    });
+  }
+})();
+</script></body></html>
