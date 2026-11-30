@@ -2,13 +2,216 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-11-30T17:26:14+08:00",
+  "publisher_checked_at": "2026-11-30T21:27:24+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261130T194200-SGT",
+      "cutoff": "2026-11-30T19:42:00+08:00",
+      "report_at": "2026-11-30T19:45:32+08:00",
+      "window_start": "2026-11-30T15:42:00+08:00",
+      "coverage": "partial",
+      "summary": "Reviewed previews add France’s recovered S&P outlook revision, European preliminary inflation, India’s GDP and a cyber-risk survey; connected follow-ups cover the Anthropic project assessment pause and Tata Sons listing proposal. Oil v19 is held for a missing predecessor. The full detailed edition remains held.",
+      "limitations": [
+        "Partial targeted report: cutoff 30 November 2026 19:42:00 SGT; completed 19:45:32. Target window 15:42:00–19:42:00, primary initial hour 18:42:00–19:42:00. Earlier coverage gaps remain unfilled; last complete scan cutoff is not established.",
+        "Four new event previews and two connected follow-ups are included. France’s Friday outlook revision is catch-up, not a Monday rating downgrade. India’s actual GDP is distinct from forecasts and prior foreign-inflow background. Euro-area and German national inflation figures described as expectations were still forecasts at this exact cutoff.",
+        "The source oil event v19 is withheld because its required v18 is absent from retained public history. No later version is renamed, reset to v1 or represented as a connected published follow-up. Its verified data remain in the private reviewed original.",
+        "The Anthropic project continues the retained Western Downs objections event at v2; a new source date-based alias is not published as another new project. The new state-ordered pause is distinct from earlier non-binding objections. Tata Sons v2 connects to its retained buyback-request v1; a reported listing proposal is not completed monetisation.",
+        "Original Reuters publication dates were corroborated through attributed syndication, but exact original and revision clocks were not independently settled. Sources retain date-only precision, null development times and conservative catch-up labels. Dated market observations are not live executable quotations.",
+        "Metadata is a preview only. Full detailed publication remains held because the approved process lacks an hourly channel, immutable exact-cutoff identity for several editions per day, and matching full-report card/search links. The complete original, exact attachment, private HTML/assets and source-to-output inventory are retained. Native visuals and full factual/rights/accessibility/desktop-mobile approval remain unapproved.",
+        "Cyber survey counts use different definitions and populations; incident growth is not necessarily a rise in severity. The Riksbank warning does not establish a current financial-system failure. The source’s partial prior-history access and original gaps are preserved; saved schedule status is unchanged without fresh direct attestation."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/",
+          "title": "S&P cuts France outlook to negative on budget, politics",
+          "published_at": null,
+          "published_date": "2026-11-27",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.marketscreener.com/news/s-p-cuts-france-outlook-to-negative-on-budget-politics-ce7851d9d18fff2d"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+          "title": "Inflation dips in key German states in November, pointing to national fall",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://finance.yahoo.com/economy/articles/inflation-dips-key-german-states-092531038.html"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/",
+          "title": "Italy EU-harmonised CPI stable at 5.6% y/y in November, in line with forecasts",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://new.streetinsider.com/Reuters/Italy%2BEU-harmonised%2BCPI%2Bstable%2Bat%2B5.6%25%2Byy%2Bin%2BNovember%2C%2Bin%2Bline%2Bwith%2Bforecasts/27410236.html"
+        },
+        {
+          "url": "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/",
+          "title": "India's GDP grows 7.9% in July-September, beating forecasts",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://ca.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-beating-forecasts-ce7851dedd80f527"
+        },
+        {
+          "url": "https://www.reuters.com/world/india/traders-gauge-scope-rupee-rally-with-equity-flows-rbi-rate-path-focus-2026-11-30/",
+          "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
+        },
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/",
+          "title": "Australian state pauses Anthropic's big data centre application until 2027",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-state-pauses-anthropics-big-data-centre-application-until-2027/articleshow/136287716.cms"
+        },
+        {
+          "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+          "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://live.euronext.com/en/financial-news/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/",
+          "title": "Risks to Sweden's financial system remain elevated, Riksbank says",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.aol.com/articles/risks-swedens-financial-system-remain-083514000.html"
+        },
+        {
+          "url": "https://www.reuters.com/world/india/indias-tata-approves-proposal-list-bloomberg-news-reports-2026-11-30/",
+          "title": "India's Tata approves proposal to list, Bloomberg News reports",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.marketscreener.com/news/india-s-tata-approves-proposal-to-list-bloomberg-news-reports-ce7851dedc88f22d"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261127-FRANCE-SP-NEGATIVE-OUTLOOK",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "France / Europe / S&P / Sovereign credit / EUR",
+          "headline": "France faces renewed sovereign credit pressure",
+          "body": "S&P changed France’s sovereign outlook from stable to negative on 27 November while retaining its A+/A-1 ratings. Reuters cited weaker growth, higher interest costs and political divisions. The government targets deficits of 5.4% of GDP in 2026 and 5.0% in 2027. France’s 10-year borrowing cost exceeded 5.14% in October, a historical observation rather than a current quote. This is a recovered Friday outlook revision, not a new Monday rating downgrade.",
+          "analysis": "An outlook change is not a rating downgrade; fiscal risk can raise sovereign spreads even when inflation eases.",
+          "watch_next": "Budget passage and French OAT spread versus Bunds.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Germany / Italy / ECB / HICP / Bonds",
+          "headline": "German regional inflation eases; Italy headline inflation remains elevated",
+          "body": "Preliminary November annual inflation eased in Bavaria to 2.6% from 2.8%, North Rhine-Westphalia to 2.5% from 2.7%, Lower Saxony to 2.8% from 2.9%, and Baden-Wuerttemberg to 2.5% from 2.7%. Italy’s preliminary headline HICP remained 5.6%, matching expectations, while core HICP eased to 1.8% from 2.0%. At this report’s cutoff, Germany’s national harmonised reading was still due and the Reuters consensus was 2.7%. The euro-zone November poll median of 3.9%, versus October’s 4.0%, was a forecast ahead of the 1 December release.",
+          "analysis": "Lower core inflation is encouraging, but energy-related headline pressure may constrain ECB easing. Regional German CPI is not the national harmonised release.",
+          "watch_next": "Germany national data due 21:00 SGT today; euro area inflation on 1 December.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+            "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-INDIA-GDP-RUPEE-NOVEMBER",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "India / RBI / GDP / INR / FX",
+          "headline": "India growth beats forecasts as rupee finishes a strong month",
+          "body": "India’s July–September 2026 GDP increased 7.9% year on year, above the Reuters poll median of 7.6%, after 7.8% in the preceding quarter. Separately, Monday’s rupee close was 92.30 per dollar, an appreciation of 0.7% on the day and 2.8% in November, its strongest month since November 2018. Reuters cited more than US$16 billion in November foreign equity buying, lower oil and RBI restraint on dollar purchases. Earlier November inflow reports are background, not a newly counted capital-flow event. These are dated releases and a reported closing exchange rate, not live executable prices.",
+          "analysis": "Strong activity gives the RBI room to tighten if inflation persists; currency gains can reverse if oil or foreign flows turn.",
+          "watch_next": "RBI decision later this week, inflation and foreign portfolio flows.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/",
+            "https://www.reuters.com/world/india/traders-gauge-scope-rupee-rally-with-equity-flows-rbi-rate-path-focus-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261120-ANTHROPIC-AUSTRALIA-144GW-DATACENTRE-OBJECTIONS",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "Australia / Singapore / Anthropic / AI / Data centres / Capex",
+          "headline": "Queensland delays Anthropic data centre approval",
+          "body": "Queensland has now directed the regional council to pause assessment of the same Western Downs Digital Park application for 60 business days while the state finalises a planning framework covering electricity, water and community effects. The proposed campus, developed by Singapore-based Zerra DC with Anthropic as intended anchor tenant, has a planned computing load of 1.44 gigawatts. The assessment is delayed into 2027; the project has not been cancelled and planned capacity is not operating capacity.",
+          "analysis": "AI hardware demand depends on power, water and planning approvals as well as customer demand. A pause is not cancellation.",
+          "watch_next": "New Queensland planning framework and resumption of assessment.",
+          "earlier": "Retained 20 November v1 described 595 objections or requests for delay concerning the proposed 1.44GW Western Downs Digital Park, with Anthropic as anchor tenant. Those submissions did not establish rejection.",
+          "source_urls": [
+            "https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-AI-CYBER-FINANCIAL-RESILIENCE",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "AI / Cybersecurity / Sweden / Riksbank / Financial stability",
+          "headline": "AI-related cyber workload strains responders; Riksbank flags resilience risks",
+          "body": "Reuters surveyed 16 cyber incident-response, technology and insurance firms. Selected October incident counts rose year on year by 72% at Kroll, 60% at LevelBlue, 41% at Rapid7 and 27% at Booz Allen Hamilton. Definitions and client populations differ; other firms reported flat counts, and Rapid7’s severe-incident count remained level. The percentages are not a combined industry growth rate. Separately, Sweden’s Riksbank highlighted AI financing, cyber threats, geopolitics and volatile long-term rates while saying the financial system was well placed to handle disruptions. The new survey and Swedish statement are distinct from earlier RBA warnings; no systemic financial failure is established.",
+          "analysis": "Cybersecurity spending may grow, but response capacity and operational resilience matter for financial institutions. No systemic failure is established.",
+          "watch_next": "Incident severity, response capacity and financial stability disclosures.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+            "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261129-SP-GROUP-TATA-STAKE-SALE",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "India / Tata Sons / SP Group / Credit / IPO",
+          "headline": "Tata Sons listing proposal reportedly approved",
+          "body": "Reuters relayed Bloomberg’s report, citing a person familiar with the matter, that Tata Sons’ board approved a proposal to list the holding company. This could offer another potential liquidity route for SP Group after its earlier request for a partial stake buyback. The report does not establish direct company confirmation, IPO terms, a completed stake sale, cash proceeds or repayment of SP Group’s debt.",
+          "analysis": "A listing could provide a route to liquidity, but does not itself repay SP Group debt.",
+          "watch_next": "Direct company confirmation, listing timetable and SP Group’s actual proceeds.",
+          "earlier": "The 00:15 SGT report v1 covered SP Group’s request for a buyback to reduce debt.",
+          "source_urls": [
+            "https://www.reuters.com/world/india/indias-tata-approves-proposal-list-bloomberg-news-reports-2026-11-30/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261130T153657-SGT",
       "cutoff": "2026-11-30T15:36:57+08:00",
