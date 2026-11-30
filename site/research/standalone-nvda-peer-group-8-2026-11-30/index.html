@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="mih-content-type" content="research">
+  <meta name="description" content="Group 8 compares NVIDIA, Oracle, CoreWeave and Nebius on revenue, margins, cash conversion, capex, leverage, customer and country exposure, and financing links.">
+  <title>AI cloud and circular financing | NVIDIA Peer Research</title>
+  <link rel="stylesheet" href="report.css">
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<main id="main">
+  <p><a href="https://notwins.github.io/market-intelligence-hub/nvda-history.html#nv-peer-report-group-8">← NVIDIA Historical · Investment Alternatives</a></p>
+  <header class="hero">
+    <p>Investment Alternatives · Group 8</p>
+    <h1 id="report-title">AI cloud and circular financing</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.oracle_orcl" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Oracle%20%2F%20ORCL%22">Oracle / ORCL</a><a id="mih-auto-tag-3" data-mih-semantic="sector.artificial_intelligence" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22">Artificial intelligence</a><a id="mih-auto-tag-4" data-mih-semantic="sector.cloud_data_centres" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cloud%20%2F%20data%20centres%22">Cloud / data centres</a><a id="mih-auto-tag-5" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a></div>
+    <p class="deck">NVIDIA sells the systems. Oracle, CoreWeave (CRWV) and Nebius (NBIS) have to turn deployed systems into years of paying workloads. Their filings show who keeps the cash today and where the next round of risk sits.</p>
+    <p class="note">Research checked 30 November 2026, Singapore. Exact cutoff <time id="cutoff" datetime="2026-11-30T22:01:38+08:00">2026-11-30T22:01:38+08:00</time>.</p>
+    <ul class="signals">
+      <li id="takeaway-cash"><strong>Cash after capex.</strong> NVIDIA generated $43,831m in its latest quarter. All three cloud peers ran cash deficits on the same measure.</li>
+      <li id="takeaway-credit"><strong>Credit exposure.</strong> NVIDIA disclosed $118B of maximum gross guarantees. The amount payable depends on phase completions, defaults and other contract terms.</li>
+      <li id="takeaway-stock"><strong>Investment choice.</strong> Oracle brings software support, while CoreWeave and Nebius give more direct exposure to the returns on rented compute.</li>
+    </ul>
+  </header>
+  <nav aria-label="Report sections"><ul><li><a href="#financials">Financials</a></li><li><a href="#cash">Cash flow</a></li><li><a href="#capital">Debt and leases</a></li><li><a href="#geography">Country mix</a></li><li><a href="#financing-loop">Financing loop</a></li><li><a href="#backlog">Backlog</a></li><li><a href="#orcl">Oracle</a></li><li><a href="#crwv">CoreWeave</a></li><li><a href="#nbis">Nebius</a></li><li><a href="#decision">Investment view</a></li><li><a href="#sources">Source register</a></li></ul></nav>
+  <div class="grid">
+    <section class="card wide" id="financials" data-mih-card aria-labelledby="financials-title">
+  <h2 id="financials-title">Revenue and margins</h2>
+  <p class="meta"><span id="financials-date">Latest completed fiscal years and reported quarters by 30 Nov 2026</span> · <span id="financials-units">USD millions and %</span></p>
+  <p id="financials-finding">NVIDIA led on operating income in both snapshots. Nebius and CoreWeave grew quarterly <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">revenue</a> faster from much smaller bases.</p>
+  
+  <div class="scroll" tabindex="0" role="region" aria-label="Latest completed fiscal years"><table><caption>Latest completed fiscal years</caption><thead><tr><th scope="col">USD millions unless shown</th><th scope="col">NVDA</th><th scope="col">ORCL</th><th scope="col">CRWV</th><th scope="col">NBIS</th></tr></thead><tbody><tr><th scope="row">Period / balance-sheet date</th><td>25 Jan 2026</td><td>31 May 2026</td><td>31 Dec 2025</td><td>31 Dec 2025</td></tr><tr><th scope="row">Revenue</th><td>215,938</td><td>67,357</td><td>5,131</td><td>529.8</td></tr><tr><th scope="row">Reported consolidated gross profit</th><td>153,463</td><td>—</td><td>—</td><td>—</td></tr><tr><th scope="row">Reported consolidated gross margin</th><td>71.1%</td><td>—</td><td>—</td><td>—</td></tr><tr><th scope="row">Cost of revenue lines used for proxy (NVDA uses reported cost of revenue)</th><td>62,475</td><td>23,021</td><td>1,453</td><td>166.2</td></tr><tr><th scope="row">Revenue less those cost lines / revenue</th><td>71.1%</td><td>65.8%</td><td>71.7%</td><td>68.6%</td></tr><tr><th scope="row">Operating income / (loss)</th><td>130,387</td><td>20,606</td><td>−46</td><td>−611.7</td></tr><tr><th scope="row">Operating margin</th><td>60.4%</td><td>30.6%</td><td>−0.9%</td><td>−115.5%</td></tr><tr><th scope="row">Cash from operations</th><td>102,718</td><td>31,977</td><td>3,058</td><td>384.8</td></tr><tr><th scope="row">Gross cash capex</th><td>6,042</td><td>55,663</td><td>10,309</td><td>4,066.0</td></tr><tr><th scope="row">Cash after capex</th><td>96,676</td><td>−23,686</td><td>−7,251</td><td>−3,681.2</td></tr><tr><th scope="row">Total assets</th><td>206,803</td><td>261,759</td><td>49,302</td><td>12,430.6</td></tr><tr><th scope="row">Recorded liabilities</th><td>49,510</td><td>218,703</td><td>45,967</td><td>7,836.6</td></tr><tr><th scope="row">Liabilities / assets</th><td>23.9%</td><td>83.6%</td><td>93.2%</td><td>63.0%</td></tr><tr><th scope="row">Recorded borrowings</th><td>8,468</td><td>129,541</td><td>21,373</td><td>4,127.7</td></tr></tbody></table></div><br><div class="scroll" tabindex="0" role="region" aria-label="Latest reported quarters"><table><caption>Latest reported quarters</caption><thead><tr><th scope="col">USD millions unless shown</th><th scope="col">NVDA</th><th scope="col">ORCL</th><th scope="col">CRWV</th><th scope="col">NBIS</th></tr></thead><tbody><tr><th scope="row">Period / balance-sheet date</th><td>25 Oct 2026</td><td>31 Aug 2026</td><td>30 Sep 2026</td><td>30 Sep 2026</td></tr><tr><th scope="row">Revenue</th><td>115,844</td><td>19,345</td><td>3,661</td><td>980.8</td></tr><tr><th scope="row">Prior-year quarter revenue</th><td>57,006</td><td>14,926</td><td>1,365</td><td>146.1</td></tr><tr><th scope="row">Revenue growth, year on year</th><td>103.2%</td><td>29.6%</td><td>168.2%</td><td>571.3%</td></tr><tr><th scope="row">Operating income / (loss)</th><td>77,520</td><td>6,728</td><td>207</td><td>50.4</td></tr><tr><th scope="row">Operating margin</th><td>66.9%</td><td>34.8%</td><td>5.7%</td><td>5.1%</td></tr><tr><th scope="row">Cash from operations</th><td>48,253</td><td>23,103</td><td>1,975</td><td>−273.0</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>28,499</td><td>9,441</td><td>7,300.4</td></tr><tr><th scope="row">Cash after capex</th><td>43,831</td><td>−5,396</td><td>−7,466</td><td>−7,573.4</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>303,259</td><td>91,481</td><td>38,744.1</td></tr><tr><th scope="row">Recorded liabilities</th><td>105,522</td><td>236,063</td><td>87,456</td><td>26,444.9</td></tr><tr><th scope="row">Liabilities / assets</th><td>28.4%</td><td>77.8%</td><td>95.6%</td><td>68.3%</td></tr><tr><th scope="row">Recorded borrowings</th><td>32,371</td><td>125,337</td><td>46,873</td><td>14,190.8</td></tr><tr><th scope="row">Cash and cash equivalents</th><td>29,089</td><td>36,369</td><td>4,122</td><td>7,425.6</td></tr></tbody></table></div>
+  <p class="note" id="financials-limitations">Fiscal dates differ. Operating margin equals operating income divided by revenue. The gross-margin proxies use the stated cost lines. <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="ticker.oracle_orcl" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Oracle%20%2F%20ORCL%22">Oracle</a> uses <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="sector.cloud_data_centres" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cloud%20%2F%20data%20centres%22">cloud</a>/software, hardware and services expenses. CoreWeave and Nebius present major infrastructure or depreciation costs separately, which makes the proxies unsuitable for ranking fully loaded margins. Oracle liabilities sum its current and non-current totals. Cash capex line definitions are explained in the next card.</p>
+  <div class="sources"><a id="financials-nvda-annual" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K · FY ended 25 Jan 2026 · filed 25 Feb</a><a id="financials-orcl-annual" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle 10-K · FY ended 31 May 2026 · filed 22 Jun</a><a id="financials-crwv-annual" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K · FY ended 31 Dec 2025 · filed 2 Mar 2026</a><a id="financials-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a><a id="financials-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="financials-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="financials-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="financials-crwv-june" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave 10-Q · six months ended 30 Jun 2026 · filed 12 Aug</a><a id="financials-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</section><section class="card wide" id="cash" data-mih-card aria-labelledby="cash-title">
+  <h2 id="cash-title">Cash conversion and capex</h2>
+  <p class="meta"><span id="cash-date">Quarters ended Aug–Oct 2026</span> · <span id="cash-units">USD millions</span></p>
+  <p id="cash-finding">Cash from operations tells only half the story when cloud operators are investing in GPUs, power and sites.</p>
+  
+  <figure class="figure" id="cash-chart" data-mih-visual aria-labelledby="cash-chart-title">
+  <h3 id="cash-chart-title">Cash left after cash capex</h3>
+  <p class="meta"><span id="cash-chart-date">Quarters ended Aug–Oct 2026</span> · <span id="cash-chart-units">USD millions</span></p>
+  <p id="cash-chart-finding">NVIDIA generated $43,831m after cash capex. The three cloud operators spent more on cash capex than they generated from operations.</p>
+  <p class="meta" id="cash-chart-instrument">NVDA, ORCL, CRWV and NBIS</p><p class="note" id="cash-chart-how_to_read">Solid bars extend right for positive cash. Hatched bars extend left for a cash deficit. Labels give the exact values.</p>
+  <div class="stack-list"><div><div class="stack-label"><strong>NVDA</strong><span>43,831</span></div><div class="bar-track" aria-hidden="true"><div></div><div><span class="bar-positive" style="width:97.40222%"></span></div></div></div><div><div class="stack-label"><strong>ORCL</strong><span>−5,396</span></div><div class="bar-track" aria-hidden="true"><div><span class="bar-negative" style="width:35.97333%"></span></div><div></div></div></div><div><div class="stack-label"><strong>CRWV</strong><span>−7,466</span></div><div class="bar-track" aria-hidden="true"><div><span class="bar-negative" style="width:49.77333%"></span></div><div></div></div></div><div><div class="stack-label"><strong>NBIS</strong><span>−7,573.4</span></div><div class="bar-track" aria-hidden="true"><div><span class="bar-negative" style="width:50.48933%"></span></div><div></div></div></div></div>
+  <p class="note" id="cash-chart-limitations">The ratio of left and right axis widths is 1 to 3, so an equal dollar change is the same length on both sides. Cash after capex excludes noncash asset acquisitions, new leases and off-balance-sheet financing.</p>
+  <div class="sources"><a id="cash-chart-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="cash-chart-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="cash-chart-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="cash-chart-crwv-june" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave 10-Q · six months ended 30 Jun 2026 · filed 12 Aug</a><a id="cash-chart-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</figure><p>Oracle reported $11.4B of customer prepayments with a significant financing component in the August quarter. Nebius’s September-quarter cash flow included a $3,434.0m increase in deferred revenue and a $3,761.8m receivables outflow. Advance payments support today’s cash while committing the provider to future service.</p>
+  <p class="note" id="cash-limitations">The common measure is operating cash less gross cash capex. NVIDIA and Nebius include the cash line for property, equipment and intangibles. CoreWeave includes capitalized internal-use software. Oracle uses its reported capex line. CoreWeave September quarter equals nine-month amounts less June six-month amounts. Annual Nebius operating cash is consolidated and includes discontinued operations.</p>
+  <div class="sources"><a id="cash-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="cash-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="cash-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="cash-crwv-june" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave 10-Q · six months ended 30 Jun 2026 · filed 12 Aug</a><a id="cash-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</section><section class="card wide" id="capital" data-mih-card aria-labelledby="capital-title">
+  <h2 id="capital-title">Assets, debt, leases and guarantees</h2>
+  <p class="meta"><span id="capital-date">Balance sheets dated Aug–Oct 2026</span> · <span id="capital-units">USD millions or billions as labelled</span></p>
+  <p id="capital-finding">NVIDIA carried the lowest recorded liabilities per dollar of assets. CoreWeave carried the highest. Conditional credit support is a second exposure to assess.</p>
+  
+  <div class="scroll" tabindex="0" role="region" aria-label="Recorded borrowings and selected commitments at latest reporting dates"><table><caption>Recorded borrowings and selected commitments at latest reporting dates</caption><thead><tr><th scope="col">Issuer</th><th scope="col">Recorded borrowings · USD m</th><th scope="col">Selected commitments or support</th></tr></thead><tbody><tr><th scope="row">NVDA</th><td>32,371</td><td>USD 118B maximum gross guarantees. USD 32B conditional neocloud commitments.</td></tr><tr><th scope="row">ORCL</th><td>125,337</td><td>USD 288B additional lease commitments outside the balance sheet at 31 Aug.</td></tr><tr><th scope="row">CRWV</th><td>46,873</td><td>USD 47.4B estimated undiscounted payments on leases yet to commence.</td></tr><tr><th scope="row">NBIS</th><td>14,190.8</td><td>USD 1,768.8m noncurrent operating lease liabilities already on the balance sheet.</td></tr></tbody></table></div><p>CoreWeave’s $46,873m includes $41,600m recourse and $5,273m non-recourse debt. The recourse split matters because pledges, project guarantees and borrower structure affect who bears a shortfall. Review maturities, available cash and borrowing terms before using a simple net-debt figure.</p>
+  <p class="note" id="capital-limitations">Borrowings are carrying amounts from the balance sheets, excluding separately classified leases where applicable. The commitment column lists selected disclosures with different scopes, dates, time horizons and triggers. Treat them separately from debt and from one another.</p>
+  <div class="sources"><a id="capital-nvda-credit" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary · commitments and guarantees · 17 Nov 2026</a><a id="capital-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="capital-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="capital-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="capital-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</section><section class="card wide" id="geography" data-mih-card aria-labelledby="geography-title">
+  <h2 id="geography-title">Country revenue and country risk</h2>
+  <p class="meta"><span id="geography-date">Fiscal years ended Dec 2025–May 2026</span> · <span id="geography-units">USD millions and %</span></p>
+  <p id="geography-finding">Revenue location, operating assets and supply-chain dependence answer different questions.</p>
+  
+  <figure class="figure" id="geo-chart" data-mih-visual aria-labelledby="geo-chart-title">
+  <h3 id="geo-chart-title">US and other reported revenue</h3>
+  <p class="meta"><span id="geo-chart-date">Fiscal years ended Dec 2025–May 2026</span> · <span id="geo-chart-units">Share of consolidated annual revenue (%)</span></p>
+  <p id="geo-chart-finding">CoreWeave had the largest US-assigned share on its disclosed contract-address basis.</p>
+  <p class="meta" id="geo-chart-instrument">NVDA, ORCL, CRWV and NBIS</p><p class="note" id="geo-chart-how_to_read">The solid segment is US-assigned revenue. The hatched segment is all remaining markets. The table below gives the country lines.</p>
+  <div class="stack-list"><div><div class="stack-label"><strong>NVDA</strong><span>US 69.3% · Remaining 30.7%</span></div><div class="stack" aria-hidden="true"><span class="first" style="width:69.287018%"></span><span class="rest" style="width:30.712982%"></span></div></div><div><div class="stack-label"><strong>ORCL</strong><span>US 59.1% · Remaining 40.9%</span></div><div class="stack" aria-hidden="true"><span class="first" style="width:59.140104%"></span><span class="rest" style="width:40.859896%"></span></div></div><div><div class="stack-label"><strong>CRWV</strong><span>US 93.6% · Remaining 6.4%</span></div><div class="stack" aria-hidden="true"><span class="first" style="width:93.568505%"></span><span class="rest" style="width:6.431495%"></span></div></div><div><div class="stack-label"><strong>NBIS</strong><span>US 64.2% · Remaining 35.8%</span></div><div class="stack" aria-hidden="true"><span class="first" style="width:64.194035%"></span><span class="rest" style="width:35.805965%"></span></div></div></div>
+  <p class="note" id="geo-chart-limitations">Percentages use consolidated annual revenue and are displayed to one decimal. Issuer definitions differ.</p>
+  <div class="sources"><a id="geo-chart-nvda-geo" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_3370">NVIDIA 10-K · geographic revenue and assets</a><a id="geo-chart-orcl-annual" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle 10-K · FY ended 31 May 2026 · filed 22 Jun</a><a id="geo-chart-crwv-geo" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm#idd1fd6cfb87c4ecf846af60aff8a7506_199">CoreWeave 10-K · geographic revenue</a><a id="geo-chart-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a></div>
+</figure><div class="scroll" tabindex="0" role="region" aria-label="Exact geographic revenue by filing"><table><caption>Exact geographic revenue by filing</caption><thead><tr><th scope="col">Issuer</th><th scope="col">Country / bucket</th><th scope="col">USD m</th><th scope="col">Share</th><th scope="col">Disclosure basis</th></tr></thead><tbody><tr><th scope="row">NVDA</th><td>United States</td><td>149,617</td><td>69.3%</td><td>Direct customer headquarters</td></tr><tr><th scope="row">↳</th><td>Taiwan</td><td>42,345</td><td>19.6%</td><td></td></tr><tr><th scope="row">↳</th><td>China incl. Hong Kong</td><td>19,677</td><td>9.1%</td><td></td></tr><tr><th scope="row">↳</th><td>Other</td><td>4,299</td><td>2.0%</td><td></td></tr><tr><th scope="row">ORCL</th><td>United States</td><td>39,835</td><td>59.1%</td><td>Generally customer location</td></tr><tr><th scope="row">↳</th><td>United Kingdom</td><td>2,816</td><td>4.2%</td><td></td></tr><tr><th scope="row">↳</th><td>Germany</td><td>1,993</td><td>3.0%</td><td></td></tr><tr><th scope="row">↳</th><td>Japan</td><td>1,870</td><td>2.8%</td><td></td></tr><tr><th scope="row">↳</th><td>Other countries</td><td>20,843</td><td>30.9%</td><td></td></tr><tr><th scope="row">CRWV</th><td>United States</td><td>4,801</td><td>93.6%</td><td>Customer address in contract</td></tr><tr><th scope="row">↳</th><td>All other countries</td><td>330</td><td>6.4%</td><td></td></tr><tr><th scope="row">NBIS</th><td>United States</td><td>340.1</td><td>64.2%</td><td>Customer location in contract</td></tr><tr><th scope="row">↳</th><td>United Kingdom</td><td>137.5</td><td>26.0%</td><td></td></tr><tr><th scope="row">↳</th><td>Rest of world</td><td>52.2</td><td>9.9%</td><td></td></tr></tbody></table></div><p>Oracle reported $102,717m of US long-lived assets under its geographic disclosure. Nebius reported $2,994.0m in the US and $2,558.8m in the Netherlands. NVIDIA’s Taiwan-addressed revenue can reflect system builders serving buyers elsewhere, while its foundry exposure still depends on Taiwan.</p>
+  <p class="note" id="geography-limitations">Country data retain the original filing categories. Direct-customer headquarters and contract address can differ from end-user and data-center locations. Asia manufacturing, export controls, power availability and permitting require separate analysis.</p>
+  <div class="sources"><a id="geography-nvda-geo" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_3370">NVIDIA 10-K · geographic revenue and assets</a><a id="geography-orcl-annual" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle 10-K · FY ended 31 May 2026 · filed 22 Jun</a><a id="geography-crwv-geo" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm#idd1fd6cfb87c4ecf846af60aff8a7506_199">CoreWeave 10-K · geographic revenue</a><a id="geography-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a></div>
+</section><section class="card wide" id="financing-loop" data-mih-card aria-labelledby="financing-loop-title">
+  <h2 id="financing-loop-title">Circular financing and counterparty risk</h2>
+  <p class="meta"><span id="financing-loop-date">Principal disclosures from Sep 2025 to Nov 2026</span> · <span id="financing-loop-units">USD and shares as labelled</span></p>
+  <p id="financing-loop-finding">One company can supply equipment, invest in the operator and agree to buy spare capacity. That can make a project financeable and tie several counterparties to the same demand forecast.</p>
+  
+  <ol>
+<li><strong>NVIDIA → CoreWeave.</strong> NVIDIA bought $2B of CoreWeave equity in January 2026. The distinct September 2025 capacity agreement originally carried a $6.3B value and provides for residual unsold capacity purchases under the contract terms. This combines ownership and a route to monetize capacity. Examine both transactions independently.</li>
+<li><strong>NVIDIA → Nebius.</strong> NVIDIA paid approximately $2B for a pre-funded warrant to acquire 21,065,396 Class A shares. The March Meta agreement uses NVIDIA Vera Rubin deployments. The equity proceeds and the end-customer contract serve different purposes.</li>
+<li><strong>NVIDIA → SB Energy campus / OpenAI.</strong> The $105B maximum is within NVIDIA’s $118B guarantee disclosure. Each phase becomes effective when its building is ready for service. The first phase was expected in fiscal 2029. Exposure falls as OpenAI makes lease payments, subject to the agreed structure.</li>
+<li><strong>Oracle → cloud customers.</strong> Customer advances and long commitments can help fund construction and shift delivery risk. Oracle disclosed $11.4B of significant-financing-component prepayments in the August quarter. The filing line does not identify every counterparty.</li>
+</ol><p><strong>What proves demand?</strong> Track cash collected from independent customers, recurring utilization and renewals after incentives expire. A genuine service, an investment and a guarantee can coexist. The public disclosures establish commercial and credit links and leave the exact amount of shared risk uncertain.</p>
+  <p class="note" id="financing-loop-limitations">Maximum exposures depend on counterparty default, completion, contract triggers and future payments. Contract values, equity proceeds, recognized revenue and credit limits measure different things.</p>
+  <div class="sources"><a id="financing-loop-nvda-credit" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary · commitments and guarantees · 17 Nov 2026</a><a id="financing-loop-crwv-capacity" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">CoreWeave 8-K · NVIDIA capacity agreement · 9 Sep 2025</a><a id="financing-loop-crwv-annual" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K · FY ended 31 Dec 2025 · filed 2 Mar 2026</a><a id="financing-loop-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a><a id="financing-loop-nbis-meta" href="https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta">Nebius · Meta infrastructure agreement · 16 Mar 2026</a><a id="financing-loop-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a></div>
+</section><section class="card wide" id="backlog" data-mih-card aria-labelledby="backlog-title">
+  <h2 id="backlog-title">Backlog, deposits and collections</h2>
+  <p class="meta"><span id="backlog-date">Disclosed RPO measurement dates shown</span> · <span id="backlog-units">USD billions and expected timing</span></p>
+  <p id="backlog-finding">Contracted demand gives an operator more visibility. The harder test is whether it can deliver service on time, collect the cash and earn above its financing cost.</p>
+  
+  <div class="scroll" tabindex="0" role="region" aria-label="Disclosed remaining performance obligations"><table><caption>Disclosed remaining performance obligations</caption><thead><tr><th scope="col">Issuer</th><th scope="col">Date</th><th scope="col">USD B</th><th scope="col">Nearest disclosed conversion window</th></tr></thead><tbody><tr><th scope="row">Oracle</th><td>31 Aug 2026</td><td>664</td><td>About 13% in the next 12 months</td></tr><tr><th scope="row">CoreWeave</th><td>30 Sep 2026</td><td>132.3</td><td>36% in the first 24 months</td></tr><tr><th scope="row">Nebius</th><td>31 Dec 2025</td><td>21.333</td><td>28% in the first 24 months</td></tr></tbody></table></div><p>CoreWeave’s two largest disclosed September-quarter revenue shares were 30% and 24%. Its filing also says $1.9B was moved from deferred revenue to customer liabilities when contracts became cancellable during the quarter. Nebius’s two largest disclosed FY2025 customer shares were 25% and 15%. A sensible monitoring pair is cash collections and the share of revenue from the two largest customers.</p>
+  <p class="note" id="backlog-limitations">RPO means remaining performance obligations. The reporting dates and delivery windows differ. The Nebius RPO shown is the audited year-end figure and precedes the March 2026 Meta announcement. Avoid adding the Meta announcement to RPO without a same-date issuer reconciliation.</p>
+  <div class="sources"><a id="backlog-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="backlog-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="backlog-crwv-annual" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K · FY ended 31 Dec 2025 · filed 2 Mar 2026</a><a id="backlog-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a><a id="backlog-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</section><section class="card wide" id="orcl" data-mih-card aria-labelledby="orcl-title">
+  <h2 id="orcl-title">Why NVIDIA over Oracle?</h2>
+  <p class="meta"><span id="orcl-date">Latest annual and quarterly filings available by 30 Nov 2026</span> · <span id="orcl-units">USD millions unless stated</span></p>
+  <p id="orcl-finding">Own the Oracle thesis if database and software support can fund an improving OCI cash return. Track realized OCI growth, cash capex, new lease commencements and operating cash before exceptional advances.</p>
+  
+  <div class="comparison"><div><h3>10 reasons to prefer NVIDIA</h3><ol><li>Scale. NVIDIA earned $215,938m in annual revenue versus Oracle’s $67,357m on the fiscal years shown.</li><li>Operating profit. NVIDIA earned $130,387m versus $20,606m, giving it more internally generated earnings to reinvest.</li><li>Operating margin. NVIDIA retained a larger share of revenue after operating expenses in both the annual and latest quarterly snapshots.</li><li>Cash after capex. NVIDIA generated $96,676m annually on the common measure while Oracle used $23,686m.</li><li>Cash investment burden. NVIDIA’s $6,042m annual cash capex was lower than Oracle’s $55,663m even with higher sales.</li><li>Recorded leverage. NVIDIA had $49,510m in annual liabilities against $206,803m of assets versus Oracle’s $218,703m against $261,759m.</li><li>Borrowings. At the latest balance-sheet dates, NVIDIA carried $32,371m in debt versus Oracle’s $125,337m in notes and other borrowings.</li><li>Deployment economics. NVIDIA can earn from shipping accelerators and networking gear while Oracle must keep commissioned cloud capacity earning over its useful life.</li><li>Multiple routes to market. NVIDIA can sell systems across hyperscalers, AI clouds and enterprises while Oracle’s largest cloud projects rely on delivery and payment from specific customers.</li><li>Ecosystem. CUDA, accelerators and networking let NVIDIA participate across deployments, including when an infrastructure operator competes on prices or utilization.</li></ol></div><div><h3>5 reasons the peer could be better</h3><ol><li>Software and support. Oracle generated $19,804m of annual software support revenue, which gives it a recurring cash base beyond new AI deployments.</li><li>Moving up the value chain. Oracle can rent compute over several years and attach database, software and applications revenue to the same relationship.</li><li>Visibility. Oracle reported $664B of remaining performance obligations, with approximately 13% expected as revenue over the next twelve months.</li><li>Customer funding. The August quarter included $11.4B of customer prepayments with a significant financing component, which reduces some upfront financing needs while creating delivery obligations.</li><li>Price and risks. Oracle could offer better shareholder returns at a sufficiently lower price if utilization and cash collections improve. NVIDIA’s guarantees and customer exposure matter in that comparison.</li></ol></div></div>
+  <p class="note" id="orcl-limitations">ORCL is an investment alternative with a different business model. Share-price, dilution and valuation can reverse a ranking based on current operating results.</p>
+  <div class="sources"><a id="orcl-nvda-annual" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K · FY ended 25 Jan 2026 · filed 25 Feb</a><a id="orcl-orcl-annual" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle 10-K · FY ended 31 May 2026 · filed 22 Jun</a><a id="orcl-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="orcl-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="orcl-nvda-credit" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary · commitments and guarantees · 17 Nov 2026</a></div>
+</section><section class="card wide" id="crwv" data-mih-card aria-labelledby="crwv-title">
+  <h2 id="crwv-title">Why NVIDIA over CoreWeave?</h2>
+  <p class="meta"><span id="crwv-date">Latest annual and quarterly filings available by 30 Nov 2026</span> · <span id="crwv-units">USD millions unless stated</span></p>
+  <p id="crwv-finding">Require a credible path to funding the fleet through collections. Follow the two largest revenue shares, recourse debt, interest expense, usable cash and unstarted leases.</p>
+  
+  <div class="comparison"><div><h3>10 reasons to prefer NVIDIA</h3><ol><li>Revenue scale. NVIDIA’s annual $215,938m exceeds CoreWeave’s $5,131m, reducing reliance on individual cluster activations for each dollar of growth.</li><li>Annual operating earnings. NVIDIA earned $130,387m while CoreWeave posted a $46m operating loss.</li><li>Quarterly operating leverage. NVIDIA’s October-quarter $77,520m operating income compares with $207m at CoreWeave in September.</li><li>Cash economics. NVIDIA’s annual cash after capex was $96,676m versus CoreWeave’s deficit of $7,251m.</li><li>Recorded balance sheet. Latest reported liabilities were $105,522m against NVIDIA assets of $372,188m and $87,456m against CoreWeave assets of $91,481m.</li><li>Financing burden. CoreWeave’s September-quarter net interest expense of $846m exceeded its $207m operating income. NVIDIA’s business generated substantial cash independently of a financing raise.</li><li>Customer concentration. Microsoft supplied about 67% of CoreWeave’s FY2025 sales. NVIDIA’s two largest direct customers together represented 36% of annual sales on its reporting basis.</li><li>Asset ownership. NVIDIA sells systems without bearing the depreciation and utilization of every rack deployed by cloud buyers.</li><li>Broader market. NVIDIA earns from hyperscalers, specialist clouds and enterprise deployments, while CoreWeave’s operating thesis is concentrated on rented infrastructure.</li><li>Technology economics. Faster accelerator upgrades can support new sales at NVIDIA and shorten the useful economic life of earlier capacity at CoreWeave.</li></ol></div><div><h3>5 reasons the peer could be better</h3><ol><li>Direct rental exposure. CoreWeave can benefit through higher billable utilization even during a period of slower incremental GPU purchases.</li><li>Backlog. CoreWeave reported $132.3B of remaining performance obligations, of which 36% was expected over the first 24 months.</li><li>Strategic support. NVIDIA’s $2B investment and its residual-capacity purchase terms offer funding and a conditional buyer for unsold capacity.</li><li>Operating leverage. CoreWeave grew September-quarter revenue from $1,365m to $3,661m. The case improves if more operating profit survives interest and capex.</li><li>Upside at the right price. A smaller equity base can amplify improving cash returns and also magnifies downside if refinancing or collections disappoint.</li></ol></div></div>
+  <p class="note" id="crwv-limitations">CRWV is an investment alternative with a different business model. Share-price, dilution and valuation can reverse a ranking based on current operating results.</p>
+  <div class="sources"><a id="crwv-nvda-annual" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K · FY ended 25 Jan 2026 · filed 25 Feb</a><a id="crwv-crwv-annual" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K · FY ended 31 Dec 2025 · filed 2 Mar 2026</a><a id="crwv-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="crwv-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="crwv-crwv-capacity" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">CoreWeave 8-K · NVIDIA capacity agreement · 9 Sep 2025</a></div>
+</section><section class="card wide" id="nbis" data-mih-card aria-labelledby="nbis-title">
+  <h2 id="nbis-title">Why NVIDIA over Nebius?</h2>
+  <p class="meta"><span id="nbis-date">Latest annual and quarterly filings available by 30 Nov 2026</span> · <span id="nbis-units">USD millions unless stated</span></p>
+  <p id="nbis-finding">Watch billable capacity, receivables conversion, normalized cash after capex and dilution from warrants and convertible debt. Read the dedicated and conditional capacity terms separately.</p>
+  
+  <div class="comparison"><div><h3>10 reasons to prefer NVIDIA</h3><ol><li>Established scale. NVIDIA generated $215,938m of annual revenue versus Nebius’s $529.8m.</li><li>Profitable operations. NVIDIA generated $130,387m of annual operating income versus a $611.7m operating loss at Nebius.</li><li>Cash after investment. NVIDIA generated $96,676m annually while Nebius used $3,681.2m on the same consolidated measure.</li><li>Quarterly cash conversion. NVIDIA generated $43,831m after cash capex while Nebius used $7,573.4m in the latest quarters shown.</li><li>Funding capacity. At the latest dates, NVIDIA had $53,512m of cash and marketable debt securities alone, while Nebius had $7,425.6m of cash and cash equivalents. The liquidity lines have different scopes.</li><li>Recorded balance sheet. NVIDIA’s latest liabilities were $105,522m against $372,188m of assets. Nebius had $26,444.9m of liabilities against $38,744.1m of assets.</li><li>Receivables exposure. Nebius’s receivables rose from $720.3m at year-end to $4,039.9m in September as it scaled. NVIDIA also saw receivables rise, with stronger cash generation after capex during the latest quarter.</li><li>Less project execution per sale. NVIDIA participates when systems ship. Nebius must also bring sites online, obtain power and fill the clusters with billable workloads.</li><li>Less exposure to one operator’s financing. NVIDIA can sell to multiple infrastructure buyers. Nebius’s own cost of capital directly affects the economics of its buildout.</li><li>Cash earnings versus investment marks. Nebius recorded a $780.6m revaluation gain through September alongside a $253.5m operating loss. NVIDIA’s lead is supported by operating profit and cash after capex.</li></ol></div><div><h3>5 reasons the peer could be better</h3><ol><li>Growth from a small base. Nebius’s September-quarter revenue increased from $146.1m to $980.8m.</li><li>Early operating improvement. Nebius moved from a $130.2m operating loss to $50.4m of operating profit in the September quarter year on year.</li><li>Anchor demand. The March Meta agreement covers approximately $12B of dedicated capacity plus a separate commitment for up to $15B of additional available capacity under the disclosed terms.</li><li>Strategic funding. NVIDIA paid approximately $2B for a pre-funded warrant, providing capital for the expansion of Nebius’s cloud platform and data centers.</li><li>Exposure to compute utilization. Nebius could outperform if it turns an expanding fleet into repeat billings at attractive incremental returns and its share price leaves room for execution risk.</li></ol></div></div>
+  <p class="note" id="nbis-limitations">NBIS is an investment alternative with a different business model. Share-price, dilution and valuation can reverse a ranking based on current operating results.</p>
+  <div class="sources"><a id="nbis-nvda-annual" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K · FY ended 25 Jan 2026 · filed 25 Feb</a><a id="nbis-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a><a id="nbis-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="nbis-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="nbis-nbis-meta" href="https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta">Nebius · Meta infrastructure agreement · 16 Mar 2026</a></div>
+</section><section class="card wide" id="decision" data-mih-card aria-labelledby="decision-title">
+  <h2 id="decision-title">What would change the investment view?</h2>
+  <p class="meta"><span id="decision-date">Research checked on 30 Nov 2026 SGT</span> · <span id="decision-units">Qualitative decision criteria</span></p>
+  <p id="decision-finding">NVIDIA leads on operating cash generation and capital efficiency. Choosing the best stock also requires a price that accounts for future growth and credit exposure.</p>
+  
+  <ul>
+<li><strong>NVIDIA.</strong> Watch collections, direct customer concentration and which guarantee phases become effective. Favor its business economics if cash after capex and collections keep pace with growth in committed exposure.</li>
+<li><strong>Oracle.</strong> Look for OCI cash generation to improve after excluding unusually large advances. Track rent obligations as new sites start to operate.</li>
+<li><strong>CoreWeave.</strong> Watch billed utilization, recourse funding, interest and loss of contract protection. A better case needs healthier collections and less reliance on new capital for existing capacity.</li>
+<li><strong>Nebius.</strong> Look for commissioned sites, repeat billings and collections from a wider customer base. Compare per-share upside after allowing for potential warrant and convertible dilution.</li>
+</ul><p>Holding several stocks in this group can leave a portfolio exposed to the same spend cycle. A slowdown from a shared buyer can pressure chip orders, utilization and refinancing at the same time.</p>
+  <p class="note" id="decision-limitations">The report compares filed business economics and selected agreements. It sets no share-price target, default probability or forecast. Financial periods and capital structures differ.</p>
+  <div class="sources"><a id="decision-nvda-credit" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary · commitments and guarantees · 17 Nov 2026</a><a id="decision-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a><a id="decision-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a><a id="decision-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a><a id="decision-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></div>
+</section>
+  </div>
+  <section class="references" id="sources">
+    <h2>Sources and methodology</h2>
+    <p id="method">All amounts are in USD and retain source precision. Percentage displays use one decimal place. Quarterly balance sheets are point-in-time. Fiscal periods are explicitly dated and differ by issuer. Recorded debt and liabilities exclude conditional amounts unless the company already recognizes them. Use the original agreements for conditions and legal scope. Equity valuation is outside this filing snapshot.</p>
+    <p class="note">Market Intel presentation V3, theme 07, with V1.2 Merged semantic colours. CoreWeave and Nebius use plain ticker labels because the merged workbook has no dedicated mappings for them.</p>
+    <ul><li><a id="register-nvda-annual" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K · FY ended 25 Jan 2026 · filed 25 Feb</a></li><li><a id="register-nvda-geo" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_3370">NVIDIA 10-K · geographic revenue and assets</a></li><li><a id="register-nvda-quarter" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA 8-K exhibit · quarter ended 25 Oct 2026 · filed 17 Nov</a></li><li><a id="register-nvda-credit" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary · commitments and guarantees · 17 Nov 2026</a></li><li><a id="register-orcl-annual" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm">Oracle 10-K · FY ended 31 May 2026 · filed 22 Jun</a></li><li><a id="register-orcl-quarter" href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm">Oracle 10-Q · quarter ended 31 Aug 2026 · filed 11 Sep</a></li><li><a id="register-crwv-annual" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K · FY ended 31 Dec 2025 · filed 2 Mar 2026</a></li><li><a id="register-crwv-geo" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm#idd1fd6cfb87c4ecf846af60aff8a7506_199">CoreWeave 10-K · geographic revenue</a></li><li><a id="register-crwv-quarter" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q · quarter ended 30 Sep 2026 · filed 12 Nov</a></li><li><a id="register-crwv-june" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm">CoreWeave 10-Q · six months ended 30 Jun 2026 · filed 12 Aug</a></li><li><a id="register-crwv-capacity" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">CoreWeave 8-K · NVIDIA capacity agreement · 9 Sep 2025</a></li><li><a id="register-nbis-annual" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm">Nebius 20-F · FY ended 31 Dec 2025 · filed 30 Apr 2026</a></li><li><a id="register-nbis-quarter" href="https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm">Nebius 6-K exhibit · quarter ended 30 Sep 2026 · filed 12 Nov</a></li><li><a id="register-nbis-meta" href="https://nebius.com/newsroom/nebius-signs-new-ai-infrastructure-agreement-with-meta">Nebius · Meta infrastructure agreement · 16 Mar 2026</a></li></ul>
+  </section>
+</main>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-033",
+  "route_rationale": "Cloud data centers and AI infrastructure capex are the common drivers of the peer comparison.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T22:01:38+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "takeaway-cash",
+    "takeaway-credit",
+    "takeaway-stock"
+  ],
+  "source_ids": [
+    "financials-nvda-annual",
+    "financials-orcl-annual",
+    "financials-crwv-annual",
+    "financials-nbis-annual",
+    "financials-nvda-quarter",
+    "financials-orcl-quarter",
+    "financials-crwv-quarter",
+    "financials-crwv-june",
+    "financials-nbis-quarter",
+    "cash-chart-nvda-quarter",
+    "cash-chart-orcl-quarter",
+    "cash-chart-crwv-quarter",
+    "cash-chart-crwv-june",
+    "cash-chart-nbis-quarter",
+    "cash-nvda-quarter",
+    "cash-orcl-quarter",
+    "cash-crwv-quarter",
+    "cash-crwv-june",
+    "cash-nbis-quarter",
+    "capital-nvda-credit",
+    "capital-nvda-quarter",
+    "capital-orcl-quarter",
+    "capital-crwv-quarter",
+    "capital-nbis-quarter",
+    "geo-chart-nvda-geo",
+    "geo-chart-orcl-annual",
+    "geo-chart-crwv-geo",
+    "geo-chart-nbis-annual",
+    "geography-nvda-geo",
+    "geography-orcl-annual",
+    "geography-crwv-geo",
+    "geography-nbis-annual",
+    "financing-loop-nvda-credit",
+    "financing-loop-crwv-capacity",
+    "financing-loop-crwv-annual",
+    "financing-loop-nbis-annual",
+    "financing-loop-nbis-meta",
+    "financing-loop-orcl-quarter",
+    "backlog-orcl-quarter",
+    "backlog-crwv-quarter",
+    "backlog-crwv-annual",
+    "backlog-nbis-annual",
+    "backlog-nbis-quarter",
+    "orcl-nvda-annual",
+    "orcl-orcl-annual",
+    "orcl-nvda-quarter",
+    "orcl-orcl-quarter",
+    "orcl-nvda-credit",
+    "crwv-nvda-annual",
+    "crwv-crwv-annual",
+    "crwv-nvda-quarter",
+    "crwv-crwv-quarter",
+    "crwv-crwv-capacity",
+    "nbis-nvda-annual",
+    "nbis-nbis-annual",
+    "nbis-nvda-quarter",
+    "nbis-nbis-quarter",
+    "nbis-nbis-meta",
+    "decision-nvda-credit",
+    "decision-nvda-quarter",
+    "decision-orcl-quarter",
+    "decision-crwv-quarter",
+    "decision-nbis-quarter",
+    "register-nvda-annual",
+    "register-nvda-geo",
+    "register-nvda-quarter",
+    "register-nvda-credit",
+    "register-orcl-annual",
+    "register-orcl-quarter",
+    "register-crwv-annual",
+    "register-crwv-geo",
+    "register-crwv-quarter",
+    "register-crwv-june",
+    "register-crwv-capacity",
+    "register-nbis-annual",
+    "register-nbis-quarter",
+    "register-nbis-meta"
+  ],
+  "limitations_id": "method",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.oracle_orcl",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.cloud_data_centres",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.oracle_orcl",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "sector.cloud_data_centres",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "cash-chart",
+      "title_id": "cash-chart-title",
+      "date_id": "cash-chart-date",
+      "units_id": "cash-chart-units",
+      "finding_id": "cash-chart-finding",
+      "limitations_id": "cash-chart-limitations",
+      "source_id": "cash-chart-nvda-quarter",
+      "kind": "chart",
+      "instrument_id": "cash-chart-instrument",
+      "how_to_read_id": "cash-chart-how_to_read"
+    },
+    {
+      "id": "geo-chart",
+      "title_id": "geo-chart-title",
+      "date_id": "geo-chart-date",
+      "units_id": "geo-chart-units",
+      "finding_id": "geo-chart-finding",
+      "limitations_id": "geo-chart-limitations",
+      "source_id": "geo-chart-nvda-geo",
+      "kind": "chart",
+      "instrument_id": "geo-chart-instrument",
+      "how_to_read_id": "geo-chart-how_to_read"
+    }
+  ],
+  "cards": [
+    {
+      "id": "financials",
+      "title_id": "financials-title",
+      "date_id": "financials-date",
+      "units_id": "financials-units",
+      "finding_id": "financials-finding",
+      "limitations_id": "financials-limitations",
+      "source_id": "financials-nvda-annual"
+    },
+    {
+      "id": "cash",
+      "title_id": "cash-title",
+      "date_id": "cash-date",
+      "units_id": "cash-units",
+      "finding_id": "cash-finding",
+      "limitations_id": "cash-limitations",
+      "source_id": "cash-nvda-quarter"
+    },
+    {
+      "id": "capital",
+      "title_id": "capital-title",
+      "date_id": "capital-date",
+      "units_id": "capital-units",
+      "finding_id": "capital-finding",
+      "limitations_id": "capital-limitations",
+      "source_id": "capital-nvda-credit"
+    },
+    {
+      "id": "geography",
+      "title_id": "geography-title",
+      "date_id": "geography-date",
+      "units_id": "geography-units",
+      "finding_id": "geography-finding",
+      "limitations_id": "geography-limitations",
+      "source_id": "geography-nvda-geo"
+    },
+    {
+      "id": "financing-loop",
+      "title_id": "financing-loop-title",
+      "date_id": "financing-loop-date",
+      "units_id": "financing-loop-units",
+      "finding_id": "financing-loop-finding",
+      "limitations_id": "financing-loop-limitations",
+      "source_id": "financing-loop-nvda-credit"
+    },
+    {
+      "id": "backlog",
+      "title_id": "backlog-title",
+      "date_id": "backlog-date",
+      "units_id": "backlog-units",
+      "finding_id": "backlog-finding",
+      "limitations_id": "backlog-limitations",
+      "source_id": "backlog-orcl-quarter"
+    },
+    {
+      "id": "orcl",
+      "title_id": "orcl-title",
+      "date_id": "orcl-date",
+      "units_id": "orcl-units",
+      "finding_id": "orcl-finding",
+      "limitations_id": "orcl-limitations",
+      "source_id": "orcl-nvda-annual"
+    },
+    {
+      "id": "crwv",
+      "title_id": "crwv-title",
+      "date_id": "crwv-date",
+      "units_id": "crwv-units",
+      "finding_id": "crwv-finding",
+      "limitations_id": "crwv-limitations",
+      "source_id": "crwv-nvda-annual"
+    },
+    {
+      "id": "nbis",
+      "title_id": "nbis-title",
+      "date_id": "nbis-date",
+      "units_id": "nbis-units",
+      "finding_id": "nbis-finding",
+      "limitations_id": "nbis-limitations",
+      "source_id": "nbis-nvda-annual"
+    },
+    {
+      "id": "decision",
+      "title_id": "decision-title",
+      "date_id": "decision-date",
+      "units_id": "decision-units",
+      "finding_id": "decision-finding",
+      "limitations_id": "decision-limitations",
+      "source_id": "decision-nvda-credit"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body>
+</html>

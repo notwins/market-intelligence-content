@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --canvas: #F9FAFC;
+  --card: #FFFFFF;
+  --panel: #F0F9F8;
+  --focus: #FAF5F0;
+  --border: #DCE2ED;
+  --ink: #122B57;
+  --muted: #456078;
+  --chart: #1C4286;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+main { width: min(74rem, 100%); margin: auto; padding: 1rem clamp(.85rem, 3vw, 2rem) 3rem; }
+a { color: var(--chart); text-underline-offset: .18em; }
+a:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--chart); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -.023em; margin: 0 0 .7rem; }
+h1 { font-size: clamp(2.1rem, 5.8vw, 4.5rem); max-width: 18ch; }
+h2 { font-size: clamp(1.35rem, 3vw, 2rem); }
+h3 { font-size: 1.12rem; }
+p { margin: .55rem 0; }
+small, .note { font-size: .875rem; color: var(--muted); }
+.hero, .card, .references { padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 1rem; background: var(--card); }
+.hero { background: var(--panel); margin: .9rem 0; }
+.hero .deck { font-size: 1.15rem; max-width: 70ch; }
+.hero .signals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; padding: 0; margin: 1rem 0; list-style: none; }
+.signals li { padding: .75rem; border-radius: .6rem; background: var(--card); border: 1px solid var(--border); }
+nav { margin: 1rem 0; }
+nav ul { padding: 0; margin: .5rem 0; list-style: none; display: flex; flex-wrap: wrap; gap: .4rem .9rem; }
+nav a { display: inline-block; padding: .25rem 0; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+.card { min-width: 0; scroll-margin-top: 1rem; }
+.wide { grid-column: 1 / -1; }
+.meta { margin: .2rem 0 .6rem; font-size: .85rem; color: var(--muted); }
+.sources { padding-top: .6rem; border-top: 1px solid var(--border); margin-top: .9rem; font-size: .84rem; }
+.sources a { display: inline-block; margin-right: .65rem; padding-block: .2rem; }
+.figure { margin: 1rem 0; padding: 1rem; border: 1px solid var(--border); border-radius: .7rem; }
+.scroll { overflow: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; }
+caption { text-align: left; font-weight: 700; padding-bottom: .5rem; }
+th, td { padding: .46rem .65rem; border-bottom: 1px solid var(--border); text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+thead th { background: var(--panel); }
+td:not(:first-child) { white-space: nowrap; }
+.stack-list { display: grid; gap: .7rem; margin: .9rem 0; }
+.stack-label { display: flex; justify-content: space-between; gap: .5rem; font-variant-numeric: tabular-nums; }
+.stack { display: flex; height: .9rem; border: 1px solid var(--chart); border-radius: .25rem; overflow: hidden; background: var(--panel); }
+.stack span { display: block; height: 100%; }
+.first, .bar-positive { background: var(--chart); }
+.rest { background: repeating-linear-gradient(135deg, var(--card) 0 4px, var(--border) 4px 7px); }
+.bar-negative { background: repeating-linear-gradient(135deg, var(--chart) 0 2px, var(--focus) 2px 5px); border: 1px solid var(--chart); }
+.bar-track { display: grid; grid-template-columns: 25% 75%; height: .9rem; align-items: stretch; }
+.bar-track div { display: flex; }
+.bar-track div:first-child { justify-content: flex-end; border-right: 1px solid var(--ink); }
+.bar-track span { display: block; height: .9rem; }
+details { border: 1px solid var(--border); border-radius: .6rem; padding: .7rem .85rem; margin: .65rem 0; }
+summary { cursor: pointer; font-weight: 700; }
+ol, ul { padding-left: 1.3rem; }
+li + li { margin-top: .3rem; }
+.signals li + li, nav li + li { margin-top: 0; }
+.comparison { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; }
+.references { margin: 1rem 0; overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .grid, .hero .signals, .comparison { grid-template-columns: 1fr; }
+  .figure { padding: .75rem; }
+}
+@media print {
+  body { font-size: 10pt; color: #172536; background: #fff; }
+  main { width: 100%; padding: 0; }
+  .grid { display: block; }
+  .card { padding: .7rem 0; border: 0; border-bottom: 1px solid #aaa; }
+  h2, h3 { break-after: avoid; }
+  .figure, table { break-inside: avoid; }
+  .scroll { overflow: visible; }
+  * { print-color-adjust: exact; }
+}
