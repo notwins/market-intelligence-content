@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mih-content-type" content="research"><meta property="og:type" content="article">
+<meta property="og:title" content="Why NVIDIA over AMD or Intel?"><meta property="og:url" content="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-direct-chip-competitors-2026-11-30/index.html">
+<meta name="description" content="Group 1 direct-chip peer comparison. Compare NVIDIA, AMD and Intel across three financial statements, revenue and country mix, valuation, and AI infrastructure financing."><title>Why NVIDIA over AMD or Intel? | Market Intelligence</title>
+<style>:root{--background:#F9FAFC;--paper:#FFFFFF;--panel:#F0F9F8;--focus:#FAF5F0;--line:#DCE2ED;--ink:#122B57;--soft:#456078;--chart:#1C4286;}
+
+*{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--background);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:auto;padding:clamp(12px,4vw,48px)}
+a{color:var(--chart);text-underline-offset:3px}
+a:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid var(--chart);outline-offset:3px}
+.hero,.panel{padding:clamp(16px,3vw,34px);margin:0 0 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.hero{background:var(--panel)}
+.kicker{font-size:.89rem;font-weight:700}
+h1,h2,h3,p{margin:0 0 .55rem}
+h1{font-size:clamp(2rem,5vw,4rem);line-height:1.07;letter-spacing:-.035em;margin:.3rem 0 .8rem}
+h2{font-size:clamp(1.3rem,2.5vw,2rem);line-height:1.2;letter-spacing:-.02em}
+h3{font-size:1.05rem;line-height:1.35}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.75rem}
+.finding{font-size:1.05rem;font-weight:650}
+.period,.guide,.source{color:var(--soft);font-size:.88rem}
+.source{overflow-wrap:anywhere}
+.table-scroll{overflow-x:auto;margin:.8rem 0}
+table{width:100%;border-collapse:collapse;font-size:.91rem;font-variant-numeric:tabular-nums}
+th,td{padding:.52rem .64rem;border-bottom:1px solid var(--line);text-align:left}
+thead th{background:var(--panel)}
+th[scope=row]{font-weight:600}
+td{min-width:3rem}
+.case,.finance-grid,.pie-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:14px 0}
+.case>div,.finance-grid>article,.mini{border:1px solid var(--line);border-radius:10px;background:var(--focus);padding:14px}
+.case>div:first-child,.mini{background:var(--panel)}
+.points{margin:.5rem 0 0;padding-inline-start:1.55rem}
+.points li{padding:.35rem .1rem;border-top:1px solid var(--line)}
+.points p{margin:.1rem 0}
+.pie{width:min(64%,125px);aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--slices));margin:10px auto 14px;border:1px solid var(--line)}
+.legend{padding:0;margin:0;list-style:none;font-size:.84rem}
+.legend li{display:grid;grid-template-columns:.62rem minmax(0,1fr) auto auto;gap:.36rem;align-items:baseline;padding:.23rem 0;border-bottom:1px solid var(--line)}
+.legend strong,.legend small{white-space:nowrap;font-variant-numeric:tabular-nums}
+.legend small{min-width:3.15rem;text-align:right;color:var(--soft)}
+.swatch{width:.62rem;height:.62rem;border:1px solid var(--soft);background:var(--swatch);border-radius:2px}
+.bar-group{margin:.8rem 0}
+.bar-row{display:grid;grid-template-columns:4.5rem 1fr 5.25rem;gap:.5rem;align-items:center;font-size:.86rem;font-variant-numeric:tabular-nums}
+.bar-row>span:last-child{text-align:right}
+.track{position:relative;display:block;height:.72rem;background:var(--panel);border-radius:3px}
+.track::after{position:absolute;content:"";left:24%;height:100%;border-left:1px solid var(--soft)}
+.track i{position:absolute;left:var(--start);width:var(--bar);height:100%;background:var(--chart);border-radius:2px}
+#why-amd,#why-intel{scroll-margin-top:20px}
+@media(max-width:520px){table{font-size:.84rem}th,td{padding:.44rem .36rem}.legend{font-size:.8rem}}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0}nav{display:none}.panel,.hero{box-shadow:none}.table-scroll{overflow:visible}}
+</style>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "The investment comparison focuses on semiconductors, including accelerators, server processors and foundries.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T22:00:54+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "article-title",
+  "takeaways": [
+    "lead",
+    "why-amd-finding",
+    "why-intel-finding",
+    "financing-finding"
+  ],
+  "source_ids": [
+    "latest-source-1",
+    "latest-source-2",
+    "latest-source-3",
+    "cash-source-1",
+    "cash-source-2",
+    "cash-source-3",
+    "cash-source-4",
+    "cash-source-5",
+    "cash-history-source-1",
+    "cash-history-source-2",
+    "cash-history-source-3",
+    "statement-history-source-1",
+    "statement-history-source-2",
+    "statement-history-source-3",
+    "business-mix-source-1",
+    "business-mix-source-2",
+    "business-mix-source-3",
+    "segment-mix-source-1",
+    "segment-mix-source-2",
+    "intel-mix-source-1",
+    "countries-source-1",
+    "countries-source-2",
+    "countries-source-3",
+    "valuation-source-1",
+    "valuation-source-2",
+    "valuation-source-3",
+    "valuation-source-4",
+    "valuation-source-5",
+    "valuation-source-6",
+    "valuation-source-7",
+    "valuation-source-8",
+    "valuation-source-9",
+    "why-amd-source-1",
+    "why-amd-source-2",
+    "why-amd-source-3",
+    "why-amd-source-4",
+    "why-amd-source-5",
+    "why-intel-source-1",
+    "why-intel-source-2",
+    "why-intel-source-3",
+    "why-intel-source-4",
+    "financing-source-1",
+    "financing-source-2",
+    "financing-source-3",
+    "financing-source-4",
+    "financing-source-5",
+    "financing-source-6",
+    "financing-source-7",
+    "financing-source-8"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.amd",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.intel_intc",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.intel_intc",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.mainland_china",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "latest",
+      "title_id": "latest-title",
+      "date_id": "latest-date",
+      "units_id": "latest-units",
+      "source_id": "latest-source-1",
+      "finding_id": "latest-finding",
+      "limitations_id": "latest-limits",
+      "kind": "table",
+      "instrument_id": "latest-instrument",
+      "how_to_read_id": "latest-read"
+    },
+    {
+      "id": "cash",
+      "title_id": "cash-title",
+      "date_id": "cash-date",
+      "units_id": "cash-units",
+      "source_id": "cash-source-1",
+      "finding_id": "cash-finding",
+      "limitations_id": "cash-limits",
+      "kind": "table",
+      "instrument_id": "cash-instrument",
+      "how_to_read_id": "cash-read"
+    },
+    {
+      "id": "cash-history",
+      "title_id": "cash-history-title",
+      "date_id": "cash-history-date",
+      "units_id": "cash-history-units",
+      "source_id": "cash-history-source-1",
+      "finding_id": "cash-history-finding",
+      "limitations_id": "cash-history-limits",
+      "kind": "chart",
+      "instrument_id": "cash-history-instrument",
+      "how_to_read_id": "cash-history-read"
+    },
+    {
+      "id": "statement-history",
+      "title_id": "statement-history-title",
+      "date_id": "statement-history-date",
+      "units_id": "statement-history-units",
+      "source_id": "statement-history-source-1",
+      "finding_id": "statement-history-finding",
+      "limitations_id": "statement-history-limits",
+      "kind": "table",
+      "instrument_id": "statement-history-instrument",
+      "how_to_read_id": "statement-history-read"
+    },
+    {
+      "id": "business-mix",
+      "title_id": "business-mix-title",
+      "date_id": "business-mix-date",
+      "units_id": "business-mix-units",
+      "source_id": "business-mix-source-1",
+      "finding_id": "business-mix-finding",
+      "limitations_id": "business-mix-limits",
+      "kind": "table",
+      "instrument_id": "business-mix-instrument",
+      "how_to_read_id": "business-mix-read"
+    },
+    {
+      "id": "segment-mix",
+      "title_id": "segment-mix-title",
+      "date_id": "segment-mix-date",
+      "units_id": "segment-mix-units",
+      "source_id": "segment-mix-source-1",
+      "finding_id": "segment-mix-finding",
+      "limitations_id": "segment-mix-limits",
+      "kind": "chart",
+      "instrument_id": "segment-mix-instrument",
+      "how_to_read_id": "segment-mix-read"
+    },
+    {
+      "id": "intel-mix",
+      "title_id": "intel-mix-title",
+      "date_id": "intel-mix-date",
+      "units_id": "intel-mix-units",
+      "source_id": "intel-mix-source-1",
+      "finding_id": "intel-mix-finding",
+      "limitations_id": "intel-mix-limits",
+      "kind": "chart",
+      "instrument_id": "intel-mix-instrument",
+      "how_to_read_id": "intel-mix-read"
+    },
+    {
+      "id": "countries",
+      "title_id": "countries-title",
+      "date_id": "countries-date",
+      "units_id": "countries-units",
+      "source_id": "countries-source-1",
+      "finding_id": "countries-finding",
+      "limitations_id": "countries-limits",
+      "kind": "chart",
+      "instrument_id": "countries-instrument",
+      "how_to_read_id": "countries-read"
+    },
+    {
+      "id": "valuation",
+      "title_id": "valuation-title",
+      "date_id": "valuation-date",
+      "units_id": "valuation-units",
+      "source_id": "valuation-source-1",
+      "finding_id": "valuation-finding",
+      "limitations_id": "valuation-limits",
+      "kind": "table",
+      "instrument_id": "valuation-instrument",
+      "how_to_read_id": "valuation-read"
+    }
+  ],
+  "cards": [
+    {
+      "id": "why-amd",
+      "title_id": "why-amd-title",
+      "date_id": "why-amd-date",
+      "units_id": "why-amd-units",
+      "source_id": "why-amd-source-1",
+      "finding_id": "why-amd-finding",
+      "limitations_id": "why-amd-limits"
+    },
+    {
+      "id": "why-intel",
+      "title_id": "why-intel-title",
+      "date_id": "why-intel-date",
+      "units_id": "why-intel-units",
+      "source_id": "why-intel-source-1",
+      "finding_id": "why-intel-finding",
+      "limitations_id": "why-intel-limits"
+    },
+    {
+      "id": "financing",
+      "title_id": "financing-title",
+      "date_id": "financing-date",
+      "units_id": "financing-units",
+      "source_id": "financing-source-1",
+      "finding_id": "financing-finding",
+      "limitations_id": "financing-limits"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body><main>
+<header class="hero">
+<p class="kicker"><a href="https://notwins.github.io/market-intelligence-hub/nvda-history.html#investment-alternatives">NVIDIA history</a> / Investment alternatives / Group 1</p>
+<h1 id="article-title">Why NVIDIA over AMD or Intel?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.amd" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22AMD%22">AMD</a><a id="mih-auto-tag-3" data-mih-semantic="ticker.intel_intc" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Intel%20%2F%20INTC%22">Intel / INTC</a><a id="mih-auto-tag-4" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-5" data-mih-semantic="sector.artificial_intelligence" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22">Artificial intelligence</a></div>
+<p id="lead" class="finding">NVIDIA leads this group on operating margins and cash generation. AMD offers a path to accelerator share gains. Intel offers a server CPU and foundry turnaround.</p>
+<p class="period"><time id="research-cutoff" datetime="2026-11-30T22:00:54+08:00">2026-11-30T22:00:54+08:00</time> · Singapore time</p>
+<nav aria-label="Report sections"><a href="#why-amd">Why not AMD?</a><a href="#why-intel">Why not Intel?</a><a href="#latest">Financials</a><a href="#countries">Country revenue</a><a href="#valuation">Valuation</a><a href="#financing">Circular financing</a></nav></header>
+<section class="panel" id="why-amd" data-mih-card>
+      <h2 id="why-amd-title">Why not AMD?</h2><p class="finding" id="why-amd-finding">NVIDIA leads today on margins, cash generation and software adoption. AMD’s strongest case is market-share gain that translates into durable <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">free cash flow</a> per diluted share.</p>
+      <p class="period"><span id="why-amd-date">As of 30 November 2026</span> · <span id="why-amd-units">Business and investment comparison</span></p>
+      <div class="case"><div><h3>10 reasons NVIDIA leads</h3><ol class="points"><li><strong>Accelerator platform scale</strong><p>NVIDIA disclosed $107.6B of quarterly Data Center revenue. AMD recorded $8.546B in its broader Data Center segment, which includes server CPUs. The size gap gives NVIDIA more room to fund a platform roadmap.</p></li><li><strong>Faster consolidated growth</strong><p>NVIDIA more than doubled its quarter’s sales year on year. AMD’s approximately 45% growth was strong from a smaller base.</p></li><li><strong>Higher gross margin</strong><p>NVIDIA retained nearly three quarters of sales after cost of revenue. It had more room to absorb price pressure or rising component costs.</p></li><li><strong>Higher operating margin</strong><p>NVIDIA had a much larger cushion after operating expenses, including R&amp;D.</p></li><li><strong>More cash kept after capex</strong><p>Nine-month FCF was $113.819B at NVIDIA versus $4.678B from AMD’s continuing operations. AMD’s latest quarter added $554M of FCF.</p></li><li><strong>Larger working-capital cushion</strong><p>NVIDIA’s current ratio was higher. This includes receivables, inventory and current securities, so it measures liquidity at the reporting date.</p></li><li><strong>Software switching costs</strong><p>CUDA and its libraries, integrations and developer tooling can make a migration costly, particularly for complex workloads already tuned for NVIDIA.</p></li><li><strong>Networking economics</strong><p>NVIDIA sells scale-up and scale-out networking alongside accelerators. Its FY2026 Data Center networking revenue alone was $31.376B.</p></li><li><strong>System-level integration</strong><p>Vera Rubin integrates CPUs, GPUs, networking and software. Validating and deploying a coordinated rack can matter more to buyers than an individual GPU benchmark.</p></li><li><strong>Better trailing price-to-cash economics</strong><p>On the dated valuation snapshot, an investor paid less per dollar of earnings and received a higher trailing FCF yield from NVIDIA.</p></li></ol></div><div><h3>5 reasons the peer could be the better investment</h3><ol class="points"><li><strong>A smaller base leaves room to win share</strong><p>AMD Data Center sales rose from $4.341B to $8.546B. Broad deployments of Instinct plus competitive performance per dollar could lift cash flow more than the trailing ratios imply.</p></li><li><strong>EPYC and a broader sales mix</strong><p>A buyer can benefit from server CPU share gains, client chips and embedded demand alongside AI accelerators. This spreads the operating thesis across more markets.</p></li><li><strong>Open software can lower switching costs</strong><p>Wider ROCm support, demonstrated across production workloads, can give customers a more practical second source. Measure developer time and utilisation alongside peak benchmark results.</p></li><li><strong>Lower reported leverage and contingent exposure</strong><p>AMD reported a lower liabilities-to-assets ratio and an $8.5B guarantee ceiling. Its smaller operating cash base and warrant exposure still matter when assessing its capacity to absorb losses.</p></li><li><strong>Concentration or valuation can flip the choice</strong><p>A material fall in NVIDIA’s margins or a significant change in relative prices could favour AMD. Look for repeat orders, pickup in FCF per share and transparent accounting for dilution.</p></li></ol></div></div><p class="guide" id="why-amd-limits">The value of a second source varies by workload. AMD’s customers’ warrants and data-centre credit support also affect the economics of the growth.</p><p class="source">Sources · <a id="why-amd-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="why-amd-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="why-amd-source-3" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary</a> · <a id="why-amd-source-4" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="why-amd-source-5" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a></p>
+    </section>
+<section class="panel" id="why-intel" data-mih-card>
+      <h2 id="why-intel-title">Why not Intel?</h2><p class="finding" id="why-intel-finding">NVIDIA offers more direct exposure to AI accelerator profits. Intel’s upside depends more on server CPU recovery and converting its foundry buildout into recurring external demand.</p>
+      <p class="period"><span id="why-intel-date">As of 30 November 2026</span> · <span id="why-intel-units">Business and investment comparison</span></p>
+      <div class="case"><div><h3>10 reasons NVIDIA leads</h3><ol class="points"><li><strong>Greater exposure to merchant AI accelerators</strong><p>NVIDIA’s Data Center business has more direct exposure to accelerated computing. Intel DCAI is strongly exposed to server CPU demand.</p></li><li><strong>Faster reported sales growth</strong><p>NVIDIA’s year-on-year revenue more than doubled while <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="ticker.intel_intc" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Intel%20%2F%20INTC%22">Intel</a>’s grew around 21%.</p></li><li><strong>Higher gross margin</strong><p>NVIDIA kept substantially more of each revenue dollar after direct costs.</p></li><li><strong>Higher operating margin</strong><p>NVIDIA converted much more sales into operating income, providing a larger buffer if prices or volumes soften.</p></li><li><strong>Stronger cash generation</strong><p>Nine-month FCF was $113.819B at NVIDIA and $1.350B at Intel after gross cash capex.</p></li><li><strong>Less capital tied up in owned factories</strong><p>NVIDIA’s fabless model reduces the factory spending it directly carries. This trades fab ownership for dependency on external manufacturing and contracted capacity.</p></li><li><strong>A larger balance-sheet cushion</strong><p>NVIDIA’s liabilities-to-assets ratio was lower and cash plus marketable debt securities exceeded its reported debt by more.</p></li><li><strong>Lower need for external equity in the comparison period</strong><p>Intel raised $22.617B net from its 2026 public offering. Equity funding can improve solvency while spreading the upside over more shares.</p></li><li><strong>A stronger accelerator ecosystem</strong><p>CUDA and NVIDIA networking give customers a connected platform across training, inference and multi-node deployments.</p></li><li><strong>Positive trailing parent earnings</strong><p>NVIDIA had positive trailing earnings and FCF. Intel’s trailing net loss complicates a P/E comparison and makes normalised earnings assumptions more important.</p></li></ol></div><div><h3>5 reasons the peer could be the better investment</h3><ol class="points"><li><strong>Intel DCAI is recovering</strong><p>Quarterly DCAI revenue grew from $4.117B to $7.318B. A durable server CPU upcycle could lift Intel’s operating leverage.</p></li><li><strong>Domestic manufacturing and packaging optionality</strong><p>Successful 18A scaling and repeat external 14A wins could raise fab utilisation and reduce reliance on Asian leading-edge supply for some workloads.</p></li><li><strong>Cash flow can improve with lower fab buildout</strong><p>Intel’s nine-month cash generation increased and gross property additions fell year on year. The test is sustained improvement after reinvestment and partner payments.</p></li><li><strong>Turnaround upside is tied to a different driver</strong><p>Investors seeking a foundry and x86 recovery can get exposure to factory yields, design wins and CPU refresh cycles. Entry valuation matters.</p></li><li><strong>NVIDIA’s financing risk can become more material</strong><p>If supported AI customers cannot independently fund the capacity they need, cash commitments or contingent guarantees can weaken NVIDIA’s cash economics even when recognised chip sales look strong.</p></li></ol></div></div><p class="guide" id="why-intel-limits">Intel Foundry’s reported segment sales include internal revenue. External revenue can also include non-recurring contracts. Judge the turnaround using repeat business and consolidated cash flow.</p><p class="source">Sources · <a id="why-intel-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="why-intel-source-2" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a> · <a id="why-intel-source-3" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary</a> · <a id="why-intel-source-4" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">Intel FY 2025 Form 10-K</a></p>
+    </section>
+<figure class="panel" id="latest" data-mih-visual>
+      <h2 id="latest-title">Three businesses, three different margins</h2><p class="finding" id="latest-finding">NVIDIA earned 66.92% on each sales dollar at the operating line, versus 21.17% for AMD and 15.27% for Intel.</p>
+      <p class="period"><span id="latest-date">September and October 2026 fiscal quarters</span> · <span id="latest-units">USD millions unless noted</span></p>
+      <p class="guide"><span id="latest-instrument">NVDA · AMD · INTC</span> · <span id="latest-read">Read down for the income statement and then the balance sheet.</span></p><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">AMD</th><th scope="col">INTC</th></tr></thead><tbody><tr><th scope="row">Quarter ended</th><td>25 Oct 2026</td><td>26 Sep 2026</td><td>26 Sep 2026</td></tr><tr><th scope="row">Revenue</th><td>115,844</td><td>13,377</td><td>16,513</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>44.68%</td><td>20.95%</td></tr><tr><th scope="row">Gross profit</th><td>86,676</td><td>7,210</td><td>7,096</td></tr><tr><th scope="row">Gross margin</th><td>74.82%</td><td>53.90%</td><td>42.97%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>2,832</td><td>2,522</td></tr><tr><th scope="row">Operating margin</th><td>66.92%</td><td>21.17%</td><td>15.27%</td></tr><tr><th scope="row">Net income to parent</th><td>65,287</td><td>2,428</td><td>3,320</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>94,812</td><td>228,574</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>26,423</td><td>97,018</td></tr><tr><th scope="row">Total equity incl. minority interests</th><td>266,666</td><td>68,389</td><td>131,556</td></tr><tr><th scope="row">Liabilities / assets</th><td>28.35%</td><td>27.87%</td><td>42.44%</td></tr><tr><th scope="row">Current ratio</th><td>4.08×</td><td>2.72×</td><td>2.21×</td></tr><tr><th scope="row">Cash and short-term investments¹</th><td>53,512</td><td>15,776</td><td>54,005</td></tr><tr><th scope="row">Reported current and long-term debt</th><td>32,371</td><td>7,079</td><td>50,134</td></tr><tr><th scope="row">Receivables</th><td>81,033</td><td>9,209</td><td>4,093</td></tr><tr><th scope="row">Inventories</th><td>39,724</td><td>11,463</td><td>13,068</td></tr><tr><th scope="row">Goodwill and reported identifiable intangibles</th><td>30,507</td><td>40,571</td><td>22,909</td></tr></tbody></table></div><p class="guide" id="latest-limits">Periods end 29 days apart. ¹ NVIDIA cash plus current marketable debt securities excludes current marketable equity securities. AMD and Intel use their reported cash plus short-term investments. Debt excludes leases. AMD and Intel liabilities equal assets less total equity.</p><p class="source">Sources · <a id="latest-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="latest-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="latest-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a></p>
+    </figure><figure class="panel" id="cash" data-mih-visual>
+      <h2 id="cash-title">Cash generation and capital spending</h2><p class="finding" id="cash-finding">NVIDIA kept $113,819 million after cash capex through its first nine months. AMD kept $4,678 million in continuing operations. Intel kept $1,350 million after gross cash additions to property and equipment.</p>
+      <p class="period"><span id="cash-date">Quarter and nine months ended 25 October or 26 September 2026, plus prior-year nine months</span> · <span id="cash-units">USD millions</span></p>
+      <p class="guide"><span id="cash-instrument">NVDA · AMD · INTC</span> · <span id="cash-read">Compare each company with its prior-year cash flow before comparing peers.</span></p><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">AMD</th><th scope="col">INTC</th></tr></thead><tbody><tr><th scope="row">Latest quarter operating cash flow</th><td>48,253</td><td>1,202</td><td>5,082</td></tr><tr><th scope="row">Latest quarter gross cash capex</th><td>4,422</td><td>648</td><td>4,219</td></tr><tr><th scope="row">Latest quarter free cash flow</th><td>43,831</td><td>554</td><td>863</td></tr><tr><th scope="row">Latest reported nine months operating cash flow</th><td>122,675</td><td>6,523</td><td>13,184</td></tr><tr><th scope="row">Latest reported nine months gross cash capex</th><td>8,856</td><td>1,845</td><td>11,834</td></tr><tr><th scope="row">Latest reported nine months free cash flow</th><td>113,819</td><td>4,678</td><td>1,350</td></tr><tr><th scope="row">Prior-year nine months operating cash flow</th><td>66,530</td><td>4,189</td><td>5,409</td></tr><tr><th scope="row">Prior-year nine months gross cash capex</th><td>4,758</td><td>752</td><td>13,651</td></tr><tr><th scope="row">Prior-year nine months free cash flow</th><td>61,772</td><td>3,437</td><td>−8,242</td></tr></tbody></table></div><p class="guide" id="cash-limits">Free cash flow (FCF) equals operating cash flow less gross cash capex. NVIDIA includes acquired intangible assets within its cash-capex line. AMD excludes the discontinued ZT manufacturing business from cash flow and capex. For AMD and Intel, latest quarter equals nine months less the first six months. Intel includes additions reported in investing and financing and does not deduct incentives or partner contributions from cash capex. FCF is before acquisitions, strategic investments and guarantee payments.</p><p class="source">Sources · <a id="cash-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="cash-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="cash-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a> · <a id="cash-source-4" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000123/amd-20260627.htm">AMD Q2 2026 Form 10-Q</a> · <a id="cash-source-5" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm">Intel Q2 2026 Form 10-Q</a></p>
+    </figure><figure class="panel" id="cash-history" data-mih-visual>
+      <h2 id="cash-history-title">Free cash flow through three fiscal years</h2><p class="finding" id="cash-history-finding">NVIDIA’s annual cash generation expanded fastest. AMD grew its cash surplus from a lower base. Intel ran cash deficits under the same gross-cash-capex lens.</p>
+      <p class="period"><span id="cash-history-date">FY2024–26 for NVIDIA and FY2023–25 for AMD and Intel</span> · <span id="cash-history-units">USD millions</span></p>
+      <p class="guide"><span id="cash-history-instrument">NVDA · AMD · INTC</span> · <span id="cash-history-read">Bars to the right of zero are cash surpluses. Bars to the left are cash deficits.</span></p><div class="bar-group"><h3>NVIDIA</h3><div class="bar-row"><span>FY 2024</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:19.45512%"></i></span><span>27,021</span></div><div class="bar-row"><span>FY 2025</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:43.81416%"></i></span><span>60,853</span></div><div class="bar-row"><span>FY 2026</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:69.60672%"></i></span><span>96,676</span></div></div><div class="bar-group"><h3>AMD</h3><div class="bar-row"><span>FY 2023</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:0.80712%"></i></span><span>1,121</span></div><div class="bar-row"><span>FY 2024</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:1.73160%"></i></span><span>2,405</span></div><div class="bar-row"><span>FY 2025</span><span class="track" aria-hidden="true"><i style="--start:24.00000%;--bar:3.97368%"></i></span><span>5,519</span></div></div><div class="bar-group"><h3>Intel</h3><div class="bar-row"><span>FY 2023</span><span class="track" aria-hidden="true"><i style="--start:13.71912%;--bar:10.28088%"></i></span><span>−14,279</span></div><div class="bar-row"><span>FY 2024</span><span class="track" aria-hidden="true"><i style="--start:11.87952%;--bar:12.12048%"></i></span><span>−16,834</span></div><div class="bar-row"><span>FY 2025</span><span class="track" aria-hidden="true"><i style="--start:18.25800%;--bar:5.74200%"></i></span><span>−7,975</span></div></div><p class="guide" id="cash-history-limits">The chart uses a single scale. Fiscal labels differ because NVIDIA closes its fiscal year in January. See exact values and dated filings in the statement history.</p><p class="source">Sources · <a id="cash-history-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="cash-history-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a> · <a id="cash-history-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">Intel FY 2025 Form 10-K</a></p>
+    </figure><figure class="panel" id="statement-history" data-mih-visual>
+      <h2 id="statement-history-title">Three years of income, cash flow and solvency</h2><p class="finding" id="statement-history-finding">NVIDIA scaled revenue while preserving operating margins. AMD’s operating margin expanded from a low base. Intel’s two most recent fiscal years had operating losses.</p>
+      <p class="period"><span id="statement-history-date">Fiscal years ending December 2023 through January 2026</span> · <span id="statement-history-units">USD millions and percentages</span></p>
+      <p class="guide"><span id="statement-history-instrument">NVDA · AMD · INTC</span> · <span id="statement-history-read">Compare fiscal-year rows for each ticker, then compare the three companies.</span></p><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table><thead><tr><th scope="col">Ticker and fiscal year end</th><th scope="col">Revenue</th><th scope="col">Gross margin</th><th scope="col">Operating margin</th><th scope="col">Operating cash flow</th><th scope="col">Gross cash capex</th><th scope="col">Free cash flow</th><th scope="col">Assets</th><th scope="col">Liabilities</th></tr></thead><tbody><tr><th scope="row">NVDA · FY 2024<br><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm">2024-01-28</a></th><td>60,922</td><td>72.72%</td><td>54.12%</td><td>28,090</td><td>1,069</td><td>27,021</td><td>65,728</td><td>22,750</td></tr><tr><th scope="row">NVDA · FY 2025<br><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm">2025-01-26</a></th><td>130,497</td><td>74.99%</td><td>62.42%</td><td>64,089</td><td>3,236</td><td>60,853</td><td>111,601</td><td>32,274</td></tr><tr><th scope="row">NVDA · FY 2026<br><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">2026-01-25</a></th><td>215,938</td><td>71.07%</td><td>60.38%</td><td>102,718</td><td>6,042</td><td>96,676</td><td>206,803</td><td>49,510</td></tr><tr><th scope="row">AMD · FY 2023<br><a href="https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm">2023-12-30</a></th><td>22,680</td><td>46.12%</td><td>1.77%</td><td>1,667</td><td>546</td><td>1,121</td><td>67,885</td><td>11,993</td></tr><tr><th scope="row">AMD · FY 2024<br><a href="https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm">2024-12-28</a></th><td>25,785</td><td>49.35%</td><td>7.37%</td><td>3,041</td><td>636</td><td>2,405</td><td>69,226</td><td>11,658</td></tr><tr><th scope="row">AMD · FY 2025<br><a href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">2025-12-27</a></th><td>34,639</td><td>49.52%</td><td>10.66%</td><td>6,493</td><td>974</td><td>5,519</td><td>76,926</td><td>13,927</td></tr><tr><th scope="row">INTC · FY 2023<br><a href="https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm">2023-12-30</a></th><td>54,228</td><td>40.04%</td><td>0.17%</td><td>11,471</td><td>25,750</td><td>−14,279</td><td>191,572</td><td>81,607</td></tr><tr><th scope="row">INTC · FY 2024<br><a href="https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm">2024-12-28</a></th><td>53,101</td><td>32.66%</td><td>−21.99%</td><td>8,288</td><td>25,122</td><td>−16,834</td><td>196,485</td><td>91,453</td></tr><tr><th scope="row">INTC · FY 2025<br><a href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">2025-12-27</a></th><td>52,853</td><td>34.77%</td><td>−4.19%</td><td>9,697</td><td>17,672</td><td>−7,975</td><td>211,429</td><td>85,069</td></tr></tbody></table></div><p class="guide" id="statement-history-limits">The annual comparisons use each issuer’s filed fiscal year. Each date links the original Form 10-K. Use the nine-month comparison for a more recent read.</p><p class="source">Sources · <a id="statement-history-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="statement-history-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a> · <a id="statement-history-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">Intel FY 2025 Form 10-K</a></p>
+    </figure><figure class="panel" id="business-mix" data-mih-visual>
+      <h2 id="business-mix-title">What each company sells into the data centre</h2><p class="finding" id="business-mix-finding">NVIDIA has the largest disclosed data-centre business. AMD’s Data Center revenue almost doubled. Intel’s external foundry business was a small part of its total foundry revenue.</p>
+      <p class="period"><span id="business-mix-date">September and October 2026 fiscal quarters</span> · <span id="business-mix-units">USD millions and year-on-year growth</span></p>
+      <p class="guide"><span id="business-mix-instrument">NVDA · AMD · INTC</span> · <span id="business-mix-read">Read the description before using the segment sizes to compare AI exposure.</span></p><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table><thead><tr><th scope="col">Disclosure</th><th scope="col">Quarter amount</th><th scope="col">YoY</th><th scope="col">What it captures</th></tr></thead><tbody><tr><th scope="row">NVIDIA Data Center</th><td>107,600¹</td><td>110%¹</td><td>Compute and networking</td></tr><tr><th scope="row">AMD Data Center</th><td>8,546</td><td>96.87%</td><td>EPYC CPUs and Instinct GPUs</td></tr><tr><th scope="row">Intel Data Center and AI</th><td>7,318</td><td>77.75%</td><td>Server products, including CPUs</td></tr><tr><th scope="row">Intel Foundry · gross segment revenue</th><td>6,697</td><td>58.13%</td><td>Mostly sales to other Intel segments</td></tr><tr><th scope="row">Intel Foundry · external revenue</th><td>411</td><td>1184.38%</td><td>Includes a non-recurring contract</td></tr><tr><th scope="row">Intel Foundry · operating loss</th><td>−1,853</td><td>—</td><td>Includes internal foundry activity</td></tr></tbody></table></div><p class="guide" id="business-mix-limits">¹ NVIDIA’s dollar value is shown at the precision of its published $107.6 billion headline. Segment scope differs. AMD and Intel include server CPUs, while NVIDIA’s grouping includes compute and networking. Intel Foundry reported revenue includes internal sales. Avoid adding it to consolidated Intel revenue.</p><p class="source">Sources · <a id="business-mix-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary</a> · <a id="business-mix-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="business-mix-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a></p>
+    </figure><figure class="panel" id="segment-mix" data-mih-visual>
+      <h2 id="segment-mix-title">How NVIDIA and AMD make their sales</h2><p class="finding" id="segment-mix-finding">NVIDIA earned about nine tenths of its latest annual revenue from Data Center compute and networking. AMD had a wider mix across Data Center, Client, Gaming and Embedded.</p>
+      <p class="period"><span id="segment-mix-date">Fiscal years ended 25 January 2026 and 27 December 2025</span> · <span id="segment-mix-units">Share of consolidated revenue and USD millions</span></p>
+      <p class="guide"><span id="segment-mix-instrument">NVDA · AMD · INTC</span> · <span id="segment-mix-read">A larger wedge means more annual revenue came from that activity.</span></p><div class="pie-grid"><div class="mini"><h3>NVIDIA</h3><p class="guide">FY2026 · end markets</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 75.1887116%,#536C9D 75.1887116% 89.7188082%,#7188AC 89.7188082% 97.1477924%,#93A4C5 97.1477924% 98.6255314%,#B3C5DE 98.6255314% 99.7133436%,#D4DEEC 99.7133436% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>Data Center compute</span><strong>75.19%</strong><small>162,361</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>Data Center networking</span><strong>14.53%</strong><small>31,376</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>Gaming</span><strong>7.43%</strong><small>16,042</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Professional visualisation</span><strong>1.48%</strong><small>3,191</small></li><li><span class="swatch" style="--swatch:#B3C5DE" aria-hidden="true"></span><span>Automotive</span><strong>1.09%</strong><small>2,349</small></li><li><span class="swatch" style="--swatch:#D4DEEC" aria-hidden="true"></span><span>OEM and other</span><strong>0.29%</strong><small>619</small></li></ul></div><div class="mini"><h3>AMD</h3><p class="guide">FY2025 · segments and product lines</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 48.0239037%,#536C9D 48.0239037% 78.7407258%,#7188AC 78.7407258% 90.0285805%,#93A4C5 90.0285805% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>Data Center</span><strong>48.02%</strong><small>16,635</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>Client</span><strong>30.72%</strong><small>10,640</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>Gaming</span><strong>11.29%</strong><small>3,910</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Embedded</span><strong>9.97%</strong><small>3,454</small></li></ul></div></div><p class="guide" id="segment-mix-limits">These are each issuer’s disclosed categories. NVIDIA reports end markets and AMD reports segment or product-line sales.</p><p class="source">Sources · <a id="segment-mix-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="segment-mix-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a></p>
+    </figure><figure class="panel" id="intel-mix" data-mih-visual>
+      <h2 id="intel-mix-title">Where Intel’s quarterly revenue came from</h2><p class="finding" id="intel-mix-finding">Intel’s client and data-centre segments accounted for most of its consolidated sales. External foundry made up only a small share.</p>
+      <p class="period"><span id="intel-mix-date">Fiscal quarter ended 26 September 2026</span> · <span id="intel-mix-units">Share of consolidated revenue and USD millions</span></p>
+      <p class="guide"><span id="intel-mix-instrument">NVDA · AMD · INTC</span> · <span id="intel-mix-read">The outside-customer foundry figure measures sales to customers outside Intel.</span></p><div class="pie-grid"><div class="mini"><h3>Intel</h3><p class="guide">Q3 2026 · consolidated revenue mix</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 49.0340943%,#536C9D 49.0340943% 93.3506934%,#7188AC 93.3506934% 95.8396415%,#93A4C5 95.8396415% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>Client Computing and Physical AI</span><strong>49.03%</strong><small>8,097</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>Data Center and AI</span><strong>44.32%</strong><small>7,318</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>External foundry</span><strong>2.49%</strong><small>411</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Other after eliminations</span><strong>4.16%</strong><small>687</small></li></ul></div></div><p class="guide" id="intel-mix-limits">Intel Products segment revenue and external Intel Foundry revenue come from Intel’s quarterly filing. Other after eliminations is the remainder of consolidated sales after those lines.</p><p class="source">Sources · <a id="intel-mix-source-1" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a></p>
+    </figure><figure class="panel" id="countries" data-mih-visual>
+      <h2 id="countries-title">Country revenue and manufacturing exposure</h2><p class="finding" id="countries-finding">U.S. exposure dominates NVIDIA’s reported geography. AMD and Intel show meaningful <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="geo.mainland_china" class="mih-colour-term" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Mainland%20China%22">China</a>, Taiwan and Singapore billing exposure.</p>
+      <p class="period"><span id="countries-date">Fiscal years ended 25 January 2026 and 27 December 2025</span> · <span id="countries-units">Share of consolidated revenue and USD millions</span></p>
+      <p class="guide"><span id="countries-instrument">NVDA · AMD · INTC</span> · <span id="countries-read">A larger wedge means more revenue was assigned to that location under the company’s reporting method.</span></p><div class="pie-grid"><div class="mini"><h3>NVIDIA</h3><p class="guide">FY2026 · customer headquarters</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 69.2870176%,#536C9D 69.2870176% 88.8968130%,#7188AC 88.8968130% 98.0091508%,#93A4C5 98.0091508% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>United States</span><strong>69.29%</strong><small>149,617</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>Taiwan</span><strong>19.61%</strong><small>42,345</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>China incl. Hong Kong</span><strong>9.11%</strong><small>19,677</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Other</span><strong>1.99%</strong><small>4,299</small></li></ul></div><div class="mini"><h3>AMD</h3><p class="guide">FY2025 · billing location</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 32.8040648%,#536C9D 32.8040648% 55.1805768%,#7188AC 55.1805768% 70.1521407%,#93A4C5 70.1521407% 82.5197032%,#B3C5DE 82.5197032% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>United States</span><strong>32.80%</strong><small>11,363</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>China incl. Hong Kong</span><strong>22.38%</strong><small>7,751</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>Taiwan</span><strong>14.97%</strong><small>5,186</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Singapore</span><strong>12.37%</strong><small>4,284</small></li><li><span class="swatch" style="--swatch:#B3C5DE" aria-hidden="true"></span><span>Other</span><strong>17.48%</strong><small>6,055</small></li></ul></div><div class="mini"><h3>Intel</h3><p class="guide">FY2025 · billing location</p><div class="pie" aria-hidden="true" style="--slices:#1C4286 0.0000000% 29.8128772%,#536C9D 29.8128772% 53.8304354%,#7188AC 53.8304354% 71.8710385%,#93A4C5 71.8710385% 86.3867709%,#B3C5DE 86.3867709% 100.0000000%"></div><ul class="legend"><li><span class="swatch" style="--swatch:#1C4286" aria-hidden="true"></span><span>United States</span><strong>29.81%</strong><small>15,757</small></li><li><span class="swatch" style="--swatch:#536C9D" aria-hidden="true"></span><span>China</span><strong>24.02%</strong><small>12,694</small></li><li><span class="swatch" style="--swatch:#7188AC" aria-hidden="true"></span><span>Singapore</span><strong>18.04%</strong><small>9,535</small></li><li><span class="swatch" style="--swatch:#93A4C5" aria-hidden="true"></span><span>Taiwan</span><strong>14.52%</strong><small>7,672</small></li><li><span class="swatch" style="--swatch:#B3C5DE" aria-hidden="true"></span><span>Other</span><strong>13.61%</strong><small>7,195</small></li></ul></div></div><p class="guide" id="countries-limits">NVIDIA classifies direct customer headquarters. AMD and Intel use customer billing location. NVIDIA estimated that 76% of FY2026 Data Center revenue from Taiwan-headquartered customers related to end customers in the United States and Europe. Compare actual chip manufacturing, packaging, power and export-licence exposure in addition to the sales geography. NVIDIA and AMD rely on third-party manufacturing. Intel owns a significant manufacturing footprint.</p><p class="source">Sources · <a id="countries-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="countries-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a> · <a id="countries-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">Intel FY 2025 Form 10-K</a></p>
+    </figure><figure class="panel" id="valuation" data-mih-visual>
+      <h2 id="valuation-title">The share price can change the answer</h2><p class="finding" id="valuation-finding">At the 27 November close, NVIDIA had a lower estimated trailing earnings multiple and higher free cash flow yield than AMD. Intel’s trailing GAAP loss makes its earnings multiple uninformative.</p>
+      <p class="period"><span id="valuation-date">27 November 2026 US close and latest reported trailing four fiscal quarters</span> · <span id="valuation-units">USD per share, USD millions, multiples and percentages</span></p>
+      <p class="guide"><span id="valuation-instrument">NVDA · AMD · INTC</span> · <span id="valuation-read">Compare current business economics with the price investors paid for each dollar of trailing cash or earnings.</span></p><div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable comparison table"><table><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">AMD</th><th scope="col">INTC</th></tr></thead><tbody><tr><th scope="row">27 November US close</th><td>$150.49</td><td>$424.54</td><td>$57.40</td></tr><tr><th scope="row">TTM net income to parent</th><td>226,257</td><td>7,619</td><td>−12,032</td></tr><tr><th scope="row">TTM free cash flow</th><td>148,723</td><td>6,760</td><td>1,617</td></tr><tr><th scope="row">Estimated price / TTM earnings</th><td>16.03×</td><td>91.16×</td><td>Loss</td></tr><tr><th scope="row">TTM free cash flow yield</th><td>4.10%</td><td>0.97%</td><td>0.54%</td></tr></tbody></table></div><p class="guide" id="valuation-limits">Estimated market capitalisation uses the 27 November close times the latest quarterly basic weighted-average shares. Estimated P/E divides that value by trailing parent net income. FCF yield divides trailing FCF by it. Trailing values equal the last fiscal year plus the latest nine months less the prior-year nine months. This is a dated historical comparison. Earnings can include unusual investment, warrant and tax effects, and the cash yield excludes investment outlays and future contingent funding.</p><p class="source">Sources · <a id="valuation-source-1" href="https://stockanalysis.com/stocks/nvda/history/?period=daily">NVDA close on 27 November</a> · <a id="valuation-source-2" href="https://stockanalysis.com/stocks/amd/history/?period=daily">AMD close on 27 November</a> · <a id="valuation-source-3" href="https://stockanalysis.com/stocks/intc/history/?period=daily">INTC close on 27 November</a> · <a id="valuation-source-4" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="valuation-source-5" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="valuation-source-6" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a> · <a id="valuation-source-7" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY 2026 Form 10-K</a> · <a id="valuation-source-8" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm">AMD FY 2025 Form 10-K</a> · <a id="valuation-source-9" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm">Intel FY 2025 Form 10-K</a></p>
+    </figure>
+<section class="panel" id="financing" data-mih-card>
+      <h2 id="financing-title">Circular financing and customer demand</h2><p class="finding" id="financing-finding">Track who funds the infrastructure and who earns cash from the end customer. A GPU shipment, an equity grant and a guarantee each affect a different part of the economics.</p>
+      <p class="period"><span id="financing-date">September and October 2026 fiscal quarters, with deal dates below</span> · <span id="financing-units">USD amounts and shares</span></p>
+      <div class="finance-grid">
+    <article><h3>NVIDIA · equity and credit support</h3><p>NVIDIA disclosed $118B in maximum gross guarantee exposure, including up to $105B for SB Energy’s Ohio campus leased to OpenAI. Guarantees activate as buildings are ready for service, with the first phase expected in FY2029. The company separately disclosed $32B of conditional neocloud commitments. OpenAI previously announced $30B from NVIDIA alongside a compute agreement.</p><p><strong>Track</strong> Cash collection, independently funded capacity, guarantee activation and counterparty health.</p></article>
+    <article><h3>AMD · warrants, guarantees and leases</h3><p>OpenAI and Meta each received warrants for up to 160 million AMD shares at $0.01, with purchase, stock-price and other conditions. AMD reported a $1.2B warrant liability and a $1.2B noncash charge primarily from its remeasurement. Qualifying customer sales can carry a revenue reduction under AMD’s accounting policy. AMD also disclosed $8.5B of maximum potential payments under guarantees, $6.2B of cloud capacity commitments and $13.3B of payments on data-centre leases yet to commence that it expects to assign or sublease.</p><p><strong>Track</strong> Warrant vesting, gross-to-net sales, dilution, cash conversion and signed subleases.</p></article>
+    <article><h3>Intel · financing the turnaround</h3><p>Intel reported the $5B NVIDIA equity placement closed in December 2025. In Q3 2026 Intel also raised $22.617B net in a public offering. The transactions bring cash to Intel and expand its share count. The key test is whether that funding generates profitable external demand and returns on fab investment.</p><p><strong>Track</strong> Foundry cash capex, recurring third-party customers, quarterly operating losses and per-share returns.</p></article>
+    </div><p class="guide" id="financing-limits">Read caps, triggers, dates, possible recoveries and the treatment in the financial statements separately. Maximum contractual exposure is a stress input. Outcomes depend on whether and when agreements become effective and whether counterparties perform.</p><p class="source">Sources · <a id="financing-source-1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA FY2027 Q3 SEC-filed earnings exhibit</a> · <a id="financing-source-2" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 Form 10-Q</a> · <a id="financing-source-3" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm">Intel Q3 2026 Form 10-Q</a> · <a id="financing-source-4" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary</a> · <a id="financing-source-5" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm#:~:text=In%20October%202025%2C%20we%20entered%20into%20a%20product%20purchase%20agreement">AMD OpenAI agreement and warrant</a> · <a id="financing-source-6" href="https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000045/0000002488-26-000045.pdf">AMD and Meta announcement</a> · <a id="financing-source-7" href="https://openai.com/index/scaling-ai-for-everyone/">OpenAI funding announcement</a> · <a id="financing-source-8" href="https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm#:~:text=Private%20Placement%20Share%20Sale%20to%20NVIDIA">Intel offering and strategic private placement</a></p>
+    </section>
+<section class="panel" id="watch"><h2>What would change the decision?</h2><p><strong>NVIDIA</strong> leads if the goal is cash-generative exposure to AI accelerators. Watch whether cash collections keep up with sales and how much credit support activates.</p><p><strong>AMD</strong> becomes more attractive if accelerator deployments turn into repeat business and faster FCF growth per diluted share. Compare production utilisation, migrations and verified customer payments.</p><p><strong>Intel</strong> makes sense as a distinct foundry and server CPU turnaround thesis if third-party bookings recur, foundry losses narrow and cash stays positive after property additions.</p><p id="limits">The financial comparison uses reported figures at different fiscal dates. Customer country is a reporting proxy and segment definitions differ. The valuation uses one historical close and approximate share counts. Per-share outcomes depend on the entry price, operating results and financing.</p><p>Exact underlying Hub statement series · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA income, balance sheet and cash flow</a> · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/amd.json">AMD income, balance sheet and cash flow</a> · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/intc.json">INTC income, balance sheet and cash flow</a> · <a href="https://notwins.github.io/market-intelligence-hub/nvda-history.html#statement-comparisons">Compare in Market Intel</a></p></section>
+</main></body></html>
