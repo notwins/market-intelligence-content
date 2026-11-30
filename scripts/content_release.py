@@ -6,7 +6,7 @@ from research_feed import ROOT,read,canonical,require,compile_feed,digest
 from import_hourly_news import validate,merge,empty_feed
 from public_data_projection import private_url
 from verify_research_destinations import verify_staged
-from archive_navigation import decorate, restore
+from archive_navigation import NVDA_LAYMAN_EDITION, NVDA_TECHNICAL_EDITION, decorate, restore
 import read_ups
 
 BASE='https://notwins.github.io/market-intelligence-content/'
@@ -105,9 +105,11 @@ def build(output,repo=ROOT):
     (output/'data/delivery.json').write_bytes(canonical({'schema_version':1,'source_revision':revision,'research_revision':feed['revision'],'hourly_cutoff':news['editions'][0]['cutoff'] if news['editions'] else None}))
     subprocess.run(['node',str(repo/'scripts/render_content_index.cjs'),str(output)],check=True)
     pages = sorted(output.rglob('*.html'))
+    nvda_original = output/'research'/NVDA_TECHNICAL_EDITION/'index.html'
+    nvda_layman_available = (output/'research'/NVDA_LAYMAN_EDITION/'index.html').is_file()
     for page in pages:
         original = page.read_bytes()
-        page.write_bytes(decorate(original))
+        page.write_bytes(decorate(original, nvda_layman_entry=nvda_layman_available and page == nvda_original))
         require(restore(page.read_bytes()) == original, 'Archive navigation changed content: '+str(page.relative_to(output)))
     verify_staged(output, source_site=site, archive_navigation=True)
     return {'result':'passed','reports':len(feed['records']),'hourly_editions':len(news['editions']),

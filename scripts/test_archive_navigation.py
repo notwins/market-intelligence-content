@@ -1,6 +1,6 @@
 import unittest
 
-from archive_navigation import NAVIGATION, decorate, restore
+from archive_navigation import NAVIGATION, NVDA_LAYMAN_ENTRY, decorate, restore
 
 
 class ArchiveNavigationTests(unittest.TestCase):
@@ -23,3 +23,12 @@ class ArchiveNavigationTests(unittest.TestCase):
                     restore(altered)
         with self.assertRaises(ValueError):
             decorate(decorate(original))
+
+    def test_nvda_layman_entry_restores_the_exact_original(self):
+        original = b'<head><title>Technical report</title></head><main id="sources">Sources</main>'
+        published = decorate(original, nvda_layman_entry=True)
+        self.assertNotIn(NVDA_LAYMAN_ENTRY, decorate(original))
+        self.assertIn(NVDA_LAYMAN_ENTRY + NAVIGATION, published)
+        self.assertEqual(restore(published), original)
+        with self.assertRaises(ValueError):
+            restore(published.replace(NVDA_LAYMAN_ENTRY, b'', 1) + NVDA_LAYMAN_ENTRY)
