@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ten head-to-head reports compare NVIDIA, Microsoft, Alphabet, Amazon and Meta using financial statements, geographic revenue, cash spending and AI monetisation.">
+<meta name="mih-content-type" content="research">
+<meta property="og:type" content="article">
+<title>Group 6 | Who earns the cash from AI? | Market Intelligence</title>
+<link rel="stylesheet" href="report.css">
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-033",
+  "route_rationale": "The comparison focuses on AI accelerators, cloud capacity and cash capex across major cloud and advertising buyers.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T22:01:57+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "article-title",
+  "takeaways": [
+    "cash-takeaway",
+    "cloud-takeaway",
+    "decision-takeaway"
+  ],
+  "source_ids": [
+    "cash-chart-source",
+    "quarterly-data-source",
+    "engines-source",
+    "geo-chart-source",
+    "nvda-funding-source",
+    "openai-funding-source",
+    "msft-funding-source",
+    "amzn-funding-source",
+    "nvda-msft-source",
+    "nvda-googl-source",
+    "nvda-amzn-source",
+    "nvda-meta-source",
+    "msft-googl-source",
+    "msft-amzn-source",
+    "msft-meta-source",
+    "googl-amzn-source",
+    "googl-meta-source",
+    "amzn-meta-source",
+    "maia-source",
+    "trainium-source",
+    "tpu-source",
+    "meta-ad-source"
+  ],
+  "limitations_id": "research-limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.microsoft_msft",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.alphabet_googl",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.amazon_amzn",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.meta_meta",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.alphabet_googl",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "ticker.amazon_amzn",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "cash-chart",
+      "title_id": "cash-chart-title",
+      "date_id": "cash-chart-date",
+      "units_id": "cash-chart-units",
+      "source_id": "cash-chart-source",
+      "finding_id": "cash-chart-finding",
+      "limitations_id": "cash-chart-limitations",
+      "kind": "chart",
+      "instrument_id": "cash-chart-instrument",
+      "how_to_read_id": "cash-chart-read"
+    },
+    {
+      "id": "quarterly-data",
+      "title_id": "quarterly-data-title",
+      "date_id": "quarterly-data-date",
+      "units_id": "quarterly-data-units",
+      "source_id": "quarterly-data-source",
+      "finding_id": "quarterly-data-finding",
+      "limitations_id": "quarterly-data-limitations",
+      "kind": "table",
+      "instrument_id": "quarterly-data-instrument",
+      "how_to_read_id": "quarterly-data-read"
+    },
+    {
+      "id": "engines",
+      "title_id": "engines-title",
+      "date_id": "engines-date",
+      "units_id": "engines-units",
+      "source_id": "engines-source",
+      "finding_id": "engines-finding",
+      "limitations_id": "engines-limitations",
+      "kind": "table",
+      "instrument_id": "engines-instrument",
+      "how_to_read_id": "engines-read"
+    },
+    {
+      "id": "geo-chart",
+      "title_id": "geo-chart-title",
+      "date_id": "geo-chart-date",
+      "units_id": "geo-chart-units",
+      "source_id": "geo-chart-source",
+      "finding_id": "geo-chart-finding",
+      "limitations_id": "geo-chart-limitations",
+      "kind": "chart",
+      "instrument_id": "geo-chart-instrument",
+      "how_to_read_id": "geo-chart-read"
+    }
+  ],
+  "cards": [
+    {
+      "id": "nvda-msft",
+      "title_id": "nvda-msft-title",
+      "date_id": "nvda-msft-date",
+      "units_id": "nvda-msft-units",
+      "source_id": "nvda-msft-source",
+      "finding_id": "nvda-msft-finding",
+      "limitations_id": "nvda-msft-limitations"
+    },
+    {
+      "id": "nvda-googl",
+      "title_id": "nvda-googl-title",
+      "date_id": "nvda-googl-date",
+      "units_id": "nvda-googl-units",
+      "source_id": "nvda-googl-source",
+      "finding_id": "nvda-googl-finding",
+      "limitations_id": "nvda-googl-limitations"
+    },
+    {
+      "id": "nvda-amzn",
+      "title_id": "nvda-amzn-title",
+      "date_id": "nvda-amzn-date",
+      "units_id": "nvda-amzn-units",
+      "source_id": "nvda-amzn-source",
+      "finding_id": "nvda-amzn-finding",
+      "limitations_id": "nvda-amzn-limitations"
+    },
+    {
+      "id": "nvda-meta",
+      "title_id": "nvda-meta-title",
+      "date_id": "nvda-meta-date",
+      "units_id": "nvda-meta-units",
+      "source_id": "nvda-meta-source",
+      "finding_id": "nvda-meta-finding",
+      "limitations_id": "nvda-meta-limitations"
+    },
+    {
+      "id": "msft-googl",
+      "title_id": "msft-googl-title",
+      "date_id": "msft-googl-date",
+      "units_id": "msft-googl-units",
+      "source_id": "msft-googl-source",
+      "finding_id": "msft-googl-finding",
+      "limitations_id": "msft-googl-limitations"
+    },
+    {
+      "id": "msft-amzn",
+      "title_id": "msft-amzn-title",
+      "date_id": "msft-amzn-date",
+      "units_id": "msft-amzn-units",
+      "source_id": "msft-amzn-source",
+      "finding_id": "msft-amzn-finding",
+      "limitations_id": "msft-amzn-limitations"
+    },
+    {
+      "id": "msft-meta",
+      "title_id": "msft-meta-title",
+      "date_id": "msft-meta-date",
+      "units_id": "msft-meta-units",
+      "source_id": "msft-meta-source",
+      "finding_id": "msft-meta-finding",
+      "limitations_id": "msft-meta-limitations"
+    },
+    {
+      "id": "googl-amzn",
+      "title_id": "googl-amzn-title",
+      "date_id": "googl-amzn-date",
+      "units_id": "googl-amzn-units",
+      "source_id": "googl-amzn-source",
+      "finding_id": "googl-amzn-finding",
+      "limitations_id": "googl-amzn-limitations"
+    },
+    {
+      "id": "googl-meta",
+      "title_id": "googl-meta-title",
+      "date_id": "googl-meta-date",
+      "units_id": "googl-meta-units",
+      "source_id": "googl-meta-source",
+      "finding_id": "googl-meta-finding",
+      "limitations_id": "googl-meta-limitations"
+    },
+    {
+      "id": "amzn-meta",
+      "title_id": "amzn-meta-title",
+      "date_id": "amzn-meta-date",
+      "units_id": "amzn-meta-units",
+      "source_id": "amzn-meta-source",
+      "finding_id": "amzn-meta-finding",
+      "limitations_id": "amzn-meta-limitations"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Market Intelligence research review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<main><header class="hero">
+<p class="eyebrow"><a href="https://notwins.github.io/market-intelligence-hub/nvda-history.html#investment-alternatives">NVIDIA History / Investment Alternatives</a></p>
+<h1 id="article-title">Who earns the cash from AI?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.microsoft_msft" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Microsoft%20%2F%20MSFT%22">Microsoft / MSFT</a><a id="mih-auto-tag-3" data-mih-semantic="ticker.alphabet_googl" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Alphabet%20%2F%20GOOGL%22">Alphabet / GOOGL</a><a id="mih-auto-tag-4" data-mih-semantic="ticker.amazon_amzn" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Amazon%20%2F%20AMZN%22">Amazon / AMZN</a><a id="mih-auto-tag-5" data-mih-semantic="ticker.meta_meta" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Meta%20%2F%20META%22">Meta / META</a></div>
+<p class="lede">Group 6 compares NVIDIA, Microsoft, Alphabet, Amazon and Meta across ten head-to-head reports.</p>
+<p class="muted" id="research-cutoff">Research checked on 30 November 2026 SGT · <time datetime="2026-11-30T22:01:57+08:00">2026-11-30T22:01:57+08:00</time></p>
+</header>
+<section class="panel synthesis" id="group-takeaways" aria-labelledby="synthesis-heading">
+<h2 id="synthesis-heading">NVIDIA leads on cash retained this quarter</h2>
+<p class="finding" id="cash-takeaway">NVIDIA generated $43,831m after cash <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">capex</a>, the highest in the group. Microsoft produced the most cash from operations at $58,000m and retained $18,633m after cash capex.</p>
+<p id="cloud-takeaway">Amazon’s AWS and Alphabet’s Google Cloud both reported positive segment operating income. Meta monetises AI mainly through its existing ads business. The five issuers do not disclose a comparable AI-only profit measure.</p>
+<p id="decision-takeaway">A portfolio that owns the infrastructure supplier and its customers can still depend on the same capex cycle. Check the price paid, independently funded demand and the cash each business can keep after investment.</p>
+</section>
+<nav id="matchups" class="panel" aria-labelledby="matchups-heading">
+<h2 id="matchups-heading">Ten peer reports</h2>
+<ul class="jumps">
+<li><a href="#nvda-msft">NVDA vs MSFT</a></li>
+<li><a href="#nvda-googl">NVDA vs GOOGL</a></li>
+<li><a href="#nvda-amzn">NVDA vs AMZN</a></li>
+<li><a href="#nvda-meta">NVDA vs META</a></li>
+<li><a href="#msft-googl">MSFT vs GOOGL</a></li>
+<li><a href="#msft-amzn">MSFT vs AMZN</a></li>
+<li><a href="#msft-meta">MSFT vs META</a></li>
+<li><a href="#googl-amzn">GOOGL vs AMZN</a></li>
+<li><a href="#googl-meta">GOOGL vs META</a></li>
+<li><a href="#amzn-meta">AMZN vs META</a></li>
+</ul></nav>
+<figure class="panel" id="cash-chart" data-mih-visual>
+<h2 id="cash-chart-title">Cash left after gross cash capex</h2>
+<p class="finding" id="cash-chart-finding">Two companies retained positive cash on this measure. Three spent more in cash capex than operations generated.</p>
+<p id="cash-chart-instrument" class="muted">NVDA · MSFT · GOOGL · AMZN · META</p>
+<p id="cash-chart-date" class="muted">Quarter ended 30 Sep 2026, except NVIDIA on 25 Oct 2026</p>
+<p id="cash-chart-units" class="muted">USD millions per quarter</p>
+<p id="cash-chart-read" class="muted">Bars to the right of zero show cash retained. Hatched bars to the left show the cash shortfall.</p>
+<div class="cash-row"><strong>NVDA</strong><div class="cash-scale" aria-hidden="true"><span class="cash-bar positive" style="width:43.831000%"></span></div><span>43,831</span></div>
+<div class="cash-row"><strong>MSFT</strong><div class="cash-scale" aria-hidden="true"><span class="cash-bar positive" style="width:18.633000%"></span></div><span>18,633</span></div>
+<div class="cash-row"><strong>GOOGL</strong><div class="cash-scale" aria-hidden="true"><span class="cash-bar negative" style="width:9.065000%"></span></div><span>−9,065</span></div>
+<div class="cash-row"><strong>AMZN</strong><div class="cash-scale" aria-hidden="true"><span class="cash-bar negative" style="width:34.837000%"></span></div><span>−34,837</span></div>
+<div class="cash-row"><strong>META</strong><div class="cash-scale" aria-hidden="true"><span class="cash-bar negative" style="width:1.156000%"></span></div><span>−1,156</span></div>
+<div class="axis" aria-hidden="true"><span>−50,000</span><span>0</span><span>50,000</span></div>
+<figcaption class="caption" id="cash-chart-limitations">Operating cash flow minus gross cash purchases of capital assets. Excludes noncash additions and finance lease principal. NVIDIA groups property, equipment and intangible purchases.</figcaption>
+<p class="sources"><a id="cash-chart-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVDA earnings materials</a> · <a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast">MSFT earnings materials</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">GOOGL earnings materials</a> · <a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">AMZN earnings materials</a> · <a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">META earnings materials</a></p></figure>
+<section class="panel" id="quarterly-data" data-mih-visual>
+<h2 id="quarterly-data-title">Exact financial comparison</h2>
+<p id="quarterly-data-finding" class="finding">NVIDIA’s operating income leads the group. Amazon has the largest reported asset base.</p>
+<p class="muted" id="quarterly-data-instrument">NVDA · MSFT · GOOGL · AMZN · META</p>
+<p id="quarterly-data-date" class="muted">NVDA Q3 FY2027, ended 2026-10-25 · MSFT Q1 FY2027, ended 2026-09-30 · GOOGL Q3 2026, ended 2026-09-30 · AMZN Q3 2026, ended 2026-09-30 · META Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="quarterly-data-units">USD millions unless shown as a percentage.</p>
+<p id="quarterly-data-read">Read the dates at the top before comparing entries. Income and cash flows cover the quarter. Assets and liabilities are quarter-end balances.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Five company exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">NVDA<br>2026-10-25</th><th scope="col">MSFT<br>2026-09-30</th><th scope="col">GOOGL<br>2026-09-30</th><th scope="col">AMZN<br>2026-09-30</th><th scope="col">META<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>115,844</td><td>92,279</td><td>127,577</td><td>201,944</td><td>64,601</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>18.80%</td><td>24.65%</td><td>12.09%</td><td>26.07%</td></tr><tr><th scope="row">Gross profit¹</th><td>86,676</td><td>62,559</td><td>76,158</td><td>107,371</td><td>51,232</td></tr><tr><th scope="row">Gross margin¹</th><td>74.82%</td><td>67.79%</td><td>59.70%</td><td>53.17%</td><td>79.31%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>45,915</td><td>40,576</td><td>28,076</td><td>12,988</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>66.92%</td><td>49.76%</td><td>31.81%</td><td>13.90%</td><td>20.10%</td></tr><tr><th scope="row">Net income</th><td>65,287</td><td>36,629</td><td>26,468</td><td>20,685</td><td>9,860</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>58,000</td><td>42,290</td><td>42,422</td><td>32,786</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>39,367</td><td>51,355</td><td>77,259</td><td>33,942</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>43,831</td><td>18,633</td><td>−9,065</td><td>−34,837</td><td>−1,156</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>779,403</td><td>1,003,312</td><td>1,243,390</td><td>478,836</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>308,894</td><td>325,763</td><td>629,789</td><td>206,450</td></tr><tr><th scope="row">Total equity</th><td>266,666</td><td>470,509</td><td>677,549</td><td>613,601</td><td>272,386</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>28.35%</td><td>39.63%</td><td>32.47%</td><td>50.65%</td><td>43.11%</td></tr><tr><th scope="row">Cash and equivalents</th><td>29,089</td><td>20,281</td><td>56,334</td><td>55,783</td><td>11,222</td></tr></tbody></table></div>
+<p class="muted" id="quarterly-data-limitations">¹ Gross profit for <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="ticker.alphabet_googl" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Alphabet%20%2F%20GOOGL%22">Alphabet</a>, <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="ticker.amazon_amzn" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Amazon%20%2F%20AMZN%22">Amazon</a> and Meta is calculated from revenue less reported cost of revenue or sales. Cost classifications differ. Amazon liabilities are calculated from assets less equity. Meta’s earnings release reports $32,786m in operating cash, $1m above the subtraction of rounded year-to-date filing totals. Its own free cash flow also deducts $964m in finance lease principal.</p>
+<p class="sources"><a id="quarterly-data-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA SEC earnings exhibit, 17 Nov 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">MSFT Form 10-Q, 28 Oct 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">GOOGL Form 10-Q, 29 Oct 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">AMZN Form 10-Q, 30 Oct 2026</a> · <a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">META Form 10-Q</a></p></section>
+<section class="panel" id="engines" data-mih-visual>
+<h2 id="engines-title">How each business earns revenue today</h2>
+<p class="finding" id="engines-finding">NVIDIA monetises system deliveries, the clouds charge for usage, and Alphabet and Meta also earn through advertising.</p>
+<p class="muted" id="engines-instrument">Five consolidated issuers and selected business lines</p>
+<p class="muted" id="engines-date">Quarter ended 30 Sep 2026, except NVIDIA on 25 Oct 2026</p>
+<p class="muted" id="engines-units">USD millions unless shown as billions.</p>
+<p id="engines-read">Read each row as a window into the business. A cloud product line, a segment and a revenue category can have different boundaries.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Selected revenue and profit disclosures"><table>
+<thead><tr><th scope="col">Company</th><th scope="col">Reported revenue</th><th scope="col">Reported operating income</th></tr></thead>
+<tbody>
+<tr><th scope="row">NVDA</th><td>Data Center $107.6B</td><td>Data Center market platform undisclosed</td></tr>
+<tr><th scope="row">MSFT</th><td>Azure $33,165m · Microsoft 365 cloud $27,778m</td><td>Agents and Infra $40,558m</td></tr>
+<tr><th scope="row">GOOGL</th><td>Google Cloud $30,709m · Search &amp; other $63,350m</td><td>Google Cloud $11,121m</td></tr>
+<tr><th scope="row">AMZN</th><td>AWS $45,984m</td><td>AWS $17,773m</td></tr>
+<tr><th scope="row">META</th><td>Advertising $63,061m</td><td>Family of Apps $17,117m</td></tr>
+</tbody>
+</table></div>
+<p class="muted" id="engines-limitations">Data Center is an NVIDIA market platform. Agents and Infra includes more than Azure. Family of Apps includes more than advertising. Display precision follows the cited disclosures. AI-only revenue and margins remain undisclosed on a consistent basis.</p>
+<p class="sources"><a id="engines-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVDA business disclosure</a> · <a href="https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast">MSFT business disclosure</a> · <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">GOOGL business disclosure</a> · <a href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">AMZN business disclosure</a> · <a href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">META business disclosure</a></p></section>
+<figure class="panel" id="geo-chart" data-mih-visual>
+<h2 id="geo-chart-title">Where the companies book revenue</h2>
+<p id="geo-chart-finding" class="finding">The first bucket is the largest for each issuer. Meta combines the US and Canada, and each company uses its own geographic basis.</p>
+<p class="muted" id="geo-chart-instrument">NVDA · MSFT · GOOGL · AMZN · META</p>
+<p class="muted" id="geo-chart-date">Latest reported quarter where available. Amazon uses FY2025 for its country breakdown.</p>
+<p class="muted" id="geo-chart-units">Share of each geographic subtotal. Exact amounts in USD millions.</p>
+<p class="muted" id="geo-chart-read">The blocks follow the order of the labels below each bar. The full bar represents the geographic subtotal.</p>
+<div class="geo"><strong>NVDA</strong><div><div class="stack" aria-hidden="true"><span style="flex: 72899"></span><span style="flex: 30295"></span><span style="flex: 11050"></span><span style="flex: 1600"></span></div><p class="geo-text">United States 72,899 (62.93%) · Taiwan 30,295 (26.15%) · China including Hong Kong 11,050 (9.54%) · Other 1,600 (1.38%)</p><p class="geo-text">Direct customer headquarters. <a id="geo-chart-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">25 Oct 2026 disclosure</a>.</p></div></div>
+<div class="geo"><strong>MSFT</strong><div><div class="stack" aria-hidden="true"><span style="flex: 49459"></span><span style="flex: 42820"></span></div><p class="geo-text">United States 49,459 (53.60%) · Other countries 42,820 (46.40%)</p><p class="geo-text">Customer location with specified OEM and multinational billing exceptions. <a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">30 Sep 2026 disclosure</a>.</p></div></div>
+<div class="geo"><strong>GOOGL</strong><div><div class="stack" aria-hidden="true"><span style="flex: 67681"></span><span style="flex: 32695"></span><span style="flex: 19906"></span><span style="flex: 7101"></span></div><p class="geo-text">United States 67,681 (53.13%) · EMEA 32,695 (25.67%) · Asia-Pacific 19,906 (15.63%) · Other Americas 7,101 (5.57%)</p><p class="geo-text">Customer address. The geographic subtotal excludes $194m of hedging gains. <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">30 Sep 2026 disclosure</a>.</p></div></div>
+<div class="geo"><strong>AMZN</strong><div><div class="stack" aria-hidden="true"><span style="flex: 489657"></span><span style="flex: 45900"></span><span style="flex: 43212"></span><span style="flex: 30688"></span><span style="flex: 107467"></span></div><p class="geo-text">United States 489,657 (68.30%) · Germany 45,900 (6.40%) · United Kingdom 43,212 (6.03%) · Japan 30,688 (4.28%) · Rest of world 107,467 (14.99%)</p><p class="geo-text">Country-focused stores or AWS selling entity. Annual period provides the country breakdown. <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm#i9e7c0f1183ed47abbb1f061fe4864e14_334">31 Dec 2025 (FY) disclosure</a>.</p></div></div>
+<div class="geo"><strong>META</strong><div><div class="stack" aria-hidden="true"><span style="flex: 26217"></span><span style="flex: 14023"></span><span style="flex: 16993"></span><span style="flex: 7368"></span></div><p class="geo-text">United States and Canada 26,217 (40.58%) · Europe 14,023 (21.71%) · Asia-Pacific 16,993 (26.30%) · Rest of world 7,368 (11.41%)</p><p class="geo-text">Customer address, as presented in Note 2. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">30 Sep 2026 disclosure</a>.</p></div></div>
+<figcaption id="geo-chart-limitations" class="caption">Billing and customer address data can differ from where a product is used or made. Alphabet’s chart excludes the separate hedge line. Countries within disclosed regional aggregates cannot be derived. Check manufacturing locations, cloud regions and local rules separately.</figcaption>
+</figure>
+<section class="panel" id="funding" aria-labelledby="funding-title">
+<h2 id="funding-title">When the supplier also funds the customer</h2>
+<p>Check who ultimately pays for the compute. Equity investments, usage commitments, credit guarantees and recognised revenue are distinct. They can have different dates, triggers and cash outcomes.</p>
+<ul class="funding">
+<li><strong>NVIDIA.</strong> The issuer’s October-quarter commentary disclosed $118B in maximum gross guarantee exposure, including $105B of SB Energy credit support, and separately noted $32B of conditional neocloud commitments. OpenAI announced $30B from NVIDIA in its February 2026 funding round. A guarantee cap represents contingent exposure as defined by contract. The use of cash and accounting liability depend on the terms. <a id="nvda-funding-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Quarterly CFO commentary</a> · <a id="openai-funding-source" href="https://openai.com/index/scaling-ai-for-everyone/">OpenAI funding announcement</a></li>
+<li><strong>Microsoft.</strong> Microsoft is an OpenAI shareholder and remains its primary cloud partner under the April amendment. Compare its equity return and reported investment gain or loss with services performed and cash actually collected. <a id="msft-funding-source" href="https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/">Microsoft agreement</a></li>
+<li><strong>Amazon.</strong> OpenAI announced $50B of intended Amazon investment and an expansion of its AWS agreement by $100B over eight years. Follow funding conditions and track how signed commitments convert into service consumption and cash. <a id="amzn-funding-source" href="https://openai.com/index/amazon-partnership/">OpenAI–Amazon agreement</a></li>
+</ul>
+<p>For Alphabet and Meta, the analysis focuses on capital returned from cloud, search and advertising. The absence of a quantified financing loop in this comparison does not establish the absence of counterparty or off-balance-sheet exposure.</p>
+</section>
+<article class="pair" id="nvda-msft" data-mih-card>
+<h2 id="nvda-msft-title">NVIDIA vs Microsoft</h2>
+<p class="eyebrow">Sell AI infrastructure or monetise it through enterprise software?</p>
+<p class="finding" id="nvda-msft-finding">NVIDIA retained more cash after capex. Microsoft generated more operating cash and sells AI through Azure and Microsoft 365.</p>
+<p id="nvda-msft-date" class="muted">NVDA Q3 FY2027, ended 2026-10-25 · MSFT Q1 FY2027, ended 2026-09-30</p>
+<p class="muted" id="nvda-msft-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="NVIDIA vs Microsoft exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">NVDA<br>2026-10-25</th><th scope="col">MSFT<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>115,844</td><td>92,279</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>18.80%</td></tr><tr><th scope="row">Gross profit¹</th><td>86,676</td><td>62,559</td></tr><tr><th scope="row">Gross margin¹</th><td>74.82%</td><td>67.79%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>45,915</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>66.92%</td><td>49.76%</td></tr><tr><th scope="row">Net income</th><td>65,287</td><td>36,629</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>58,000</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>39,367</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>43,831</td><td>18,633</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>779,403</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>308,894</td></tr><tr><th scope="row">Total equity</th><td>266,666</td><td>470,509</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>28.35%</td><td>39.63%</td></tr><tr><th scope="row">Cash and equivalents</th><td>29,089</td><td>20,281</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for NVIDIA</h3><p>NVIDIA earns at system delivery across multiple cloud buyers. Its cash capex was $4,422m, while Microsoft paid $39,367m to add property and equipment. That difference explains more of the near-term cash outcome than sales growth alone.</p></div>
+<div><h3>The case for Microsoft</h3><p>Microsoft can earn from the same workload at several points: Azure consumption, Microsoft 365 subscriptions and paid Copilot adoption. It disclosed $33,165m of Azure sales and $27,778m of Microsoft 365 cloud sales. The enterprise distribution channel is already in place.</p></div>
+</div>
+<p id="nvda-msft-limitations"><strong>What could change the comparison</strong> Owning both retains exposure to the same AI build-out. Microsoft’s OpenAI equity exposure and cloud arrangements tie some demand to a funded counterparty. NVIDIA’s supplier, receivables and credit-support exposures sit at a different part of the chain.</p>
+<p class="decision"><strong>What to watch</strong> Compare Azure growth and paid seat adoption with depreciation, cash and lease capex, and cash conversion. For NVIDIA, watch receivables, customer concentration and cash collected from system shipments.</p>
+<details><summary>10 reasons to favour NVIDIA and 5 reasons to favour Microsoft or wait</summary><div class="split">
+<div><h3>Case for NVIDIA</h3><ol><li>Higher consolidated gross margin in the reported quarter.</li><li>Higher consolidated operating margin in the reported quarter.</li><li>More cash left after the stated cash capex deduction.</li><li>Faster year-on-year consolidated revenue growth.</li><li>Direct exposure to GPU demand at Azure and competing clouds.</li><li>CUDA tools make existing workloads easier to deploy on new NVIDIA systems.</li><li>Networking and system integration extend the sale beyond the accelerator.</li><li>Relatively little owned data-centre capex appears in its quarterly cash-flow statement.</li><li>Lower reported total liabilities relative to assets at the snapshot date.</li><li>It can benefit when several cloud providers compete for scarce accelerators.</li></ol></div>
+<div><h3>Reasons to reconsider</h3><ol><li>Microsoft generated more operating cash before capex this quarter.</li><li>Microsoft can sell recurring subscriptions through an established enterprise channel.</li><li>Azure and Microsoft 365 cloud provide separate ways to charge for AI usage.</li><li>Microsoft can place selected workloads on its own Maia accelerators.</li><li>NVIDIA bears more direct hardware order concentration and exposure to shipment restrictions.</li></ol></div>
+</div></details>
+<p class="sources">
+<a id="nvda-msft-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA original SEC exhibit</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">MSFT original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/msft.json">MSFT Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="nvda-googl" data-mih-card>
+<h2 id="nvda-googl-title">NVIDIA vs Alphabet</h2>
+<p class="eyebrow">Own the GPU platform or the Search, Cloud and TPU businesses?</p>
+<p class="finding" id="nvda-googl-finding">NVIDIA earned more operating income on lower sales. Alphabet’s faster-growing Cloud business adds a credible way to earn from AI beyond Search.</p>
+<p id="nvda-googl-date" class="muted">NVDA Q3 FY2027, ended 2026-10-25 · GOOGL Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="nvda-googl-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="NVIDIA vs Alphabet exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">NVDA<br>2026-10-25</th><th scope="col">GOOGL<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>115,844</td><td>127,577</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>24.65%</td></tr><tr><th scope="row">Gross profit¹</th><td>86,676</td><td>76,158</td></tr><tr><th scope="row">Gross margin¹</th><td>74.82%</td><td>59.70%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>40,576</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>66.92%</td><td>31.81%</td></tr><tr><th scope="row">Net income</th><td>65,287</td><td>26,468</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>42,290</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>51,355</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>43,831</td><td>−9,065</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>1,003,312</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>325,763</td></tr><tr><th scope="row">Total equity</th><td>266,666</td><td>677,549</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>28.35%</td><td>32.47%</td></tr><tr><th scope="row">Cash and equivalents</th><td>29,089</td><td>56,334</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for NVIDIA</h3><p>NVIDIA can supply Cloud and Alphabet’s competitors, and can win infrastructure spend regardless of which search interface users prefer. Gross cash capex was smaller than operating cash flow by $43,831m.</p></div>
+<div><h3>The case for Alphabet</h3><p>Alphabet earned $63,350m in Search and other revenue. Cloud produced $30,709m in sales and $11,121m in operating income. Search funds investment and TPUs give Google an option to control the cost of serving workloads.</p></div>
+</div>
+<p id="nvda-googl-limitations"><strong>What could change the comparison</strong> Google’s own chips can reduce demand for NVIDIA on suitable workloads. AI answers could also change the ad inventory, click-through and serving cost of Search. Alphabet’s quarterly cash capex exceeded operating cash flow.</p>
+<p class="decision"><strong>What to watch</strong> Track Search growth and monetisation per query alongside Cloud operating profit and capex. For NVIDIA, watch accelerator share when Google and peers offer alternatives.</p>
+<details><summary>10 reasons to favour NVIDIA and 5 reasons to favour Alphabet or wait</summary><div class="split">
+<div><h3>Case for NVIDIA</h3><ol><li>Higher consolidated operating income in the quarter.</li><li>Higher consolidated gross margin in the quarter.</li><li>Higher consolidated operating margin in the quarter.</li><li>Positive cash after cash capex while Alphabet’s measure was negative.</li><li>Faster year-on-year consolidated revenue growth.</li><li>Lower reported total liabilities relative to assets at the snapshot date.</li><li>Economics are tied to compute sales rather than search-ad auctions.</li><li>Platform sales can reach several competing cloud services.</li><li>Networking attaches to scale-up and scale-out deployments.</li><li>A successful search interface does not have to be NVIDIA-owned for NVIDIA to supply its compute.</li></ol></div>
+<div><h3>Reasons to reconsider</h3><ol><li>Alphabet has Search, YouTube and Cloud as distinct commercial engines.</li><li>TPUs let Google control more of its compute economics on suitable workloads.</li><li>A high-intent Search query offers a direct monetisation path for AI answers.</li><li>Google Cloud is already profitable at segment level and can capture recurring infrastructure usage.</li><li>Direct customer billing, Taiwan manufacturing exposure and export licensing can constrain NVIDIA’s shipments.</li></ol></div>
+</div></details>
+<p class="sources">
+<a id="nvda-googl-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA original SEC exhibit</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">GOOGL original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/googl.json">GOOGL Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="nvda-amzn" data-mih-card>
+<h2 id="nvda-amzn-title">NVIDIA vs Amazon</h2>
+<p class="eyebrow">Own the hardware supplier or AWS and Amazon’s other cash engines?</p>
+<p class="finding" id="nvda-amzn-finding">Amazon reported more consolidated sales. NVIDIA retained far more cash after capex, while AWS earned $17,773m of operating profit on $45,984m of sales.</p>
+<p id="nvda-amzn-date" class="muted">NVDA Q3 FY2027, ended 2026-10-25 · AMZN Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="nvda-amzn-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="NVIDIA vs Amazon exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">NVDA<br>2026-10-25</th><th scope="col">AMZN<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>115,844</td><td>201,944</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>12.09%</td></tr><tr><th scope="row">Gross profit¹</th><td>86,676</td><td>107,371</td></tr><tr><th scope="row">Gross margin¹</th><td>74.82%</td><td>53.17%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>28,076</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>66.92%</td><td>13.90%</td></tr><tr><th scope="row">Net income</th><td>65,287</td><td>20,685</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>42,422</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>77,259</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>43,831</td><td>−34,837</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>1,243,390</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>629,789</td></tr><tr><th scope="row">Total equity</th><td>266,666</td><td>613,601</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>28.35%</td><td>50.65%</td></tr><tr><th scope="row">Cash and equivalents</th><td>29,089</td><td>55,783</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for NVIDIA</h3><p>NVIDIA’s platform spans different clouds and can earn revenue before the buyer fills its capacity. The quarter’s $77,520m in operating income exceeded Amazon’s consolidated operating income.</p></div>
+<div><h3>The case for Amazon</h3><p>AWS monetises compute over time and sells storage, networking and managed services alongside it. Amazon’s retail and ads add revenue streams. Trainium gives AWS a way to pursue lower compute costs on workloads that fit it.</p></div>
+</div>
+<p id="nvda-amzn-limitations"><strong>What could change the comparison</strong> Amazon’s OpenAI agreement paired an announced $50B investment commitment with a $100B AWS agreement expansion over eight years. Read funding conditions, contracted usage and actual collections separately. NVIDIA also has customer-support commitments.</p>
+<p class="decision"><strong>What to watch</strong> Test whether AWS operating profit growth and contracted revenue conversion outpace capex, depreciation and finance lease payments. For NVIDIA, watch how customers split orders between GPUs and custom accelerators.</p>
+<details><summary>10 reasons to favour NVIDIA and 5 reasons to favour Amazon or wait</summary><div class="split">
+<div><h3>Case for NVIDIA</h3><ol><li>Higher consolidated operating income in the quarter.</li><li>Higher consolidated operating margin in the quarter.</li><li>Higher operating cash flow in the quarter.</li><li>More cash remaining after gross cash capex.</li><li>Faster year-on-year sales growth.</li><li>Lower reported total liabilities relative to assets.</li><li>A GPU platform that can sell to AWS and competing clouds.</li><li>Direct participation in accelerator and networking revenue.</li><li>Less exposure to retail fulfilment costs and retail demand changes.</li><li>Lower reported cash-capex intensity for the period.</li></ol></div>
+<div><h3>Reasons to reconsider</h3><ol><li>AWS earns recurring usage revenue and can add related cloud services over time.</li><li>Amazon has larger consolidated sales and additional ads and store revenue streams.</li><li>AWS can deploy Trainium where customers find the economics attractive.</li><li>Amazon can apply AI internally to retail, logistics and advertising.</li><li>A drop in cloud accelerator orders can hit NVIDIA before it hits wider AWS service usage.</li></ol></div>
+</div></details>
+<p class="sources">
+<a id="nvda-amzn-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA original SEC exhibit</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">AMZN original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/amzn.json">AMZN Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="nvda-meta" data-mih-card>
+<h2 id="nvda-meta-title">NVIDIA vs Meta Platforms</h2>
+<p class="eyebrow">Own accelerator sales or the ad returns from better recommendations?</p>
+<p class="finding" id="nvda-meta-finding">NVIDIA’s cash surplus exceeded Meta’s after capex. Meta has a direct channel to turn better recommendations into advertiser value.</p>
+<p id="nvda-meta-date" class="muted">NVDA Q3 FY2027, ended 2026-10-25 · META Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="nvda-meta-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="NVIDIA vs Meta Platforms exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">NVDA<br>2026-10-25</th><th scope="col">META<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>115,844</td><td>64,601</td></tr><tr><th scope="row">Revenue growth YoY</th><td>103.21%</td><td>26.07%</td></tr><tr><th scope="row">Gross profit¹</th><td>86,676</td><td>51,232</td></tr><tr><th scope="row">Gross margin¹</th><td>74.82%</td><td>79.31%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>12,988</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>66.92%</td><td>20.10%</td></tr><tr><th scope="row">Net income</th><td>65,287</td><td>9,860</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>32,786</td></tr><tr><th scope="row">Gross cash capex</th><td>4,422</td><td>33,942</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>43,831</td><td>−1,156</td></tr><tr><th scope="row">Total assets</th><td>372,188</td><td>478,836</td></tr><tr><th scope="row">Total liabilities</th><td>105,522</td><td>206,450</td></tr><tr><th scope="row">Total equity</th><td>266,666</td><td>272,386</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>28.35%</td><td>43.11%</td></tr><tr><th scope="row">Cash and equivalents</th><td>29,089</td><td>11,222</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for NVIDIA</h3><p>NVIDIA sells systems into several customers and use cases. Its reported hardware-platform margins and positive cash after cash capex gave more near-term evidence of monetisation than investment spending alone.</p></div>
+<div><h3>The case for Meta Platforms</h3><p>Meta earned $63,061m of quarterly ad revenue. Improvements in recommendations, ad matching and measurement can lift demand for ads without a separate AI subscription. The ad revenue figure combines all drivers.</p></div>
+</div>
+<p id="nvda-meta-limitations"><strong>What could change the comparison</strong> Meta’s reported operating income includes a $9.9B charge tied to legal proceedings. Its issuer-reported free cash flow also deducts finance lease principal. NVIDIA has export, manufacturing, credit-support and concentrated-order exposure.</p>
+<p class="decision"><strong>What to watch</strong> Track ad impressions and price per ad alongside capex and expenses. For NVIDIA, compare GPU and networking shipments to inventory growth and cash collection.</p>
+<details><summary>10 reasons to favour NVIDIA and 5 reasons to favour Meta Platforms or wait</summary><div class="split">
+<div><h3>Case for NVIDIA</h3><ol><li>Higher consolidated revenue in the quarter.</li><li>Faster year-on-year consolidated revenue growth.</li><li>Higher consolidated operating income in the quarter.</li><li>Higher consolidated operating margin on the reported basis.</li><li>Higher operating cash flow in the quarter.</li><li>Cash capex used a smaller share of operating cash.</li><li>Lower liabilities relative to assets at the snapshot date.</li><li>Its customer base spans cloud, enterprise and other infrastructure buyers.</li><li>Accelerators and networking produce saleable products with directly reported revenue.</li><li>Its economics rely less on ad targeting and consumer-platform regulation.</li></ol></div>
+<div><h3>Reasons to reconsider</h3><ol><li>Meta can use AI to improve the ads it already sells.</li><li>Facebook and Instagram give Meta distribution for consumer AI features.</li><li>Ad efficiency can compound even if accelerator shipment growth normalises.</li><li>Meta can choose which workloads to optimise internally, diversifying its suppliers.</li><li>NVIDIA’s direct customer and manufacturing concentration can still dominate its investment outcome.</li></ol></div>
+</div></details>
+<p class="sources">
+<a id="nvda-meta-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA original SEC exhibit</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">META original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/meta.json">META Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="msft-googl" data-mih-card>
+<h2 id="msft-googl-title">Microsoft vs Alphabet</h2>
+<p class="eyebrow">Enterprise subscriptions and Azure or Search, Cloud and TPUs?</p>
+<p class="finding" id="msft-googl-finding">Alphabet had higher sales. Microsoft earned more operating income and retained positive cash after capex this quarter.</p>
+<p id="msft-googl-date" class="muted">MSFT Q1 FY2027, ended 2026-09-30 · GOOGL Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="msft-googl-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Microsoft vs Alphabet exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">MSFT<br>2026-09-30</th><th scope="col">GOOGL<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>92,279</td><td>127,577</td></tr><tr><th scope="row">Revenue growth YoY</th><td>18.80%</td><td>24.65%</td></tr><tr><th scope="row">Gross profit¹</th><td>62,559</td><td>76,158</td></tr><tr><th scope="row">Gross margin¹</th><td>67.79%</td><td>59.70%</td></tr><tr><th scope="row">Operating income</th><td>45,915</td><td>40,576</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>49.76%</td><td>31.81%</td></tr><tr><th scope="row">Net income</th><td>36,629</td><td>26,468</td></tr><tr><th scope="row">Operating cash flow</th><td>58,000</td><td>42,290</td></tr><tr><th scope="row">Gross cash capex</th><td>39,367</td><td>51,355</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>18,633</td><td>−9,065</td></tr><tr><th scope="row">Total assets</th><td>779,403</td><td>1,003,312</td></tr><tr><th scope="row">Total liabilities</th><td>308,894</td><td>325,763</td></tr><tr><th scope="row">Total equity</th><td>470,509</td><td>677,549</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>39.63%</td><td>32.47%</td></tr><tr><th scope="row">Cash and equivalents</th><td>20,281</td><td>56,334</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Microsoft</h3><p>Microsoft can distribute AI add-ons through Microsoft 365 and earn separately from Azure usage. Operating cash flow of $58,000m covered $39,367m of cash additions to property and equipment.</p></div>
+<div><h3>The case for Alphabet</h3><p>Alphabet can monetise AI within Search and via Cloud. Cloud sales more than doubled year on year, and TPU deployment gives Google an option to optimise selected workloads.</p></div>
+</div>
+<p id="msft-googl-limitations"><strong>What could change the comparison</strong> A cloud backlog can include concentrated and long-dated commitments. Search changes can alter monetisation before the cost of serving AI queries stabilises. Alphabet’s equity-security losses also affected the quarter’s net income.</p>
+<p class="decision"><strong>What to watch</strong> Compare usage conversion, software renewals, Cloud profit and cash spend over several quarters. Use operating income and realised cash to separate operating execution from investment revaluations.</p>
+<p class="sources">
+<a id="msft-googl-source" href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">MSFT original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/msft.json">MSFT Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">GOOGL original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/googl.json">GOOGL Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="msft-amzn" data-mih-card>
+<h2 id="msft-amzn-title">Microsoft vs Amazon</h2>
+<p class="eyebrow">Enterprise bundles or a larger cloud infrastructure business?</p>
+<p class="finding" id="msft-amzn-finding">AWS reported more sales than Azure. Microsoft’s consolidated operating margin and cash after capex were higher.</p>
+<p id="msft-amzn-date" class="muted">MSFT Q1 FY2027, ended 2026-09-30 · AMZN Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="msft-amzn-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Microsoft vs Amazon exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">MSFT<br>2026-09-30</th><th scope="col">AMZN<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>92,279</td><td>201,944</td></tr><tr><th scope="row">Revenue growth YoY</th><td>18.80%</td><td>12.09%</td></tr><tr><th scope="row">Gross profit¹</th><td>62,559</td><td>107,371</td></tr><tr><th scope="row">Gross margin¹</th><td>67.79%</td><td>53.17%</td></tr><tr><th scope="row">Operating income</th><td>45,915</td><td>28,076</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>49.76%</td><td>13.90%</td></tr><tr><th scope="row">Net income</th><td>36,629</td><td>20,685</td></tr><tr><th scope="row">Operating cash flow</th><td>58,000</td><td>42,422</td></tr><tr><th scope="row">Gross cash capex</th><td>39,367</td><td>77,259</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>18,633</td><td>−34,837</td></tr><tr><th scope="row">Total assets</th><td>779,403</td><td>1,243,390</td></tr><tr><th scope="row">Total liabilities</th><td>308,894</td><td>629,789</td></tr><tr><th scope="row">Total equity</th><td>470,509</td><td>613,601</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>39.63%</td><td>50.65%</td></tr><tr><th scope="row">Cash and equivalents</th><td>20,281</td><td>55,783</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Microsoft</h3><p>Microsoft pairs enterprise software subscriptions with infrastructure and can cross-sell security, data tools and AI agents. Azure sales are disclosed, while Azure stand-alone operating profit remains undisclosed in these results.</p></div>
+<div><h3>The case for Amazon</h3><p>AWS reported $45,984m of sales and $17,773m of operating profit. It has a profit line investors can track, an extensive service catalog and a custom silicon route.</p></div>
+</div>
+<p id="msft-amzn-limitations"><strong>What could change the comparison</strong> Microsoft and Amazon each have a funding relationship with OpenAI. The relationship can help anchor investment, and repayments, equity returns and consumption receipts rely on different contracts and timelines.</p>
+<p class="decision"><strong>What to watch</strong> Compare completed customer usage and operating cash after lease payments. Evaluate software-aided distribution separately from infrastructure utilisation and pricing.</p>
+<p class="sources">
+<a id="msft-amzn-source" href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">MSFT original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/msft.json">MSFT Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">AMZN original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/amzn.json">AMZN Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="msft-meta" data-mih-card>
+<h2 id="msft-meta-title">Microsoft vs Meta Platforms</h2>
+<p class="eyebrow">Charge for AI at work or make advertising more effective?</p>
+<p class="finding" id="msft-meta-finding">Microsoft earned more operating cash and kept more after capital spending. Meta’s ad revenue grew 26% as reported.</p>
+<p id="msft-meta-date" class="muted">MSFT Q1 FY2027, ended 2026-09-30 · META Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="msft-meta-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Microsoft vs Meta Platforms exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">MSFT<br>2026-09-30</th><th scope="col">META<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>92,279</td><td>64,601</td></tr><tr><th scope="row">Revenue growth YoY</th><td>18.80%</td><td>26.07%</td></tr><tr><th scope="row">Gross profit¹</th><td>62,559</td><td>51,232</td></tr><tr><th scope="row">Gross margin¹</th><td>67.79%</td><td>79.31%</td></tr><tr><th scope="row">Operating income</th><td>45,915</td><td>12,988</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>49.76%</td><td>20.10%</td></tr><tr><th scope="row">Net income</th><td>36,629</td><td>9,860</td></tr><tr><th scope="row">Operating cash flow</th><td>58,000</td><td>32,786</td></tr><tr><th scope="row">Gross cash capex</th><td>39,367</td><td>33,942</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>18,633</td><td>−1,156</td></tr><tr><th scope="row">Total assets</th><td>779,403</td><td>478,836</td></tr><tr><th scope="row">Total liabilities</th><td>308,894</td><td>206,450</td></tr><tr><th scope="row">Total equity</th><td>470,509</td><td>272,386</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>39.63%</td><td>43.11%</td></tr><tr><th scope="row">Cash and equivalents</th><td>20,281</td><td>11,222</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Microsoft</h3><p>Microsoft can charge enterprises per seat and collect separately for cloud consumption. Subscription renewals are useful evidence of the value paid for by customers.</p></div>
+<div><h3>The case for Meta Platforms</h3><p>Meta can monetise AI inside its advertising auction through better targeting, creative tools and engagement. Advertiser payback is the strongest test of incremental returns.</p></div>
+</div>
+<p id="msft-meta-limitations"><strong>What could change the comparison</strong> Meta’s quarterly legal charge lowers its reported operating margin. Microsoft faces model-partner exposure and the risk that customers test agents without paying to deploy them widely.</p>
+<p class="decision"><strong>What to watch</strong> Watch paid seats and Azure consumed capacity versus ad price and impressions. Compare cash spend and lease obligations before treating either headline capex as the full infrastructure bill.</p>
+<p class="sources">
+<a id="msft-meta-source" href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">MSFT original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/msft.json">MSFT Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">META original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/meta.json">META Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="googl-amzn" data-mih-card>
+<h2 id="googl-amzn-title">Alphabet vs Amazon</h2>
+<p class="eyebrow">Google Cloud and Search or AWS and Amazon’s retail platform?</p>
+<p class="finding" id="googl-amzn-finding">AWS had more cloud sales and operating profit in dollars. Google Cloud grew faster year on year.</p>
+<p id="googl-amzn-date" class="muted">GOOGL Q3 2026, ended 2026-09-30 · AMZN Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="googl-amzn-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Alphabet vs Amazon exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">GOOGL<br>2026-09-30</th><th scope="col">AMZN<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>127,577</td><td>201,944</td></tr><tr><th scope="row">Revenue growth YoY</th><td>24.65%</td><td>12.09%</td></tr><tr><th scope="row">Gross profit¹</th><td>76,158</td><td>107,371</td></tr><tr><th scope="row">Gross margin¹</th><td>59.70%</td><td>53.17%</td></tr><tr><th scope="row">Operating income</th><td>40,576</td><td>28,076</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>31.81%</td><td>13.90%</td></tr><tr><th scope="row">Net income</th><td>26,468</td><td>20,685</td></tr><tr><th scope="row">Operating cash flow</th><td>42,290</td><td>42,422</td></tr><tr><th scope="row">Gross cash capex</th><td>51,355</td><td>77,259</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>−9,065</td><td>−34,837</td></tr><tr><th scope="row">Total assets</th><td>1,003,312</td><td>1,243,390</td></tr><tr><th scope="row">Total liabilities</th><td>325,763</td><td>629,789</td></tr><tr><th scope="row">Total equity</th><td>677,549</td><td>613,601</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>32.47%</td><td>50.65%</td></tr><tr><th scope="row">Cash and equivalents</th><td>56,334</td><td>55,783</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Alphabet</h3><p>Alphabet’s Search business can fund capacity, while Google Cloud has a path to sell models, data tooling and TPU instances. Track $11,121m of segment operating profit alongside growth.</p></div>
+<div><h3>The case for Amazon</h3><p>AWS produced $17,773m of operating income and sells a broad range of infrastructure services. The Amazon parent also has retail and advertising operating exposure.</p></div>
+</div>
+<p id="googl-amzn-limitations"><strong>What could change the comparison</strong> The cloud segment comparison uses each company’s reporting perimeter and cost allocation. Amazon’s cash-capex outflow exceeded its operating cash by more. Alphabet faces a separate Search monetisation transition.</p>
+<p class="decision"><strong>What to watch</strong> Look for cloud profit growth and near-term cash improvement as existing builds enter service. Treat customer financing, depreciation assumptions and utilisation as distinct checks.</p>
+<p class="sources">
+<a id="googl-amzn-source" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">GOOGL original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/googl.json">GOOGL Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">AMZN original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/amzn.json">AMZN Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="googl-meta" data-mih-card>
+<h2 id="googl-meta-title">Alphabet vs Meta Platforms</h2>
+<p class="eyebrow">Search intent and Cloud or engagement-driven social ads?</p>
+<p class="finding" id="googl-meta-finding">Alphabet had more operating profit and a profitable Cloud segment. Meta offers a more concentrated way to own advertising results.</p>
+<p id="googl-meta-date" class="muted">GOOGL Q3 2026, ended 2026-09-30 · META Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="googl-meta-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Alphabet vs Meta Platforms exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">GOOGL<br>2026-09-30</th><th scope="col">META<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>127,577</td><td>64,601</td></tr><tr><th scope="row">Revenue growth YoY</th><td>24.65%</td><td>26.07%</td></tr><tr><th scope="row">Gross profit¹</th><td>76,158</td><td>51,232</td></tr><tr><th scope="row">Gross margin¹</th><td>59.70%</td><td>79.31%</td></tr><tr><th scope="row">Operating income</th><td>40,576</td><td>12,988</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>31.81%</td><td>20.10%</td></tr><tr><th scope="row">Net income</th><td>26,468</td><td>9,860</td></tr><tr><th scope="row">Operating cash flow</th><td>42,290</td><td>32,786</td></tr><tr><th scope="row">Gross cash capex</th><td>51,355</td><td>33,942</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>−9,065</td><td>−1,156</td></tr><tr><th scope="row">Total assets</th><td>1,003,312</td><td>478,836</td></tr><tr><th scope="row">Total liabilities</th><td>325,763</td><td>206,450</td></tr><tr><th scope="row">Total equity</th><td>677,549</td><td>272,386</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>32.47%</td><td>43.11%</td></tr><tr><th scope="row">Cash and equivalents</th><td>56,334</td><td>11,222</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Alphabet</h3><p>Alphabet earns from query intent and offers cloud capacity. AI can increase the breadth of queries it serves, while changes to the format of answers can alter the amount and price of ad inventory.</p></div>
+<div><h3>The case for Meta Platforms</h3><p>Meta earns through recommendations and advertiser conversion across apps. Better ranking can change the value of each impression, even without a separate consumer fee for AI.</p></div>
+</div>
+<p id="googl-meta-limitations"><strong>What could change the comparison</strong> Both depend on advertisers and face privacy, competition and platform oversight. The countries assigned by advertiser or customer address offer a different measure from user location. Meta also recorded a material legal charge.</p>
+<p class="decision"><strong>What to watch</strong> Compare Search traffic and ad monetisation with Meta’s impressions and price per ad. Check whether incremental profit funds compute investment and additional lease commitments.</p>
+<p class="sources">
+<a id="googl-meta-source" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">GOOGL original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/googl.json">GOOGL Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">META original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/meta.json">META Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<article class="pair" id="amzn-meta" data-mih-card>
+<h2 id="amzn-meta-title">Amazon vs Meta Platforms</h2>
+<p class="eyebrow">Sell AI capacity to other companies or use it to improve ad returns?</p>
+<p class="finding" id="amzn-meta-finding">Amazon had the larger sales and operating income base. Meta spent much less in gross cash capex and had a smaller shortfall after it.</p>
+<p id="amzn-meta-date" class="muted">AMZN Q3 2026, ended 2026-09-30 · META Q3 2026, ended 2026-09-30</p>
+<p class="muted" id="amzn-meta-units">Figures in USD millions unless marked otherwise.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Amazon vs Meta Platforms exact figures"><table><thead><tr><th scope="col">USD millions or %</th><th scope="col">AMZN<br>2026-09-30</th><th scope="col">META<br>2026-09-30</th></tr></thead><tbody><tr class="emphasis"><th scope="row">Revenue</th><td>201,944</td><td>64,601</td></tr><tr><th scope="row">Revenue growth YoY</th><td>12.09%</td><td>26.07%</td></tr><tr><th scope="row">Gross profit¹</th><td>107,371</td><td>51,232</td></tr><tr><th scope="row">Gross margin¹</th><td>53.17%</td><td>79.31%</td></tr><tr><th scope="row">Operating income</th><td>28,076</td><td>12,988</td></tr><tr class="emphasis"><th scope="row">Operating margin</th><td>13.90%</td><td>20.10%</td></tr><tr><th scope="row">Net income</th><td>20,685</td><td>9,860</td></tr><tr><th scope="row">Operating cash flow</th><td>42,422</td><td>32,786</td></tr><tr><th scope="row">Gross cash capex</th><td>77,259</td><td>33,942</td></tr><tr class="emphasis"><th scope="row">Cash after capex</th><td>−34,837</td><td>−1,156</td></tr><tr><th scope="row">Total assets</th><td>1,243,390</td><td>478,836</td></tr><tr><th scope="row">Total liabilities</th><td>629,789</td><td>206,450</td></tr><tr><th scope="row">Total equity</th><td>613,601</td><td>272,386</td></tr><tr class="emphasis"><th scope="row">Liabilities / assets</th><td>50.65%</td><td>43.11%</td></tr><tr><th scope="row">Cash and equivalents</th><td>55,783</td><td>11,222</td></tr></tbody></table></div>
+<div class="split">
+<div><h3>The case for Amazon</h3><p>AWS can collect directly for infrastructure and managed services, with AWS sales and segment operating profit reported. Amazon can also apply AI in retail and advertising.</p></div>
+<div><h3>The case for Meta Platforms</h3><p>Meta can improve advertiser returns inside its existing products. Most revenue still comes from ads, so this thesis depends heavily on delivering measurable improvements in ad performance.</p></div>
+</div>
+<p id="amzn-meta-limitations"><strong>What could change the comparison</strong> AWS needs customers to consume already-built capacity, with large counterparties creating concentration risk. Meta must continue to monetise engagement amid privacy and legal scrutiny.</p>
+<p class="decision"><strong>What to watch</strong> Track AWS operating profit, utilisation and capital spending against Meta’s ad price, impressions and finance lease payments. Compare future cash improvement against the valuation already paid for it.</p>
+<p class="sources">
+<a id="amzn-meta-source" href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">AMZN original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/amzn.json">AMZN Hub statement data</a>
+<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">META original 10-Q</a>
+<a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/meta.json">META Hub statement data</a>
+<a href="#geo-chart">Country / region revenue</a><a href="#matchups">All pairings</a></p></article>
+<section class="panel" id="methods" aria-labelledby="methods-title">
+<h2 id="methods-title">How to use the comparison</h2>
+<p id="research-limits">The report compares business performance at stated fiscal dates. Stock prices, valuation multiples and stand-alone AI income are outside this snapshot. Use a common valuation date and test sustainable cash across multiple quarters before acting.</p>
+<p>Revenue growth compares the prior-year fiscal quarter. Operating and gross margins divide profit by revenue. Liabilities-to-assets uses all recorded liabilities, including operating obligations, and is broader than financial debt. The amounts in the tables retain source precision. Derived percentages are displayed to two decimal places.</p>
+<p>Data Center, Azure, Google Cloud and AWS include non-AI business. Microsoft changed its segment presentation from FY2027. Cloud segment margins depend on each issuer’s reporting perimeter and cost allocation. The cash measure uses a consistently stated cash subtraction, and business differences in capitalisation, leases and supplier arrangements remain economically material.</p>
+<p>Country analysis uses the original disclosure bases above. A country’s sales share is an incomplete measure of regulation, supply chain and customer exposure.</p>
+<p class="muted">Presentation uses V3 theme 07. Semantic colours follow the V1.2 Merged standard.</p>
+<p class="sources"><a id="maia-source" href="https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/">Microsoft Maia announcement</a> · <a id="trainium-source" href="https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/">Amazon earnings and Trainium context</a> · <a id="tpu-source" href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet earnings and TPU context</a> · <a id="meta-ad-source" href="https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/">Meta earnings and ad commentary</a></p>
+</section></main>
+</body>
+</html>
