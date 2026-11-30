@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A plain-English guide to NVIDIA's assets, earnings, customer risk and $390 billion supply commitment.">
+<title>NVIDIA risk, explained in plain English | Market Intelligence</title>
+<style>
+:root{--ink:#142637;--muted:#455b6b;--deep:#102731;--line:#d6e1e4;--paper:#fff;--bg:#eaf0f1;--green:#176a55;--blue:#255777;--teal:#39867e;--amber:#a45420;--rust:#a04332;--slate:#536a7d;--ash:#8a9da8;--pale:#eaf5ef;--gold:#fbf1e6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.46 "Segoe UI",Arial,sans-serif}a{color:#16634e;text-underline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.024em}h1{font-size:clamp(2.55rem,6vw,4.4rem)}h2{font-size:clamp(1.9rem,4vw,2.85rem)}h3{font-size:1.2rem}p+p{margin-top:.55rem}strong{font-weight:700}figure{min-width:0}nav{max-width:850px;margin:auto;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.86rem}nav div{display:flex;gap:10px 17px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}button{font:inherit;font-weight:650;background:var(--deep);color:#fff;padding:7px 12px;border:0;border-radius:5px;cursor:pointer}a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+main{max-width:850px;margin:0 auto 36px;padding:0 12px}.page{position:relative;margin:0 0 14px;background:var(--paper);padding:36px 42px 26px;border:1px solid var(--line);border-radius:10px;scroll-margin-top:15px}.mast{font-size:.71rem;text-transform:uppercase;letter-spacing:.135em;font-weight:750;color:var(--green);margin-bottom:10px}.deck{color:var(--muted);font-size:1.07rem;margin-top:10px;max-width:61ch}.section-head{margin-bottom:18px}.hero{background:var(--deep);color:#fff;margin:-36px -42px 19px;padding:34px 42px 32px;border-radius:9px 9px 0 0;border-bottom:5px solid #77bd8b}.hero .mast{color:#a8e9bb}.hero .deck{color:#dce9ef;font-size:1.14rem}.banner{background:var(--pale);border-left:4px solid var(--green);padding:12px 15px;margin:15px 0}.warning{background:var(--gold);border-color:var(--amber)}.mini{font-size:.87rem;color:var(--muted)}.caption{font-size:.81rem;color:var(--muted);margin-top:8px}.source{font-size:.78rem;color:var(--muted);margin-top:14px}.source a{white-space:nowrap}.foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);color:var(--muted);margin-top:19px;padding-top:8px;font-size:.74rem}.grid2,.grid3{display:grid;gap:10px;margin:12px 0}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.card{border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:0}.card p{margin-top:6px}.metric{font-size:1.73rem;font-weight:750;letter-spacing:-.035em;line-height:1.06;color:var(--green)}.metric.risk{color:var(--amber)}.question{margin-top:18px}.question h3{margin-bottom:5px}.table{width:100%;border-collapse:collapse;margin-top:8px;font-size:.91rem}.table th,.table td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:7px 7px}.table th{font-weight:700;color:var(--deep);background:#edf3f4}.table .right{text-align:right;white-space:nowrap}.table .number{white-space:nowrap;font-variant-numeric:tabular-nums}.table.tight th,.table.tight td{padding:5px 6px}.table tr.total{font-weight:700;background:#eff5f3}.stack{display:flex;width:100%;height:32px;background:#edf2f3;border-radius:5px;overflow:hidden;margin:8px 0 4px}.seg{background:var(--color);width:var(--width);min-width:0;box-shadow:inset -1px 0 #ffffff8c}.meter{height:13px;background:#edf2f3;border-radius:3px;overflow:hidden}.fill{height:100%;width:var(--width);background:var(--color);border-radius:3px}.bars{margin:9px 0}.bar{display:grid;grid-template-columns:7.9rem minmax(0,1fr) 4.6rem;align-items:center;gap:8px;font-size:.89rem;margin:6px 0}.bar b{text-align:right;white-space:nowrap}.mark{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--color);vertical-align:baseline}.legend{display:flex;gap:5px 15px;flex-wrap:wrap;margin:6px 0 10px;font-size:.84rem}.compare{margin:9px 0}.compare .bar{grid-template-columns:10.6rem minmax(0,1fr) 4.7rem}.inventory-graph .bar{grid-template-columns:4.3rem minmax(0,1fr) 4.7rem}.inventory-graph .stack{height:16px;margin:0}.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}.path .card{padding:8px 10px;background:#f4f7f7}.path .card strong{display:block;margin-bottom:4px}.source-list{display:grid;gap:8px;padding-left:1.3em;margin:12px 0}.source-list li{padding-left:2px}.source-list a{font-weight:650}.two-note{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.reference a{white-space:normal}.pulse{margin-top:15px}.subtitle{margin:14px 0 4px}.nowrap{white-space:nowrap}
+@media(max-width:590px){main{padding:0 7px}.page{padding:22px 15px 18px}.hero{margin:-22px -15px 15px;padding:24px 15px 23px}.grid3,.grid2,.two-note{grid-template-columns:1fr}.path{grid-template-columns:1fr}.table{font-size:.82rem}.table td,.table th{padding:5px 4px}.bar,.compare .bar{grid-template-columns:6.1rem minmax(0,1fr) 3.9rem;gap:5px;font-size:.82rem}.table .number,.table .right{white-space:normal}.table.risk-table td:first-child{min-width:5rem}.foot{font-size:.66rem}}
+@page{size:A4;margin:13mm 14mm 12mm}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{background:#fff;font-size:14px;line-height:1.38}nav{display:none}main{margin:0;padding:0;max-width:none}.page{border:0;border-radius:0;margin:0;padding:0;break-after:page;min-height:264mm;display:flex;flex-direction:column}.page:last-child{break-after:auto}.hero{margin:0 0 16px;padding:24px 25px 22px;border-radius:6px}h1{font-size:48px}h2{font-size:33px}.deck{max-width:none}.section-head{margin-bottom:13px}.banner{margin:11px 0;padding:9px 12px}.foot{margin-top:auto;padding-top:7px}.source{margin:9px 0 11px}.card,figure,.path,.banner,tr{break-inside:avoid}.grid2,.grid3{margin:9px 0}.question{margin-top:13px}.subtitle{margin-top:12px}.table{font-size:.91rem}.table th,.table td{padding:6px 7px}.source-list{gap:7px}.stack{height:29px}.bar{margin:5px 0}}
+</style>
+<meta name="mih-content-type" content="research">
+<meta property="og:type" content="article">
+<meta property="og:title" content="NVIDIA risk, explained in plain English">
+<meta property="og:url" content="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-earnings-quality-risk-2026-11-30-r2/index.html">
+<link rel="stylesheet" href="explorer.css">
+<script defer src="explorer.js"></script>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "The central research question is semiconductor earnings quality, financed AI infrastructure demand and manufacturing dependencies. Company and asset identities retain their approved semantic colours.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T15:07:00+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "article-title",
+  "takeaways": [
+    "commitment-answer",
+    "pie-finding",
+    "risk-intro",
+    "risk-overlap"
+  ],
+  "source_ids": [
+    "risk-supplier-source",
+    "risk-invoices-source",
+    "risk-stock-source",
+    "risk-investments-source",
+    "risk-cloud-source",
+    "risk-backstop-source",
+    "risk-delivery-source",
+    "risk-concentration-source",
+    "risk-cash-gap-source",
+    "risk-accounting-source",
+    "pie-balance-source",
+    "pie-disclosure-source",
+    "pie-inventory-source",
+    "commitments-source",
+    "assets-source",
+    "customers-source",
+    "earnings-source",
+    "partners-source",
+    "sales-source",
+    "stress-test-source"
+  ],
+  "limitations_id": "research-limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.tsmc_tsm",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "pie-explorer",
+      "kind": "chart",
+      "title_id": "pie-title",
+      "date_id": "pie-date",
+      "units_id": "pie-units",
+      "source_id": "pie-balance-source",
+      "finding_id": "pie-finding",
+      "limitations_id": "pie-limits",
+      "instrument_id": "pie-instrument",
+      "how_to_read_id": "pie-read"
+    },
+    {
+      "id": "commitments",
+      "kind": "chart",
+      "title_id": "commitments-title",
+      "date_id": "commitments-date",
+      "units_id": "commitments-units",
+      "source_id": "commitments-source",
+      "finding_id": "commitments-finding",
+      "limitations_id": "commitments-limits",
+      "instrument_id": "commitments-instrument",
+      "how_to_read_id": "commitments-read"
+    },
+    {
+      "id": "assets",
+      "kind": "chart",
+      "title_id": "assets-title",
+      "date_id": "assets-date",
+      "units_id": "assets-units",
+      "source_id": "assets-source",
+      "finding_id": "assets-finding",
+      "limitations_id": "assets-limits",
+      "instrument_id": "assets-instrument",
+      "how_to_read_id": "assets-read"
+    },
+    {
+      "id": "customers",
+      "kind": "chart",
+      "title_id": "customers-title",
+      "date_id": "customers-date",
+      "units_id": "customers-units",
+      "source_id": "customers-source",
+      "finding_id": "customers-finding",
+      "limitations_id": "customers-limits",
+      "instrument_id": "customers-instrument",
+      "how_to_read_id": "customers-read"
+    },
+    {
+      "id": "earnings",
+      "kind": "chart",
+      "title_id": "earnings-title",
+      "date_id": "earnings-date",
+      "units_id": "earnings-units",
+      "source_id": "earnings-source",
+      "finding_id": "earnings-finding",
+      "limitations_id": "earnings-limits",
+      "instrument_id": "earnings-instrument",
+      "how_to_read_id": "earnings-read"
+    },
+    {
+      "id": "partners",
+      "kind": "table",
+      "title_id": "partners-title",
+      "date_id": "partners-date",
+      "units_id": "partners-units",
+      "source_id": "partners-source",
+      "finding_id": "partners-finding",
+      "limitations_id": "partners-limits",
+      "instrument_id": "partners-instrument",
+      "how_to_read_id": "partners-read"
+    },
+    {
+      "id": "sales",
+      "kind": "chart",
+      "title_id": "sales-title",
+      "date_id": "sales-date",
+      "units_id": "sales-units",
+      "source_id": "sales-source",
+      "finding_id": "sales-finding",
+      "limitations_id": "sales-limits",
+      "instrument_id": "sales-instrument",
+      "how_to_read_id": "sales-read"
+    },
+    {
+      "id": "stress-test",
+      "kind": "chart",
+      "title_id": "stress-test-title",
+      "date_id": "stress-test-date",
+      "units_id": "stress-test-units",
+      "source_id": "stress-test-source",
+      "finding_id": "stress-test-finding",
+      "limitations_id": "stress-test-limits",
+      "instrument_id": "stress-test-instrument",
+      "how_to_read_id": "stress-test-read"
+    }
+  ],
+  "cards": [
+    {
+      "id": "risk-supplier",
+      "title_id": "risk-supplier-title",
+      "date_id": "risk-supplier-date",
+      "units_id": "risk-supplier-units",
+      "source_id": "risk-supplier-source",
+      "finding_id": "risk-supplier-finding",
+      "limitations_id": "risk-supplier-limits"
+    },
+    {
+      "id": "risk-invoices",
+      "title_id": "risk-invoices-title",
+      "date_id": "risk-invoices-date",
+      "units_id": "risk-invoices-units",
+      "source_id": "risk-invoices-source",
+      "finding_id": "risk-invoices-finding",
+      "limitations_id": "risk-invoices-limits"
+    },
+    {
+      "id": "risk-stock",
+      "title_id": "risk-stock-title",
+      "date_id": "risk-stock-date",
+      "units_id": "risk-stock-units",
+      "source_id": "risk-stock-source",
+      "finding_id": "risk-stock-finding",
+      "limitations_id": "risk-stock-limits"
+    },
+    {
+      "id": "risk-investments",
+      "title_id": "risk-investments-title",
+      "date_id": "risk-investments-date",
+      "units_id": "risk-investments-units",
+      "source_id": "risk-investments-source",
+      "finding_id": "risk-investments-finding",
+      "limitations_id": "risk-investments-limits"
+    },
+    {
+      "id": "risk-cloud",
+      "title_id": "risk-cloud-title",
+      "date_id": "risk-cloud-date",
+      "units_id": "risk-cloud-units",
+      "source_id": "risk-cloud-source",
+      "finding_id": "risk-cloud-finding",
+      "limitations_id": "risk-cloud-limits"
+    },
+    {
+      "id": "risk-backstop",
+      "title_id": "risk-backstop-title",
+      "date_id": "risk-backstop-date",
+      "units_id": "risk-backstop-units",
+      "source_id": "risk-backstop-source",
+      "finding_id": "risk-backstop-finding",
+      "limitations_id": "risk-backstop-limits"
+    },
+    {
+      "id": "risk-delivery",
+      "title_id": "risk-delivery-title",
+      "date_id": "risk-delivery-date",
+      "units_id": "risk-delivery-units",
+      "source_id": "risk-delivery-source",
+      "finding_id": "risk-delivery-finding",
+      "limitations_id": "risk-delivery-limits"
+    },
+    {
+      "id": "risk-concentration",
+      "title_id": "risk-concentration-title",
+      "date_id": "risk-concentration-date",
+      "units_id": "risk-concentration-units",
+      "source_id": "risk-concentration-source",
+      "finding_id": "risk-concentration-finding",
+      "limitations_id": "risk-concentration-limits"
+    },
+    {
+      "id": "risk-cash-gap",
+      "title_id": "risk-cash-gap-title",
+      "date_id": "risk-cash-gap-date",
+      "units_id": "risk-cash-gap-units",
+      "source_id": "risk-cash-gap-source",
+      "finding_id": "risk-cash-gap-finding",
+      "limitations_id": "risk-cash-gap-limits"
+    },
+    {
+      "id": "risk-accounting",
+      "title_id": "risk-accounting-title",
+      "date_id": "risk-accounting-date",
+      "units_id": "risk-accounting-units",
+      "source_id": "risk-accounting-source",
+      "finding_id": "risk-accounting-finding",
+      "limitations_id": "risk-accounting-limits"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<nav aria-label="Report navigation">
+<a class="site-id" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">Market Intelligence <span>NVIDIA research</span></a>
+<div class="top-links"><a href="#pie-explorer">Explore the pies</a><a href="#risk">Risk cards</a><a href="#commitments">$390bn schedule</a><a href="#sources">Sources</a></div>
+<div class="top-actions"><a id="technical-report" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-earnings-quality-risk-2026-11-30/index.html?view=technical">Technical report</a><a href="plain-english.pdf">PDF</a><button type="button" data-print-report>Print</button></div>
+</nav>
+<main>
+<section class="page" id="overview">
+<header class="hero"><p class="mast">Market Intelligence Research &nbsp; / &nbsp; 30 November 2026</p><h1 id="article-title">NVIDIA risk, explained</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.tsmc_tsm" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22TSMC%20%2F%20TSM%22">TSMC / TSM</a><a id="mih-auto-tag-3" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-4" data-mih-semantic="sector.artificial_intelligence" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22">Artificial intelligence</a><a id="mih-auto-tag-5" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a></div><p class="deck">What NVIDIA owns, what customers owe it, and what NVIDIA has agreed to spend.</p><div class="hero-links"><a href="#pie-explorer">See what’s inside the numbers</a><a href="#risk">See where each risk hits</a></div></header>
+<div class="banner warning" id="commitment-answer"><strong>Yes, NVIDIA disclosed $390 billion in future supply and capacity commitments.</strong> It’s in the finance chief’s <em>Commitments</em> table. The balance sheet separately reports <strong>$105.5 billion of liabilities</strong> as of 25 October 2026. The full $390 billion does not appear as a quarter-end bill on that balance sheet.</div>
+<div class="grid3 site-numbers">
+<div class="card"><div class="metric">$372.2bn</div><p><strong>Total assets</strong><br>Everything NVIDIA records as having value at quarter-end. <a href="#pie-explorer" data-open-pie="assets/inventory/unfinished">Open the assets pie</a>.</p></div>
+<div class="card"><div class="metric">$115.8bn</div><p><strong>Quarterly sales</strong><br><a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">Revenue</a> NVIDIA recorded in the three months to 25 October. <a href="#pie-explorer" data-open-pie="sales/data-center">Open the sales pie</a>.</p></div>
+<div class="card"><div class="metric risk">$390bn</div><p><strong>Future supply purchases</strong><br>About half falls in fiscal 2028. <a href="#pie-explorer" data-open-pie="commitments/supply/near-supply">Open the commitments pie</a>.</p></div>
+</div>
+<div class="question"><h3>What could actually go wrong?</h3><p>NVIDIA is ordering parts and reserving factory capacity ahead of demand. If customers delay, cancel or struggle to raise money, NVIDIA could have parts it cannot use, supplier bills it still has to pay and fewer sales to cover those costs. Some cloud projects also expose NVIDIA through investments or guarantees.</p></div>
+<div class="question"><h3>Which number would change?</h3><p><strong>Balance sheet</strong> shows what the company owns and owes on a date. <strong>Income statement</strong> shows sales, costs and profit over a period. <strong>Cash flow statement</strong> shows money that moved over that period. <strong>Commitment disclosures</strong> show contracts that can lead to future cash payments.</p></div>
+<div class="question"><h3>How much is at risk?</h3><p><span id="research-limits">We can measure the size of each balance or commitment. We can also show what a specified loss would do to profit or cash. NVIDIA’s public disclosures give no single reliable percentage of the company likely to be lost.</span></p></div>
+<p class="source"><span class="report-date" id="research-cutoff">Research cutoff <time datetime="2026-11-30T15:07:00+08:00">2026-11-30T15:07:00+08:00</time></span>. NVIDIA’s October-quarter numbers are unaudited. The latest full quarterly filing located for this report covers July. All figures are US dollars. <a href="#s1">[1]</a> <a href="#s2">[2]</a> <a href="#s4">[4]</a> <a href="#s6">[6]</a></p>
+
+</section>
+<section class="page" id="pie-explorer" data-mih-visual>
+<header class="section-head"><p class="mast" id="pie-instrument">NVIDIA disclosures</p><h2 id="pie-title">What’s inside each number?</h2>
+<p class="deck" id="pie-read">Choose a line below a pie to open the slice in the next chart. Each pie makes its own total 100%, so the same amount can be a different percentage at each step.</p></header>
+<div class="pie-tabs" role="group" aria-label="Starting total">
+<button type="button" data-pie-group="assets" aria-pressed="true">Assets</button>
+<button type="button" data-pie-group="commitments" aria-pressed="false">Future commitments</button>
+<button type="button" data-pie-group="sales" aria-pressed="false">Quarterly sales</button>
+<button type="button" data-pie-group="guarantees" aria-pressed="false">Guarantees</button>
+</div>
+<ol class="pie-trail" id="pie-trail" aria-label="Your path into the current total"><li>Total assets</li><li>Inventory</li><li>Materials and unfinished stock</li></ol>
+<div class="pie-charts" id="pie-charts"></div>
+<div class="pie-selection" id="pie-selection" aria-live="polite" aria-atomic="true">
+<strong>Materials and unfinished stock · $33.6bn · 9.0% of total assets</strong>
+<span>Inside this slice are $15.8bn in raw materials and $17.8bn in products being built.</span>
+</div>
+<noscript><p>For every $100 of total assets, about $10.70 is inventory. Within that inventory, $84.50 of every $100 is raw materials or unfinished stock. The asset table below has the full balance-sheet breakdown.</p></noscript>
+<p class="caption" id="pie-finding">For every $100 of total assets, $10.70 is inventory. Of every $100 of that inventory, $84.50 is materials or unfinished stock.</p>
+<p class="caption" id="pie-limits">These are shares of a disclosed total. They give no probability of loss. The four starting totals measure different things.</p>
+<div class="chart-provenance"><span id="pie-date">Quarter ended 25 October 2026</span><span id="pie-units">US dollars, billions</span><a id="pie-balance-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Balance sheet</a> <a id="pie-disclosure-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">CFO disclosures</a> <a id="pie-inventory-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Supplemental detail</a>
+<a id="pie-detail-source" href="#s3">Read the source notes for this view</a></div>
+</section><section id="risk" class="page">
+<header class="section-head"><p class="mast">Risk and financial statements</p><h2 id="risk-map-title">Where does each risk hit?</h2>
+<p class="deck" id="risk-intro">Start with where the number is reported. Follow the card to see what would have to go wrong and which financial line would change.</p></header>
+<div class="risk-grid"><article class="risk-card" id="risk-supplier" data-mih-card style="--risk-accent:#a85227">
+<h3 id="risk-supplier-title">NVIDIA orders more than buyers need</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Future commitments · Supply and capacity</dd>
+<dt>What can go wrong</dt><dd>Customers can delay orders after NVIDIA has booked factory time or ordered parts.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-supplier-finding">Cash flow when suppliers are paid. Excess orders can lead to a cost-of-revenue charge that cuts profit.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-supplier-limits">$390bn is 75.3% of the main $518bn commitment schedule. The cost of cancelling or reselling excess supply is undisclosed.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="commitments/supply/near-supply">Open supply and payment timing</a>
+<p class="source"><span id="risk-supplier-date">October 2026 disclosures</span> · <span id="risk-supplier-units">US dollars and percentages</span> · <a id="risk-supplier-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source</a></p>
+</article><article class="risk-card" id="risk-invoices" data-mih-card style="--risk-accent:#a85227">
+<h3 id="risk-invoices-title">Big customers pay late or fail to pay</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Balance sheet · Accounts receivable</dd>
+<dt>What can go wrong</dt><dd>Two buyers account for 35% of the unpaid customer balance. If one stops paying, cash comes in more slowly.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-invoices-finding">Cash flow first. If NVIDIA expects a loss, the receivable and profit fall.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-invoices-limits">$81.0bn is 21.8% of total assets. The overdue share and expected loss are undisclosed.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="assets/receivables/top-buyers">Open the two biggest customer balances</a>
+<p class="source"><span id="risk-invoices-date">October 2026 disclosures</span> · <span id="risk-invoices-units">US dollars and percentages</span> · <a id="risk-invoices-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Source</a></p>
+</article><article class="risk-card" id="risk-stock" data-mih-card style="--risk-accent:#16705a">
+<h3 id="risk-stock-title">Parts or finished goods lose value</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Balance sheet · Inventory</dd>
+<dt>What can go wrong</dt><dd>Demand can change or an older product can lose buyers before stock is sold.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-stock-finding">A write-down lowers inventory and raises cost of revenue. NVIDIA recorded $680m of inventory charges in the quarter.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-stock-limits">$39.7bn is 10.7% of assets. Finished goods are $6.2bn, or 1.7% of total assets.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="assets/inventory/unfinished">Open inventory</a>
+<p class="source"><span id="risk-stock-date">October 2026 disclosures</span> · <span id="risk-stock-units">US dollars and percentages</span> · <a id="risk-stock-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Source</a></p>
+</article><article class="risk-card" id="risk-investments" data-mih-card style="--risk-accent:#694d89">
+<h3 id="risk-investments-title">Investments in other companies fall in value</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Balance sheet · Non-marketable securities</dd>
+<dt>What can go wrong</dt><dd>A business NVIDIA has invested in can lose value when it fails to meet demand or struggles to raise money.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-investments-finding">The investment asset falls. Changes for the non-market-traded equity holdings can affect Other income, below operating profit.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-investments-limits">$65.5bn is 17.6% of assets. $61.7bn of that total is equity that does not trade on public markets.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="assets/private-investments">Open investments with limited trading</a>
+<p class="source"><span id="risk-investments-date">October 2026 disclosures</span> · <span id="risk-investments-units">US dollars and percentages</span> · <a id="risk-investments-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Source</a></p>
+</article><article class="risk-card" id="risk-cloud" data-mih-card style="--risk-accent:#16705a">
+<h3 id="risk-cloud-title">NVIDIA has to pay for cloud capacity</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Additional future commitments · Conditional cloud-provider agreements</dd>
+<dt>What can go wrong</dt><dd>If the provider raises financing, deploys the capacity and NVIDIA accepts it, NVIDIA may pay for computing it needs to use or resell.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-cloud-finding">Cash flow when payments are made. Expenses can enter the income statement as services are used, depending on the terms.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-cloud-limits">$32bn of additional future commitments. NVIDIA does not disclose how much could go unused.</dd></dl>
+<a class="risk-open" href="#partners">Read how partner funding works</a>
+<p class="source"><span id="risk-cloud-date">October 2026 disclosures</span> · <span id="risk-cloud-units">US dollars and percentages</span> · <a id="risk-cloud-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source</a></p>
+</article><article class="risk-card" id="risk-backstop" data-mih-card style="--risk-accent:#a85227">
+<h3 id="risk-backstop-title">NVIDIA has to cover a partner’s payment</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Guarantee disclosure · Maximum gross exposure</dd>
+<dt>What can go wrong</dt><dd>Once a guarantee takes effect, a qualifying default can require NVIDIA to make payments.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-backstop-finding">Cash flow if NVIDIA pays. The profit effect depends on the contract, booked amounts and recoveries.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-backstop-limits">$118bn is the maximum gross exposure, equal to 31.7% of assets for scale. The reported payout to date was zero.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="guarantees/other-guarantees">Open what makes up the $118bn</a>
+<p class="source"><span id="risk-backstop-date">October 2026 disclosures</span> · <span id="risk-backstop-units">US dollars and percentages</span> · <a id="risk-backstop-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source</a></p>
+</article><article class="risk-card" id="risk-delivery" data-mih-card style="--risk-accent:#254e73">
+<h3 id="risk-delivery-title">Chip supply or export rules block deliveries</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Income statement · Future revenue</dd>
+<dt>What can go wrong</dt><dd>A delay at TSMC, a missing part or a licence hold can stop a system from reaching a customer.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-delivery-finding">Sales and cash can move into a later quarter. If stock cannot be sold, inventory and profit can fall.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-delivery-limits">Data Center is about 93% of quarterly sales. The portion at risk from any interruption is undisclosed.</dd></dl>
+<a class="risk-open" href="#pie-explorer" data-open-pie="sales/data-center">Open the sources of sales</a>
+<p class="source"><span id="risk-delivery-date">October 2026 disclosures</span> · <span id="risk-delivery-units">US dollars and percentages</span> · <a id="risk-delivery-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source</a></p>
+</article><article class="risk-card" id="risk-concentration" data-mih-card style="--risk-accent:#254e73">
+<h3 id="risk-concentration-title">A big buyer places fewer orders</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Income statement · Sales to direct customers</dd>
+<dt>What can go wrong</dt><dd>A few equipment makers or cloud buyers can account for a large share of invoices. The final users may be different companies.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-concentration-finding">Lower orders can reduce future sales and operating cash. An existing unpaid bill is a separate collection risk.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-concentration-limits">The three largest direct buyers accounted for 36% of quarterly sales. The share of sales tied to buyers NVIDIA supports is undisclosed.</dd></dl>
+<a class="risk-open" href="#sales">Read about orders and sales</a>
+<p class="source"><span id="risk-concentration-date">October 2026 disclosures</span> · <span id="risk-concentration-units">US dollars and percentages</span> · <a id="risk-concentration-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Source</a></p>
+</article><article class="risk-card" id="risk-cash-gap" data-mih-card style="--risk-accent:#16705a">
+<h3 id="risk-cash-gap-title">Profit grows faster than cash</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Income statement and cash flow statement</dd>
+<dt>What can go wrong</dt><dd>Invoices can take longer to collect, more cash can go into stock and some investment gains can lift profit without operating cash.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-cash-gap-finding">Operating cash can lag profit even as revenue rises. Equity purchases use investing cash.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-cash-gap-limits">NVIDIA reported $122.7bn operating cash against $183.3bn profit in nine months, or $67 for every $100 of profit.</dd></dl>
+<a class="risk-open" href="#earnings">Compare sales, profit and cash</a>
+<p class="source"><span id="risk-cash-gap-date">October 2026 disclosures</span> · <span id="risk-cash-gap-units">US dollars and percentages</span> · <a id="risk-cash-gap-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Source</a></p>
+</article><article class="risk-card" id="risk-accounting" data-mih-card style="--risk-accent:#694d89">
+<h3 id="risk-accounting-title">Contracts or accounting need closer scrutiny</h3>
+<dl class="facts"><dt>Where it sits</dt><dd>Financial reporting and oversight · Several possible lines</dd>
+<dt>What can go wrong</dt><dd>Side agreements or financing terms can affect when a sale qualifies as revenue. Reuters reported an SEC accounting inquiry.</dd>
+<dt>Where the hit would show up</dt><dd id="risk-accounting-finding">An eventual correction could affect revenue, receivables or profit. The outcome and financial effect are unknown.</dd>
+<dt>How large is the exposure?</dt><dd id="risk-accounting-limits">No verified amount of misstated sales is established in the reviewed material.</dd></dl>
+<a class="risk-open" href="#sources">Read the evidence and filing status</a>
+<p class="source"><span id="risk-accounting-date">November 2026</span> · <span id="risk-accounting-units">Dollar impact undisclosed</span> · <a id="risk-accounting-source" href="https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627">Source</a></p>
+</article></div>
+<p class="banner warning" id="risk-overlap">A single cloud project can affect several cards. A struggling buyer could delay an order, miss a payment and trigger a guarantee. The disclosures do not show how those risks overlap or give one combined loss estimate.</p>
+<p><a href="#stress-test">See five worked examples of a 10% shock</a></p>
+</section>
+<section class="page" id="commitments" data-mih-visual>
+<header class="section-head"><p class="mast">Future purchases</p><h2 id="commitments-title">Where the $390 billion sits</h2><p class="deck">NVIDIA is the buyer. The commitments secure inputs such as memory and manufacturing capacity for chips and systems it plans to sell.</p></header>
+<figure>
+<h3>When the $390bn is scheduled</h3>
+<div class="bars "><div class="bar"><span>Rest of FY2027</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:33.99015%;--color:var(--slate)"></div></div><b>$69bn</b></div><div class="bar"><span>FY2028</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:100.00000%;--color:var(--amber)"></div></div><b>$203bn</b></div><div class="bar"><span>FY2029</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:45.32020%;--color:var(--slate)"></div></div><b>$92bn</b></div><div class="bar"><span>FY2030</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:4.92611%;--color:var(--slate)"></div></div><b>$10bn</b></div><div class="bar"><span>FY2031</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:3.94089%;--color:var(--slate)"></div></div><b>$8bn</b></div><div class="bar"><span>FY2032 onward</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:3.94089%;--color:var(--slate)"></div></div><b>$8bn</b></div></div>
+<figcaption class="caption">NVIDIA fiscal periods. Each bar starts at zero and uses the same dollar scale. $272bn, or 70%, is scheduled by the end of FY2028.</figcaption>
+</figure>
+<div class="banner"><strong>Where to find it.</strong> In the 17 November 2026 earnings Form 8-K, open Exhibit 99.2, the CFO Commentary. Under <em>Commitments</em>, find <em>Supply and capacity</em>. The July Form 10-Q, Note 10, shows the earlier <strong>$279bn</strong>. That grew by <strong>$111bn (40%)</strong> between the two snapshots.</div>
+<div class="path" aria-label="How a supply commitment reaches the financial statements">
+<div class="card"><strong>1. NVIDIA orders</strong><span class="mini">The future purchase goes in the commitments disclosure. An advance already paid may appear as an asset.</span></div>
+<div class="card"><strong>2. Parts arrive</strong><span class="mini">Parts normally go into inventory. If the supplier is unpaid, the amount due can go into accounts payable. Paying uses cash.</span></div>
+<div class="card"><strong>3. NVIDIA sells or takes a charge</strong><span class="mini">On sale, inventory cost reduces profit. Excess inventory or excess purchase obligations can lead to an earlier charge.</span></div>
+</div>
+<p class="mini"><strong>What has already been booked?</strong> October accounts payable was <strong>$21.1bn</strong> across the business. In July, NVIDIA separately listed <strong>$2.1bn</strong> for excess inventory purchase obligations within accrued current liabilities. The October earnings tables give no update for that specific line and no bridge from the $390bn to amounts already recorded.</p>
+<table class="table tight">
+<thead><tr><th scope="col">What else sits in the future commitments table?</th><th scope="col" class="right">Amount</th></tr></thead>
+<tbody>
+<tr><td>Supply and capacity</td><td class="right">$390bn</td></tr>
+<tr><td>Cloud services $28bn + leases yet to start $74bn + planned equity investments $20bn + equipment spending $6bn</td><td class="right">$128bn</td></tr>
+<tr class="total"><td>Main schedule</td><td class="right">$518bn</td></tr>
+<tr><td>Additional conditional cloud-provider agreements, outside the $518bn schedule</td><td class="right">$32bn</td></tr>
+</tbody></table>
+<p class="caption">The main schedule plus additional cloud-provider deals comes to $550bn as disclosed, before the separate guarantees. Supply and capacity makes up 75% of the $518bn schedule. It equals 105% of October assets for scale. The asset comparison spans different time frames. Some supplier arrangements can be changed at a cost. NVIDIA does not quantify how much of the October schedule is cancellable or how much customer demand is firmly locked in.</p>
+<p class="source"><a href="#s2">[2] October commitments</a> · <a href="#s4">[4] July Note 10</a> · <a href="#s5">[5] Inventory policy</a></p>
+
+<div class="chart-provenance"><span id="commitments-instrument">Supply and capacity commitments</span><span id="commitments-date">25 October 2026</span><span id="commitments-units">US dollars</span><a id="commitments-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source filing</a></div><p class="caption"><span id="commitments-read">Read each bar as one company-year bucket.</span> <span id="commitments-finding">$203bn falls in FY2028.</span> <span id="commitments-limits">Cancellation costs and loss exposure are undisclosed.</span></p></section>
+<section class="page" id="assets" data-mih-visual>
+<header class="section-head"><p class="mast">Balance sheet</p><h2 id="assets-title">What’s inside $372.2 billion of assets?</h2><p class="deck">Think of this as a snapshot on 25 October 2026. Each coloured slice is part of the same $372.2bn.</p></header>
+<figure>
+<h3>One bar = 100% of total assets</h3>
+<div class="stack" aria-hidden="true"><div class="seg" style="--width:14.37768%;--color:var(--green)"></div><div class="seg" style="--width:11.88082%;--color:var(--blue)"></div><div class="seg" style="--width:21.77206%;--color:var(--amber)"></div><div class="seg" style="--width:10.67310%;--color:var(--teal)"></div><div class="seg" style="--width:17.60616%;--color:var(--rust)"></div><div class="seg" style="--width:6.88093%;--color:var(--slate)"></div><div class="seg" style="--width:8.19666%;--color:var(--ash)"></div><div class="seg" style="--width:8.61258%;--color:var(--deep)"></div></div>
+<table class="table tight">
+<thead><tr><th scope="col">What NVIDIA has</th><th scope="col" class="right">USD bn</th><th scope="col" class="right">Share</th><th scope="col">What the slice means</th></tr></thead>
+<tbody><tr><td><i class="mark" style="--color:var(--green)"></i><strong>Cash and marketable debt investments</strong></td><td class="right">$53.5</td><td class="right">14.4%</td><td>Cash $29.1bn plus $24.4bn of marketable debt holdings.</td></tr><tr><td><i class="mark" style="--color:var(--blue)"></i><strong>Public equity investments (current)</strong></td><td class="right">$44.2</td><td class="right">11.9%</td><td>Shares or similar holdings exposed to market prices.</td></tr><tr><td><i class="mark" style="--color:var(--amber)"></i><strong>Unpaid customer balances</strong></td><td class="right">$81.0</td><td class="right">21.8%</td><td>Accounts receivable, after allowances.</td></tr><tr><td><i class="mark" style="--color:var(--teal)"></i><strong>Inventory</strong></td><td class="right">$39.7</td><td class="right">10.7%</td><td>Parts, unfinished products and finished goods.</td></tr><tr><td><i class="mark" style="--color:var(--rust)"></i><strong>Investments with limited trading</strong></td><td class="right">$65.5</td><td class="right">17.6%</td><td>Non-marketable securities, mostly equity.</td></tr><tr><td><i class="mark" style="--color:var(--slate)"></i><strong>Property and leased assets</strong></td><td class="right">$25.6</td><td class="right">6.9%</td><td>Equipment, property and the right to use leased space.</td></tr><tr><td><i class="mark" style="--color:var(--ash)"></i><strong>Goodwill and intangible assets</strong></td><td class="right">$30.5</td><td class="right">8.2%</td><td>Acquired business value and other intangible rights.</td></tr><tr><td><i class="mark" style="--color:var(--deep)"></i><strong>Taxes, prepayments and other assets</strong></td><td class="right">$32.1</td><td class="right">8.6%</td><td>Includes $4.7bn of restricted long-term public equity.</td></tr></tbody>
+</table>
+<figcaption class="caption">Grouped from NVIDIA’s balance sheet. Values shown to one decimal. The slices sum to $372.188bn before rounding. Percentages measure the size of each asset category.</figcaption>
+</figure>
+<div class="banner"><strong>Which slice could take a hit?</strong> Customer invoices are 21.8% of assets and inventory is 10.7%. Together they’re <strong>32.4% of assets</strong>. The eventual loss depends on what customers pay and what the stock can sell for.</div>
+<figure>
+<h3>Who has a claim on those assets?</h3>
+<div class="stack" aria-hidden="true"><div class="seg" style="--width:28.35180%;--color:var(--slate)"></div><div class="seg" style="--width:71.64820%;--color:var(--green)"></div></div>
+<figcaption class="caption"><strong>$105.5bn liabilities (28.4%)</strong> is the amount recorded as owed. <strong>$266.7bn shareholders’ equity (71.6%)</strong> is the accounting value left after subtracting liabilities.</figcaption>
+</figure>
+<p class="source"><a href="#s1">[1] October balance sheet</a> · <a href="#s3">[3] Detail on investment holdings</a></p>
+
+<div class="chart-provenance"><span id="assets-instrument">Balance sheet</span><span id="assets-date">25 October 2026</span><span id="assets-units">US dollars</span><a id="assets-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Source filing</a></div><p class="caption"><span id="assets-read">Each segment is a part of the asset total.</span> <span id="assets-finding">The assets total $372.2bn.</span> <span id="assets-limits">The share of a balance at risk of loss is undisclosed.</span></p></section>
+<section class="page" id="customers" data-mih-visual>
+<header class="section-head"><p class="mast">Customer invoices and inventory</p><h2 id="customers-title">What if customers pay late or buy less?</h2></header>
+<figure>
+<h3>Of $81.0bn that customers owed, two accounted for 35%</h3>
+<div class="stack" aria-hidden="true"><div class="seg" style="--width:18.00000%;--color:var(--blue)"></div><div class="seg" style="--width:17.00000%;--color:var(--teal)"></div><div class="seg" style="--width:65.00000%;--color:var(--ash)"></div></div>
+<div class="legend"><span><i class="mark" style="--color:var(--blue)"></i>Largest 18%</span><span><i class="mark" style="--color:var(--teal)"></i>Second 17%</span><span><i class="mark" style="--color:var(--ash)"></i>Others 65%</span></div>
+</figure>
+<p>When NVIDIA records a valid sale on credit, it records revenue and an invoice as an asset. When the customer pays, the invoice turns into cash. If payment becomes doubtful, a bad-debt charge can lower both the asset and profit. NVIDIA does not disclose how much of this $81.0bn is overdue. Its reported collection measure went from <strong>60 to 64 days</strong> from July to October. Management pointed to shipment timing and extended terms on some large contracts.</p>
+<figure class="subtitle">
+<h3>Inventory nearly doubled. Finished goods fell.</h3>
+<div class="legend"><span><i class="mark" style="--color:var(--blue)"></i>Raw materials</span><span><i class="mark" style="--color:var(--teal)"></i>Still being built</span><span><i class="mark" style="--color:var(--amber)"></i>Finished goods</span></div>
+<div class="bars inventory-graph"><div class="bar"><span>Oct ’25</span><div class="stack" aria-hidden="true"><div class="seg" style="--width:10.59561%;--color:var(--blue)"></div><div class="seg" style="--width:21.98923%;--color:var(--teal)"></div><div class="seg" style="--width:17.21881%;--color:var(--amber)"></div></div><b>$19.8bn</b></div><div class="bar"><span>Jan ’26</span><div class="stack" aria-hidden="true"><div class="seg" style="--width:9.58363%;--color:var(--blue)"></div><div class="seg" style="--width:22.20824%;--color:var(--teal)"></div><div class="seg" style="--width:22.08740%;--color:var(--amber)"></div></div><b>$21.4bn</b></div><div class="bar"><span>Apr ’26</span><div class="stack" aria-hidden="true"><div class="seg" style="--width:16.73296%;--color:var(--blue)"></div><div class="seg" style="--width:25.04531%;--color:var(--teal)"></div><div class="seg" style="--width:23.16232%;--color:var(--amber)"></div></div><b>$25.8bn</b></div><div class="bar"><span>Jul ’26</span><div class="stack" aria-hidden="true"><div class="seg" style="--width:28.54949%;--color:var(--blue)"></div><div class="seg" style="--width:33.67486%;--color:var(--teal)"></div><div class="seg" style="--width:17.26161%;--color:var(--amber)"></div></div><b>$31.6bn</b></div><div class="bar"><span>Oct ’26</span><div class="stack" aria-hidden="true"><div class="seg" style="--width:39.77948%;--color:var(--blue)"></div><div class="seg" style="--width:44.72611%;--color:var(--teal)"></div><div class="seg" style="--width:15.49441%;--color:var(--amber)"></div></div><b>$39.7bn</b></div></div>
+<figcaption class="caption">Calendar month of each reporting snapshot. October 2026 inventory breaks down as $15.8bn raw materials, $17.8bn still being built and $6.2bn finished. Finished goods are <strong>1.7% of total assets</strong>. Exact October components add to $39.724bn.</figcaption>
+</figure>
+<div class="banner warning"><strong>There’s already an example in the income statement.</strong> NVIDIA booked a <strong>$680m</strong> inventory charge in the October quarter for goods it expected to recover less on. It went into <em>Cost of revenue</em> and was equal to <strong>0.6% of quarterly sales</strong> or <strong>0.9% of pretax profit</strong>. NVIDIA has not published the age of stock by chip generation or how much inventory is backed by firm orders.</div>
+<p class="source"><a href="#s2">[2] Collection days</a> · <a href="#s3">[3] Inventory and customer detail</a> · <a href="#s4">[4]</a> <a href="#s7">[7]</a> <a href="#s8">[8] Earlier quarters</a></p>
+
+<div class="chart-provenance"><span id="customers-instrument">Customer balances and inventory</span><span id="customers-date">25 October 2026</span><span id="customers-units">US dollars</span><a id="customers-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Source filing</a></div><p class="caption"><span id="customers-read">Read the inventory bars from the same zero base.</span> <span id="customers-finding">Finished goods fell from January to October.</span> <span id="customers-limits">NVIDIA does not provide ageing by chip generation.</span></p></section>
+<section class="page" id="earnings" data-mih-visual>
+<header class="section-head"><p class="mast">Income and cash flow</p><h2 id="earnings-title">Sales, profit and cash tell different parts of the story</h2><p class="deck">October quarter (three months). All the bars below are scaled to the same $115.8bn of sales.</p></header>
+<figure>
+<div class="bars compare"><div class="bar"><span>Sales</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:100.00000%;--color:var(--blue)"></div></div><b>$115.8bn</b></div><div class="bar"><span>Gross profit</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:74.82131%;--color:var(--slate)"></div></div><b>$86.7bn</b></div><div class="bar"><span>Operating profit</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:66.91758%;--color:var(--slate)"></div></div><b>$77.5bn</b></div><div class="bar"><span>Pretax profit</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:68.20983%;--color:var(--slate)"></div></div><b>$79.0bn</b></div><div class="bar"><span>Net profit</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:56.35769%;--color:var(--teal)"></div></div><b>$65.3bn</b></div><div class="bar"><span>Operating cash</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:41.65343%;--color:var(--green)"></div></div><b>$48.3bn</b></div></div>
+<figcaption class="caption">Sales less $29.2bn of direct costs leaves $86.7bn gross profit. After $9.2bn of operating expenses comes $77.5bn operating profit. Add net other income and subtract taxes to reach $65.3bn net profit. Operating cash is measured separately.</figcaption>
+</figure>
+<div class="grid2">
+<div class="card"><h3>$67 cash per $100 of profit</h3><p>Over nine months NVIDIA reported <strong>$183.3bn net profit</strong> and <strong>$122.7bn operating cash</strong>. This was $86 per $100 a year earlier. The October quarter improved to $74 per $100 from $40 in July.</p></div>
+<div class="card"><h3>$48.6bn went into net equity purchases</h3><p>NVIDIA bought $58.1bn of equity investments and received $9.5bn from investment sales in nine months. The difference was <strong>40% of operating cash</strong>. It appears in investing cash flow.</p></div>
+</div>
+<p class="mini">Trade invoices, inventory, tax timing and investment gains help explain why operating cash and profit differ. NVIDIA’s nine-month free cash flow was $113.7bn after equipment-related costs and payments. Subtracting net equity purchases gives $65.1bn before other cash uses. That is an analytical subtotal.</p>
+<div class="banner"><strong>Why the stock can look cheap.</strong> At the 27 November close of $150.49, the price was about <strong>16.2 times</strong> the last four quarters’ reported earnings of $9.31 per diluted share. If earnings were 20% lower at the same price, the ratio would be <strong>20.2 times</strong>. Net equity gains were $25.5bn, or 11.6% of nine-month pretax profit. Those gains enter <em>Other income</em>, below operating profit.</div>
+<p class="source"><a href="#s1">[1] Quarterly statements</a> · <a href="#s4">[4] July quarter</a> · <a href="#s5">[5]</a> <a href="#s8">[8] Earnings history</a> · <a href="#s14">[14] Dated share price</a></p>
+
+<div class="chart-provenance"><span id="earnings-instrument">Sales, profit and cash flow</span><span id="earnings-date">Quarter ended 25 October 2026</span><span id="earnings-units">US dollars</span><a id="earnings-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Source filing</a></div><p class="caption"><span id="earnings-read">Read each bar independently against the sales total.</span> <span id="earnings-finding">Operating cash was $48.3bn in the quarter.</span> <span id="earnings-limits">The bars show different stages or measures of earnings and cash.</span></p></section>
+<section class="page" id="partners" data-mih-visual>
+<header class="section-head"><p class="mast">Financing customers and partners</p><h2 id="partners-title">What if buyers need NVIDIA’s help?</h2><p class="deck">NVIDIA can sell hardware while also investing in a buyer, agreeing to use its computing capacity, or promising to step in if a partner fails to pay. The same project can involve several contracts. Payment terms and linked deals can affect when and how much of a sale qualifies as revenue.</p></header>
+<div class="path" aria-label="How customer financing can affect NVIDIA">
+<div class="card"><strong>1. The buyer raises money</strong><span class="mini">A cloud provider raises debt or equity to build a data centre. NVIDIA may help finance or support the project.</span></div>
+<div class="card"><strong>2. NVIDIA sells equipment</strong><span class="mini">NVIDIA may record sales when it meets the accounting rules and later collect cash.</span></div>
+<div class="card"><strong>3. End users rent the capacity</strong><span class="mini">If rental demand disappoints, the buyer can struggle to pay bills. NVIDIA’s own investment may lose value or a guarantee may require payment.</span></div>
+</div>
+<table class="table">
+<thead><tr><th scope="col">October disclosure</th><th scope="col">Size against assets</th><th scope="col">Where a hit would show up</th></tr></thead>
+<tbody>
+<tr><td><strong>$65.5bn investments with limited trading</strong><br>Already on the balance sheet. Includes $61.7bn of non-market-traded equity.</td><td class="number">17.6% of assets</td><td>Asset value falls if written down. For the equity holdings, the charge goes through <em>Other income</em>.</td></tr>
+<tr><td><strong>$32bn conditional cloud-provider deals</strong><br>Future commitments. They depend on financing and usable capacity being delivered and accepted.</td><td class="number">8.6% of assets<br><span class="mini">Scale only</span></td><td>Cash payments for capacity and related expense as services are used, under the relevant contract terms.</td></tr>
+<tr><td><strong>$118bn maximum gross guarantees</strong><br>Promises to pay if specified conditions or defaults occur.</td><td class="number">31.7% of assets<br><span class="mini">Scale only</span></td><td>A triggered guarantee can use cash. The amount carried or charged depends on contract terms, accounting and recoveries.</td></tr>
+</tbody></table>
+<div class="banner warning"><strong>What makes up the $118bn?</strong> $105bn for the SB Energy site leased to OpenAI, $9.5bn for power and systems and $3.5bn for land, power and data-centre shells. For SB Energy the first phase is expected in FY2029. NVIDIA reported zero guarantee payments through the November disclosure. The company did not report the $118bn cap as a loss or give a single October balance-sheet value for all those guarantees.</div>
+<p><strong>A real financing example.</strong> CoreWeave generated $5.6bn of operating cash and spent $23.6bn on equipment and other property in nine months. Its own operations covered about <strong>24%</strong> of that spending. The spending includes facilities and other suppliers. NVIDIA does not disclose the share of its own sales tied to all supported buyers.</p>
+<p class="source"><a href="#s2">[2] Guarantees and cloud deals</a> · <a href="#s3">[3] Investment holdings</a> · <a href="#s4">[4] July accounting notes</a> · <a href="#s10">[10] CoreWeave filing</a></p>
+
+<div class="chart-provenance"><span id="partners-instrument">Partner financing and guarantees</span><span id="partners-date">25 October 2026</span><span id="partners-units">US dollars</span><a id="partners-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source filing</a></div><p class="caption"><span id="partners-read">Read the figures with the contract conditions shown beside them.</span> <span id="partners-finding">The $118bn is a maximum gross amount.</span> <span id="partners-limits">Guarantee and investment exposure can overlap.</span></p></section>
+<section class="page" id="sales" data-mih-visual>
+<header class="section-head"><p class="mast">Delivery and future sales</p><h2 id="sales-title">Which sales could be delayed?</h2><p class="deck">Data centres accounted for about $108bn, or 93% of the quarter’s sales. That tells us where NVIDIA makes its money. The portion that could be lost in a supply or licensing shock is undisclosed.</p></header>
+<figure>
+<h3>Where October-quarter sales came from</h3><div class="stack" aria-hidden="true"><div class="seg" style="--width:92.88353%;--color:var(--blue)"></div><div class="seg" style="--width:7.11647%;--color:var(--teal)"></div></div><div class="legend"><span><i class="mark" style="--color:var(--blue)"></i>Data Center ~$107.6bn (93%)</span><span><i class="mark" style="--color:var(--teal)"></i>Edge Computing ~$8.2bn (7%)</span></div>
+<figcaption class="caption">Three largest direct buyers represented <strong>36% of quarterly sales</strong> (14%, 11%, 11%). They can include resellers or equipment makers. Their final customers may differ.</figcaption>
+</figure>
+<div class="grid2">
+<div class="card"><h3>If TSMC or another supplier is delayed</h3><p>A missing chip, memory component or power connection can hold up a whole shipment. Revenue and cash may shift into a later quarter. Partly built stock can rise. NVIDIA does not disclose what share of sales a TSMC outage would interrupt.</p></div>
+<div class="card"><h3>If exports are restricted</h3><p>New US licensing rules cover <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a>, Malaysia, Thailand, Indonesia and Brazil, with a conditional exemption for certain US-linked buyers. Sales by head-office location cannot measure the affected orders. In early 2025, H20 export restrictions led to a $4.5bn charge for excess stock and purchase obligations.</p></div>
+</div>
+<h3 class="subtitle">Does NVIDIA tell us how many orders are still waiting?</h3>
+<table class="table tight">
+<thead><tr><th scope="col">Figure people mix up</th><th scope="col">What it measures</th></tr></thead>
+<tbody>
+<tr><td><strong>$81.0bn</strong> receivables, October</td><td>Money owed on invoices and other receivables. For a sale already recorded, collection comes next.</td></tr>
+<tr><td><strong>$3.2bn</strong> of work left on contracts longer than a year, July</td><td>A limited view of future revenue. Includes $244m that was still unbilled and unrecorded as revenue.</td></tr>
+<tr><td><strong>$6.4bn</strong> deferred revenue, July</td><td>Amounts billed or collected for work or products still to be provided. Some of this overlaps the $3.2bn above.</td></tr>
+<tr><td><strong>$390bn</strong> supplier commitments, October</td><td>Future buying by NVIDIA. It gives no count of NVIDIA customers’ pending orders.</td></tr>
+</tbody></table>
+<p class="caption">Total outstanding hardware orders, the percentage shipped and cancellation rates are undisclosed. Management’s 75% FY2028 growth outlook is a forecast.</p>
+<p class="source"><a href="#s2">[2] Data Center sales</a> · <a href="#s3">[3] Head-office geography</a> · <a href="#s4">[4] July contract balances</a> · <a href="#s5">[5]</a> <a href="#s9">[9]</a> <a href="#s11">[11]</a> <a href="#s12">[12]</a></p>
+
+<div class="chart-provenance"><span id="sales-instrument">Sales by business</span><span id="sales-date">Quarter ended 25 October 2026</span><span id="sales-units">US dollars</span><a id="sales-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Source filing</a></div><p class="caption"><span id="sales-read">The two segments represent the entire quarter’s sales.</span> <span id="sales-finding">About 93% came from Data Center.</span> <span id="sales-limits">NVIDIA does not provide the underlying exposure to disruptions by customer or supplier.</span></p></section>
+<section class="page" id="stress-test" data-mih-visual>
+<header class="section-head"><p class="mast">Risk by financial statement</p><h2 id="stress-test-title">If something goes wrong, where does it show up?</h2><p class="deck">The actual October-quarter reference points are $115.8bn sales, $79.0bn profit before tax, $372.2bn total assets and $53.5bn cash plus marketable debt holdings.</p></header>
+<figure>
+<h3>Five separate “what if” examples</h3>
+<figcaption class="caption">Each row applies its own hypothetical 10% shock. Orange bars show estimated hits to pretax profit. The green bar shows cash paid. All bars start at zero. These are arithmetic examples. Each row assumes all other risks stay unchanged.</figcaption>
+<div class="bars compare"><div class="bar"><span>Invoices go unpaid</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:68.67203%;--color:var(--amber)"></div></div><b>$8.1bn</b></div><div class="bar"><span>Inventory loses value</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:33.66441%;--color:var(--amber)"></div></div><b>$4.0bn</b></div><div class="bar"><span>Investments lose value</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:55.53220%;--color:var(--amber)"></div></div><b>$6.6bn</b></div><div class="bar"><span>Guarantee cash payout</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:100.00000%;--color:var(--green)"></div></div><b>$11.8bn</b></div><div class="bar"><span>Quarterly sales fall</span><div class="meter" aria-hidden="true"><div class="fill" style="--width:73.45424%;--color:var(--amber)"></div></div><b>$8.7bn</b></div></div>
+</figure>
+<table class="table risk-table">
+<thead><tr><th scope="col">If this happens</th><th scope="col">Where you would see it</th><th scope="col">How big is that hit?</th></tr></thead>
+<tbody><tr><td><strong>Customer invoices go unpaid</strong></td><td>Receivables fall on the balance sheet. Bad-debt expense reduces profit.</td><td><strong>10.3%</strong> of quarterly pretax profit</td></tr><tr><td><strong>Inventory loses value</strong></td><td>Inventory falls on the balance sheet. Higher cost of revenue reduces profit.</td><td><strong>5.0%</strong> of quarterly pretax profit</td></tr><tr><td><strong>Non-marketable investments lose value</strong></td><td>Investments fall on the balance sheet. The example assumes a charge to other income.</td><td><strong>8.3%</strong> of quarterly pretax profit</td></tr><tr><td><strong>NVIDIA pays out on guarantees</strong></td><td>Cash flow shows a payment equal to 10% of the cap. Earnings effect depends on the contract.</td><td><strong>22.1%</strong> of cash + marketable debt holdings</td></tr><tr><td><strong>Quarterly sales fall</strong></td><td>The income statement shows $11.6bn lower sales and an estimated $8.7bn lower pretax profit.</td><td><strong>11.0%</strong> of quarterly pretax profit</td></tr>
+<tr><td><strong>Supplier contracts prove too large</strong></td><td>Cash flow when paid. An excess purchase charge can hit <em>Cost of revenue</em> before payment.</td><td>Future commitments equal <strong>105% of assets</strong> for scale. The excess portion and cancellation costs are undisclosed.</td></tr>
+</tbody></table>
+<p class="caption">The sales example holds gross margin, operating expenses and other income fixed. The investment case assumes a charge through earnings for illustration. The guarantee case is a cash comparison before recoveries. The same project can affect several rows. These examples have no combined total.</p>
+<div class="banner"><strong>The biggest question is how many buyers can pay and keep buying without help.</strong> If final demand slows, NVIDIA could face lower sales, slower collections, weaker investments and supplier costs at the same time. The published accounts don’t tell us the odds or the combined loss.</div>
+<p class="source"><a href="#s1">[1] Statement denominators</a> · <a href="#s2">[2] Commitments and guarantees</a> · <a href="#s3">[3] Asset balances</a></p>
+
+<div class="chart-provenance"><span id="stress-test-instrument">Impact examples</span><span id="stress-test-date">October 2026 reference quarter</span><span id="stress-test-units">US dollars</span><a id="stress-test-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Source filing</a></div><p class="caption"><span id="stress-test-read">Each bar applies a separate 10% assumption.</span> <span id="stress-test-finding">The cash example uses a different comparison from the profit examples.</span> <span id="stress-test-limits">Each result depends on the chosen assumption.</span></p></section>
+<section class="page reference" id="sources">
+<header class="section-head"><p class="mast">Evidence and sources</p><h2>What the next filing needs to explain</h2></header>
+<div class="grid2">
+<div class="card"><h3>Customers and commitments</h3><p>How much cash came in after quarter-end? How much is past due? What share of sales depends on financed buyers? Can NVIDIA reduce supplier orders without a large charge?</p></div>
+<div class="card"><h3>Reporting and oversight</h3><p>The October results come from a November 17 earnings filing and exhibits. Reuters reported an SEC accounting inquiry. A separate NVIDIA filing announced Jensen Huang’s reinstatement. The reviewed disclosures give no verified dollar amount of misstated sales. <a href="#s13">[13]</a></p></div>
+</div>
+<p class="caption">Chart shares use underlying figures before rounding. Assets, receivables and inventory are point-in-time balances. Sales, profit and cash flow cover the period stated. A future-dollar amount divided by assets shows relative scale.</p>
+<ol class="source-list">
+<li id="s1"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">NVIDIA Q3 FY2027 earnings release, 17 November</a> · October income statement, balance sheet and cash flow.</li>
+<li id="s2"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVIDIA CFO commentary, 17 November</a> · Commitments, guarantees, collection days and outlook.</li>
+<li id="s3"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVIDIA supplemental financial information</a> · Inventory charges, investments, concentration and geography.</li>
+<li id="s4"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm">NVIDIA July 2026 Form 10-Q</a> · Notes 7, 8 and 10 cover deferred revenue, guarantees and commitments.</li>
+<li id="s5"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA FY2026 annual report</a> · Recognition policy, inventory accounting, H20 charge and earnings.</li>
+<li id="s6"><a href="https://data.sec.gov/submissions/CIK0001045810.json">SEC filing register for NVIDIA</a> · Full quarterly filing check as of 30 November 2026.</li>
+<li id="s7"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm">NVIDIA April 2026 Form 10-Q</a> · Earlier inventory and cash flow.</li>
+<li id="s8"><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm">NVIDIA October 2025 Form 10-Q</a> · Prior-year inventory and earnings.</li>
+<li id="s9"><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx">NVIDIA supply-chain release</a> · TSMC manufacturing and packaging.</li>
+<li id="s10"><a href="https://s205.q4cdn.com/133937190/files/doc_financials/2026/q3/CoreWeave-Inc-10-Q-Q3-2026.pdf">CoreWeave Q3 2026 Form 10-Q</a> · Operating cash and equipment spending.</li>
+<li id="s11"><a href="https://www.mddi.gov.sg/newsroom/mddi-meti-joint-media-statement-on-us-interim-final-rule-on-addressing-remote-access-to-advanced-semiconductors/">Singapore–Japan joint statement</a> · US licensing requirements for advanced <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="sector.semiconductors" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">semiconductors</a>.</li>
+<li id="s12"><a href="https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf">NVIDIA November earnings call</a> · Management’s FY2028 growth outlook.</li>
+<li id="s13"><a href="https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627">Reuters, 20 November</a> · Reported accounting inquiry. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm">NVIDIA, 23 November</a> · Board announcement.</li>
+<li id="s14"><a href="https://finance.yahoo.com/quote/NVDA/history/">NVDA historical closing prices</a> · 27 November close used in the valuation example.</li>
+</ol>
+<p class="caption">The <a href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-earnings-quality-risk-2026-11-30/index.html?view=technical">archived technical report</a> has the detailed calculations, assumptions and complete reference list.</p>
+</section>
+</main>
+</body>
+</html>
