@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Group 7 · AI servers and hardware | Market Intelligence Hub</title>
+<meta name="description" content="NVIDIA, Dell, HPE and Supermicro compared across margins, cash flow, country revenue, credit support and investment alternatives.">
+<meta name="mih-content-type" content="research"><meta property="og:type" content="article">
+<meta property="og:title" content="Group 7 · AI servers and hardware"><meta property="og:url" content="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-peer-group-7-2026-11-30/index.html">
+<style>:root{--canvas:#F9FAFC;--card:#FFFFFF;--panel:#F0F9F8;--focusPanel:#FAF5F0;--border:#DCE2ED;--ink:#122B57;--secondaryInk:#456078;--chartOriginal:#1C4286;--chartRecommended:#1C4286;}* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; color:var(--ink); background:var(--canvas); font: 16px/1.55 "Segoe UI", Arial, sans-serif; }
+main { max-width:1160px; margin:auto; padding:24px 20px 48px; }
+a { color:var(--chartRecommended); text-underline-offset:3px; }
+a:focus-visible, [tabindex]:focus-visible { outline:3px solid var(--chartRecommended); outline-offset:3px; }
+h1,h2,h3,p,figure { margin:0; }
+h1,h2,h3 { line-height:1.16; }
+h1 { font-size:clamp(2.1rem,6vw,4rem); letter-spacing:-.05em; margin:12px 0; }
+h2 { font-size:clamp(1.32rem,3vw,1.65rem); margin-bottom:10px; }
+h3 { font-size:1.13rem; margin:0 0 6px; }
+p+p { margin-top:9px; }
+.hero { padding:clamp(18px,4vw,44px); border:1px solid var(--border); background:var(--panel); border-radius:18px; }
+.hero p { max-width:77ch; }
+.back,.basis,.sources,.jump { font-size:.875rem; }
+.deck { margin:12px 0; color:var(--secondaryInk); }
+.hero .basis { margin-top:14px; }
+.jump { display:flex; flex-wrap:wrap; gap:6px 17px; margin:17px 0; padding:10px 12px; border-block:1px solid var(--border); }
+.report-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; align-items:start; }
+.card,.notes { background:var(--card); border:1px solid var(--border); padding:clamp(15px,3vw,27px); border-radius:15px; min-width:0; scroll-margin-top:12px; }
+.card:target { border-color:var(--chartRecommended); }
+#\30 1-financials,#\30 2-margin,#\30 3-cash,#\30 5-geography,#\30 9-financing,#\31 0-investment { grid-column:1/-1; }
+.finding { font-weight:650; margin-bottom:7px; }
+.basis { color:var(--secondaryInk); margin:9px 0; }
+.basis span+span:before { content:" · "; }
+figure { margin:16px 0; padding:15px; border:1px solid var(--border); border-radius:12px; background:var(--panel); }
+figcaption p { margin:4px 0; }
+.sources { display:block; margin-top:12px; overflow-wrap:anywhere; }
+.table-wrap { overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:.88rem; font-variant-numeric:tabular-nums; }
+caption { text-align:left; color:var(--secondaryInk); padding:4px 0; }
+th,td { padding:6px 9px; border-bottom:1px solid var(--border); }
+thead th { text-align:right; background:var(--card); }
+th:first-child { text-align:left; }
+td { text-align:right; }
+td:not(:first-child) { white-space:nowrap; }
+.chart-row { margin:14px 0 17px; }
+.stack { display:flex; height:20px; border:1px solid var(--ink); border-radius:4px; overflow:hidden; margin-top:5px; }
+.series { width:var(--share); border-right:1px solid var(--ink); }
+.series:last-child { border-right:0; }
+.series-0 { background:var(--chartRecommended); }
+.series-1 { background:repeating-linear-gradient(135deg,var(--card) 0 4px,var(--border) 4px 8px); }
+.series-2 { background:var(--secondaryInk); }
+.series-3 { background:repeating-linear-gradient(0deg,var(--chartRecommended) 0 2px,var(--card) 2px 4px); }
+.stack-labels { display:flex; flex-wrap:wrap; gap:3px 14px; margin-top:4px; font-size:.86rem; }
+.swatch { display:inline-block; width:.85em; height:.85em; border:1px solid var(--ink); margin-right:4px; vertical-align:-.07em; }
+.argument-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:16px 0; }
+.argument-grid section { background:var(--focusPanel); border:1px solid var(--border); padding:15px; border-radius:10px; }
+ol,ul { margin:0 0 12px; padding-left:1.35em; }
+li+li { margin-top:6px; }
+.notes { margin-top:18px; }
+@media(max-width:660px) {
+  main { padding:12px 10px 24px; }
+  .report-grid,.argument-grid { grid-template-columns:minmax(0,1fr); }
+  figure { padding:10px; }
+  table { min-width:460px; }
+  .hero .basis { overflow-wrap:anywhere; }
+}
+@media print {
+  html,body { background:white; font-size:11pt; }
+  main { max-width:none; padding:0; }
+  .jump { display:none; }
+  .report-grid { display:block; }
+  .card { margin:12px 0; }
+  .stack,.swatch { print-color-adjust:exact; }
+  figure,.chart-row,tr { break-inside:avoid; }
+  table { min-width:0; }
+}
+</style>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "Comparison of semiconductor platform economics and enterprise AI server hardware.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-11-30T22:01:41+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "article-title",
+  "takeaways": [
+    "overview-takeaway",
+    "02-margin-finding",
+    "03-cash-finding",
+    "09-financing-finding"
+  ],
+  "source_ids": [
+    "quarterly-table-source-nvda",
+    "quarterly-table-source-dell",
+    "quarterly-table-source-hpe",
+    "quarterly-table-source-smci",
+    "annual-table-source-nvda",
+    "annual-table-source-dell",
+    "annual-table-source-hpe",
+    "annual-table-source-smci",
+    "01-financials-source-nvda",
+    "01-financials-source-dell",
+    "01-financials-source-hpe",
+    "01-financials-source-smci",
+    "profit-stack-source-nvda",
+    "profit-stack-source-dell",
+    "profit-stack-source-hpe",
+    "profit-stack-source-smci",
+    "02-margin-source-nvda",
+    "02-margin-source-dell",
+    "02-margin-source-hpe",
+    "02-margin-source-smci",
+    "working-capital-table-source-nvda",
+    "working-capital-table-source-dell",
+    "working-capital-table-source-hpe",
+    "working-capital-table-source-smci",
+    "03-cash-source-nvda",
+    "03-cash-source-dell",
+    "03-cash-source-hpe",
+    "03-cash-source-smci",
+    "04-balance-source-nvda",
+    "04-balance-source-dell",
+    "04-balance-source-hpe",
+    "04-balance-source-smci",
+    "geography-stack-source-nvda",
+    "geography-stack-source-dell",
+    "geography-stack-source-hpe",
+    "geography-stack-source-smci",
+    "geography-values-source-nvda",
+    "geography-values-source-dell",
+    "geography-values-source-hpe",
+    "geography-values-source-smci",
+    "05-geography-source-nvda",
+    "05-geography-source-dell",
+    "05-geography-source-hpe",
+    "05-geography-source-smci",
+    "06-dell-source-dell",
+    "06-dell-source-dell-prior",
+    "07-hpe-source-hpe",
+    "07-hpe-source-hpe-year",
+    "08-supermicro-source-smci",
+    "08-supermicro-source-smci-year",
+    "09-financing-source-nvda",
+    "09-financing-source-dell",
+    "09-financing-source-hpe",
+    "09-financing-source-smci",
+    "09-financing-source-nvidia-cfo",
+    "09-financing-source-openai",
+    "09-financing-source-coreweave",
+    "10-investment-source-nvda",
+    "10-investment-source-dell",
+    "10-investment-source-hpe",
+    "10-investment-source-smci",
+    "10-investment-source-annual-nvidia",
+    "10-investment-source-annual-dell",
+    "10-investment-source-annual-hpe",
+    "10-investment-source-annual-smci"
+  ],
+  "limitations_id": "report-limitations",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "company.dell",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "quarterly-table",
+      "kind": "table",
+      "title_id": "quarterly-table-title",
+      "date_id": "quarterly-table-date",
+      "units_id": "quarterly-table-units",
+      "finding_id": "quarterly-table-finding",
+      "limitations_id": "quarterly-table-limitations",
+      "instrument_id": "quarterly-table-instrument",
+      "how_to_read_id": "quarterly-table-how_to_read",
+      "source_id": "quarterly-table-source-nvda"
+    },
+    {
+      "id": "annual-table",
+      "kind": "table",
+      "title_id": "annual-table-title",
+      "date_id": "annual-table-date",
+      "units_id": "annual-table-units",
+      "finding_id": "annual-table-finding",
+      "limitations_id": "annual-table-limitations",
+      "instrument_id": "annual-table-instrument",
+      "how_to_read_id": "annual-table-how_to_read",
+      "source_id": "annual-table-source-nvda"
+    },
+    {
+      "id": "profit-stack",
+      "kind": "chart",
+      "title_id": "profit-stack-title",
+      "date_id": "profit-stack-date",
+      "units_id": "profit-stack-units",
+      "finding_id": "profit-stack-finding",
+      "limitations_id": "profit-stack-limitations",
+      "instrument_id": "profit-stack-instrument",
+      "how_to_read_id": "profit-stack-how_to_read",
+      "source_id": "profit-stack-source-nvda"
+    },
+    {
+      "id": "working-capital-table",
+      "kind": "table",
+      "title_id": "working-capital-table-title",
+      "date_id": "working-capital-table-date",
+      "units_id": "working-capital-table-units",
+      "finding_id": "working-capital-table-finding",
+      "limitations_id": "working-capital-table-limitations",
+      "instrument_id": "working-capital-table-instrument",
+      "how_to_read_id": "working-capital-table-how_to_read",
+      "source_id": "working-capital-table-source-nvda"
+    },
+    {
+      "id": "geography-stack",
+      "kind": "chart",
+      "title_id": "geography-stack-title",
+      "date_id": "geography-stack-date",
+      "units_id": "geography-stack-units",
+      "finding_id": "geography-stack-finding",
+      "limitations_id": "geography-stack-limitations",
+      "instrument_id": "geography-stack-instrument",
+      "how_to_read_id": "geography-stack-how_to_read",
+      "source_id": "geography-stack-source-nvda"
+    },
+    {
+      "id": "geography-values",
+      "kind": "table",
+      "title_id": "geography-values-title",
+      "date_id": "geography-values-date",
+      "units_id": "geography-values-units",
+      "finding_id": "geography-values-finding",
+      "limitations_id": "geography-values-limitations",
+      "instrument_id": "geography-values-instrument",
+      "how_to_read_id": "geography-values-how_to_read",
+      "source_id": "geography-values-source-nvda"
+    }
+  ],
+  "cards": [
+    {
+      "id": "01-financials",
+      "title_id": "01-financials-title",
+      "date_id": "01-financials-date",
+      "units_id": "01-financials-units",
+      "finding_id": "01-financials-finding",
+      "limitations_id": "01-financials-limitations",
+      "source_id": "01-financials-source-nvda"
+    },
+    {
+      "id": "02-margin",
+      "title_id": "02-margin-title",
+      "date_id": "02-margin-date",
+      "units_id": "02-margin-units",
+      "finding_id": "02-margin-finding",
+      "limitations_id": "02-margin-limitations",
+      "source_id": "02-margin-source-nvda"
+    },
+    {
+      "id": "03-cash",
+      "title_id": "03-cash-title",
+      "date_id": "03-cash-date",
+      "units_id": "03-cash-units",
+      "finding_id": "03-cash-finding",
+      "limitations_id": "03-cash-limitations",
+      "source_id": "03-cash-source-nvda"
+    },
+    {
+      "id": "04-balance",
+      "title_id": "04-balance-title",
+      "date_id": "04-balance-date",
+      "units_id": "04-balance-units",
+      "finding_id": "04-balance-finding",
+      "limitations_id": "04-balance-limitations",
+      "source_id": "04-balance-source-nvda"
+    },
+    {
+      "id": "05-geography",
+      "title_id": "05-geography-title",
+      "date_id": "05-geography-date",
+      "units_id": "05-geography-units",
+      "finding_id": "05-geography-finding",
+      "limitations_id": "05-geography-limitations",
+      "source_id": "05-geography-source-nvda"
+    },
+    {
+      "id": "06-dell",
+      "title_id": "06-dell-title",
+      "date_id": "06-dell-date",
+      "units_id": "06-dell-units",
+      "finding_id": "06-dell-finding",
+      "limitations_id": "06-dell-limitations",
+      "source_id": "06-dell-source-dell"
+    },
+    {
+      "id": "07-hpe",
+      "title_id": "07-hpe-title",
+      "date_id": "07-hpe-date",
+      "units_id": "07-hpe-units",
+      "finding_id": "07-hpe-finding",
+      "limitations_id": "07-hpe-limitations",
+      "source_id": "07-hpe-source-hpe"
+    },
+    {
+      "id": "08-supermicro",
+      "title_id": "08-supermicro-title",
+      "date_id": "08-supermicro-date",
+      "units_id": "08-supermicro-units",
+      "finding_id": "08-supermicro-finding",
+      "limitations_id": "08-supermicro-limitations",
+      "source_id": "08-supermicro-source-smci"
+    },
+    {
+      "id": "09-financing",
+      "title_id": "09-financing-title",
+      "date_id": "09-financing-date",
+      "units_id": "09-financing-units",
+      "finding_id": "09-financing-finding",
+      "limitations_id": "09-financing-limitations",
+      "source_id": "09-financing-source-nvda"
+    },
+    {
+      "id": "10-investment",
+      "title_id": "10-investment-title",
+      "date_id": "10-investment-date",
+      "units_id": "10-investment-units",
+      "finding_id": "10-investment-finding",
+      "limitations_id": "10-investment-limitations",
+      "source_id": "10-investment-source-nvda"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><main>
+<header class="hero">
+<a class="back" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html#nv-peer-report-group-7">← NVIDIA History · Investment Alternatives</a>
+<h1 id="article-title">Group 7 · AI servers and hardware</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="company.dell" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Dell%20Technologies%22">Dell Technologies</a><a id="mih-auto-tag-3" data-mih-semantic="sector.artificial_intelligence" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22">Artificial intelligence</a><a id="mih-auto-tag-4" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-5" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a></div>
+<p class="deck">NVIDIA <strong>NVDA</strong> · Dell <strong>DELL</strong> · Hewlett Packard Enterprise <strong>HPE</strong> · Supermicro <strong>SMCI</strong></p>
+<p id="overview-takeaway">NVIDIA kept the most profit and free cash per dollar sold. Dell’s backlog, HPE’s networking business and Supermicro’s rack integration give investors different ways to participate in AI infrastructure.</p>
+<p class="basis" id="research-cutoff">Research cutoff <time datetime="2026-11-30T22:01:41+08:00">2026-11-30T22:01:41+08:00</time> · Singapore time</p>
+</header>
+<nav class="jump" aria-label="Report sections"><a href="#01-financials">Financials</a><a href="#02-margin">Margins</a><a href="#03-cash">Cash conversion</a><a href="#04-balance">Balance sheets</a><a href="#05-geography">Geography</a><a href="#06-dell">Dell</a><a href="#07-hpe">HPE</a><a href="#08-supermicro">Supermicro</a><a href="#09-financing">Credit support</a><a href="#10-investment">Investment cases</a></nav>
+<div class="report-grid"><article id="01-financials" class="card" data-mih-card>
+  <h2 id="01-financials-title">Financial scoreboard</h2>
+  <p class="finding" id="01-financials-finding">NVIDIA led the group on operating margin and cash left after <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">capex</a> in both comparisons.</p>
+  <p class="basis"><span id="01-financials-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026 and latest reported fiscal quarters ending 31 jul–30 oct 2026</span> <span id="01-financials-units">USD millions, except percentages</span></p>
+  <figure id="quarterly-table" data-mih-visual>
+  <figcaption><h3 id="quarterly-table-title">Latest quarterly financials</h3><p id="quarterly-table-finding">NVIDIA earned $77,520m of operating profit on $115,844m of sales. Dell earned $7,442m on $54,937m.</p></figcaption>
+  <p class="basis"><span id="quarterly-table-instrument">NVDA · DELL · HPE · SMCI</span> <span id="quarterly-table-units">USD millions, except percentages</span> <span id="quarterly-table-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Reported financials and calculated ratios"><table><caption>Reported financials and calculated ratios</caption><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">DELL</th><th scope="col">HPE</th><th scope="col">SMCI</th></tr></thead><tbody><tr><th scope="row">Period ended</th><td>25 Oct 2026</td><td>30 Oct 2026</td><td>31 Jul 2026</td><td>30 Sep 2026</td></tr><tr><th scope="row">Revenue</th><td>115,844</td><td>54,937</td><td>12,213</td><td>19,945.832</td></tr><tr><th scope="row">Revenue growth year over year</th><td>103.21%</td><td>103.43%</td><td>33.68%</td><td>297.50%</td></tr><tr><th scope="row">Gross profit</th><td>86,676</td><td>11,559</td><td>4,899</td><td>2,541.043</td></tr><tr><th scope="row">Gross margin</th><td>74.82%</td><td>21.04%</td><td>40.11%</td><td>12.74%</td></tr><tr><th scope="row">Operating income</th><td>77,520</td><td>7,442</td><td>1,393</td><td>2,064.493</td></tr><tr><th scope="row">Operating margin</th><td>66.92%</td><td>13.55%</td><td>11.41%</td><td>10.35%</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>4,459</td><td>1,641</td><td>−434.021</td></tr><tr><th scope="row">Cash capex</th><td>4,422</td><td>985</td><td>745</td><td>41.588</td></tr><tr><th scope="row">Free cash flow</th><td>43,831</td><td>3,474</td><td>896</td><td>−475.609</td></tr><tr><th scope="row">Free cash flow margin</th><td>37.84%</td><td>6.32%</td><td>7.34%</td><td>−2.38%</td></tr><tr><th scope="row">Assets</th><td>372,188</td><td>145,212</td><td>83,596</td><td>35,727.127</td></tr><tr><th scope="row">Liabilities</th><td>105,522</td><td>145,668</td><td>57,020</td><td>19,658.333</td></tr><tr><th scope="row">Book equity, assets less liabilities</th><td>266,666</td><td>−456</td><td>26,576</td><td>16,068.794</td></tr><tr><th scope="row">Liabilities / assets</th><td>28.35%</td><td>100.31%</td><td>68.21%</td><td>55.02%</td></tr></tbody></table></div>
+  <p class="basis" id="quarterly-table-how_to_read">Compare the margin rows for profit or cash generated per dollar sold. Assets and liabilities are quarter-end snapshots.</p>
+  <p class="basis" id="quarterly-table-limitations">NVIDIA and Dell are unaudited 8-K exhibits. HPE and Supermicro are unaudited 10-Qs.</p>
+  <p class="sources"><a id="quarterly-table-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="quarterly-table-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="quarterly-table-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="quarterly-table-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</figure><figure id="annual-table" data-mih-visual>
+  <figcaption><h3 id="annual-table-title">Latest filed annual financials</h3><p id="annual-table-finding">Supermicro reported $2,770.486m in operating income and used $6,809.886m of operating cash.</p></figcaption>
+  <p class="basis"><span id="annual-table-instrument">NVDA · DELL · HPE · SMCI</span> <span id="annual-table-units">USD millions, except percentages</span> <span id="annual-table-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026</span></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Reported 10-K financials and calculated ratios"><table><caption>Reported 10-K financials and calculated ratios</caption><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">DELL</th><th scope="col">HPE</th><th scope="col">SMCI</th></tr></thead><tbody><tr><th scope="row">Period ended</th><td>25 Jan 2026</td><td>30 Jan 2026</td><td>31 Oct 2025</td><td>30 Jun 2026</td></tr><tr><th scope="row">Revenue</th><td>215,938</td><td>113,538</td><td>34,296</td><td>39,063.072</td></tr><tr><th scope="row">Revenue growth year over year</th><td>65.47%</td><td>18.80%</td><td>13.84%</td><td>77.79%</td></tr><tr><th scope="row">Gross profit</th><td>153,463</td><td>22,707</td><td>10,377</td><td>4,227.251</td></tr><tr><th scope="row">Gross margin</th><td>71.07%</td><td>20.00%</td><td>30.26%</td><td>10.82%</td></tr><tr><th scope="row">Operating income</th><td>130,387</td><td>8,149</td><td>−437</td><td>2,770.486</td></tr><tr><th scope="row">Operating margin</th><td>60.38%</td><td>7.18%</td><td>−1.27%</td><td>7.09%</td></tr><tr><th scope="row">Operating cash flow</th><td>102,718</td><td>11,185</td><td>2,919</td><td>−6,809.886</td></tr><tr><th scope="row">Cash capex</th><td>6,042</td><td>2,633</td><td>2,292</td><td>161.999</td></tr><tr><th scope="row">Free cash flow</th><td>96,676</td><td>8,552</td><td>627</td><td>−6,971.885</td></tr><tr><th scope="row">Free cash flow margin</th><td>44.77%</td><td>7.53%</td><td>1.83%</td><td>−17.85%</td></tr><tr><th scope="row">Assets</th><td>206,803</td><td>101,286</td><td>75,906</td><td>29,945.467</td></tr><tr><th scope="row">Liabilities</th><td>49,510</td><td>103,756</td><td>51,152</td><td>15,465.851</td></tr><tr><th scope="row">Book equity, assets less liabilities</th><td>157,293</td><td>−2,470</td><td>24,754</td><td>14,479.616</td></tr><tr><th scope="row">Liabilities / assets</th><td>23.94%</td><td>102.44%</td><td>67.39%</td><td>51.65%</td></tr></tbody></table></div>
+  <p class="basis" id="annual-table-how_to_read">Free cash flow equals operating cash flow less reported cash capex. Cash capex follows the issuer cash flow line, including software or intangibles where that line groups them.</p>
+  <p class="basis" id="annual-table-limitations">HPE liabilities are the sum of current liabilities, long-term debt and other non-current liabilities. This reconciles to assets less total equity in both periods.</p>
+  <p class="sources"><a id="annual-table-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVDA · 10-K</a> · <a id="annual-table-source-dell" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm">DELL · 10-K</a> · <a id="annual-table-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a> · <a id="annual-table-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</figure>
+  <p class="basis" id="01-financials-limitations">Fiscal periods differ. Individual period ends are shown in the comparison tables.</p>
+  <p class="sources"><a id="01-financials-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="01-financials-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="01-financials-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="01-financials-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</article><article id="02-margin" class="card" data-mih-card>
+  <h2 id="02-margin-title">Who keeps the AI revenue?</h2>
+  <p class="finding" id="02-margin-finding">NVIDIA kept 66.92% of quarterly sales as operating profit. The three integrators kept 10.35%–13.55%.</p>
+  <p class="basis"><span id="02-margin-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span> <span id="02-margin-units">Share of consolidated quarterly sales</span></p>
+  <figure id="profit-stack" data-mih-visual>
+  <figcaption><h3 id="profit-stack-title">What happens to each $100 of sales?</h3><p id="profit-stack-finding">Selling GPUs, networking and the CUDA ecosystem yielded a much wider margin in the latest results.</p></figcaption>
+  <p class="basis"><span id="profit-stack-instrument">NVDA · DELL · HPE · SMCI</span> <span id="profit-stack-units">% of sales</span> <span id="profit-stack-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span></p>
+  <div class="chart-row"><strong>NVDA · 25 Oct 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:25.178689%"></span><span class="series series-1" style="--share:7.903733%"></span><span class="series series-2" style="--share:66.917579%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>Cost of revenue <b>25.18%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Operating expenses <b>7.90%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>Operating profit <b>66.92%</b></span></div></div><div class="chart-row"><strong>DELL · 30 Oct 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:78.959535%"></span><span class="series series-1" style="--share:7.494039%"></span><span class="series series-2" style="--share:13.546426%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>Cost of revenue <b>78.96%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Operating expenses <b>7.49%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>Operating profit <b>13.55%</b></span></div></div><div class="chart-row"><strong>HPE · 31 Jul 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:59.887006%"></span><span class="series series-1" style="--share:28.707115%"></span><span class="series series-2" style="--share:11.405879%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>Cost of revenue <b>59.89%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Operating expenses <b>28.71%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>Operating profit <b>11.41%</b></span></div></div><div class="chart-row"><strong>SMCI · 30 Sep 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:87.260281%"></span><span class="series series-1" style="--share:2.389221%"></span><span class="series series-2" style="--share:10.350498%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>Cost of revenue <b>87.26%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Operating expenses <b>2.39%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>Operating profit <b>10.35%</b></span></div></div>
+  <p class="basis" id="profit-stack-how_to_read">A larger operating-profit section means the company keeps more of each sales dollar after production and operating costs.</p>
+  <p class="basis" id="profit-stack-limitations">Operating expenses here are gross profit less operating income. Shares are calculated from exact reported amounts and displayed to two decimal places.</p>
+  <p class="sources"><a id="profit-stack-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="profit-stack-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="profit-stack-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="profit-stack-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</figure>
+  <p class="basis" id="02-margin-limitations">Reported consolidated margins include other business lines. None of these figures isolates AI-server profit.</p>
+  <p class="sources"><a id="02-margin-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="02-margin-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="02-margin-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="02-margin-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</article><article id="03-cash" class="card" data-mih-card>
+  <h2 id="03-cash-title">Cash conversion and working capital</h2>
+  <p class="finding" id="03-cash-finding">Supermicro had a profitable September quarter while receivables and inventory absorbed cash.</p>
+  <p class="basis"><span id="03-cash-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span> <span id="03-cash-units">USD millions</span></p>
+  <figure id="working-capital-table" data-mih-visual>
+  <figcaption><h3 id="working-capital-table-title">Cash tied up in operations</h3><p id="working-capital-table-finding">Supermicro had $9,685.158m of receivables and $15,053.640m of inventory at quarter end.</p></figcaption>
+  <p class="basis"><span id="working-capital-table-instrument">NVDA · DELL · HPE · SMCI</span> <span id="working-capital-table-units">USD millions</span> <span id="working-capital-table-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Selected quarter-end working-capital balances"><table><caption>Selected quarter-end working-capital balances</caption><thead><tr><th scope="col">Measure</th><th scope="col">NVDA</th><th scope="col">DELL</th><th scope="col">HPE</th><th scope="col">SMCI</th></tr></thead><tbody><tr><th scope="row">Trade receivables</th><td>81,033</td><td>28,948</td><td>6,185</td><td>9,685.158</td></tr><tr><th scope="row">Inventory</th><td>39,724</td><td>29,444</td><td>11,823</td><td>15,053.640</td></tr><tr><th scope="row">Trade payables</th><td>21,074</td><td>57,799</td><td>13,734</td><td>2,727.379</td></tr><tr><th scope="row">Operating cash flow</th><td>48,253</td><td>4,459</td><td>1,641</td><td>−434.021</td></tr><tr><th scope="row">Free cash flow</th><td>43,831</td><td>3,474</td><td>896</td><td>−475.609</td></tr></tbody></table></div>
+  <p class="basis" id="working-capital-table-how_to_read">Receivables and inventory generally tie up cash. Supplier payables can offset the cash tied up, depending on payment terms.</p>
+  <p class="basis" id="working-capital-table-limitations">Receivables are trade receivables as shown, excluding separately presented financing receivables. Quarter ends are shown in the financial scoreboard.</p>
+  <p class="sources"><a id="working-capital-table-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="working-capital-table-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="working-capital-table-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="working-capital-table-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</figure><p>Supermicro’s September cash flow statement shows a $3,559.839m receivables outflow and a $2,477.392m inventory outflow. Check whether cash collection and inventory turnover improve across several quarters.</p>
+  <p class="basis" id="03-cash-limitations">The three selected balance-sheet lines are a diagnostic. They exclude items such as customer deposits, financing receivables and deferred revenue.</p>
+  <p class="sources"><a id="03-cash-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="03-cash-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="03-cash-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="03-cash-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</article><article id="04-balance" class="card" data-mih-card>
+  <h2 id="04-balance-title">Balance-sheet capacity</h2>
+  <p class="finding" id="04-balance-finding">NVIDIA’s recorded liabilities were 28.35% of quarterly assets. Dell’s reported liabilities exceeded assets by $456m.</p>
+  <p class="basis"><span id="04-balance-date">Latest reported fiscal quarters ending 31 Jul–30 Oct 2026</span> <span id="04-balance-units">USD millions and liabilities / assets</span></p>
+  <p>Dell had $98,295m in current assets and $93,667m in current liabilities. Its book deficit warrants a closer look at buybacks, operating cash flows, debt maturities and financing assets. HPE’s July balance sheet included $23,907m of goodwill and $17,343m of long-term debt. Watch whether integration earnings cover the financing burden.</p><p>NVIDIA’s October assets included $81,033m of receivables. Track collections alongside reported margins and new credit commitments.</p>
+  <p class="basis" id="04-balance-limitations">Book equity, liquidity and solvency measure different things. Recorded liabilities exclude the untriggered gross limits discussed in the credit-support card.</p>
+  <p class="sources"><a id="04-balance-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="04-balance-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="04-balance-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="04-balance-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a></p>
+</article><article id="05-geography" class="card" data-mih-card>
+  <h2 id="05-geography-title">Country revenue and export risk</h2>
+  <p class="finding" id="05-geography-finding">Supermicro and NVIDIA had the highest disclosed US revenue shares in their latest annual filings.</p>
+  <p class="basis"><span id="05-geography-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026</span> <span id="05-geography-units">Share of annual consolidated revenue</span></p>
+  <figure id="geography-stack" data-mih-visual>
+  <figcaption><h3 id="geography-stack-title">Where companies record their sales</h3><p id="geography-stack-finding">US shares were 70.89% for Supermicro, 69.29% for NVIDIA, 55.61% for Dell and 39.08% for HPE.</p></figcaption>
+  <p class="basis"><span id="geography-stack-instrument">NVDA · DELL · HPE · SMCI</span> <span id="geography-stack-units">% of annual sales</span> <span id="geography-stack-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026</span></p>
+  <div class="chart-row"><strong>NVDA · 25 Jan 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:69.287018%"></span><span class="series series-1" style="--share:19.609795%"></span><span class="series series-2" style="--share:9.112338%"></span><span class="series series-3" style="--share:1.990849%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>United States <b>69.29%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Taiwan <b>19.61%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>China incl. Hong Kong <b>9.11%</b></span><span><i class="swatch series-3" aria-hidden="true"></i>Other <b>1.99%</b></span></div><p class="basis">Customer headquarters for the reported FY2026 geography.</p></div><div class="chart-row"><strong>DELL · 30 Jan 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:55.611337%"></span><span class="series series-1" style="--share:44.388663%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>United States <b>55.61%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Foreign countries <b>44.39%</b></span></div><p class="basis">Customer location, with foreign countries published as one total.</p></div><div class="chart-row"><strong>HPE · 31 Oct 2025</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:39.077443%"></span><span class="series series-1" style="--share:7.132027%"></span><span class="series series-2" style="--share:33.560765%"></span><span class="series series-3" style="--share:20.229764%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>United States <b>39.08%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Americas ex-US <b>7.13%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>EMEA <b>33.56%</b></span><span><i class="swatch series-3" aria-hidden="true"></i>Asia Pacific and Japan <b>20.23%</b></span></div><p class="basis">Sales location that predominantly represents the customer location.</p></div><div class="chart-row"><strong>SMCI · 30 Jun 2026</strong><div class="stack" aria-hidden="true"><span class="series series-0" style="--share:70.885534%"></span><span class="series series-1" style="--share:15.521890%"></span><span class="series series-2" style="--share:6.846604%"></span><span class="series series-3" style="--share:6.745972%"></span></div><div class="stack-labels"><span><i class="swatch series-0" aria-hidden="true"></i>United States <b>70.89%</b></span><span><i class="swatch series-1" aria-hidden="true"></i>Asia <b>15.52%</b></span><span><i class="swatch series-2" aria-hidden="true"></i>Europe <b>6.85%</b></span><span><i class="swatch series-3" aria-hidden="true"></i>Other <b>6.75%</b></span></div><p class="basis">Geography uses the shipment destination.</p></div>
+  <p class="basis" id="geography-stack-how_to_read">Compare the first segment across rows for disclosed US share, then read each row’s specific regional labels.</p>
+  <p class="basis" id="geography-stack-limitations">The US is the only comparable named country across all four filings. The remaining segments preserve each issuer’s own geography definitions.</p>
+  <p class="sources"><a id="geography-stack-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVDA · 10-K</a> · <a id="geography-stack-source-dell" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm">DELL · 10-K</a> · <a id="geography-stack-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a> · <a id="geography-stack-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</figure><figure id="geography-values" data-mih-visual>
+  <figcaption><h3 id="geography-values-title">Exact annual geography figures</h3><p id="geography-values-finding">NVIDIA disclosed $19,677m for China including Hong Kong. Dell’s filed split aggregates all foreign countries.</p></figcaption>
+  <p class="basis"><span id="geography-values-instrument">NVDA · DELL · HPE · SMCI</span> <span id="geography-values-units">USD millions</span> <span id="geography-values-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026</span></p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Geographic revenue as filed"><table><caption>Geographic revenue as filed</caption><thead><tr><th scope="col">Issuer</th><th scope="col">Country or region</th><th scope="col">Revenue</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">NVDA</th><td>United States</td><td>149,617</td><td>69.29%</td></tr><tr><th scope="row">NVDA</th><td>Taiwan</td><td>42,345</td><td>19.61%</td></tr><tr><th scope="row">NVDA</th><td>China incl. Hong Kong</td><td>19,677</td><td>9.11%</td></tr><tr><th scope="row">NVDA</th><td>Other</td><td>4,299</td><td>1.99%</td></tr><tr><th scope="row">DELL</th><td>United States</td><td>63,140</td><td>55.61%</td></tr><tr><th scope="row">DELL</th><td>Foreign countries</td><td>50,398</td><td>44.39%</td></tr><tr><th scope="row">HPE</th><td>United States</td><td>13,402</td><td>39.08%</td></tr><tr><th scope="row">HPE</th><td>Americas ex-US</td><td>2,446</td><td>7.13%</td></tr><tr><th scope="row">HPE</th><td>EMEA</td><td>11,510</td><td>33.56%</td></tr><tr><th scope="row">HPE</th><td>Asia Pacific and Japan</td><td>6,938</td><td>20.23%</td></tr><tr><th scope="row">SMCI</th><td>United States</td><td>27,690.067</td><td>70.89%</td></tr><tr><th scope="row">SMCI</th><td>Asia</td><td>6,063.327</td><td>15.52%</td></tr><tr><th scope="row">SMCI</th><td>Europe</td><td>2,674.494</td><td>6.85%</td></tr><tr><th scope="row">SMCI</th><td>Other</td><td>2,635.184</td><td>6.75%</td></tr></tbody></table></div>
+  <p class="basis" id="geography-values-how_to_read">Sum each issuer’s rows to reproduce its annual revenue. Divide a geography by annual revenue to calculate its share.</p>
+  <p class="basis" id="geography-values-limitations">Based on the annual geography definitions shown above.</p>
+  <p class="sources"><a id="geography-values-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVDA · 10-K</a> · <a id="geography-values-source-dell" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm">DELL · 10-K</a> · <a id="geography-values-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a> · <a id="geography-values-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</figure>
+  <p class="basis" id="05-geography-limitations">Revenue geography measures the sale attribution each issuer discloses. Manufacturing concentration, buyers’ end-use locations and export restrictions require separate checks.</p>
+  <p class="sources"><a id="05-geography-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVDA · 10-K</a> · <a id="05-geography-source-dell" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm">DELL · 10-K</a> · <a id="05-geography-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a> · <a id="05-geography-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</article><article id="06-dell" class="card" data-mih-card>
+  <h2 id="06-dell-title">Dell · backlog and installed base</h2>
+  <p class="finding" id="06-dell-finding">Dell reported $22,031m of AI-optimised server revenue and a $132.3bn AI backlog in its October update.</p>
+  <p class="basis"><span id="06-dell-date">Quarter ended 30 Oct 2026, released 24 Nov 2026</span> <span id="06-dell-units">Consolidated and segment revenue in USD millions, with backlog in USD billions</span></p>
+  <p>Dell also reported $60.2bn of AI orders and $12,886m of Client Solutions Group revenue. Its enterprise distribution, storage, networking and rack deployment can bring multiple products into a single sale.</p><p>Check whether customers have financing, power and sites ready. Follow orders through backlog, shipments, reported revenue and collections. Gross margin and cash conversion show how much of the server sale Dell retains.</p>
+  <p class="basis" id="06-dell-limitations">Dell discloses operating income for all of ISG. The AI-server margin is unavailable in the linked exhibit.</p>
+  <p class="sources"><a id="06-dell-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="06-dell-source-dell-prior" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm">DELL · prior 10-Q</a></p>
+</article><article id="07-hpe" class="card" data-mih-card>
+  <h2 id="07-hpe-title">HPE · networking and private infrastructure</h2>
+  <p class="finding" id="07-hpe-finding">HPE’s July quarter included $2,893m of Networking revenue at a 22.0% segment operating margin.</p>
+  <p class="basis"><span id="07-hpe-date">Quarter ended 31 Jul 2026, filed 3 Sep 2026</span> <span id="07-hpe-units">Segment figures in USD millions</span></p>
+  <p>Cloud & AI produced $9,042m in revenue, including $6,766m in Server, at a 17.0% segment operating margin. The alternative thesis is enterprise networking and private infrastructure, with AI systems sold into that portfolio.</p><p>HPE reported a $437m annual GAAP operating loss alongside $1,621m of impairment charges. Its latest quarter returned to positive operating earnings. Track recurring service sales, margin after integration and debt reduction.</p>
+  <p class="basis" id="07-hpe-limitations">The Cloud &amp; AI segment includes server, storage, financial services and other activities. Its margin is for the full segment.</p>
+  <p class="sources"><a id="07-hpe-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="07-hpe-source-hpe-year" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a></p>
+</article><article id="08-supermicro" class="card" data-mih-card>
+  <h2 id="08-supermicro-title">Supermicro · rack integration and cash risk</h2>
+  <p class="finding" id="08-supermicro-finding">Supermicro nearly quadrupled quarterly sales year over year while free cash flow stayed negative.</p>
+  <p class="basis"><span id="08-supermicro-date">Quarter ended 30 Sep 2026, filed 6 Nov 2026</span> <span id="08-supermicro-units">Reported sales and operating profit in USD millions</span></p>
+  <p>Sales increased from $5,017.790m to $19,945.832m. Operating income was $2,064.493m. Its modular and liquid-cooled racks offer exposure to high-density deployments. Fast product ramps can also leave the company financing components ahead of collection.</p><p>Check customer concentration, credit terms, cash collection and export compliance disclosures. In the annual filing, Supermicro reported regulatory inquiries and subpoenas. Their outcomes were uncertain at the filing date.</p>
+  <p class="basis" id="08-supermicro-limitations">Quarterly growth depends on shipment schedules and customer concentration. The largest annual customer represented 28.1% of FY2026 sales.</p>
+  <p class="sources"><a id="08-supermicro-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a> · <a id="08-supermicro-source-smci-year" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</article><article id="09-financing" class="card" data-mih-card>
+  <h2 id="09-financing-title">Circular financing and credit support</h2>
+  <p class="finding" id="09-financing-finding">NVIDIA reported $118.0bn of gross maximum guarantee exposure and $32bn of separate conditional neocloud commitments.</p>
+  <p class="basis"><span id="09-financing-date">NVIDIA quarter ended 25 Oct 2026 and referenced deal dates</span> <span id="09-financing-units">USD billions for disclosed commitments</span></p>
+  <p>OpenAI announced NVIDIA funding alongside a compute agreement. NVIDIA’s October commentary disclosed $105.0bn in credit support for SB Energy and other guarantees. A separate CoreWeave agreement covers unsold capacity under specified conditions. Funding, guarantees and capacity commitments can help projects proceed while leaving NVIDIA exposed to customers’ ability to finance and fill those projects.</p><p>Dell’s backlog creates collection and execution exposure. HPE’s financing receivables and Supermicro’s receivable and inventory growth are distinct credit and working-capital exposures. Follow cash from the independent end user, then stress delays, defaults and recovery values. Use the accounting disclosures to distinguish recognised debt from contractual maximums.</p>
+  <p class="basis" id="09-financing-limitations">Guarantee caps are conditional gross exposures. Contract triggers, maturities and recoveries matter. Comparable gross guarantee totals for the integrators are unavailable in the selected exhibits.</p>
+  <p class="sources"><a id="09-financing-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="09-financing-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="09-financing-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="09-financing-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a> · <a id="09-financing-source-nvidia-cfo" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">NVDA · CFO guarantee commentary</a> · <a id="09-financing-source-openai" href="https://openai.com/index/scaling-ai-for-everyone/">OpenAI · funding disclosure</a> · <a id="09-financing-source-coreweave" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962825000047/crwv-20250909.htm">CoreWeave · capacity contract 8-K</a></p>
+</article><article id="10-investment" class="card" data-mih-card>
+  <h2 id="10-investment-title">Investment cases and what would change them</h2>
+  <p class="finding" id="10-investment-finding">The filings support NVIDIA’s stronger operating economics. Entry valuation and customer funding determine whether those economics translate into better share returns.</p>
+  <p class="basis"><span id="10-investment-date">Latest filed fiscal years ending 31 Oct 2025–30 Jun 2026 and latest reported fiscal quarters ending 31 jul–30 oct 2026</span> <span id="10-investment-units">Same USD financial basis, with separate annual and quarterly comparisons</span></p>
+  <div class="argument-grid"><section><h3>10 reasons the numbers favour NVIDIA</h3><ol><li>Largest reported annual revenue base in the four-company group.</li><li>Highest consolidated annual gross margin, giving it room to absorb component and pricing pressure.</li><li>Highest annual operating margin after product development and overhead.</li><li>Highest latest-quarter operating margin, so the annual margin gap also appears in the recent figures.</li><li>Largest operating cash generation in both windows, providing resources for R&amp;D and investment.</li><li>Highest free cash flow margin after subtracting comparable cash investment lines.</li><li>Lowest recorded liabilities-to-assets ratio at each latest reporting date.</li><li>CUDA tools and libraries make it costly for many AI developers to change hardware platforms.</li><li>GPU and networking products let NVIDIA participate across multiple integrators’ deployments.</li><li>Its accelerator designs and software position it to capture profit upstream when volume grows across server vendors.</li></ol></section><section><h3>5 reasons the peers could do better</h3><ol><li>Dell’s enterprise distribution, storage and rack deployment give it several ways to benefit from rising server volumes.</li><li>HPE can earn on networking and private infrastructure even when buyers choose different accelerator suppliers.</li><li>Supermicro can gain share when fast integration and liquid cooling matter more to customers.</li><li>Customer financing, guarantee calls, export restrictions and accelerator substitution can pressure NVIDIA’s margins and cash flow.</li><li>A peer bought at a lower price relative to sustainable cash flows may outperform even with a thinner operating margin.</li></ol><h3>What to check next</h3><p>Compare like-for-like trailing cash flow and valuation. Stress accelerator pricing, backlog conversion and payment delays. Watch Dell cash versus shipments, HPE integration economics, and whether Supermicro’s cash flow turns sustainably positive.</p></section></div>
+  <p class="basis" id="10-investment-limitations">This is an operating comparison. It omits current prices, price targets and live valuation multiples. Use normalized FCF and a verified market cap before weighing stock returns.</p>
+  <p class="sources"><a id="10-investment-source-nvda" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">NVDA · 8-K financial exhibit</a> · <a id="10-investment-source-dell" href="https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm">DELL · 8-K earnings exhibit</a> · <a id="10-investment-source-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm">HPE · 10-Q</a> · <a id="10-investment-source-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm">SMCI · 10-Q</a> · <a id="10-investment-source-annual-nvidia" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVDA · 10-K</a> · <a id="10-investment-source-annual-dell" href="https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm">DELL · 10-K</a> · <a id="10-investment-source-annual-hpe" href="https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm">HPE · 10-K</a> · <a id="10-investment-source-annual-smci" href="https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm">SMCI · 10-K</a></p>
+</article></div>
+<section class="notes" aria-labelledby="methodology"><h2 id="methodology">Method and data</h2>
+<p id="report-limitations">USD millions except where indicated. Each issuer’s latest available annual filing and quarter are shown with their fiscal dates and primary-source links. Percentage displays use two decimals. Quarterly revenue growth uses the corresponding prior-year quarter. Revenue geography also uses the issuer’s own basis. Figures provided for research and comparison.</p>
+<p>Free cash flow uses reported operating cash flow less gross cash capex. Dell and HPE include software investment, NVIDIA’s reported line includes purchases related to intangibles, and Supermicro’s line is property, plant and equipment. HPE July quarter cash-flow figures come from the issuer’s quarterly reconciliation in the 10-Q. This common calculation can differ from issuer-adjusted FCF.</p>
+<p>Market Intel historical statement datasets · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/nvda.json">NVDA historical data</a> · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/dell.json">DELL historical data</a> · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/hpe.json">HPE historical data</a> · <a href="https://notwins.github.io/market-intelligence-hub/data/historical-statements/smci.json">SMCI historical data</a></p>
+<p class="basis">Visual standard · Colour &amp; Tagging Standard V1.2 Merged and the Hub’s technology presentation theme.</p>
+</section></main></body></html>
