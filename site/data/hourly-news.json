@@ -2,13 +2,111 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-01T05:20:41+08:00",
+  "publisher_checked_at": "2026-12-01T10:15:21+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261201T081339-SGT",
+      "report_at": "2026-12-01T08:17:16+08:00",
+      "cutoff": "2026-12-01T08:13:39+08:00",
+      "window_start": "2026-12-01T04:13:39+08:00",
+      "coverage": "partial",
+      "summary": "Three newly reviewed previews cover Thames Water's proposed rescue terms, future GICS industry classifications and Japan's Q3 corporate investment. Daily-report duplicates are suppressed; unconnected Fed and oil follow-ups remain held. The complete detailed edition remains held.",
+      "limitations": [
+        "Partial targeted source report: cutoff 1 December 2026 08:13:39 SGT, completed 08:17:16. Target window 04:13:39–08:13:39; primary hour from 07:13:39, discovery overlap from 03:58:39. Earlier coverage gaps remain unfilled. This is not an exhaustive Reuters wire scan and no complete-scan cutoff is established.",
+        "Three initial event previews were independently checked against attributed Reuters syndication. The US closing-session rebound and Canadian Q3 GDP are already covered in the 1 December earnings and credit reports; they are not repeated as new hourly developments. The source's repo item was also already suppressed against its central-bank briefing.",
+        "The Fed December hike-pricing v2 and oil v21 follow-ups remain held because their required retained predecessors are absent. Neither event is renamed, reset to v1 or presented as a recovered historical chain.",
+        "Source dates are corroborated, but exact original/revision clocks are not independently resolved. Date-only publication precision, null development times and conservative catch-up labels are retained. A source's morning SGT display and an original's previous-day publication date are different labels.",
+        "Thames terms are Sky News reporting relayed by Reuters, with creditor comment declined: proposed equity, debt reductions and a payment in real terms, not completed cash transfers, an approved rescue or a newly confirmed default. GICS implementation dates are future plans, with no immediate company reassignment or verified fund flow. Japanese capex is year-on-year while GDP is annualised; the measures cannot be netted.",
+        "Metadata is a preview only. Full detailed publication remains held because the approved process lacks an hourly channel, exact-cutoff identities for several editions per day and matching full-report/card/search links. The original text, verified 33354-byte report attachment, complete private HTML/assets and source-to-output checklist are retained. Full factual/rights/accessibility and desktop/mobile presentation approval is not attested.",
+        "Source-schedule state is unchanged without fresh direct attestation. Current prior hourly history and the three 1 December daily reports were checked; unavailable producer history and older coverage gaps are preserved."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/uk/thames-water-creditors-raise-rescue-package-commitments-sky-news-reports-2026-11-30/",
+          "title": "Thames Water creditors to raise rescue package commitments, Sky News reports",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://uk.marketscreener.com/news/thames-water-creditors-to-raise-rescue-package-commitments-sky-news-reports-ce7851dfd989f22c"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/sp-dow-jones-msci-set-redraw-global-index-classifications-2028-2026-11-30/",
+          "title": "S&P Dow Jones, MSCI set to redraw global index classifications in 2028",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/stock-market-news/sp-dow-jones-msci-set-to-redraw-global-index-classifications-in-2028-5057110"
+        },
+        {
+          "url": "https://www.reuters.com/markets/asia/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-2026-11-30/",
+          "title": "Japan Q3 corporate capex up 5.4% y/y, finance ministry says",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://new.streetinsider.com/Reuters/Japan%2BQ3%2Bcorporate%2Bcapex%2Bup%2B5.4%25%2Byy%2C%2Bfinance%2Bministry%2Bsays/27416007.html"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261130-THAMES-WATER-RESCUE-REVISED-OFFER",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "UK / Thames Water / Corporate credit / Bonds / Restructuring",
+          "headline": "Thames Water creditors reportedly increase proposed rescue commitments",
+          "body": "Reuters relayed Sky News reporting that Thames Water creditors would propose a payment of up to GBP1.4bn in real terms for past failings, compared with an earlier GBP800m proposal, and GBP3.5bn of equity versus GBP3.35bn envisaged in March. The consortium holds about GBP17bn of roughly GBP20bn of company debt and would also offer larger write-downs. It declined comment. The proposal was expected to go to Ofwat on Tuesday; no approved rescue, completed funding or new default is established.",
+          "analysis": "A business can survive a restructuring while existing creditors incur losses. Proposed capital and recoveries must be assessed separately.",
+          "watch_next": "Submission to Ofwat, regulatory approval, final creditor recovery terms and actual funding.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/uk/thames-water-creditors-raise-rescue-package-commitments-sky-news-reports-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-GICS-2028-CLASSIFICATION-REVISION",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Global / MSCI / S&P Dow Jones Indices / AI / Semiconductors / ETFs / Industry classification",
+          "headline": "MSCI and S&P plan industry classification changes for 2028",
+          "body": "S&P Dow Jones Indices and MSCI announced planned GICS changes: standalone semiconductor manufacturing services, a new foundation-model and platform software category, reclassification of fintech and crypto-mining firms, and broader coverage of listed real-asset investment vehicles. MSCI implementation is after the 29 February 2028 market close; S&P DJI changes follow the 17 March 2028 close of business. No immediate constituent reassignment or quantified fund flow is established.",
+          "analysis": "Future sector ETF exposures and peer comparisons could change. Classification changes do not themselves establish higher earnings or investment returns.",
+          "watch_next": "Final company classifications and revised index methodologies.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/europe/sp-dow-jones-msci-set-redraw-global-index-classifications-2028-2026-11-30/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-JAPAN-Q3-CORPORATE-CAPEX",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Japan / BOJ / JPY / Capex / GDP",
+          "headline": "Japan corporate investment rises 5.4% year-on-year in Q3",
+          "body": "Japanese companies increased July–September spending on plant and equipment by 5.4% from a year earlier, according to finance ministry data reported by Reuters. The data feed into revised GDP due on 8 December. Preliminary Q3 GDP contracted at a 0.1% annualised rate as weak consumer spending offset increased corporate spending.",
+          "analysis": "Investment and household demand point in different directions. Year-on-year capex growth and annualised quarterly GDP use different bases and cannot be netted.",
+          "watch_next": "8 December revised GDP, household consumption and the December BOJ decision.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/asia/japan-q3-corporate-capex-up-54-yy-finance-ministry-says-2026-11-30/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261201T041843-SGT",
       "report_at": "2026-12-01T04:21:38+08:00",
