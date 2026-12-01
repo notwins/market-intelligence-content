@@ -1,14 +1,84 @@
 {
   "schema_version": 1,
-  "through": "2026-11-30T20:00:00+08:00",
+  "through": "2026-12-01T08:00:00+08:00",
   "entries": [
     {
-      "id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+      "id": "R-20261130-NVDA-ISRAEL-AI-INFRASTRUCTURE",
+      "version": 1,
+      "headline": "Nvidia outlines planned Israel deployment of more than 200,000 GPUs",
+      "href": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "topic": "Israel / US / NVDA / AI / Semiconductors / Capex",
+      "cutoff": "2026-12-01T04:18:43+08:00",
+      "published": "2026-11-30",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261130-EU-CLOUD-DMA-GATEKEEPERS",
+      "version": 1,
+      "headline": "EU reportedly preparing gatekeeper obligations for AWS and Azure",
+      "href": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+      "topic": "EU / US / AMZN / MSFT / GOOGL / Cloud / AI / Regulation",
+      "cutoff": "2026-12-01T04:18:43+08:00",
+      "published": "2026-11-30",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Watchlist · MSFT, GOOGL, AMZN"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261127-FRANCE-SP-NEGATIVE-OUTLOOK",
       "version": 2,
-      "headline": "Gigabyte shipment trace adds evidence to retained Nvidia export-compliance scrutiny",
-      "href": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
-      "topic": "US / China / Taiwan / Malaysia / Singapore / NVDA / AI / export controls / corporate governance / credit",
-      "cutoff": "2026-11-30T15:36:57+08:00",
+      "headline": "Lagarde reiterates conditions for French bond-market support",
+      "href": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/",
+      "topic": "France / ECB / Lagarde / EUR / Sovereign bonds / Credit",
+      "cutoff": "2026-12-01T04:18:43+08:00",
+      "published": "2026-11-30",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Bonds and credit"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261130-UK-HOUSEHOLD-INFLATION-EXPECTATIONS",
+      "version": 1,
+      "headline": "UK household inflation expectations rise",
+      "href": "https://www.reuters.com/world/uk/uk-publics-inflation-expectations-rise-november-citiyougov-survey-shows-2026-11-30/",
+      "topic": "UK / BoE / GBP / Gilts / Inflation expectations",
+      "cutoff": "2026-11-30T23:31:50+08:00",
+      "published": "2026-11-30",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Global rates"
+      ],
+      "score": 6
+    },
+    {
+      "id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
+      "version": 2,
+      "headline": "German inflation eases; Lagarde sees stronger growth",
+      "href": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+      "topic": "Germany / Eurozone / ECB / Lagarde / HICP / Bonds / EUR",
+      "cutoff": "2026-11-30T23:31:50+08:00",
+      "published": "2026-11-30",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Global rates"
+      ],
+      "score": 6
+    },
+    {
+      "id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+      "version": 4,
+      "headline": "Nvidia clarifies compliance chief reporting to CEO and board",
+      "href": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "topic": "US / NVDA / Corporate governance / Export controls",
+      "cutoff": "2026-12-01T04:18:43+08:00",
       "published": "2026-11-30",
       "selected": "2026-11-30T20:00:00+08:00",
       "reasons": [
@@ -145,12 +215,12 @@
     },
     {
       "id": "R-20261126-NORSE-ATLANTIC-LIQUIDITY",
-      "version": 3,
-      "headline": "Norse Atlantic’s Norwegian operating subsidiary enters bankruptcy; listed parent excluded",
-      "href": "https://www.reuters.com/legal/litigation/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy-2026-11-27/",
-      "topic": "Norway / Singapore / credit / aviation / BOC Aviation",
-      "cutoff": "2026-11-28T00:24:10+08:00",
-      "published": "2026-11-27",
+      "version": 4,
+      "headline": "Norse Atlantic parent decides to file for bankruptcy",
+      "href": "https://www.reuters.com/legal/litigation/airline-norse-atlantic-declares-bankruptcy-after-failing-secure-financing-2026-11-30/",
+      "topic": "Norway / Singapore relevance / Aviation / Corporate credit / Bankruptcy",
+      "cutoff": "2026-12-01T04:18:43+08:00",
+      "published": "2026-11-30",
       "selected": "2026-11-26T20:00:00+08:00",
       "reasons": [
         "Credit stress"
