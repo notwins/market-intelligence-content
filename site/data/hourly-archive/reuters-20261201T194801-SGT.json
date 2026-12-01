@@ -1,0 +1,134 @@
+{
+  "id": "reuters-20261201T194801-SGT",
+  "report_at": "2026-12-01T19:51:41+08:00",
+  "cutoff": "2026-12-01T19:48:01+08:00",
+  "window_start": "2026-12-01T15:48:01+08:00",
+  "coverage": "partial",
+  "summary": "Five verified previews cover Megaspeed Nvidia-related records, euro-area inflation and manufacturing, Russian debt-service forecasts and Nvidia orbital computing. Thames Water v3 and oil v23 remain held. The full detailed report remains held separately.",
+  "limitations": [
+    "Partial targeted source report: cutoff 1 December 2026 19:48:01 SGT; completed 19:51:41. Target window 15:48:01–19:48:01, primary recovery hour from 18:48:01 and discovery overlap from 15:33:01. Earlier uncovered intervals remain outstanding; no complete-scan cutoff is established.",
+    "All five imported stories were reviewed directly against original Reuters pages in this execution. Displayed original publication dates and times agree with the source register. Exact subsequent revision clocks and exact development times remain unavailable, so the stories retain catch-up labels. Later page review is not treated as evidence of a new development inside the earlier cutoff; only claims present in the completed source report are imported. No executable market quotations are established.",
+    "Megaspeed v5 retains the canonical congressional/export-compliance event and all four earlier versions. US$13.3bn covers 110 internal approvals in 2024–2025, including overlapping agreements, deposits and loans. It does not establish completed sales, Nvidia revenue, hardware reaching China, a quantified loss or accounting fraud. The two Apex entries amend an existing computing agreement and are not added together as independent revenue. The separate factbox and Malaysia enforcement claims are not added without their own review.",
+    "Euro-area inflation v3 retains v1/v2. The 3.9% figure was a pre-release forecast and 3.7% the November actual; Germany national and euro-area measures remain separate. PMI 53.0 is an activity index, not percentage output growth. The likely December ECB hike is a reported expectation, not an official rate decision.",
+    "Russian 2021 debt-service data and 2027/2029 projections remain distinct. Around 17% is a dated benchmark market yield, not a coupon or an executable offer. Nvidia’s 2027 orbital launch is a plan, not realised revenue. The new hardware event is distinct from the retained Google/SpaceX computing-capacity discussion.",
+    "Thames Water v3 is held: although its current Reuters page was inspected, some junior write-off terms were already visible during prior verification and the first availability of the additional dividend/court terms is not established. Existing v1/v2 remain unchanged; old background is not promoted as a fresh follow-up. Oil v23 remains held for its missing retained predecessor chain; it was not reset or renamed. No fresh source-schedule status is inferred.",
+    "Metadata is a preview only. Full detail remains held: the approved process lacks an hourly channel, immutable exact-cutoff identity for multiple daily editions and matching full-report/card/search links. The complete retrieved original text, supplied chart values and section-by-section checklist remain private. Reuters-Hourly-Report-20261201T114801Z.json is reported as 35320 bytes but was not downloaded or checksum-verified. Native visual fidelity and complete factual, rights, accessibility and desktop/mobile approval remain pending."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+      "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+      "published_at": "2026-12-01T16:11:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/",
+      "title": "Euro zone inflation eases but December rate hike still likely",
+      "published_at": "2026-12-01T18:11:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/",
+      "title": "Euro zone manufacturing growth at 4-1/2-year high in November but supply strains push up prices, PMI shows",
+      "published_at": "2026-12-01T17:08:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/business/finance/sky-high-borrowing-costs-push-russia-towards-debt-trap-2026-12-01/",
+      "title": "Sky-high borrowing costs push Russia towards debt trap",
+      "published_at": "2026-12-01T19:11:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
+      "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+      "published_at": "2026-12-01T18:03:00+08:00",
+      "updated_at": null
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+      "version": 5,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "Singapore / US / China / NVDA / Nvidia / Alibaba / BABA / Megaspeed / AI / Export controls / Corporate governance",
+      "headline": "Megaspeed records disclose US$13.3bn of Nvidia-related arrangements, not verified sales",
+      "body": "Reuters reviewed 110 Megaspeed internal approvals from 2024–2025 recording US$13.3bn across equipment orders, deposits, data-centre agreements and loans. The records include a US$2.12bn refundable Apex deposit and a US$1.52bn computing order, both amendments to an existing agreement. Overlapping commitments are not independent revenue. The records alone do not establish completed sales or that hardware reached China. Nvidia said it is cooperating with congressional investigations. The disclosures do not establish US$13.3bn of Nvidia revenue, a quantified loss or accounting fraud.",
+      "analysis": "Intermediary concentration, licensing and cash collection are separate risks from AI customer financing. Contract records warrant scrutiny without treating allegations as findings.",
+      "watch_next": "Congressional testimony, export licences, verified deliveries, intermediary exposure and cash collection.",
+      "earlier": "Retained v1–v4 cover the briefing request, shipment tracing, chip tracking and compliance leadership. The 1 December 04:18:43 SGT v4 clarified reporting to CEO and board. This v5 adds the distinct newly disclosed Megaspeed records; earlier versions remain unchanged.",
+      "source_urls": [
+        "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
+      "version": 3,
+      "status": "follow-up",
+      "freshness": "catch-up",
+      "topic": "Eurozone / Europe / ECB / EUR / CPI / Inflation / Bonds / Duration",
+      "headline": "Euro-area November inflation slows to 3.7%, below the 3.9% forecast",
+      "body": "Reuters reports euro-area annual inflation at 3.7% in November 2026, down from 4.0% in October. The earlier Reuters manufacturing report cited a 3.9% consensus before the inflation release; that forecast is separate from the later 3.7% actual. Services inflation eased to 3.1% from 3.3%. Reuters still described a 17 December ECB increase as likely, rather than an announced decision. The 2% target is a policy objective, not the current inflation reading.",
+      "analysis": "The downside inflation surprise supports the disinflation argument, but does not establish that December tightening has been cancelled. Duration depends on the subsequent policy path, wages and energy risks.",
+      "watch_next": "17 December ECB decision, wages and inflation expectations.",
+      "earlier": "Retained v1 covered European preliminary inflation and v2 added Germany national inflation and Lagarde comments. This v3 adds the distinct euro-area November actual; national and euro-area readings remain separate.",
+      "source_urls": [
+        "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/",
+        "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261201-EUROZONE-NOVEMBER-MANUFACTURING-PMI",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Eurozone / Europe / ECB / EUR / Manufacturing / PMI / AI infrastructure / Defence investment",
+      "headline": "Euro-area manufacturing PMI reaches 53.0, a 54-month high",
+      "body": "Reuters reports that the final S&P Global euro-area manufacturing PMI rose to 53.0 in November 2026 from 52.7 in October, above the 52.9 preliminary reading. Output and hiring strengthened, with AI infrastructure and defence spending supporting demand. Supply delays worsened and price pressures remained elevated. A PMI above 50 signals expansion in the surveyed activity; 53.0 is not 53% output growth. This manufacturing survey is separate from consumer inflation and any ECB policy decision.",
+      "analysis": "Stronger industrial activity can coexist with supply bottlenecks. Improving output alone does not establish that inflation risks have disappeared.",
+      "watch_next": "New orders, supplier delivery times, production costs and December ECB guidance.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261201-RUSSIA-SOVEREIGN-DEBT-SERVICE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "Russia / Sovereign credit / Fiscal policy / Bonds / Interest expense / Debt affordability",
+      "headline": "Russia debt-service forecasts show the limits of a low debt-to-GDP ratio",
+      "body": "Reuters analysis of official data puts Russian debt-servicing costs at 4.4% of government spending in 2021, with forecasts of 9.4% in 2027 and 10.5% in 2029. Interest on existing debt is expected to absorb 84% of planned new borrowing over the next three years. Reuters describes longer-dated benchmark bond yields around 17% and government debt below 20% of GDP. These are dated analysis and projections, not live quotations, coupon rates or a new sovereign default.",
+      "analysis": "A low debt ratio does not guarantee affordable debt service. Borrowing rates, floating-rate exposure, refinancing needs and available cash flows determine the burden; forecasts remain conditional.",
+      "watch_next": "Fiscal deficits, floating-rate borrowing and subsequent official debt-service data.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/sky-high-borrowing-costs-push-russia-towards-debt-trap-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261201-NVDA-ORBITAL-DATACENTRE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "US / Nvidia / NVDA / SpaceX / Elon Musk / AI / Data centres / Orbital computing / Execution risk",
+      "headline": "Nvidia unveils Kyber Galaxy for a planned 2027 orbital deployment",
+      "body": "Nvidia unveiled Kyber Galaxy, a compact computing system designed with SpaceX for space-based data centres. Reuters reports a company-planned launch in 2027 and significant uncertainty about technical feasibility and commercial economics. A proposed deployment is not a completed launch, a funded customer order or an established revenue stream. This hardware announcement is distinct from the earlier retained report about Google interest in additional SpaceX computing capacity.",
+      "analysis": "Orbital infrastructure offers potential applications, while technical complexity, deployment costs and uncertain returns remain execution risks. An addressable market is not the same as profitable realised revenue.",
+      "watch_next": "Verified launch milestones, technical tests, commercial customers and investment returns.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
+      ],
+      "development_at": null
+    }
+  ]
+}
