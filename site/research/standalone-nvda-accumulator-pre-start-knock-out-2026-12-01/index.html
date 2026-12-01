@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVDA accumulator | Knock-out before the start date</title>
+<meta name="description" content="A worked example of a pre-start knock-out, one month of guaranteed NVIDIA shares, their cash debit and their mark-to-market P&amp;L.">
+<meta name="mih-content-type" content="research">
+<meta property="og:type" content="article">
+<meta property="article:section" content="My Thoughts">
+<meta name="mih-research-cutoff" content="2026-12-01T19:30:02+08:00">
+<style>
+:root { color-scheme: light; --canvas:#FDFCFA; --card:#FFFFFF; --panel:#F9F7F3; --focus:#F5F7F0; --line:#DBE0E4; --ink:#0C2233; --muted:#4A5C67; --accent:#12354E; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--canvas); color:var(--ink); font:1rem/1.65 system-ui,sans-serif; }
+a { color:var(--accent); text-underline-offset:.2em; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+main { max-width:65rem; margin:auto; padding:1.25rem clamp(1rem,4vw,3rem) 3rem; }
+nav { display:flex; flex-wrap:wrap; gap:.65rem 1.2rem; margin-bottom:1.25rem; }
+header, section { border:1px solid var(--line); border-radius:1rem; padding:clamp(1rem,3vw,2rem); background:var(--card); margin-bottom:1rem; }
+header { background:var(--panel); }
+h1, h2, h3 { line-height:1.18; margin:0 0 .6em; text-wrap:balance; }
+h1 { font-size:clamp(2rem,5.5vw,3.3rem); max-width:19ch; }
+h2 { font-size:clamp(1.35rem,3vw,1.85rem); }
+h3 { font-size:1.05rem; }
+p { margin:0 0 .8rem; }
+p:last-child, ul:last-child { margin-bottom:0; }
+.meta { color:var(--muted); font-size:.9rem; overflow-wrap:anywhere; }
+.terms { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr)); gap:.65rem; margin:1.2rem 0; }
+.terms div { border:1px solid var(--line); border-radius:.65rem; background:var(--card); padding:.65rem .8rem; }
+dt { color:var(--muted); }
+dd { margin:0; font-size:1.25rem; font-weight:700; font-variant-numeric:tabular-nums; }
+.timeline { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap:.75rem; list-style:none; margin:1rem 0; padding:0; }
+.timeline li { padding:.8rem; border-top:3px solid var(--accent); background:var(--panel); border-radius:.4rem; }
+.timeline p { margin:0; }
+.math { margin:1rem 0; padding:.85rem 1rem; border-left:3px solid var(--accent); background:var(--focus); }
+.math p { margin:0 0 .35rem; }
+.math p:last-child { margin:0; }
+@media print { body, header, section, .timeline li, .math { background:white; } nav { display:none; } section { break-inside:avoid; } }
+</style>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<main>
+<nav aria-label="Report navigation">
+<a href="https://notwins.github.io/market-intelligence-hub/market-understanding/#my-thoughts">My Thoughts</a>
+<a href="https://notwins.github.io/market-intelligence-hub/tools/accumulator.html#accumulator-reports">Accumulator reports</a>
+</nav>
+<header>
+<p class="meta">My Thoughts · Worked example · <time id="cutoff" datetime="2026-12-01T19:30:02+08:00">2026-12-01T19:30:02+08:00</time></p>
+<h1 id="report-title">What happens when an NVDA accumulator knocks out before it starts?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.ocbc_o39" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22OCBC%20%2F%20O39%22">OCBC / O39</a><a id="mih-auto-tag-3" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-4" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a><a id="mih-auto-tag-5" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a></div>
+<p id="takeaway">In this example, a valid Tuesday knock-out ends the remaining five months of a six-month note. The first month’s guaranteed shares still settle at <strong>US$142.50 each on Start + 2</strong>.</p>
+<dl class="terms">
+<div><dt>Friday trade spot</dt><dd>US$150.00</dd></div>
+<div><dt>Strike · 95%</dt><dd>US$142.50</dd></div>
+<div><dt>Knock-out · 105%</dt><dd>US$157.50</dd></div>
+<div><dt>Guarantee / tenor</dt><dd>1 month / 6 months</dd></div>
+</dl>
+<p>Strike = US$150.00 × 95% = US$142.50. Knock-out level = US$150.00 × 105% = US$157.50.</p>
+</header>
+<section id="timeline" data-mih-visual aria-labelledby="timeline-title">
+<h2 id="timeline-title">Trade, knock-out and settlement</h2>
+<p class="meta" id="timeline-date">Illustrative Friday-to-Tuesday sequence · <span id="timeline-instrument">NVDA structured note</span> · <span id="timeline-units">Contract day offsets</span></p>
+<ol class="timeline">
+<li><h3>Friday · Trade date</h3><p>The trade fixes the strike and knock-out level. The structured note is still unfunded when the knock-out occurs.</p></li>
+<li><h3>Tuesday · Knock-out</h3><p>The terms in this example allow a valid knock-out before the scheduled start. The purchase obligation for the later five months ends.</p></li>
+<li><h3>T+7 · Scheduled start</h3><p>The start date is seven days after trade under the applicable term-sheet calendar.</p></li>
+<li><h3>T+7+2 · Share settlement</h3><p>On Start + 2, the OCBC Wealth Account is debited for the first month’s guaranteed quantity at strike and the shares are delivered under the stated settlement terms.</p></li>
+</ol>
+<p id="timeline-finding">Since the six-month note was still unfunded at knock-out, the only purchase debit in this example is for the guaranteed shares.</p>
+<p id="timeline-read">Read left to right, or top to bottom on mobile. T means trade date. Start + 2 is measured from the scheduled start date, even though knock-out happened on Tuesday.</p>
+<p class="meta" id="timeline-limit">The dates follow the note’s business-day definitions, relevant holidays and any adjustment conventions. The scenario supplies the timing. <a id="source-ocbc" href="https://www.ocbc.com/iwov-resources/sg/ocbc/premier/pdf/tnc-ocbc-investment-products-and-services.pdf#page=27">OCBC investment terms · general reference</a></p>
+</section>
+<section aria-labelledby="pnl-title">
+<h2 id="pnl-title">What gets debited, and what is the P&amp;L?</h2>
+<p>Let <strong>Q</strong> be the confirmed whole-share quantity for the guaranteed month. In this example it is one-sixth of the scheduled shares under six equal monthly tranches.</p>
+<div class="math">
+<p><strong>Start + 2 debit</strong> = Q × US$142.50</p>
+<p><strong>Share value at the knock-out barrier</strong> = Q × US$157.50</p>
+<p><strong>Gross paper P&amp;L at the barrier</strong> = Q × (US$157.50 − US$142.50) = <strong>Q × US$15.00</strong></p>
+<p><strong>Gross return on the guaranteed-share cost</strong> = 15.00 ÷ 142.50 = <strong>2/19</strong> as a fraction, or <strong>200/19%</strong>.</p>
+</div>
+<p>If the official knock-out observation is above US$157.50, use that observed price to mark the shares at knock-out. For realised P&amp;L, use Q × (actual sale price − US$142.50), less applicable costs. A sale below US$142.50 produces a gross loss. The share price can move between the knock-out and delivery, and currency conversion can change the SGD outcome.</p>
+</section>
+<section aria-labelledby="check-title">
+<h2 id="check-title">What to confirm before funding</h2>
+<p id="limitations">This illustration uses the stated deal terms. Before acting, check the issuer’s final terms and knock-out notice for the pre-start observation rule, the official fixing, the guaranteed whole-share quantity and the exact debit and delivery dates. Use those details to confirm the USD cash required.</p>
+<p class="meta">For the general guaranteed-purchase feature of accumulators, see <a id="source-court" href="https://www.elitigation.sg/gdviewer/s/2012_SGHC_94">Singapore High Court, Crédit Industriel et Commercial v Teo Wai Cheong, paragraph 11</a>.</p>
+</section>
+</main>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "The primary subject is knock-out and settlement mechanics for an equity derivative.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-01T19:30:02+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "takeaway"
+  ],
+  "source_ids": [
+    "source-ocbc",
+    "source-court"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.ocbc_o39",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "timeline",
+      "kind": "diagram",
+      "title_id": "timeline-title",
+      "date_id": "timeline-date",
+      "units_id": "timeline-units",
+      "source_id": "source-ocbc",
+      "finding_id": "timeline-finding",
+      "limitations_id": "timeline-limit",
+      "instrument_id": "timeline-instrument",
+      "how_to_read_id": "timeline-read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "A terms grid, a settlement timeline and a worked calculation communicate the case in reading order.",
+  "editorial_review": {
+    "reviewer": "Market Intelligence editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body>
+</html>
