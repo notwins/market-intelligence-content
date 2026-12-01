@@ -2,13 +2,111 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-01T10:15:21+08:00",
+  "publisher_checked_at": "2026-12-01T14:15:10+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261201T121005-SGT",
+      "report_at": "2026-12-01T12:12:59+08:00",
+      "cutoff": "2026-12-01T12:10:05+08:00",
+      "window_start": "2026-12-01T08:10:05+08:00",
+      "coverage": "partial",
+      "summary": "Reviewed previews add South Korea's November export release and the US advisory on business risks in China. China's private PMI is a connected follow-up to the retained November survey history. The Fed and AWS items remain held; full detailed publication remains held.",
+      "limitations": [
+        "Partial targeted source report: cutoff 1 December 2026 12:10:05 SGT; completed 12:12:59. Target window 08:10:05–12:10:05, primary hour from 11:10:05 and discovery overlap from 07:55:05. Earlier coverage gaps remain unfilled. This is not an exhaustive Reuters wire scan; no complete-scan cutoff is established.",
+        "Two initial events and one connected follow-up were independently checked against attributed Reuters syndication. Source and syndication clocks differ or retain only a display/update date, so sources keep date-only precision, null development times and conservative catch-up labels.",
+        "The source's CHINA-NOVEMBER-OFFICIAL-PMI alias refers to the retained November survey event: canonical CHINA-NOVEMBER-PMI-POLL v1 contained forecasts for both surveys, v2 added the official actual, and this v3 adds the distinct private survey actual. The alias is not a second event and earlier versions are unchanged.",
+        "The Fed December hike-pricing v3 remains held because required retained v1/v2 are absent. Its probability comparison and Treasury observations are not published through a renamed event or a reset version. The AWS Project C2 item is held because its Reuters body and reported testing figures could not be independently retrieved; the source report alone is not treated as corroboration.",
+        "Korean total exports, semiconductor exports and forecast growth relate to November 2026 year-on-year comparisons. Category growth rates are not additive. PMI figures are index levels rather than percentage output growth; private and official surveys use different samples. The US advisory is a warning, not new sanctions, tariffs or an export ban.",
+        "The source had already suppressed previously covered repo pressure, BOJ guidance and Nvidia compliance. Current hourly history and all three 1 December daily reports were checked for overlap. Source-schedule state is unchanged without fresh direct attestation.",
+        "Metadata is a preview only. Full detailed publication remains held: the approved process still lacks an hourly channel, immutable exact-cutoff identity for several daily editions and matching full-report/card/search links. Original text, the checksum-verified 28823-byte source attachment, complete private HTML/assets and a source-to-output checklist are retained. Missing native visual content and full factual/rights/accessibility/desktop-mobile approval remain unapproved."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/",
+          "title": "South Korea November exports double to record on chip boom",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/",
+          "title": "China factory activity expands at slowest pace in 3 months, private PMI shows",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/economy-news/china-factory-activity-expands-at-slowest-pace-in-3-months-private-pmi-shows-5057262"
+        },
+        {
+          "url": "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/",
+          "title": "US issues advisory saying China is riskier for business",
+          "published_at": null,
+          "published_date": "2026-11-30",
+          "publication_precision": "date",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261201-KOREA-NOVEMBER-EXPORTS-AI",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "South Korea / AI / Semiconductors / Trade / Exports",
+          "headline": "South Korea November exports double as chip shipments reach a record",
+          "body": "South Korea's November exports rose 100.2% year-on-year to US$121.64bn, versus a 96.8% Reuters poll forecast. Semiconductor exports rose 264.9% to US$62.98bn as demand for high-bandwidth memory and data centres increased. These are realised monthly trade values, not company earnings or stock returns; total and category growth rates cannot be added.",
+          "analysis": "Physical demand supports the AI investment case, while company margins, valuation and cash collection remain separate questions.",
+          "watch_next": "December semiconductor shipments, memory pricing, customer investment and cash conversion.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261127-CHINA-NOVEMBER-PMI-POLL",
+          "version": 3,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "China / CNH / PMI / Manufacturing / Employment / Inflation",
+          "headline": "China private November PMI stays above 50 but growth slows",
+          "body": "The RatingDog manufacturing PMI, compiled by S&P Global, fell to 51.6 in November from 52.0 in October, just above the Reuters poll's 51.5 forecast. New orders and export-sales growth slowed; employment fell for the first time since May and selling-price cuts were the sharpest since July 2025. This private survey's expansion contrasts with the already retained official November reading of 49.4. PMI values are index levels, not percentage output-growth rates.",
+          "analysis": "Different survey samples can diverge without contradiction. Weaker selling prices and employment warrant attention alongside continuing expansion.",
+          "watch_next": "New orders, employment and December economic-policy guidance.",
+          "earlier": "Retained v1, cutoff 27 November 15:48:08 SGT, forecast official and private November PMIs. Retained v2, cutoff 30 November 11:47:39 SGT, added the official actual of 49.4. This v3 adds the released private actual; the source's OFFICIAL-PMI alias is reconciled to the same canonical event.",
+          "source_urls": [
+            "https://www.reuters.com/world/china/china-factory-activity-expands-slowest-pace-3-months-private-pmi-shows-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-US-CHINA-BUSINESS-ADVISORY",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "US / China / Trump administration / Trade / Legal risk",
+          "headline": "US business advisory warns of greater legal risks in China",
+          "body": "US authorities issued an advisory warning companies of greater business risks from Chinese regulations, citing six decrees issued since April. The warning covers possible criminal prosecution, asset seizures, intellectual-property exposure and entry or exit restrictions. The move did not include new sanctions against China; it is not a newly enacted tariff or semiconductor export ban.",
+          "analysis": "Businesses may need to review supply chains, intellectual-property safeguards and legal obligations. A risk advisory is distinct from an observed loss or a new trade restriction.",
+          "watch_next": "Official responses, actual regulatory changes and US–China discussions.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/us-issues-advisory-saying-china-is-riskier-business-2026-11-30/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261201T081339-SGT",
       "report_at": "2026-12-01T08:17:16+08:00",
