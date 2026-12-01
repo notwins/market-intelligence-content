@@ -1,0 +1,88 @@
+{
+  "id": "reuters-20261201T155152-SGT",
+  "report_at": "2026-12-01T15:55:49+08:00",
+  "cutoff": "2026-12-01T15:51:52+08:00",
+  "window_start": "2026-12-01T11:51:52+08:00",
+  "coverage": "partial",
+  "summary": "Verified previews cover Societe Generale's more selective AI data-centre lending, a connected Thames Water rescue-proposal follow-up and November UK housing data. Four source stories remain held. The full detailed report remains held separately.",
+  "limitations": [
+    "Partial targeted source report: cutoff 1 December 2026 15:51:52 SGT, completed 15:55:49; target window 11:51:52–15:51:52, primary recovery hour from 14:51:52 and discovery overlap from 11:36:52. No exhaustive Reuters scan or complete-scan cutoff is established. Earlier coverage gaps remain unfilled.",
+    "Three previews were verified directly in the Reuters browser pages, including displayed publication times. Exact subsequent revision clocks and exact development times are not established. Market observations in the source are historical, not executable quotations. Source-schedule state is unchanged without fresh direct attestation.",
+    "Fed December hike-pricing v4 remains held because its retained v1–v3 chain is absent. Oil follow-up v22 remains held because its retained predecessor chain is absent. Neither event has been renamed, reset to version one or reported as connected history.",
+    "Danantara CIO-resignation v1 and Tata/SP Group v3 remain held because their Reuters bodies could not be independently inspected in this execution after browser access failed. Tata's earlier retained v1/v2 remain unchanged; a new version is not inferred from the producer alone.",
+    "Societe Generale's financing flow and sold-on share do not establish outstanding loan exposure, widespread defaults or Nvidia cancellations. Thames Water amounts and the golden share remain a rescue proposal, not completed funding or guaranteed creditor recovery. UK annual house-price growth, monthly change and forecast are separate measures.",
+    "Metadata is a preview only. Full detailed publication remains held: the approved process lacks an hourly channel, immutable exact-cutoff identity for multiple daily editions and matching full-report/card/search links. All retrieved original text, source chart values and two supplied SVG diagrams are retained in a private HTML/assets draft and section-by-section checklist. The matching 35416-byte attachment was identified but could not be retrieved when the browser failed; its content and reported checksum are not attested. Full factual, rights, visual-fidelity, accessibility and desktop/mobile approval remain pending."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
+      "title": "SocGen prepares for slowdown in AI-driven data centre financing",
+      "published_at": "2026-12-01T14:08:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/world/uk/thames-waters-creditors-offer-458-billion-equity-rescue-bid-2026-12-01/",
+      "title": "Thames Water creditors offer government golden share in rescue bid",
+      "published_at": "2026-12-01T15:19:00+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/world/uk/uk-house-prices-stagnate-12-months-november-nationwide-says-2026-12-01/",
+      "title": "UK house prices stagnate in 12 months to November, Nationwide says",
+      "published_at": "2026-12-01T15:07:00+08:00",
+      "updated_at": null
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261201-SOCGEN-AI-DATACENTRE-LENDING",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "France / Societe Generale / Banking / Corporate credit / AI / Data centres / Nvidia ecosystem",
+      "headline": "SocGen expects slower AI data-centre financing and more selective lending",
+      "body": "Societe Generale executives told Reuters the bank expects slower data-centre financing demand and is tightening terms, declining some deals and selling some exposure at a loss. It provided EUR7.2bn of financing in 2026 to date versus EUR5.2bn in 2025, with more than half of this year's financing sold to investors. These financing flows do not measure outstanding exposure. The bank still expects historically high lending; widespread borrower defaults and Nvidia order cancellations are not established.",
+      "analysis": "AI equipment demand can remain strong while funding becomes more selective. Customer financing, committed purchases and cash collection are distinct tests.",
+      "watch_next": "Loan pricing, financing availability, signed purchase commitments and actual equipment deliveries.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261130-THAMES-WATER-RESCUE-REVISED-OFFER",
+      "version": 2,
+      "status": "follow-up",
+      "freshness": "current",
+      "topic": "UK / Thames Water / Corporate credit / Bonds / Restructuring / Regulatory oversight",
+      "headline": "Thames Water recommends revised creditor rescue with GBP6.4bn Class A write-off",
+      "body": "Reuters reports a creditor proposal for GBP3.5bn of new equity, a government golden share and a 40% Class A debt haircut. The proposed Class A write-off is GBP6.4bn, compared with a 30% haircut in March's plan. Thames Water has recommended the proposal to Ofwat. These are proposed terms: regulatory approval, completed funding and final creditor recoveries are not established.",
+      "analysis": "A company's continued operation does not guarantee preservation of its creditors' original bond value. Seniority and final recovery terms matter separately from coupon income.",
+      "watch_next": "Ofwat's response, final creditor recoveries and actual funding.",
+      "earlier": "Retained v1 at the 1 December 08:13:39 SGT cutoff described an anticipated larger rescue package relayed from Sky News. This v2 adds the presented terms and Thames Water's recommendation; v1 remains unchanged.",
+      "source_urls": [
+        "https://www.reuters.com/world/uk/thames-waters-creditors-offer-458-billion-equity-rescue-bid-2026-12-01/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261201-UK-NOVEMBER-HOUSE-PRICES",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "UK / Housing / Property / Mortgages / Bank of England / GBP",
+      "headline": "UK annual house-price growth stalls in November",
+      "body": "Nationwide data reported by Reuters show no annual house-price growth in November 2026, after 0.5% in October and below the Reuters poll's 0.1% forecast. Prices fell 0.2% month-on-month, matching expectations. The annual result was the weakest since January 2024. These survey price changes do not establish widespread mortgage defaults.",
+      "analysis": "Higher borrowing costs can constrain affordability and property cash flows. Price growth, transaction activity and arrears need separate evidence.",
+      "watch_next": "Mortgage approvals, arrears and December Bank of England policy guidance.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/uk/uk-house-prices-stagnate-12-months-november-nationwide-says-2026-12-01/"
+      ],
+      "development_at": null
+    }
+  ]
+}
