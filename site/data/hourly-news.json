@@ -2,13 +2,183 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-01T21:27:02+08:00",
+  "publisher_checked_at": "2026-12-02T00:32:22+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261201T235753-SGT",
+      "report_at": "2026-12-02T00:00:47+08:00",
+      "cutoff": "2026-12-01T23:57:53+08:00",
+      "window_start": "2026-12-01T19:57:53+08:00",
+      "coverage": "partial",
+      "summary": "Six verified previews cover US labour demand and ISM, Nvidia management statements, Amazon convertible financing, the Nvidia–Cerebras partnership, the ECB credit-risk lag warning and Reuters FX forecasts. Oil v24 remains held for missing retained predecessors. Full detailed publication remains held separately.",
+      "limitations": [
+        "Partial targeted source report: cutoff 1 December 2026 23:57:53 SGT, completed 2 December 00:00:47 SGT. Target window 19:57:53–23:57:53, primary recovery hour from 22:57:53 and discovery overlap from 19:33:01. Earlier coverage gaps remain unfilled and no complete-scan cutoff is established.",
+        "The full source ending and all nine register entries were retrieved through the signed-in original report. Its matching 33517-byte JSON attachment was downloaded and its SHA-256 matched the producer’s stated checksum. Six imported stories were independently checked against eight original Reuters article bodies. Displayed original publication dates/times matched the register; exact subsequent revision clocks and event-development times remain unavailable. Current versus catch-up labels follow the completed report, not retrieval time.",
+        "Nvidia v6 retains the canonical event and all five earlier versions. CFO demand and filing comments and the CEO’s statement are attributed claims, not independent findings of compliance or proof that an SEC investigation has closed. A nearly ready 10-Q is not a filed document.",
+        "US job openings are not payroll growth or actual hires; JOLTS covers October 2026 while ISM covers November. Consensus, prior readings and actual releases remain distinct. The 4 December payroll release and 9 December Fed decision are watch dates, not verified future outcomes.",
+        "Amazon’s US$13bn financing is proposed, with a conditional additional US$2bn purchaser option. Its 15 January 2030 maturity, semiannual payments and unsecured senior status are separate from unverified coupon and conversion terms. Proceeds have multiple possible uses and are not all assigned to AI. The partnership’s forward P/E comparisons use estimates, not trailing or quarterly earnings; source observation times remain unavailable. The producer’s roughly 20% Cerebras premarket move was not imported or replaced by the later roughly 26% figure on the current Reuters page.",
+        "The ECB’s about-one-year credit-risk lag is conditional supervisory analysis, not a newly observed default wave or a calibrated default probability. EUR/USD survey medians at three/six/twelve months are forecasts, not executable spot prices or SGD-cross forecasts. No fresh event-specific sovereign yield move greater than 10bp or new MAS/SNB decision is established.",
+        "Oil v24 is held because its retained predecessor chain, including v23, is absent. It was not renamed or reset to version one, and no source-supplied oil price observation is imported as a connected follow-up. Source-schedule state is unchanged without fresh direct attestation.",
+        "Metadata is a preview only. Full detail remains held because the approved process lacks an hourly channel, immutable exact-cutoff identity for multiple daily editions and matching full-report/card/search links. The full retrieved research body, matching source JSON, supplied diagrams, chart values, comparisons and source-to-output checklist remain private. Native chart/panel fidelity and complete factual, rights, accessibility and desktop/mobile approval remain pending. No summary is presented as the full report."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
+          "title": "US job openings increase to highest level in nearly 2-1/2 years",
+          "published_at": "2026-12-01T23:26+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+          "title": "Strong demand keeps US manufacturing PMI near four-year high in November",
+          "published_at": "2026-12-01T23:04+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+          "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+          "published_at": "2026-12-01T23:19+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/world/us/nvidias-huang-says-he-did-not-believe-alice-huang-was-chinese-spy-during-2026-12-01/",
+          "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese spy during interactions",
+          "published_at": "2026-12-01T22:05+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/",
+          "title": "Amazon aims to raise $13 billion through convertible bonds sale",
+          "published_at": "2026-12-01T21:52+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-2026-12-01/",
+          "title": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+          "published_at": "2026-12-01T21:31+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/",
+          "title": "Euro zone banks may have yet to see worst of oil shock, ECB says",
+          "published_at": "2026-12-01T22:14+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/business/resurgent-us-dollar-pushes-fx-forecasters-weakness-calls-further-into-2027-2026-12-01/",
+          "title": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll",
+          "published_at": "2026-12-01T23:14+08:00",
+          "updated_at": null
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261201-US-JOLTS-ISM-LABOUR-DEMAND",
+          "version": 1,
+          "status": "new",
+          "freshness": "current",
+          "topic": "US / Fed / UST / JOLTS / ISM / MACRO",
+          "headline": "US vacancies surprise higher; factories remain resilient",
+          "body": "For October 2026, US job openings rose by 214,000 to 7.739 million versus a 7.450 million Reuters forecast, while actual hiring fell by 104,000 to 5.365 million. November ISM manufacturing PMI was 55.4 versus a 55.0 forecast and 55.5 in October. Its employment index was 54.2 versus 52.5 forecast; prices paid fell to 70.2 from 75.2, below the 72.0 forecast. Vacancies, hires and survey index levels are different measures; PMI values are not percentage output growth.",
+          "analysis": "Resilient labour demand makes a rapid easing of policy less certain; weaker hiring and lower input-price readings provide counterweights.",
+          "watch_next": "4 December payrolls and 9 December Fed decision.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
+            "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
+          "version": 6,
+          "status": "follow-up",
+          "freshness": "current",
+          "topic": "US / China / NVDA / AI / SEC / export controls / Nvidia / Jensen Huang / Colette Kress / Corporate governance",
+          "headline": "Nvidia CFO maintains growth outlook; CEO responds to scrutiny",
+          "body": "CFO Colette Kress says demand remains above supply and sees no evidence cloud AI spending will peak in 2027 or 2028. The 10-Q is nearly ready after additional risk-disclosure review; Nvidia will cooperate with the SEC investigation. CEO Jensen Huang says he did not believe the individual involved was a Chinese intelligence asset and had not received a defensive briefing about her.",
+          "analysis": "Management confidence is not an independent finding. Separate business demand from compliance exposure and audit the filing when released.",
+          "watch_next": "10-Q filing, congressional testimony and regulatory findings.",
+          "earlier": "The 1 December 7:48 PM report (v5) covered Megaspeed records and export-control scrutiny.",
+          "source_urls": [
+            "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+            "https://www.reuters.com/world/us/nvidias-huang-says-he-did-not-believe-alice-huang-was-chinese-spy-during-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-AMZN-CONVERTIBLE-NOTES-2030",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "US / AMZN / AI ecosystem / credit / issuance / Amazon / Convertible bonds / Corporate financing",
+          "headline": "Amazon seeks $13bn convertible-note funding",
+          "body": "Amazon proposes $13bn senior unsecured convertible notes, with an additional $2bn purchaser option. Maturity is 15 January 2030 unless converted, redeemed or repurchased earlier. Proceeds may fund capped calls, debt repayment, investments, acquisitions and capital spending. Interest is intended to be paid semiannually. This is a proposed offering, not completed issuance; the US$2bn option is additional and conditional. Coupon and conversion premium were not verified. The entire proceeds must not be described as AI spending.",
+          "analysis": "Additional financing may strengthen liquidity but increases debt exposure before conversion and may dilute equity. Do not assume all proceeds are for AI.",
+          "watch_next": "Final coupon, conversion premium, allocation and capex disclosures.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-NVDA-CEREBRAS-INFERENCE-PARTNERSHIP",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "US / NVDA / CBRS / AI / semiconductors / Nvidia / Cerebras / AMD / Intel / INTC / Valuation",
+          "headline": "Nvidia and Cerebras announce multi-year inference partnership",
+          "body": "Nvidia and Cerebras announced a multi-year AI inference partnership: GPUs process input prompts and Cerebras systems generate output tokens. Availability is expected in 2026, with Vera Rubin integration planned for 2027. Reuters cited LSEG 12-month forward P/E ratios of 53.46x for Cerebras, 34.14x for Intel, 25.24x for AMD and 9.79x for Nvidia. These are dated estimated-earnings multiples; exact valuation observation times were not established. No premarket price reaction is imported because the current Reuters page has advanced beyond the source report’s untimed earlier observation.",
+          "analysis": "The partnership may expand AI inference demand while exposing Nvidia to complementary and competing architectures. Forward earnings estimates can change; the multiples are not proof of value.",
+          "watch_next": "Commercial deployments, contract economics and revenue sharing.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-ECB-OIL-SHOCK-BANK-CREDIT-LAG",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Europe / ECB / credit / banks / oil / Claudia Buch / Non-bank financial institutions",
+          "headline": "ECB supervisor warns bank credit losses may lag oil shock",
+          "body": "ECB supervisor Claudia Buch said its analysis suggests corporate default risk can peak about a year after an oil supply shock. She also warned that market repricing could reach banks through exposures to non-bank financial institutions.",
+          "analysis": "A delay in defaults means current reported asset quality may not capture the eventual effect of higher energy and funding costs. This is a risk warning, not a confirmed rise in defaults.",
+          "watch_next": "Corporate arrears, loan provisions, bank exposures to funds and actual default rates.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-REUTERS-FX-FORECAST-DECEMBER",
+          "version": 1,
+          "status": "new",
+          "freshness": "current",
+          "topic": "US / FX / EUR/USD / Fed",
+          "headline": "Reuters poll pushes dollar weakness further into 2027",
+          "body": "The Reuters 27 November–1 December poll put median EUR/USD forecasts at 1.10, 1.11 and 1.14 US dollars per euro for three, six and twelve months, versus 1.13, 1.14 and 1.16 in the November poll. Nearly 80% of respondents (44 of 57) saw upside risk to their three-month dollar forecasts, versus under 60% previously. These are survey forecasts, not observed exchange rates or USD/SGD and CHF/SGD projections.",
+          "analysis": "A softer long-term dollar forecast can coexist with near-term strength. EUR/USD projections are not USD/SGD or CHF/SGD forecasts.",
+          "watch_next": "US employment data, relative policy paths and actual exchange rates.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/business/resurgent-us-dollar-pushes-fx-forecasters-weakness-calls-further-into-2027-2026-12-01/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261201T194801-SGT",
       "report_at": "2026-12-01T19:51:41+08:00",
