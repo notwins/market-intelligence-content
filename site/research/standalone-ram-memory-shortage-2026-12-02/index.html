@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="mih-content-type" content="research">
+  <meta property="og:type" content="article">
+  <meta name="description" content="The DRAM price surge, AI server memory demand and supplier market shares, with a scrollable Stargate timeline, DDR4 and DDR5 price charts, and a Singapore packaging update.">
+  <title>Why RAM got expensive · Market Intelligence Hub</title>
+  <link rel="stylesheet" href="report.css">
+  <script defer src="report.js"></script>
+  <script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "Semiconductor industry report centred on DRAM supply, demand and component prices.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-12-02T15:00:00+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "title",
+  "takeaways": [
+    "thesis",
+    "contract-price-finding",
+    "demand-mix-finding",
+    "market-share-finding"
+  ],
+  "source_ids": [
+    "contract-price-source",
+    "retail-price-source",
+    "demand-mix-source",
+    "device-memory-source",
+    "market-share-source",
+    "src-video",
+    "src-altman",
+    "src-wafer",
+    "src-edb",
+    "src-eol",
+    "src-openai",
+    "src-reuters",
+    "src-samsung",
+    "src-crucial",
+    "src-fortune",
+    "src-q2",
+    "src-sk",
+    "src-prices",
+    "src-usage",
+    "src-jtc",
+    "src-outlook",
+    "src-retail",
+    "src-q3",
+    "src-q3graphic"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.artificial_intelligence",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "company.005930_ks",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "company.000660_ks",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "ticker.micron_mu",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "contract-price",
+      "kind": "chart",
+      "title_id": "contract-price-title",
+      "finding_id": "contract-price-finding",
+      "date_id": "contract-price-date",
+      "units_id": "contract-price-units",
+      "instrument_id": "contract-price-instrument",
+      "how_to_read_id": "contract-price-how_to_read",
+      "limitations_id": "contract-price-limitations",
+      "source_id": "contract-price-source"
+    },
+    {
+      "id": "retail-price",
+      "kind": "chart",
+      "title_id": "retail-price-title",
+      "finding_id": "retail-price-finding",
+      "date_id": "retail-price-date",
+      "units_id": "retail-price-units",
+      "instrument_id": "retail-price-instrument",
+      "how_to_read_id": "retail-price-how_to_read",
+      "limitations_id": "retail-price-limitations",
+      "source_id": "retail-price-source"
+    },
+    {
+      "id": "demand-mix",
+      "kind": "chart",
+      "title_id": "demand-mix-title",
+      "finding_id": "demand-mix-finding",
+      "date_id": "demand-mix-date",
+      "units_id": "demand-mix-units",
+      "instrument_id": "demand-mix-instrument",
+      "how_to_read_id": "demand-mix-how_to_read",
+      "limitations_id": "demand-mix-limitations",
+      "source_id": "demand-mix-source"
+    },
+    {
+      "id": "device-memory",
+      "kind": "chart",
+      "title_id": "device-memory-title",
+      "finding_id": "device-memory-finding",
+      "date_id": "device-memory-date",
+      "units_id": "device-memory-units",
+      "instrument_id": "device-memory-instrument",
+      "how_to_read_id": "device-memory-how_to_read",
+      "limitations_id": "device-memory-limitations",
+      "source_id": "device-memory-source"
+    },
+    {
+      "id": "market-share",
+      "kind": "chart",
+      "title_id": "market-share-title",
+      "finding_id": "market-share-finding",
+      "date_id": "market-share-date",
+      "units_id": "market-share-units",
+      "instrument_id": "market-share-instrument",
+      "how_to_read_id": "market-share-how_to_read",
+      "limitations_id": "market-share-limitations",
+      "source_id": "market-share-source"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Figures and the article carry the evidence. Timeline events include dated inline source links.",
+  "editorial_review": {
+    "reviewer": "Codex editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<a class="skip" href="#report">Skip to report</a>
+<header class="mast"><div class="mast-inner"><a class="brand" href="https://notwins.github.io/market-intelligence-hub/market-understanding/">Market Intelligence Hub <span>My Blog</span></a><a href="https://notwins.github.io/market-intelligence-hub/market-understanding/#my-research">Browse reports</a></div></header>
+<main id="report">
+  <div class="hero">
+    <div>
+      <p class="kicker">Semiconductor research · 2 December 2026</p>
+      <h1 id="title">Why RAM got expensive</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-2" data-mih-semantic="sector.artificial_intelligence" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Artificial%20intelligence%22">Artificial intelligence</a><a id="mih-auto-tag-3" data-mih-semantic="company.005930_ks" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Samsung%20Electronics%22">Samsung Electronics</a><a id="mih-auto-tag-4" data-mih-semantic="company.000660_ks" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22SK%20Hynix%22">SK Hynix</a><a id="mih-auto-tag-5" data-mih-semantic="ticker.micron_mu" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Micron%20%2F%20MU%22">Micron / MU</a></div>
+      <p class="deck" id="thesis">AI servers increased demand for memory just as suppliers were cutting back older DRAM lines. Stargate shows the scale of the new demand, while the pricing and production data show how the squeeze spread.</p>
+      <p id="cutoff" class="cutoff">Research cutoff <time datetime="2026-12-02T15:00:00+08:00">2026-12-02T15:00:00+08:00</time> · Singapore time</p>
+    </div>
+    <dl class="metrics">
+      <div class="metric"><dt>DDR5 contract price per 16Gb chip · Sep 2026</dt><dd>US$48.00</dd></div>
+      <div class="metric"><dt>Servers’ projected share of 2026 DRAM demand by bits</dt><dd>42.3%</dd></div>
+      <div class="metric"><dt>Top three suppliers’ share of Q3 DRAM revenue</dt><dd>87.1%</dd></div>
+    </dl>
+  </div>
+  <nav class="jump" aria-label="In this report"><div class="jump-inner">
+    <a href="#timeline">Timeline</a><a href="#prices">Prices</a><a href="#usage">RAM usage</a>
+    <a href="#suppliers">Suppliers</a><a href="#video-check">Video claims</a><a href="#watch">What to watch</a><a href="#sources">Sources</a>
+  </div></nav>
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="section-head timeline-header"><div><p class="kicker">June 2024 to December 2026</p>
+      <h2 id="timeline-title">How the shortage unfolded</h2>
+      <p id="timeline-help">Swipe or scroll sideways. With the timeline focused, use the arrow keys to move between events.</p></div>
+      <div class="timeline-controls" id="timeline-controls" hidden>
+        <button type="button" id="event-previous" aria-controls="events">← Previous</button>
+        <span id="timeline-position" aria-live="polite"></span>
+        <button type="button" id="event-next" aria-controls="events">Next →</button>
+      </div>
+    </div>
+    <ol class="events" id="events" tabindex="0" aria-label="Chronological timeline" aria-describedby="timeline-help"><li class="event"><article><time datetime="2024-06-26">26 Jun 2024</time><h3>HBM needs more wafers</h3><p>Micron estimates that HBM3E requires about three times as much wafer capacity as DDR5 for the same number of bits at the same process node.</p><a href="https://micron.gcs-web.com/static-files/4550f98c-1054-4847-a929-c17d520a0564#page=6">Micron · FY2024 Q3 earnings remarks</a></article></li>
+<li class="event"><article><time datetime="2025-01-08">8 Jan 2025</time><h3>Micron breaks ground in <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a></h3><p>Micron starts a roughly US$7 billion HBM advanced packaging project. It originally planned meaningful additional packaging capacity from 2027.</p><a href="https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-7billion-hbm-facility-in-singapore.html">EDB · Micron Singapore groundbreaking</a></article></li>
+<li class="event"><article><time datetime="2025-07-07">7 Jul 2025</time><h3>DDR4 phaseout strains supply</h3><p>TrendForce reports that the largest suppliers have begun announcing end-of-life plans for some DDR4 products. Customers respond by restocking.</p><a href="https://www.trendforce.com/presscenter/news/20250707-12633.html">TrendForce · DDR4 phaseout</a></article></li>
+<li class="event"><article><time datetime="2025-10-01">1 Oct 2025</time><h3>Stargate signs memory agreements</h3><p>OpenAI, Samsung and SK announce partnerships. The published target is 900,000 DRAM wafer starts per month after a capacity ramp. Reuters reports letters of intent.</p><a href="https://www.reuters.com/business/media-telecom/samsung-sk-hynix-supply-memory-chips-openais-stargate-project-2025-10-01/">Reuters · Stargate letters of intent</a></article></li>
+<li class="event"><article><time datetime="2025-12-03">3 Dec 2025</time><h3>Micron announces Crucial exit</h3><p>Micron says it will stop shipping Crucial consumer products after its fiscal second quarter in February 2026 and continue warranty support.</p><a href="https://micron.gcs-web.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business">Micron · Crucial consumer exit</a></article></li>
+<li class="event"><article><time datetime="2026-09-07">7 Sep 2026</time><h3>Server demand tightens supply</h3><p>TrendForce reports Q2 industry <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">revenue</a> up 59.5% quarter on quarter, with incremental supply mainly allocated to servers and supplier inventories at historic lows.</p><a href="https://www.trendforce.com/presscenter/news/20260907-13219.html">TrendForce · Q2 2026 DRAM report</a></article></li>
+<li class="event"><article><time datetime="2026-10-28">28 Oct 2026</time><h3>SK hynix reports its Q3 results</h3><p>The company reports expanded sales of HBM4 and higher-value server products, and says long-term agreements cover more than 50% of its 2027–28 production capacity.</p><a href="https://news.skhynix.com/en/q3-2026-business-results/">SK hynix · Q3 2026 business results</a></article></li>
+<li class="event"><article><time datetime="2026-10-29">29 Oct 2026</time><h3>Altman argues for cloud utilisation</h3><p>On Cheeky Pint, Altman argues that limited DRAM can be used more intensively in cloud infrastructure when running AI inference.</p><a href="https://share.transistor.fm/s/92f18066/transcript">Cheeky Pint · Sam Altman transcript</a></article></li>
+<li class="event"><article><time datetime="2026-11-19">19 Nov 2026</time><h3>First tool installed in Singapore</h3><p>Micron installs the first process tool at the new HBM packaging site. The milestone moves the plant toward initial output.</p><a href="https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility">JTC · First Singapore packaging tool installed</a></article></li>
+<li class="event"><article><time datetime="2026-11-27">27 Nov 2026 · SGT</time><h3>Silicon Money links Stargate to prices</h3><p>The video connects Altman’s comments and the Korean supply agreements to the RAM shortage. Its public description links five sources.</p><a href="https://www.youtube.com/watch?v=-DVeZyKWxZE">Silicon Money on YouTube</a></article></li>
+<li class="event"><article><time datetime="2026-11-27">27 Nov 2026</time><h3>TrendForce outlines a possible turn</h3><p>Its base case has conventional contract price increases slowing in 2027, with a possible plateau in the second half and declines in 2028.</p><a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce · 2027–28 price scenarios</a></article></li>
+<li class="event"><article><time datetime="2026-12-01">1 Dec 2026</time><h3>DRAM revenue reaches US$192.613bn</h3><p>TrendForce reports a 24.5% quarterly rise for Q3. Additional North <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="geo.united_states" class="mih-colour-term" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">American</a> cloud orders for server memory were a key price driver.</p><a href="https://www.trendforce.com/presscenter/news/20261201-13333.html">TrendForce · Q3 2026 DRAM report</a></article></li>
+</ol>
+  </section>
+  <section id="prices" aria-labelledby="prices-title">
+    <div class="section-head"><h2 id="prices-title">How memory prices moved</h2>
+    <p>Chipmakers negotiate component prices with manufacturers. Retailers list complete kits by capacity and speed. Both prices matter, and each chart uses its own unit.</p></div>
+    <div class="grid grid-price"><figure class="card" id="contract-price" data-mih-visual>
+      <h3 id="contract-price-title">The DDR5 chip rose from US$8.70 to US$48.00</h3>
+      <p class="card-intro" id="contract-price-finding">The benchmark DDR4 chip also climbed, from US$7.00 to US$26.00.</p>
+      <div class="legend"><span><i class="key"></i>DDR5 16Gb</span><span><i class="key dashed"></i>DDR4 8Gb</span></div>
+      <div class="chart-scroll" tabindex="0" aria-label="Price chart, scroll horizontally on a narrow screen"><svg class="line" viewBox="0 0 644 256" role="img" aria-labelledby="line-title line-description">
+<title id="line-title">Monthly DDR5 and DDR4 contract prices</title>
+<desc id="line-description">DDR5 rises from 8.70 to 48 US dollars per chip. DDR4 rises from 7 to 26 US dollars per chip. All monthly values follow in a table.</desc>
+<line class="gridline" x1="52" x2="571" y1="217" y2="217"></line><text x="43" y="222" text-anchor="end">0</text>
+<line class="gridline" x1="52" x2="571" y1="183" y2="183"></line><text x="43" y="188" text-anchor="end">10</text>
+<line class="gridline" x1="52" x2="571" y1="149" y2="149"></line><text x="43" y="154" text-anchor="end">20</text>
+<line class="gridline" x1="52" x2="571" y1="115" y2="115"></line><text x="43" y="120" text-anchor="end">30</text>
+<line class="gridline" x1="52" x2="571" y1="81" y2="81"></line><text x="43" y="86" text-anchor="end">40</text>
+<line class="gridline" x1="52" x2="571" y1="47" y2="47"></line><text x="43" y="52" text-anchor="end">50</text>
+<text x="52" y="241" text-anchor="middle">Oct 2025</text>
+<text x="187" y="241" text-anchor="middle">Jan 2026</text>
+<text x="322" y="241" text-anchor="middle">Apr 2026</text>
+<text x="457" y="241" text-anchor="middle">Jul 2026</text>
+<text x="547" y="241" text-anchor="middle">Sep 2026</text>
+<line id="price-marker" class="cursor" x1="547" x2="547" y1="43" y2="217"></line>
+<polyline class="series d5" points="52,187.42 97,150.70 142,146.28 187,120.10 232,115.00 277,111.60 322,98.00 367,89.50 412,81.00 457,64.00 502,58.90 547,53.80"></polyline>
+<circle class="point" cx="52" cy="187.42" r="3.5"></circle>
+<circle class="point" cx="97" cy="150.70" r="3.5"></circle>
+<circle class="point" cx="142" cy="146.28" r="3.5"></circle>
+<circle class="point" cx="187" cy="120.10" r="3.5"></circle>
+<circle class="point" cx="232" cy="115.00" r="3.5"></circle>
+<circle class="point" cx="277" cy="111.60" r="3.5"></circle>
+<circle class="point" cx="322" cy="98.00" r="3.5"></circle>
+<circle class="point" cx="367" cy="89.50" r="3.5"></circle>
+<circle class="point" cx="412" cy="81.00" r="3.5"></circle>
+<circle class="point" cx="457" cy="64.00" r="3.5"></circle>
+<circle class="point" cx="502" cy="58.90" r="3.5"></circle>
+<circle class="point" cx="547" cy="53.80" r="3.5"></circle>
+<text class="end" x="565" y="58.80">$48.00</text>
+<polyline class="series d4" points="52,193.20 97,189.46 142,185.38 187,177.90 232,172.80 277,172.80 322,162.60 367,149.00 412,145.60 457,135.40 502,132.00 547,128.60"></polyline>
+<circle class="point point4" cx="52" cy="193.20" r="3.5"></circle>
+<circle class="point point4" cx="97" cy="189.46" r="3.5"></circle>
+<circle class="point point4" cx="142" cy="185.38" r="3.5"></circle>
+<circle class="point point4" cx="187" cy="177.90" r="3.5"></circle>
+<circle class="point point4" cx="232" cy="172.80" r="3.5"></circle>
+<circle class="point point4" cx="277" cy="172.80" r="3.5"></circle>
+<circle class="point point4" cx="322" cy="162.60" r="3.5"></circle>
+<circle class="point point4" cx="367" cy="149.00" r="3.5"></circle>
+<circle class="point point4" cx="412" cy="145.60" r="3.5"></circle>
+<circle class="point point4" cx="457" cy="135.40" r="3.5"></circle>
+<circle class="point point4" cx="502" cy="132.00" r="3.5"></circle>
+<circle class="point point4" cx="547" cy="128.60" r="3.5"></circle>
+<text class="end" x="565" y="133.60">$26.00</text>
+</svg></div>
+      <div class="price-controls" id="price-controls" hidden><label for="price-month">Choose a month</label>
+        <input id="price-month" type="range" min="0" max="11" step="1" value="11" aria-describedby="price-output">
+        <output id="price-output" for="price-month"></output></div>
+      <details class="details"><summary>View all monthly prices</summary><div class="table-scroll"><table id="price-data">
+        <thead><tr><th scope="col">Month</th><th scope="col">DDR5 16Gb (US$)</th><th scope="col">DDR4 8Gb (US$)</th></tr></thead>
+        <tbody><tr><th scope="row" data-x="52">Oct 2025</th><td>8.70</td><td>7.00</td></tr><tr><th scope="row" data-x="97">Nov 2025</th><td>19.50</td><td>8.10</td></tr><tr><th scope="row" data-x="142">Dec 2025</th><td>20.80</td><td>9.30</td></tr><tr><th scope="row" data-x="187">Jan 2026</th><td>28.50</td><td>11.50</td></tr><tr><th scope="row" data-x="232">Feb 2026</th><td>30.00</td><td>13.00</td></tr><tr><th scope="row" data-x="277">Mar 2026</th><td>31.00</td><td>13.00</td></tr><tr><th scope="row" data-x="322">Apr 2026</th><td>35.00</td><td>16.00</td></tr><tr><th scope="row" data-x="367">May 2026</th><td>37.50</td><td>20.00</td></tr><tr><th scope="row" data-x="412">Jun 2026</th><td>40.00</td><td>21.00</td></tr><tr><th scope="row" data-x="457">Jul 2026</th><td>45.00</td><td>24.00</td></tr><tr><th scope="row" data-x="502">Aug 2026</th><td>46.50</td><td>25.00</td></tr><tr><th scope="row" data-x="547">Sep 2026</th><td>48.00</td><td>26.00</td></tr></tbody></table></div></details>
+      <figcaption class="caption">
+        <p><span id="contract-price-date">Oct 2025–Sep 2026</span> · <span id="contract-price-units">USD per chip</span> · <span id="contract-price-instrument">Monthly contract prices</span></p>
+        <p id="contract-price-how_to_read"><strong>Read the chart.</strong> The solid line tracks DDR5 and the dashed line tracks DDR4. Move the slider for exact prices.</p>
+        <p id="contract-price-limitations">The DDR5 chip holds 16 gigabits (2 GB) and the DDR4 chip holds 8 gigabits (1 GB). Each line tracks its own chip over time. The benchmarks use negotiated component prices.</p>
+        <p><a id="contract-price-source" href="https://file.teamgroupinc.com/about/corporate-information-session/2026/2026-q4-tw.pdf#page=17">TEAMGROUP · November investor briefing, slide 17</a></p>
+      </figcaption>
+    </figure><figure class="card" id="retail-price" data-mih-visual>
+      <h3 id="retail-price-title">Desktop RAM at retail</h3>
+      <p class="card-intro" id="retail-price-finding">DDR5 averaged US$19.80/GB in November. DDR4 averaged US$8.48/GB.</p>
+      <div class="bars">
+<div class="bar-row"><span class="bar-label">DDR5</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:99%"></span></span><span class="bar-value">19.80</span></div>
+<div class="bar-row"><span class="bar-label">DDR4</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:42.4%"></span></span><span class="bar-value">8.48</span></div>
+</div>
+<div class="axis" aria-hidden="true"><span>0</span><span>20</span></div><div class="retail-change">
+      <div><b>+2.9%</b><span>DDR5 · 204 matched kits</span></div><div><b>−1.0%</b><span>DDR4 · 95 matched kits</span></div>
+      </div>
+      <figcaption class="caption">
+        <p><span id="retail-price-date">1–30 Nov 2026</span> · <span id="retail-price-units">USD per GB</span> · <span id="retail-price-instrument">Desktop DIMM asking prices</span></p>
+        <p id="retail-price-how_to_read"><strong>Read the chart.</strong> Bars compare monthly averages per gigabyte. The percentages compare each set of matched products from the first to the last day.</p>
+        <p id="retail-price-limitations">The averages reflect RamRadar’s sampled listings. The same-retailer comparison was +3.3% for DDR5 and +0.8% for DDR4, using smaller samples.</p>
+        <p><a id="retail-price-source" href="https://ramradar.app/ram-price-index/2026-11">RamRadar · November retail price index</a></p>
+      </figcaption>
+    </figure></div>
+  </section>
+  <section id="usage" aria-labelledby="usage-title">
+    <div class="section-head"><h2 id="usage-title">Where the RAM goes</h2>
+    <p>A server needs system RAM for its CPU. An AI accelerator typically has a separate pool of fast stacked memory called HBM. Phone LPDDR, desktop DDR and accelerator HBM serve different roles within the wider DRAM market. NAND flash is persistent storage.</p></div>
+    <div class="grid"><figure class="card" id="demand-mix" data-mih-visual>
+      <h3 id="demand-mix-title">Servers are the largest source of demand</h3>
+      <p class="card-intro" id="demand-mix-finding">Mirae forecasts servers at 42.3% of all 2026 DRAM bits and phones at 33.9%.</p>
+      <div class="bars">
+<div class="bar-row"><span class="bar-label">Servers</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:84.6%"></span></span><span class="bar-value">42.3%</span></div>
+<div class="bar-row"><span class="bar-label">Mobile</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:67.8%"></span></span><span class="bar-value">33.9%</span></div>
+<div class="bar-row"><span class="bar-label">Graphics</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:23.6%"></span></span><span class="bar-value">11.8%</span></div>
+<div class="bar-row"><span class="bar-label">PCs</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:14.6%"></span></span><span class="bar-value">7.3%</span></div>
+<div class="bar-row"><span class="bar-label">Remainder</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:9.4%"></span></span><span class="bar-value">4.7%</span></div>
+</div>
+<div class="axis" aria-hidden="true"><span>0</span><span>50%</span></div>
+      <figcaption class="caption">
+        <p><span id="demand-mix-date">2026 forecast as of 17 Nov</span> · <span id="demand-mix-units">Share of worldwide DRAM bits (%)</span> · <span id="demand-mix-instrument">End-market demand</span></p>
+        <p id="demand-mix-how_to_read"><strong>Read the chart.</strong> Each bar represents that application’s share of total memory capacity demanded.</p>
+        <p id="demand-mix-limitations">A bit is a unit of capacity. The 4.7% remainder is the difference from 100% using the four published shares. The server bucket covers more than AI servers.</p>
+        <p><a id="demand-mix-source" href="https://img.securities.miraeasset.com/ezrlink/report/154/20261117085018920_ko.pdf#page=5">Mirae Asset Securities · DRAM demand, table 3</a></p>
+      </figcaption>
+    </figure><figure class="card" id="device-memory" data-mih-visual>
+      <h3 id="device-memory-title">One server uses far more DRAM than one PC</h3>
+      <p class="card-intro" id="device-memory-finding">The 2026 forecast averages 895 GB per server, compared with 15.0 GB per PC and 13.3 GB per mobile device.</p>
+      <div class="bars">
+<div class="bar-row"><span class="bar-label">Server</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:89.5%"></span></span><span class="bar-value">895</span></div>
+<div class="bar-row"><span class="bar-label">Graphics</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:1.99%"></span></span><span class="bar-value">19.9</span></div>
+<div class="bar-row"><span class="bar-label">PC</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:1.5%"></span></span><span class="bar-value">15.0</span></div>
+<div class="bar-row"><span class="bar-label">Mobile</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:1.33%"></span></span><span class="bar-value">13.3</span></div>
+</div>
+<div class="axis" aria-hidden="true"><span>0</span><span>1000</span></div>
+      <figcaption class="caption">
+        <p><span id="device-memory-date">2026 forecast as of 17 Nov</span> · <span id="device-memory-units">GB per unit</span> · <span id="device-memory-instrument">Average DRAM installed</span></p>
+        <p id="device-memory-how_to_read"><strong>Read the chart.</strong> The bars count gigabytes installed in one unit of each class. They use the same zero-based scale.</p>
+        <p id="device-memory-limitations">These are forecast market averages. Individual AI servers and consumer devices vary widely. The source reports graphics as a separate application.</p>
+        <p><a id="device-memory-source" href="https://img.securities.miraeasset.com/ezrlink/report/154/20261117085018920_ko.pdf#page=5">Mirae Asset Securities · DRAM demand, table 3</a></p>
+      </figcaption>
+    </figure></div>
+  </section>
+  <section id="suppliers" aria-labelledby="suppliers-title">
+    <div class="section-head"><h2 id="suppliers-title">Who makes the RAM</h2>
+    <p>TrendForce recorded US$192.613 billion in global DRAM revenue in Q3, up 24.5% quarter on quarter. The chart ranks chip suppliers by dollars of DRAM sold.</p></div>
+    <figure class="card" id="market-share" data-mih-visual>
+      <h3 id="market-share-title">Samsung, SK hynix and Micron account for 87.1%</h3>
+      <p class="card-intro" id="market-share-finding">Samsung led Q3 2026 with 37.8% of worldwide DRAM revenue. SK hynix had 28.7% and Micron 20.6%.</p>
+      <fieldset id="quarter-controls" class="quarter" hidden><legend>Choose a quarter</legend>
+         <input type="radio" name="market-quarter" id="q1" value="1"><label for="q1">Q1 2026</label>
+         <input type="radio" name="market-quarter" id="q2" value="2"><label for="q2">Q2 2026</label>
+         <input type="radio" name="market-quarter" id="q3" value="3" checked><label for="q3">Q3 2026</label>
+       </fieldset><div class="market-grid"><div>
+       <p id="quarter-label" class="card-intro" aria-live="polite">Q3 2026 revenue share</p>
+       <div class="bars" id="market-bars">
+<div class="bar-row"><span class="bar-label">Samsung</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:94.5%"></span></span><span class="bar-value">37.8%</span></div>
+<div class="bar-row"><span class="bar-label">SK hynix</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:71.75%"></span></span><span class="bar-value">28.7%</span></div>
+<div class="bar-row"><span class="bar-label">Micron</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--w:51.5%"></span></span><span class="bar-value">20.6%</span></div>
+<div class="bar-row"><span class="bar-label">CXMT</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:22.75%"></span></span><span class="bar-value">9.1%</span></div>
+<div class="bar-row"><span class="bar-label">Nanya</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:5.5%"></span></span><span class="bar-value">2.2%</span></div>
+<div class="bar-row"><span class="bar-label">Winbond</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:2%"></span></span><span class="bar-value">0.8%</span></div>
+<div class="bar-row"><span class="bar-label">PSMC</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:0.25%"></span></span><span class="bar-value">0.10%</span></div>
+<div class="bar-row"><span class="bar-label">Others</span><span class="bar-track" aria-hidden="true"><span class="bar-fill secondary" style="--w:1.5%"></span></span><span class="bar-value">0.6%</span></div>
+</div>
+<div class="axis" aria-hidden="true"><span>0</span><span>40%</span></div>
+       </div><div class="market-note" aria-live="polite">
+          <div data-market-note="1" hidden><strong>89.7% · top three</strong><p>Samsung led Q1 with 38.5%, followed by SK hynix at 28.8% and Micron at 22.4%.</p></div>
+          <div data-market-note="2" hidden><strong>87.6% · top three</strong><p>Samsung reached 39.4% as the market expanded to US$154.726 billion in Q2.</p></div>
+          <div data-market-note="3"><strong>87.1% · top three</strong><p>SK hynix gained 3.8 percentage points from Q2 to Q3. CXMT ranked fourth at 9.1%.</p></div>
+       </div></div>
+       <details class="details"><summary>View share and revenue table</summary><div class="table-scroll"><table id="market-data">
+         <thead><tr><th scope="col">Supplier</th><th scope="col">Q1 share</th><th scope="col">Q2 share</th><th scope="col">Q3 share</th><th scope="col">Q3 revenue (US$bn)</th></tr></thead>
+         <tbody><tr><th scope="row">Samsung</th><td>38.5%</td><td>39.4%</td><td>37.8%</td><td>72.800</td></tr><tr><th scope="row">SK hynix</th><td>28.8%</td><td>24.9%</td><td>28.7%</td><td>55.339</td></tr><tr><th scope="row">Micron</th><td>22.4%</td><td>23.3%</td><td>20.6%</td><td>39.750</td></tr><tr><th scope="row">CXMT</th><td>7.6%</td><td>9.5%</td><td>9.1%</td><td>17.611</td></tr><tr><th scope="row">Nanya</th><td>1.6%</td><td>1.7%</td><td>2.2%</td><td>4.177</td></tr><tr><th scope="row">Winbond</th><td>0.6%</td><td>0.6%</td><td>0.8%</td><td>1.486</td></tr><tr><th scope="row">PSMC</th><td>0.04%</td><td>0.07%</td><td>0.10%</td><td>0.200</td></tr><tr><th scope="row">Others</th><td>0.5%</td><td>0.5%</td><td>0.6%</td><td>1.249</td></tr></tbody></table></div></details>
+      <figcaption class="caption">
+        <p><span id="market-share-date">Calendar Q1–Q3 2026</span> · <span id="market-share-units">Share of global DRAM revenue (%)</span> · <span id="market-share-instrument">Supplier ranking</span></p>
+        <p id="market-share-how_to_read"><strong>Read the chart.</strong> Each bar shows a supplier’s share of industry sales in the selected quarter. The table shows all quarters together.</p>
+        <p id="market-share-limitations">Revenue share responds to both prices and product mix. Source shares can miss 100% when added because of rounding. The September release supplies Q1 figures.</p>
+        <p><a id="market-share-source" href="https://img.trendforce.com/EDM/2026/11/20261130_173211_3.jpg">TrendForce · Detailed Q3 supplier table</a></p>
+      </figcaption>
+    </figure>
+  </section>
+  <section id="video-check" aria-labelledby="video-check-title">
+    <div class="section-head"><h2 id="video-check-title">What the evidence says about the video</h2>
+    <p>Silicon Money links Altman’s October interview and OpenAI’s Stargate supply talks to the memory squeeze. The public description and linked sources provide the starting claims.</p></div>
+    <div class="evidence">
+      <article class="card"><h3>Altman was discussing AI inference</h3>
+        <p>In the original interview, he argued that pooling scarce DRAM in the cloud can raise utilisation when running AI models. The interview offers his argument and a 5% illustration. It supplies no measured PC utilisation survey.</p>
+        <p><a href="https://share.transistor.fm/s/92f18066/transcript">Cheeky Pint · Sam Altman transcript</a></p></article>
+      <article class="card"><h3>900,000 was a target</h3>
+        <p>OpenAI described a monthly wafer-start goal tied to a capacity rollout. Samsung framed the figure as projected demand, and Reuters reported letters of intent. The disclosures leave actual shipments, binding volumes and OpenAI’s share of global output unquantified.</p>
+        <p><a href="https://openai.com/index/samsung-and-sk-join-stargate/">OpenAI · Stargate Korea announcement</a> · <a href="https://news.samsung.com/global/samsung-and-openai-announce-strategic-partnership-to-accelerate-advancements-in-global-ai-infrastructure">Samsung · OpenAI strategic partnership</a> · <a href="https://www.reuters.com/business/media-telecom/samsung-sk-hynix-supply-memory-chips-openais-stargate-project-2025-10-01/">Reuters reporting</a></p></article>
+      <article class="card"><h3>Pressure came from several buyers</h3>
+        <p>DDR4 phaseout plans predated Stargate. By Q3 2026, TrendForce pointed to additional North American cloud purchases of registered server memory modules (RDIMMs). Those data support a broader demand surge and give no buyer-level split for attributing the price move.</p>
+        <p><a href="https://www.trendforce.com/presscenter/news/20250707-12633.html">DDR4 phaseout</a> · <a href="https://www.trendforce.com/presscenter/news/20261201-13333.html">Q3 contract-price drivers</a></p></article>
+    </div>
+    <p id="limitations" class="caption">The source video is referenced via its verified YouTube description and linked material. A full caption transcript was unavailable. Contract-chip history ends in September, with separate November retail data. Usage figures are forecasts.</p>
+  </section>
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="section-head"><h2 id="watch-title">What could change the price?</h2></div>
+    <div class="card panel watch">
+      <div><h3>Watch contract-price momentum</h3><p>On 1 December, TrendForce expected Q4 conventional DRAM contracts to rise 10–15% quarter on quarter. Its longer-range base case has the increases slowing in 2027, with a possible plateau in the second half. Track whether supplier inventories rebuild and cloud order growth cools.</p><p><a href="https://www.trendforce.com/presscenter/news/20261201-13333.html">Q4 forecast</a> · <a href="https://www.trendforce.com/presscenter/news/20261127-13327.html">2027–28 scenarios</a></p></div>
+      <div><h3>Watch how much supply actually arrives</h3><p>New production takes time. The first tool at Micron’s Singapore site advances HBM packaging. Look for volume output and the pace of DRAM wafer expansion as separate milestones. For a PC purchase, track the same compatible kit in SGD across local retailers.</p><p><a href="https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility">JTC · First Singapore packaging tool installed</a> · <a href="https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-7billion-hbm-facility-in-singapore.html">Original facility plan</a></p></div>
+    </div>
+  </section>
+  <section id="sources" aria-labelledby="sources-title">
+    <div class="section-head"><h2 id="sources-title">Sources and further reading</h2></div>
+    <ol class="source-list"><li><a id="src-video" href="https://www.youtube.com/watch?v=-DVeZyKWxZE">Silicon Money on YouTube</a><span>Starting video and its description, 26 November 2026 US Pacific time.</span></li>
+<li><a id="src-altman" href="https://share.transistor.fm/s/92f18066/transcript">Cheeky Pint · Sam Altman transcript</a><span>29 October 2026. The local-inference discussion follows the chapter on compute.</span></li>
+<li><a id="src-wafer" href="https://micron.gcs-web.com/static-files/4550f98c-1054-4847-a929-c17d520a0564#page=6">Micron · FY2024 Q3 earnings remarks</a><span>26 June 2024. Wafer-capacity comparison for HBM3E and DDR5.</span></li>
+<li><a id="src-edb" href="https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-7billion-hbm-facility-in-singapore.html">EDB · Micron Singapore groundbreaking</a><span>8 January 2025. Planned HBM packaging investment and original ramp schedule.</span></li>
+<li><a id="src-eol" href="https://www.trendforce.com/presscenter/news/20250707-12633.html">TrendForce · DDR4 phaseout</a><span>7 July 2025. End-of-life plans, restocking and product allocation.</span></li>
+<li><a id="src-openai" href="https://openai.com/index/samsung-and-sk-join-stargate/">OpenAI · Stargate Korea announcement</a><span>1 October 2025. The 900,000 monthly wafer-start target.</span></li>
+<li><a id="src-reuters" href="https://www.reuters.com/business/media-telecom/samsung-sk-hynix-supply-memory-chips-openais-stargate-project-2025-10-01/">Reuters · Stargate letters of intent</a><span>1 October 2025. Independent reporting on the announcements and supply timeline.</span></li>
+<li><a id="src-samsung" href="https://news.samsung.com/global/samsung-and-openai-announce-strategic-partnership-to-accelerate-advancements-in-global-ai-infrastructure">Samsung · OpenAI strategic partnership</a><span>1 October 2025. Samsung’s description of projected demand.</span></li>
+<li><a id="src-crucial" href="https://micron.gcs-web.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business">Micron · Crucial consumer exit</a><span>3 December 2025. Consumer shipments and warranty plans.</span></li>
+<li><a id="src-fortune" href="https://www.fortune.com/2026/02/02/jensen-huang-nvidia-ceo-on-openai-investment-never-a-commitment/">Fortune · NVIDIA investment proposal</a><span>2 February 2026. Huang’s remarks about the proposed investment in OpenAI.</span></li>
+<li><a id="src-q2" href="https://www.trendforce.com/presscenter/news/20260907-13219.html">TrendForce · Q2 2026 DRAM report</a><span>7 September 2026. Q1 and Q2 supplier shares and allocation commentary.</span></li>
+<li><a id="src-sk" href="https://news.skhynix.com/en/q3-2026-business-results/">SK hynix · Q3 2026 business results</a><span>28 October 2026. HBM4, server products and companywide financial results.</span></li>
+<li><a id="src-prices" href="https://file.teamgroupinc.com/about/corporate-information-session/2026/2026-q4-tw.pdf#page=17">TEAMGROUP · November investor briefing, slide 17</a><span>2 November 2026. Monthly TrendForce contract prices through September.</span></li>
+<li><a id="src-usage" href="https://img.securities.miraeasset.com/ezrlink/report/154/20261117085018920_ko.pdf#page=5">Mirae Asset Securities · DRAM demand, table 3</a><span>17 November 2026. Application mix and estimated gigabytes per device.</span></li>
+<li><a id="src-jtc" href="https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility">JTC · First Singapore packaging tool installed</a><span>19 November 2026 milestone. Facility progress and local context.</span></li>
+<li><a id="src-outlook" href="https://www.trendforce.com/presscenter/news/20261127-13327.html">TrendForce · 2027–28 price scenarios</a><span>27 November 2026. Moderating contract-price growth and downside risks.</span></li>
+<li><a id="src-retail" href="https://ramradar.app/ram-price-index/2026-11">RamRadar · November retail price index</a><span>USD prices per GB, through 30 November 2026. Includes a matched-kit methodology correction.</span></li>
+<li><a id="src-q3" href="https://www.trendforce.com/presscenter/news/20261201-13333.html">TrendForce · Q3 2026 DRAM report</a><span>1 December 2026. Revenue, supplier rankings and Q4 contract-price forecast.</span></li>
+<li><a id="src-q3graphic" href="https://img.trendforce.com/EDM/2026/11/20261130_173211_3.jpg">TrendForce · Detailed Q3 supplier table</a><span>Underlying shares and USD revenue for ranked manufacturers, including CXMT and smaller suppliers.</span></li>
+</ol>
+  </section>
+</main>
+<footer class="footer"><div class="footer-inner"><a href="https://notwins.github.io/market-intelligence-hub/market-understanding/#my-research">Back to My Blog</a> · Market Intelligence Hub</div></footer>
+</body>
+</html>
