@@ -2,235 +2,256 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-01",
-      "cutoff": "2026-12-01T09:28:33+08:00",
+      "date": "2026-12-02",
+      "cutoff": "2026-12-02T11:47:23+08:00",
       "reports": {
         "news": {
-          "summary": "NVIDIA outlined a multiyear expansion of computing capacity in Israel. At the US close, technology shares led a second consecutive rise in the S&P 500.",
-          "coverage": "Singapore midnight to 09:28:33. The US observations are Monday’s regular-session closes. The issuer release and the closing market report both reached readers on Tuesday Singapore time.",
+          "summary": "US stocks and Treasury yields rose together. The Nasdaq led the major equity indexes, and two chip suppliers released double-digit sales growth after the closing bell.",
+          "coverage": "Singapore midnight through 11:47:23. The index figures are 1 December US regular-session closes. No after-hours stock prices are used.",
           "happened": [
-            "NVIDIA named Crusoe, Highrise AI, Nebius and SDS AI as partners in a plan for more than 200,000 GPUs. The partners expect the sites to come online in phases through 2030.",
-            "At 05:00 Singapore time, the Nasdaq Composite closed at 24,479.21, up 1.4%. The S&P 500 gained 0.6% to 7,344.73. The Dow added 48.79 points to 50,823.73."
+            "The Nasdaq Composite closed at 24,800.05, up 1.3%. The S&P 500 added 0.8% to 7,404.20 and the Dow gained 0.2% to 50,935.33. The regular session ended at 05:00 Singapore time.",
+            "The US Treasury’s 10-year par yield reached 5.06%, up from 4.93% the previous trading day.",
+            "Marvell and Credo subsequently reported quarterly revenue growth of 52% and 101.5% year on year, respectively."
           ],
           "key_points": [
-            "The GPU count describes planned capacity over several years. It gives no dollar value for orders or quarterly sales.",
-            "The Nasdaq’s gain exceeded the Dow’s, so the headline index returns tell different stories about the US session."
+            "The chipmakers’ filings arrived after the index closes. The session’s gains therefore preceded those earnings disclosures.",
+            "The Nasdaq gained more than a percentage point more than the Dow. An investor following tech shares saw a different session from one following the Dow."
           ],
           "watch": [
-            "Look for delivery milestones and disclosures of actual orders as the Israeli projects advance.",
-            "Check whether gains broaden beyond technology in the next US session."
+            "See whether the chipmakers’ revenue outlooks and the higher Treasury yields carry through into the next US cash session."
           ],
           "sources": [
             {
-              "title": "NVIDIA · Israel infrastructure announcement, 30 Nov US time",
-              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx"
+              "title": "Associated Press · US index closes for 1 December",
+              "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php"
             },
             {
-              "title": "NVIDIA · timestamped issuer release",
-              "url": "https://www.stockwatch.com/News/Item/U-z9886422-U%21NVDA-20261130/U/NVDA"
+              "title": "US Treasury · 2026 dated par yield observations",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
             },
             {
-              "title": "Associated Press · 30 Nov US index close via WRAL",
-              "url": "https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/"
+              "title": "Marvell · third-quarter results",
+              "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf"
             },
             {
-              "title": "S&P Dow Jones Indices via FRED · dated Dow closes",
-              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DJIA&cosd=2026-11-27&coed=2026-11-30"
+              "title": "Credo · second-quarter results",
+              "url": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results-2026.pdf"
             }
           ]
         },
         "bonds": {
-          "summary": "The short end of the US Treasury curve rose more than the long end at month-end. The New York Fed also reported the result of its afternoon overnight funding operation.",
-          "coverage": "Treasury dates the curve by US trading day. Its inputs are indicative quotes near 15:30 Eastern, about 04:30 on 1 December in Singapore. No newly verified corporate spread quote is included.",
+          "summary": "The US 10-year par yield rose 13 basis points to 5.06%. Yields rose at the short and long ends too, and the 10-year moved slightly further above the two-year.",
+          "coverage": "The 1 December Treasury curve uses indicative US quotes near 15:30 Eastern, around 04:30 on 2 December in Singapore. The ICE corporate spread series checked through FRED still ended on 30 November at the cutoff.",
           "happened": [
-            "From the 27 November curve to 30 November, the two-year par yield rose from 4.69% to 4.74%. The 10-year moved from 4.94% to 4.93%, and the 30-year from 5.33% to 5.31%.",
-            "The New York Fed’s 13:45 Eastern repo result recorded US$16.918 billion of accepted overnight funding. This operation matured on 1 December."
+            "Between the 30 November and 1 December US observations, the two-year rose from 4.74% to 4.84%, the 10-year from 4.93% to 5.06%, and the 30-year from 5.31% to 5.41%.",
+            "The New York Fed’s 13:45 Eastern operation accepted US$1 million of overnight repo funding, settling on 1 December and maturing on 2 December."
           ],
           "key_points": [
-            "The 10-year yield exceeded the two-year by 19 basis points, down from 25. The shorter maturity moved up while the longer maturity edged down.",
-            "The funding figure covers one operation. It cannot establish how much any individual institution borrowed."
+            "The 10-year premium over the two-year widened from 19 to 22 basis points. Those figures measure the slope of the Treasury curve.",
+            "The repo figure covers the afternoon operation alone. Earlier US operations fall in a different Singapore reporting window."
           ],
           "watch": [
-            "Compare the next matched-date Treasury curve and the first post-month-end repo results."
+            "Watch whether the 10-year remains above 5% on the next published curve and whether the next corporate spread observations move with it."
           ],
           "sources": [
             {
-              "title": "US Treasury · November daily par yields",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+              "title": "US Treasury · 2026 par yield curve table, CSV",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
             },
             {
-              "title": "US Treasury · quote time and curve methodology",
+              "title": "US Treasury · methodology and indicative quote time",
               "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
             },
             {
-              "title": "New York Fed · 30 Nov dated repo operations",
-              "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-11-30&endDate=2026-11-30"
+              "title": "New York Fed · 1 December repo operation results",
+              "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-01&endDate=2026-12-01"
+            },
+            {
+              "title": "ICE via FRED · investment-grade and high-yield spread observations",
+              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM,BAMLH0A0HYM2&cosd=2026-11-27&coed=2026-12-01"
             }
           ]
         },
         "earnings": {
-          "summary": "Air New Zealand expects higher passenger revenue per unit of capacity alongside a much larger fuel bill. In Canada, Firstfund reported a third-quarter loss after marking down an investment.",
-          "coverage": "The airline figures are a trading outlook. Firstfund’s figures are reported results for the three months ended 30 September. This is a selection of in-window disclosures.",
+          "summary": "Marvell and Credo reported sharp revenue growth and each guided to higher sales next quarter. Okta grew more slowly but increased GAAP operating income to US$103 million.",
+          "coverage": "Three US issuers filed after the 1 December regular-session close. All monetary amounts are US dollars. Profit figures here use GAAP, and forecasts are identified separately.",
           "happened": [
-            "Air New Zealand forecasts first-half FY2027 passenger revenue per available seat kilometre up 11–13% year on year, with capacity up 0–1%. Fuel cost after hedging is expected at NZ$1.1–1.2 billion versus NZ$774 million a year earlier.",
-            "Firstfund reported a quarterly net loss of C$34,176, versus net income of C$1,667 a year earlier. Its unrealised investment loss was C$35,043, while fee income increased to C$105,221 from C$103,682."
+            "Marvell’s fiscal third-quarter sales rose 52% year on year to US$3.155 billion. GAAP net income was US$693.1 million. Its fourth-quarter revenue guidance is US$3.9 billion, plus or minus 5%.",
+            "Credo’s fiscal second-quarter revenue rose 101.5% to US$540.2 million. GAAP net income was US$157.0 million. It guided to US$645–655 million of revenue in its fiscal third quarter.",
+            "Okta’s fiscal third-quarter revenue rose 12% to US$834 million. GAAP operating income rose to US$103 million from US$23 million. Subscription revenue was US$819 million."
           ],
           "key_points": [
-            "Air New Zealand normalised its growth comparisons for different numbers of accounting days and withheld a first-half earnings forecast.",
-            "At Firstfund, the investment revaluation and fee income measure different parts of the business."
+            "Marvell attributed its sales growth in part to a 75% year-on-year rise in data-center revenue. Its outlook and its targets for the proposed Lumentum combination are forward-looking.",
+            "Okta reported US$2.671 billion of contracted revenue it expects to recognise in the next 12 months, up 15%. That backlog spans future quarters."
           ],
           "watch": [
-            "Compare Air New Zealand’s eventual first-half results with its fuel-cost and passenger-revenue assumptions.",
-            "At Firstfund’s next filing, look for changes in fee income alongside any new fair-value adjustments."
+            "Compare the two chipmakers’ next reported sales with their guidance. For Okta, track recognised subscription sales alongside the growth of contracted backlog."
           ],
           "sources": [
             {
-              "title": "Air New Zealand · timestamped NZX investor update",
-              "url": "https://announcements.nzx.com/announcement/484727"
+              "title": "Marvell · SEC filing with third-quarter results and Lumentum update",
+              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm"
             },
             {
-              "title": "Air New Zealand · first-half assumptions, slide 8",
-              "url": "https://announcements.nzx.com/attachment/482829.pdf"
+              "title": "Credo · SEC results filing",
+              "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/crdo-20261201.htm"
             },
             {
-              "title": "Firstfund · third-quarter results, 30 Nov 18:30 Eastern",
-              "url": "https://www.newswire.ca/news-releases/firstfund-reports-2026-third-quarter-results-800848445.html"
+              "title": "Credo · financial tables and third-quarter guidance",
+              "url": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results-2026.pdf"
+            },
+            {
+              "title": "Okta · earnings exhibit filed with the SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm"
             }
           ]
         },
         "economy": {
-          "summary": "Australia’s current account deficit widened to A$37.7 billion in the September quarter. The statistics bureau expects trade volumes to subtract from quarterly GDP growth.",
-          "coverage": "ABS September-quarter release, published at 08:30 Singapore time on 1 December. The trade contribution is an estimate. It does not give the overall GDP growth rate.",
+          "summary": "Australian output grew 0.3% in the September quarter despite a substantial drag from trade. South Korean consumer prices fell in November from October but remained 2.7% higher than a year earlier.",
+          "coverage": "Australia released its September-quarter accounts at 08:30 Singapore time. Korea’s ministry dated the November CPI release 2 December. Quarterly output and monthly inflation cover different periods.",
           "happened": [
-            "The seasonally adjusted current account deficit widened by A$4.9 billion from a revised A$32.8 billion in June. The net primary income deficit reached A$24.7 billion.",
-            "In chain-volume terms, the ABS estimates that net trade will subtract 0.9 percentage points from the quarterly change in GDP. The terms-of-trade index rose 2.3%."
+            "Australia’s seasonally adjusted real GDP rose 0.3% quarter on quarter and 1.9% year on year. Imports rose 3.6% while exports grew 0.1%, subtracting 0.9 percentage points from quarterly GDP growth.",
+            "Korea’s November headline CPI fell 0.3% month on month and rose 2.7% year on year. Inflation excluding food and energy edged up to 2.9% year on year from 2.8% in October."
           ],
           "key_points": [
-            "The current account is measured in current prices. The 0.9-point GDP contribution is estimated using trade volumes.",
-            "The income deficit includes investment income flows and is measured separately from the balance on goods and services."
+            "Australia still recorded positive GDP growth because other components outweighed the trade drag. The household saving-to-income ratio fell from 5.3% to 5.1%.",
+            "Korea’s monthly decline and positive annual inflation refer to different comparison periods. The rise in core inflation adds information about prices outside food and energy."
           ],
           "watch": [
-            "Compare the estimated trade contribution with the September-quarter national accounts when released."
+            "For Australia, track whether imports continue to outpace exports. For Korea, compare core and headline inflation in the December release."
           ],
           "sources": [
             {
-              "title": "Australian Bureau of Statistics · September-quarter balance of payments",
-              "url": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026"
+              "title": "Australian Bureau of Statistics · September-quarter national accounts",
+              "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026"
+            },
+            {
+              "title": "Korean Ministry of Finance and Economy · November CPI",
+              "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6544"
+            },
+            {
+              "title": "Korean Ministry of Finance and Economy · core and component inflation",
+              "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6543"
             }
           ]
         }
       }
     },
     {
-      "date": "2026-11-30",
-      "cutoff": "2026-11-30T23:59:59+08:00",
+      "date": "2026-12-01",
+      "cutoff": "2026-12-01T23:59:59+08:00",
       "reports": {
         "news": {
-          "summary": "China’s factories reported more production but little change in orders. In corporate news, Clariant and Ashland agreed terms for a cash acquisition.",
-          "coverage": "Reconstructed for the full Singapore calendar day of 30 November. The acquisition was announced and filed before the Singapore day ended. The agreement describes a proposed transaction.",
+          "summary": "South Korea reported a record month for exports, led by semiconductors. Two separate NVIDIA announcements outlined how new AI infrastructure would be deployed.",
+          "coverage": "Full Singapore calendar day, expanded from the original 09:28 morning edition. The Israeli release was dated 30 November in the US and reached the Singapore reporting window at 01:00 on 1 December.",
           "happened": [
-            "China’s official manufacturing PMI rose to 49.4 in November from 49.3. The production index rose above 50, but the new-orders reading stayed below it.",
-            "Ashland agreed to a US$74-per-share cash offer from Clariant. Ashland put the enterprise value at approximately US$4.7 billion."
+            "Korea’s November exports rose 100.2% year on year to US$121.64 billion. Semiconductor exports rose 265%. Imports reached US$73.03 billion, leaving a US$48.61 billion trade surplus.",
+            "Cerebras and NVIDIA announced a multiyear collaboration. NVIDIA systems will process prompts and Cerebras systems will generate the output tokens. The companies said customer deployments had begun.",
+            "Separately, NVIDIA and four infrastructure partners announced plans for more than 200,000 GPUs in Israel, with sites expected to open in phases through 2030."
           ],
           "key_points": [
-            "The Chinese survey distinguishes rising output from still-soft orders.",
-            "US$74 is the agreed price per share. The US$4.7 billion figure is enterprise value, which is a different measure."
+            "The Korean trade figures measure goods shipped during November. The Israeli GPU number covers planned capacity over several years.",
+            "The Cerebras announcement describes a division of work between two chip systems. It gives no contract value to translate into revenue."
           ],
           "watch": [
-            "Watch the next Chinese orders reading for a change in demand and the companies’ filings for progress toward closing."
+            "Watch for overseas customer deployments and disclosed orders, alongside Korea’s next monthly semiconductor shipment figures."
           ],
           "sources": [
             {
-              "title": "China NBS · 30 Nov purchasing managers’ indexes",
-              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+              "title": "Korean trade ministry · November export and import release",
+              "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd"
             },
             {
-              "title": "Ashland · acquisition announcement filed with the SEC",
-              "url": "https://www.sec.gov/Archives/edgar/data/1674862/000119312526481015/d181196dex991.htm"
+              "title": "Cerebras and NVIDIA · timestamped collaboration announcement",
+              "url": "https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+            },
+            {
+              "title": "NVIDIA · timestamped Israel infrastructure announcement",
+              "url": "https://www.stockwatch.com/News/Item/U-z9886422-U%21NVDA-20261130/U/NVDA"
             }
           ]
         },
         "bonds": {
-          "summary": "The Bank of Japan governor left the timing of the next policy move open. In New Zealand, Infratil opened an offer of long-dated subordinated debt.",
-          "coverage": "Reconstructed for the full Singapore calendar day of 30 November. The issuer terms are from the offer opening. There is no in-window secondary-market credit spread in this selection.",
+          "summary": "Amazon proposed raising US$13 billion through convertible notes. In the UK, Thames Water outlined how much existing creditors could lose under the latest rescue proposal.",
+          "coverage": "Full Singapore day through 23:59:59. Both announcements described proposed transactions. The bond sizes and write-offs were still conditional on the processes described by the issuers.",
           "happened": [
-            "In Nagoya, Governor Ueda put the current policy rate at around 1.25% and said the board would assess conditions at each meeting, including the next one.",
-            "Infratil opened a firm offer of up to NZ$100 million, with discretion to take more. A separate exchange offer covers up to NZ$156.279 million of its maturing bonds. The minimum initial annual rate is 5.55%."
+            "Amazon proposed privately placed senior convertible notes due in January 2030, with an option for initial purchasers to buy up to US$2 billion more. The opening announcement left the initial conversion rate to negotiation.",
+            "Thames Water said the London & Valley Water proposal would write off about £6.4 billion of Class A debt, roughly 40%, and about £1 billion of Class B debt, the full Class B balance. It envisaged over £10 billion of new investment capital."
           ],
           "key_points": [
-            "Ueda was explaining policy. The speech announced no new rate decision.",
-            "The initial minimum applies until the first reset. The final margin and the amount issued were still to be determined."
+            "Amazon’s US$13 billion is a proposed principal amount. The extra US$2 billion depends on an option.",
+            "Under the Thames proposal the two debt classes would absorb losses at different rates. The board and regulators had yet to approve implementation."
           ],
           "watch": [
-            "Watch the next Bank of Japan meeting and Infratil’s 3 December rate-setting result."
+            "Look for Amazon’s pricing or closing notice and the final conversion terms. For Thames Water, follow Ofwat’s response and any revised creditor recovery terms."
           ],
           "sources": [
             {
-              "title": "Bank of Japan · Governor Ueda’s Nagoya speech",
-              "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261130a1.pdf"
+              "title": "Amazon · proposed convertible senior notes due 2030",
+              "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
             },
             {
-              "title": "Infratil · capital bond offer opening and terms",
-              "url": "https://announcements.nzx.com/announcement/484647"
+              "title": "Thames Water · proposed creditor treatment and conditions",
+              "url": "https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-lvw-proposal-recommendation"
             }
           ]
         },
         "earnings": {
-          "summary": "Atlas Engineered Products lifted quarterly sales but earned less. WasteCo reported a wider loss, while General Capital’s finance subsidiary grew profit despite a decline at group level.",
-          "coverage": "Reconstructed for the full Singapore calendar day of 30 November. All three periods ended 30 September. Atlas reports a quarter in Canadian dollars. WasteCo and General Capital report half years in New Zealand dollars.",
+          "summary": "Air New Zealand expects stronger passenger revenue per unit of capacity but a higher fuel bill. US retailer Citi Trends reported higher sales and a smaller quarterly net loss.",
+          "coverage": "Full Singapore-day recap. The airline figures are a trading outlook. The US retailer filed its quarterly results at 20:00 Singapore time.",
           "happened": [
-            "Atlas reported third-quarter revenue of C$22.1 million, up 9% year on year. Net income was about C$0.90 million, down from C$1.87 million.",
-            "WasteCo’s half-year revenue fell to NZ$34.2 million from NZ$35.7 million. Operating EBITDA fell to NZ$0.7 million from NZ$3.8 million, and the loss after tax widened to NZ$9.2 million from NZ$5.0 million.",
-            "General Capital reported NZ$952,000 of half-year profit after tax, down 6%, including an approximately NZ$233,000 loss on a disposal. The General Finance subsidiary’s profit rose 12%."
+            "Air New Zealand forecast first-half FY2027 passenger revenue per available seat kilometre up 11–13% year on year, with capacity up 0–1%. Fuel costs after hedging were expected to reach NZ$1.1–1.2 billion against NZ$774 million a year earlier.",
+            "Citi Trends’ third-quarter net sales reached US$212.6 million, up 7.9% year on year. Comparable-store sales rose 7.3%, and the net loss narrowed to US$6.4 million from US$6.9 million."
           ],
           "key_points": [
-            "Atlas recorded higher sales alongside higher costs. WasteCo’s operating EBITDA and its loss after tax describe different levels of profitability.",
-            "The disposal affected General Capital’s consolidated profit. Its subsidiary’s growth rate refers to a narrower business."
+            "The airline adjusted its growth comparisons for different numbers of accounting days and gave no first-half earnings forecast.",
+            "Citi Trends recorded stronger comparable-store sales while remaining loss-making for the quarter ended 31 October."
           ],
           "watch": [
-            "Look for gross-margin recovery at Atlas and stronger operating earnings at WasteCo. General Capital set 8 December as its dividend record date."
+            "Compare the airline’s next update with its fuel assumptions. For Citi Trends, watch holiday sales against its full-year comparable-store sales outlook of 9–10% growth."
           ],
           "sources": [
             {
-              "title": "Atlas · third-quarter accounts and comparative figures",
-              "url": "https://www.newswire.ca/news-releases/atlas-engineered-products-reports-third-quarter-2026-financial-and-operating-results-892076451.html"
+              "title": "Air New Zealand · NZX investor update",
+              "url": "https://announcements.nzx.com/announcement/484727"
             },
             {
-              "title": "WasteCo · NZX half-year announcement",
-              "url": "https://announcements.nzx.com/announcement/484656"
+              "title": "Air New Zealand · first-half operating assumptions, slide 8",
+              "url": "https://announcements.nzx.com/attachment/482829.pdf"
             },
             {
-              "title": "WasteCo · issuer results commentary, page 1",
-              "url": "https://announcements.nzx.com/attachment/482761.pdf"
-            },
-            {
-              "title": "General Capital · half-year and dividend release",
-              "url": "https://announcements.nzx.com/announcement/484722"
+              "title": "Citi Trends · third-quarter earnings exhibit",
+              "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm"
             }
           ]
         },
         "economy": {
-          "summary": "Chinese factory production improved, while orders in China and Texas showed little momentum. Both releases describe business surveys.",
-          "coverage": "Reconstructed for the full Singapore calendar day of 30 November. The Dallas Fed’s 09:30 Central release was at 23:30 in Singapore, inside the reporting day.",
+          "summary": "Euro-area inflation slowed, US employers reported little change in job openings, and Australia recorded a wider current account deficit.",
+          "coverage": "Full Singapore day. The US release appeared at 23:00 Singapore time. Australia’s subsequent GDP release belongs to the 2 December edition.",
           "happened": [
-            "China’s production index rose from 49.8 to 50.5, while new orders held at 49.4. The manufacturing headline remained below the 50 threshold.",
-            "The Dallas Fed’s Texas production index dropped 11 points to 4.4. Its new-orders index slipped from 9.3 to −1.0."
+            "Eurostat’s November flash estimate put annual inflation at 3.7%, down from 4.0% in October. Energy inflation slowed from 21.0% to 18.1%, and services inflation from 3.3% to 3.1%.",
+            "The US Bureau of Labor Statistics reported 7.7 million job openings at the end of October, versus a revised 7.5 million in September. It characterised the monthly change as small. October hires were 5.4 million and separations 5.2 million.",
+            "Australia’s seasonally adjusted current account deficit widened from a revised A$32.8 billion in June to A$37.7 billion in the September quarter. The ABS estimated that net trade would subtract 0.9 percentage points from quarterly GDP growth."
           ],
           "key_points": [
-            "A reading above 50 signals expansion in China’s PMI. In the Dallas survey, zero is the dividing line. Texas output was still expanding, more slowly.",
-            "The Texas survey covers one state. Its readings cannot be used as nationwide factory growth rates."
+            "The US vacancy figure is a count at month-end. Hires and separations count activity throughout the month.",
+            "Eurostat’s release is preliminary. Australia’s trade-volume contribution is an estimate of one component of GDP growth."
           ],
           "watch": [
-            "Watch whether the improvement in Chinese production reaches orders and whether Texas respondents report renewed demand."
+            "Compare Australia’s trade estimate with the national accounts due on 2 December. Eurostat scheduled the final November inflation release for 17 December."
           ],
           "sources": [
             {
-              "title": "China NBS · November manufacturing survey and October comparison",
-              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+              "title": "Eurostat · November flash inflation estimate",
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
             },
             {
-              "title": "Dallas Fed · November Texas Manufacturing Outlook Survey",
-              "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+              "title": "US BLS · archived October JOLTS release and revisions",
+              "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+            },
+            {
+              "title": "Australian Bureau of Statistics · September-quarter balance of payments",
+              "url": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026"
             }
           ]
         }
