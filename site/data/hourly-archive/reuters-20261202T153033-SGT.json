@@ -1,0 +1,89 @@
+{
+  "id": "reuters-20261202T153033-SGT",
+  "report_at": "2026-12-02T15:35:14+08:00",
+  "cutoff": "2026-12-02T15:30:33+08:00",
+  "window_start": "2026-12-02T11:30:33+08:00",
+  "coverage": "partial",
+  "summary": "Three independently checked previews cover AI credit-spread divergence, Chinese technology groups’ proposed 2027 Nvidia-budget reallocation and Berkeley’s margin warning. Nvidia v9 and the Fed/Asia-market v8 follow-up remain held for missing retained predecessors. The full detailed companion remains held separately.",
+  "limitations": [
+    "Partial targeted source report: cutoff 2 December 2026 15:30:33 SGT, completed 15:35:14. Target window 11:30:33–15:30:33; primary hour from 14:30:33 and discovery overlap from 11:15:33, with selective earlier recovery. Earlier coverage gaps remain unfilled; no complete-scan cutoff is established.",
+    "The complete generated research text, all five source-register entries and END UPDATE were read. The matching 24761-byte JSON was downloaded and checksum verified. Three imported new-story previews were checked against original Reuters article bodies S1, S2 and S5. Publication clocks are verified to the displayed minute; exact revision and development clocks remain unknown. S3 and S4 are retained privately as source-register references for withheld follow-ups, not represented as independently reviewed new imports.",
+    "AI credit figures compare historical three-month median spread changes across a 110-bond sample maturing 2029–2033. Categories overlap and cannot be summed. Approximately 17.5% is a CoreWeave secondary-market unsecured bond yield, not a new loan rate, coupon or default. More than US$500bn is 2026 year-to-date AI-related issuance; US$279bn hyperscaler issuance is included, not additional.",
+    "Chinese procurement plans are Reuters source accounts concerning 2027 allocations, which remain undecided. Up to half is a potential Tencent budget reallocation, not a completed cancellation or an established Nvidia revenue loss. The reported original budget was at least CNY30bn, approximately US$4.2bn. Domestic production constraints remain material.",
+    "Berkeley’s broad margin warning was verified. The producer’s approximately 2% selling-price-assumption reduction is withheld because the accessible updated Reuters article did not establish that exact figure. Later profit forecasts appearing in that updated article are not substituted into this earlier source edition.",
+    "Nvidia v9 lacks retained v8 and v7; the Fed/Asia-market v8 follow-up lacks retained v7 and its predecessor chain. These events are neither renamed nor reset to version one. Their regulatory assertions and intraday market observations remain outside this import. Previously withheld oil follow-ups and earlier coverage gaps remain outstanding.",
+    "Metadata is a preview only. The complete detailed companion remains unavailable: the approved full-report process has no hourly channel, exact-cutoff immutable identity for several editions per day, or corresponding full-report/card/search links. The entire source body, matching attachment, supplied chart values, tables and emphasis are retained privately. Source charts and an empty beneficiary table are not fully reproducible from the rendered source; full factual, rights, presentation, accessibility and desktop/mobile approval is not attested. Source-schedule state is unchanged without new direct verification."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "title": "AI debt selloff exposes growing divide in financing its growth",
+      "published_at": "2026-12-02T13:03+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "title": "Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+      "published_at": "2026-12-02T12:19+08:00",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/world/uk/homebuilder-berkeley-warns-margins-fall-below-historic-range-market-weakens-2026-12-02/",
+      "title": "Homebuilder Berkeley warns margins to fall below historic range as market weakens",
+      "published_at": "2026-12-02T15:11+08:00",
+      "updated_at": null
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261202-AI-CREDIT-SPREAD-DIVERGENCE",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "AI / credit / bonds / US / ORCL / CRWV / AVGO / CoreWeave / Oracle / Broadcom / Alphabet / Amazon / Meta / Microsoft / Artificial intelligence / Corporate bonds",
+      "headline": "AI credit selloff separates stronger borrowers from project financing",
+      "body": "Reuters analysis of LSEG data for 110 bonds maturing in 2029–2033 found median spread increases over the previous three months of 118 basis points for data-centre projects, 30 for chipmakers and 18 for major cloud companies. Oracle widened by a median 178 basis points versus 15 for Alphabet, Amazon, Meta and Microsoft. Four unsecured CoreWeave bonds widened by a median 557 basis points, with secondary-market yields around 17.5%. AI-related debt issuance exceeded US$500 billion in 2026 year to date, including US$279 billion from hyperscalers. These overlapping groups are not additive; the spread changes are historical three-month comparisons, not moves during this report window. Secondary-market yields are distinct from new borrowing terms.",
+      "analysis": "Market is differentiating refinancing and project-execution risks. Spread widening is not a default, nor is a secondary-market yield a new loan rate.",
+      "watch_next": "Monitor refinancing terms, collateral, debt service and customer payment capacity.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261202-CHINA-NVDA-BUDGET-REALLOCATION",
+      "version": 1,
+      "status": "new",
+      "freshness": "catch-up",
+      "topic": "China / US / NVDA / Tencent / Alibaba / ByteDance / AI / export controls / Nvidia / Alibaba / Tencent / ByteDance / Semiconductors / Trade restrictions",
+      "headline": "Chinese technology groups reconsider 2027 Nvidia budgets",
+      "body": "Reuters sources say Tencent is considering redirecting up to half its Nvidia-related budget domestically; a source says its earlier plan for Nvidia chips was at least 30bn yuan (US$4.2bn). Alibaba and ByteDance are also reallocating, with amounts unresolved. Chinese production capacity remains constrained. The plans refer to 2027; Reuters says final allocations are undecided. Tencent, Alibaba and ByteDance did not respond to requests for comment and Nvidia declined to comment. Budget revisions are not executed order cancellations or a measured reduction in recognised Nvidia revenue.",
+      "analysis": "Export restrictions can redirect demand even if overall AI adoption grows. Budget changes are not completed cancellations or confirmed revenue losses.",
+      "watch_next": "Monitor actual procurement, enforcement, domestic chip availability and Nvidia guidance.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261202-BERKELEY-MARGIN-WARNING",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "UK / BKGH / property / equities / credit / Berkeley Group / Housing / United Kingdom / Property",
+      "headline": "Berkeley warns housing weakness will squeeze margins",
+      "body": "Berkeley warned that weak housing conditions could push near-term operating margins below their historical range and lead it to trim selling-price expectations and reduce construction activity. The original report’s approximately 2% selling-price-assumption reduction is omitted here because that precise figure could not be independently confirmed in the currently accessible Reuters article. No contractual default was established.",
+      "analysis": "Housing weakness could reduce developers’ cash-generation and refinancing flexibility; no default reported.",
+      "watch_next": "Monitor operating cash flow, order book and refinancing disclosures.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/uk/homebuilder-berkeley-warns-margins-fall-below-historic-range-market-weakens-2026-12-02/"
+      ],
+      "development_at": null
+    }
+  ]
+}
