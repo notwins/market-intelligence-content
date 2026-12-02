@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDB Bond Prospectus Research Dashboard · Interactive edition</title>
+<link rel="stylesheet" href="interactive.css">
+<script src="interactive.js" defer></script>
+<meta property="og:type" content="article">
+<meta name="description" content="The Housing &amp; Development Board’s credit, funding, bond terms and a guide to reading a bond prospectus.">
+<style>
+:root {
+  --ink:#112a37; --body:#2e4653; --muted:#536b77; --soft:#eef4f6; --line:#d7e2e8;
+  --navy:#10303f; --teal:#007161; --mint:#d9f4e9; --orange:#8a4a24; --warm:#fff2e9; --paper:#fff;
+  font-family:"Segoe UI", Arial, sans-serif; color:var(--ink); font-size:15px;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:#e8eef1; }
+a { color:#006758; text-underline-offset:3px; }
+a:focus-visible { outline:2px solid #007161; outline-offset:3px; }
+h1,h2,h3,p,dl,dd,figure { margin:0; }
+h1 { font-size:48px; line-height:1.04; letter-spacing:-2px; font-weight:720; }
+h2 { font-size:35px; line-height:1.08; letter-spacing:-1.15px; font-weight:720; }
+h3 { font-size:18px; line-height:1.15; letter-spacing:-.2px; }
+p { line-height:1.43; color:var(--body); }
+.nav { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; padding:15px 22px; background:var(--navy); }
+.nav a { color:white; font-weight:650; font-size:13px; text-decoration:none; }
+.nav a:hover { text-decoration:underline; }
+.sheet { max-width:1120px; min-height:790px; background:var(--paper); margin:24px auto; padding:32px 42px 20px; display:flex; flex-direction:column; gap:16px; scroll-margin-top:15px; border-top:5px solid var(--teal); }
+.page-head { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; }
+.page-head p { margin-top:5px; max-width:740px; font-size:14px; }
+.eyebrow { display:block; color:var(--teal); font-size:11px; font-weight:750; letter-spacing:1.4px; text-transform:uppercase; margin-bottom:7px; }
+.meta { flex:none; align-self:flex-start; border:1px solid var(--line); border-radius:6px; padding:6px 10px; color:var(--muted); font-size:11px; font-weight:650; }
+.hero { display:grid; grid-template-columns:1.24fr 1fr; gap:24px; background:var(--navy); padding:28px; border-radius:11px; }
+.hero h1 { color:white; }
+.hero .eyebrow { color:#a2ebd7; }
+.hero .hero-subtitle { color:#dbe9ec; font-size:16px; margin-top:11px; }
+.hero .definition { color:#dbe9ec; font-size:12px; margin-top:10px; }
+.hero .thesis { border-left:1px solid #547784; padding-left:24px; align-self:center; }
+.hero .thesis h3 { color:#b3f1df; margin-bottom:8px; }
+.hero .thesis p { color:white; font-size:17px; line-height:1.4; }
+.kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.kpi { background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:13px 15px; min-width:0; }
+.kpi dt { color:var(--muted); font-weight:700; font-size:11px; letter-spacing:.22px; }
+.kpi .value { font-weight:730; font-size:29px; letter-spacing:-.9px; line-height:1.22; margin:3px 0 2px; }
+.kpi .detail,.small { color:var(--body); font-size:12px; line-height:1.38; }
+.grid-two { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.panel { border:1px solid var(--line); border-radius:8px; padding:15px 17px; min-width:0; }
+.panel h3 { margin-bottom:7px; }
+.panel p + p { margin-top:6px; }
+.panel p { font-size:13px; }
+.model { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+.model p { margin-top:5px; }
+.callout { padding:11px 15px; border-radius:7px; background:var(--mint); border-left:4px solid var(--teal); }
+.callout p { font-size:13px; }
+.callout.warm { background:var(--warm); border-color:#ac6134; }
+.source { color:var(--muted); font-size:11px; line-height:1.44; }
+.source a { font-weight:600; }
+.foot { margin-top:auto; display:flex; gap:16px; justify-content:space-between; align-items:flex-end; padding-top:9px; border-top:1px solid var(--line); color:var(--muted); font-size:10px; }
+.foot > :last-child { white-space:nowrap; font-weight:700; letter-spacing:.75px; }
+.fin-grid { display:grid; grid-template-columns:.95fr 1.05fr; gap:13px; }
+.subcaption { color:var(--muted); font-size:11px !important; }
+.bars { display:grid; gap:6px; margin:10px 0; }
+.bar-row { display:grid; grid-template-columns:67px minmax(0,1fr) 45px; align-items:center; gap:9px; font-size:12px; font-variant-numeric:tabular-nums; }
+.bar-track { height:12px; overflow:hidden; border-radius:3px; background:#edf2f5; }
+.bar { display:block; height:100%; background:#7d9aa9; border-radius:3px; }
+.bar.latest { background:var(--teal); }
+.bar-value { text-align:right; font-weight:700; }
+table { width:100%; border-collapse:collapse; font-size:12px; }
+th,td { text-align:left; padding:6px 7px; vertical-align:top; border-bottom:1px solid var(--line); line-height:1.32; }
+th { background:var(--soft); color:var(--ink); font-weight:720; }
+tbody tr:last-child td,tbody tr:last-child th { border-bottom:0; }
+tbody th { background:transparent; }
+.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.compare { margin-top:4px; }
+.compare th:first-child,.compare td:first-child { padding-left:0; }
+.compare th:last-child,.compare td:last-child { padding-right:3px; }
+.cash-row { display:grid; grid-template-columns:1.04fr 1.04fr 1fr; gap:12px; }
+.cash-row h3 { margin-bottom:4px; font-size:15px; }
+.cash-row p { font-size:12px; }
+.term-grid { display:grid; grid-template-columns:1.02fr .98fr; gap:13px; }
+.terms { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.terms th,.terms td { padding:8px 12px; }
+.terms tbody th { width:34%; color:var(--ink); }
+.term-notes { display:grid; gap:10px; }
+.term-notes .panel { padding:12px 15px; }
+.term-notes h3 { font-size:16px; margin-bottom:4px; }
+.term-notes p { font-size:12px; }
+.risk-table { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.risk-table th,.risk-table td { padding:11px 12px; font-size:13px; }
+.risk-table tbody th { width:18%; }
+.risk-table td:nth-child(2) { width:43%; }
+.protection { display:grid; grid-template-columns:1fr 1fr; gap:13px; }
+.protection .panel p { font-size:12px; }
+.read-table { border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+.read-table th,.read-table td { padding:7px 10px; font-size:12px; }
+.read-table tbody th { width:23%; }
+.read-table td:nth-child(2) { width:43%; }
+.source-links { display:grid; grid-template-columns:1fr 1fr; gap:6px 15px; font-size:11px; }
+.source-links a { font-weight:700; }
+.source-links p { font-size:11px; }
+@media screen and (max-width:760px) {
+  .sheet { margin:12px auto; min-height:0; padding:23px 17px 17px; gap:13px; }
+  .hero,.grid-two,.fin-grid,.term-grid,.protection { grid-template-columns:1fr; }
+  .model,.cash-row { grid-template-columns:1fr; }
+  .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .hero .thesis { border-left:0; border-top:1px solid #547784; padding:15px 0 0; }
+  .hero { padding:20px; gap:16px; }
+  .page-head { align-items:flex-start; flex-direction:column; gap:8px; }
+  h1 { font-size:39px; } h2 { font-size:29px; }
+  .risk-table th,.risk-table td,.read-table th,.read-table td { padding:6px; font-size:11px; }
+  .source-links { grid-template-columns:1fr; }
+}
+@page { size:A4 landscape; margin:0; }
+@media print {
+  html,body { background:white; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .nav { display:none; }
+  .sheet { width:297mm; max-width:none; min-height:209mm; margin:0; break-after:page; padding:27px 41px 18px; gap:14px; }
+  .sheet:last-child { break-after:auto; }
+  .panel,.kpi,.callout,.hero,.foot,tr { break-inside:avoid; }
+}
+
+:root { --ink:#222D31; --body:#45535A; --line:#D8E9EE; --paper:#FFFFFF; --soft:#F4F5F1; }
+body { background:#FEFDFB; }
+.bar.latest { background:#007190; }
+.vis-note { padding:8px 10px; font-size:11px; color:var(--muted); line-height:1.4; }
+.panel .vis-note { padding:4px 0 0; }
+.vis-note strong { color:var(--ink); }
+.hero [data-mih-auto-row] { margin-top:9px; }
+.download-link { display:inline-flex; color:white; border:1px solid #91becc; border-radius:5px; padding:6px 9px; margin-top:10px; font-size:12px; }
+@media screen and (max-width:900px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); } .kpi { padding:12px; } .kpi .value { font-size:clamp(21px, 6vw, 29px); } }
+</style>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<nav class="nav" aria-label="Report sections">
+  <a href="#issuer">Issuer</a><a href="#financials">Financials</a><a href="#series">Series 122</a><a href="#bond-lab">Bond calculator</a><a href="#risks">Risk watchlist</a><a href="#reading">Reading guide</a><a href="hdb-bond-prospectus-research-dashboard.pdf" download>Reference PDF</a>
+</nav>
+<main>
+<section class="sheet" id="issuer">
+  <div class="page-head">
+    <p><strong>HDB credit research</strong> · <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a> statutory board</p>
+    <span class="meta">Edition cutoff <time id="report-cutoff" datetime="2026-12-02T17:04:42+08:00">2026-12-02T17:04:42+08:00</time></span>
+  </div>
+  <header class="hero">
+    <div>
+      <span class="eyebrow">Interactive credit research</span>
+      <h1 id="report-title">Housing &amp;<br>Development Board</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.fixed_income_bonds" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Fixed%20income%20%2F%20bonds%22">Fixed income / bonds</a><a id="mih-auto-tag-2" data-mih-semantic="geo.singapore" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a><a id="mih-auto-tag-3" data-mih-semantic="asset.investment_grade_credit" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Investment-grade%20credit%22">Investment-grade credit</a><a id="mih-auto-tag-4" data-mih-semantic="sector.property_real_estate" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Property%20%2F%20real%20estate%22">Property / real estate</a><a id="mih-auto-tag-5" data-mih-semantic="macro.debt_issuance_supply" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Debt%20issuance%20%2F%20supply%22">Debt issuance / supply</a></div>
+      <p class="hero-subtitle">S$42 billion Multicurrency Medium Term Note Programme</p>
+      <a class="download-link" href="hdb-bond-prospectus-research-dashboard.pdf" download>Download the five-page reference (PDF)</a>
+      <p class="definition">The 24 Oct 2025 document is a programme information memorandum (IM). It was issued under selling restrictions and is unregistered as a prospectus with MAS.</p>
+    </div>
+    <div class="thesis">
+      <h3>Credit in one minute</h3>
+      <p id="credit-takeaway">HDB builds, sells, rents and finances public housing. Government grants finance its policy-driven deficit, and government loans are a major funding source. HDB owes the bond payments. The notes carry no Singapore Government guarantee.</p>
+    </div>
+  </header>
+  <dl class="kpis">
+    <div class="kpi"><dt>Moody’s issuer rating</dt><dd class="value">Aaa</dd><dd class="detail">Affirmed 28 May 2026</dd></div>
+    <div class="kpi"><dt>MTN programme limit</dt><dd class="value">S$42bn</dd><dd class="detail">Outstanding principal cap under the programme</dd></div>
+    <div class="kpi"><dt>Outstanding bond principal</dt><dd class="value">S$34.81bn</dd><dd class="detail">At 31 Mar 2026</dd></div>
+    <div class="kpi"><dt>Group deficit before grants and tax</dt><dd class="value">S$4.70bn</dd><dd class="detail">Year ended 31 Mar 2026</dd></div>
+  </dl>
+  <div class="model" aria-label="How HDB operates">
+    <article class="panel"><h3>Develop and sell</h3><p>HDB plans towns, builds flats and upgrades housing. Subsidised sale prices make home ownership its largest deficit segment.</p></article>
+    <article class="panel"><h3>Rent and manage</h3><p>HDB provides public rental housing and manages <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="sector.property_real_estate" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Property%20%2F%20real%20estate%22">property</a> and leases. Other rental and related businesses generated a surplus in the October 2025 IM.</p></article>
+    <article class="panel"><h3>Provide mortgages</h3><p>HDB offers eligible buyers housing loans, financed by government mortgage loans. The flats secure those mortgages. The notes are unsecured.</p></article>
+  </div>
+<section class="interactive-panel" id="funding-map" data-mih-visual="diagram" aria-labelledby="funding-map-title">
+  <header class="interactive-heading">
+    <h3 id="funding-map-title">Follow the money</h3>
+    <p id="funding-map-read">Open each route to see who provides funds, what HDB does with them, and who has a claim.</p>
+  </header>
+  <div class="flow-options"><details name="funding-path" open><summary>Government grants</summary><ol class="flow-nodes"><li><strong>Singapore Government</strong><span>Finances the eligible public-housing deficit</span></li><li><strong>HDB</strong><span>Recognised S$4.73bn of grants in FY26</span></li><li><strong>Public-housing programmes</strong><span>Supports activities including subsidised housing</span></li></ol><p class="flow-note">HDB received S$6.83bn in cash grants in FY26. Cash received and grants recognised reflect different timing.</p></details>
+<details name="funding-path"><summary>Government mortgage funding</summary><ol class="flow-nodes"><li><strong>Singapore Government</strong><span>Provides mortgage financing loans to HDB</span></li><li><strong>HDB</strong><span>Extends housing loans to eligible flat buyers</span></li><li><strong>Flat buyers</strong><span>Repay HDB. Flats secure the housing loans.</span></li></ol><p class="flow-note">The mortgage collateral secures HDB’s loans to flat buyers. HDB issues its bonds on an unsecured basis.</p></details>
+<details name="funding-path"><summary>Market borrowing</summary><ol class="flow-nodes"><li><strong>Bond investors</strong><span>Subscribe for HDB medium-term notes</span></li><li><strong>HDB</strong><span>Uses proceeds for development, working capital or refinancing</span></li><li><strong>Bond investors</strong><span>Receive interest and principal owed by HDB</span></li></ol><p class="flow-note">The notes carry no Singapore Government guarantee. The S$42bn programme limit measures aggregate permitted outstanding principal.</p></details></div>
+  <p class="diagram-source"><span id="funding-map-date">Year ended 31 Mar 2026</span> · <span id="funding-map-instrument">HDB</span> · <span id="funding-map-units">Qualitative flows and SGD</span>. <span id="funding-map-finding">Grants and loans serve different funding needs.</span> <span id="funding-map-limit">The arrows show purpose and payment direction. Box size carries no quantitative meaning.</span> <a id="funding-map-source" href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf">FY26 audited statements</a></p>
+</section>
+  <aside class="callout"><p><strong>Which document to use.</strong> The 24 Oct 2025 IM sets the base terms for the Series 122 example. HDB filed a newer IM dated 14 Sep 2026 on SGX. For any bond, start with its pricing supplement and follow the documents it references.</p></aside>
+  <footer class="foot"><div class="source">Sources <a href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">Oct 2025 IM</a> (cover, printed pp. 18, 25, 28, 38, 42, 84) · <a href="https://links.sgx.com/1.0.0/prospectus-circulars/58217">Sep 2026 IM</a> · <a href="https://www.hdb.gov.sg/hdb-pulse/reports/annual-reports-and-financial-statements">HDB rating and annual reports</a> · <a href="#financials">Financials →</a></div><span>01 / 05</span></footer>
+</section>
+
+<section class="sheet" id="financials">
+  <header class="page-head"><div><span class="eyebrow">Financials</span><h2>How HDB funds its mandate</h2><p>Audited HDB Group figures in Singapore dollars. FY labels below refer to the year ended 31 March.</p></div></header>
+  <dl class="kpis">
+    <div class="kpi"><dt>Total assets · Mar 2026</dt><dd class="value">S$112.09bn</dd><dd class="detail">Up from S$105.21bn in Mar 2025</dd></div>
+    <div class="kpi"><dt>Loans payable · Mar 2026</dt><dd class="value">S$85.66bn</dd><dd class="detail">Up from S$80.20bn in Mar 2025</dd></div>
+    <div class="kpi"><dt>Government grant recognised · FY26</dt><dd class="value">S$4.73bn</dd><dd class="detail">S$6.35bn in FY25</dd></div>
+    <div class="kpi"><dt>Net operating cash outflow · FY26</dt><dd class="value">S$8.31bn</dd><dd class="detail">S$11.88bn in FY25</dd></div>
+  </dl>
+  <div class="fin-grid">
+<section class="interactive-panel" id="finance-explorer" data-mih-visual="chart" aria-labelledby="finance-explorer-title">
+  <header class="interactive-heading">
+    <h3 id="finance-explorer-title">Financial chart explorer</h3>
+    <p id="finance-explorer-read">Choose a measure to compare reported years and see the accounting basis.</p>
+  </header>
+  <div class="choice-row" data-chart-controls hidden role="group" aria-label="Financial measure">
+  <button type="button" data-metric="deficit" aria-pressed="true">Deficit history</button>
+  <button type="button" data-metric="grants" aria-pressed="false">Grants and cash</button>
+  <button type="button" data-metric="debt" aria-pressed="false">Borrowing mix</button>
+  <button type="button" data-metric="maturities" aria-pressed="false">Due within one year</button>
+</div>
+<div id="finance-current" aria-live="polite">
+  <h4 data-chart-title>Deficit before government grants and tax</h4>
+  <p class="chart-scale" data-chart-scale>HDB Group · S$bn · 0 to 7 · latest year highlighted</p>
+  <div class="bars" data-chart-bars>
+    <div class="bar-row"><span>Mar 2022</span><span class="bar-track"><span class="bar" style="width:62%"></span></span><span class="bar-value">4.342</span></div>
+    <div class="bar-row"><span>Mar 2023</span><span class="bar-track"><span class="bar" style="width:76.7%"></span></span><span class="bar-value">5.365</span></div>
+    <div class="bar-row"><span>Mar 2024</span><span class="bar-track"><span class="bar" style="width:96.6%"></span></span><span class="bar-value">6.764</span></div>
+    <div class="bar-row"><span>Mar 2025</span><span class="bar-track"><span class="bar" style="width:90.6%"></span></span><span class="bar-value">6.339</span></div>
+    <div class="bar-row"><span>Mar 2026</span><span class="bar-track"><span class="bar latest" style="width:67.1%"></span></span><span class="bar-value">4.696</span></div>
+  </div>
+  <p data-chart-note>FY26’s deficit narrowed by 26%. The year’s provision expense for foreseeable losses on development and sale properties fell from S$4.48bn to S$3.21bn.</p>
+  <p><a data-chart-source href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">Oct 2025 IM, p. 38</a></p>
+</div>
+  <p class="diagram-source"><span id="finance-explorer-date">March 2022–2026</span> · <span id="finance-explorer-instrument">HDB Group</span> · <span id="finance-explorer-units">S$ billions</span>. <span id="finance-explorer-finding">The FY26 deficit narrowed as total borrowing rose.</span> <span id="finance-explorer-limit">Each view has its own scale starting at zero.</span> <a id="finance-explorer-source" href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf">FY26 audited statements</a></p>
+</section>
+    <article class="panel" id="debt-profile" data-mih-visual="table">
+      <h3>Borrowing and repayment profile</h3>
+      <div class="vis-note"><strong id="debt-profile-title">Debt profile</strong> · <span id="debt-profile-date">March 2025 and 2026</span> · <span id="debt-profile-units">S$ billions</span>. <span id="debt-profile-instrument">HDB Group</span>. <span id="debt-profile-read">Compare balances by funding source.</span> <span id="debt-profile-finding">Government loans were the largest source.</span> <span id="debt-profile-limit">The table uses year-end balances.</span> <a id="debt-profile-source" href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf#page=52">Audited Note 19</a></div>
+      <table class="compare" aria-label="Borrowing and repayment profile">
+        <thead><tr><th scope="col">S$bn</th><th class="num" scope="col">Mar 2025</th><th class="num" scope="col">Mar 2026</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Government loans</th><td class="num">43.77</td><td class="num">49.02</td></tr>
+          <tr><th scope="row">Bond principal</th><td class="num">31.61</td><td class="num">34.81</td></tr>
+          <tr><th scope="row">Bank loans</th><td class="num">4.50</td><td class="num">1.58</td></tr>
+          <tr><th scope="row">Loans payable due within one year¹</th><td class="num">11.82</td><td class="num">10.21</td></tr>
+        </tbody>
+      </table>
+      <p class="subcaption">¹ Balance-sheet carrying amount, already included in total loans payable. The borrowing lines above are gross of <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="macro.debt_issuance_supply" class="mih-colour-term" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Debt%20issuance%20%2F%20supply%22">bond issuance</a> costs and exclude accrued interest.</p>
+    </article>
+  </div>
+  <div class="cash-row">
+    <article class="panel"><h3>Grants and cash timing</h3><p>S$4.73bn was recognised in FY26. Cash grants received were S$6.83bn, including settlement of the prior-year receivable. HDB records grant receipts under financing cash flows.</p></article>
+    <article class="panel"><h3>What sits on the balance sheet</h3><p>FY26 ended with S$45.89bn in loans receivable and S$26.35bn in development and sale properties. Group equity was S$15.39bn. Liquidity depends on when assets generate cash.</p></article>
+    <article class="panel"><h3>Cash and funding access</h3><p>Group cash equivalents were S$140m at 31 Mar 2026. The audited notes also cite committed credit facilities and discretionary Ministry of Finance funding.</p></article>
+  </div>
+  <aside class="callout"><p><strong>Find the segment driving the result.</strong> The attached IM shows a S$5.51bn home ownership deficit in the year ended Mar 2025. That was the largest component of the S$6.76bn housing deficit. A S$422m surplus in other activities reduced the overall group deficit to S$6.34bn.</p></aside>
+  <footer class="foot"><div class="source">Sources <a href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">Oct 2025 IM</a>, p. 38 and audited appendix · <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf">FY26 audited statements</a>, pp. 8–10, 18–19 and Notes 4(e), 14–16, 18–19, 24 · <a href="#series">Series 122 →</a></div><span>02 / 05</span></footer>
+</section>
+
+<section class="sheet" id="series">
+  <header class="page-head"><div><span class="eyebrow">Bond terms</span><h2>Series 122 · SGD fixed-rate notes due 2032</h2><p>The pricing supplement dated 17 Nov 2025 specifies the terms for this bond under the October 2025 programme IM.</p></div><span class="meta">ISIN SGXF33504451</span></header>
+  <dl class="kpis">
+    <div class="kpi"><dt>Fixed coupon</dt><dd class="value">2.022%</dd><dd class="detail">Per annum, paid semi-annually</dd></div>
+    <div class="kpi"><dt>Original issue size</dt><dd class="value">S$1.00bn</dd><dd class="detail">Issued at 100% of face value</dd></div>
+    <div class="kpi"><dt>Minimum denomination</dt><dd class="value">S$250,000</dd><dd class="detail">Singapore institutional/accredited investor placement</dd></div>
+    <div class="kpi"><dt>Scheduled maturity</dt><dd class="value">18 Nov 2032</dd><dd class="detail">Issued 18 Nov 2025</dd></div>
+  </dl>
+  <div class="term-grid">
+    <div class="terms" id="series-terms" data-mih-visual="table">
+      <div class="vis-note"><strong id="series-terms-title">Contract terms</strong> · <span id="series-terms-date">17 Nov 2025</span> · <span id="series-terms-units">SGD and contractual terms</span>. <span id="series-terms-instrument">HDB Series 122</span>. <span id="series-terms-read">Read each term across the row.</span> <span id="series-terms-finding">HDB owes the payments.</span> <span id="series-terms-limit">Use the ISIN when asking a dealer for a live price.</span> <a id="series-terms-source" href="https://links.sgx.com/1.0.0/prospectus-circulars/56150">Pricing supplement</a></div>
+      <table aria-label="Series 122 instrument terms">
+        <thead><tr><th scope="col">Term</th><th scope="col">What Series 122 provides</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Issuer and claim</th><td>Direct, unconditional, unsecured obligation of HDB. Ranks at least equally with other unsecured, unsubordinated HDB debt, subject to applicable law.</td></tr>
+          <tr><th scope="row">Coupon dates</th><td>18 May and 18 November, subject to payment conventions. Actual/Actual (ICMA) day count.</td></tr>
+          <tr><th scope="row">Final redemption</th><td>100% of principal at scheduled maturity, unless previously redeemed or bought back and cancelled.</td></tr>
+          <tr><th scope="row">Early redemption</th><td>No ordinary issuer call or holder put in the supplement. Conditional tax redemption and the programme’s statutory-change holder protection apply under the IM.</td></tr>
+          <tr><th scope="row">Rating and settlement</th><td>Moody’s Aaa at issuance. SGX listing, cleared through CDP. Singapore law.</td></tr>
+          <tr><th scope="row">Use of proceeds</th><td>Programme purposes include development, working capital and refinancing. Series 122 is a conventional fixed-rate issue.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="term-notes">
+      <article class="panel"><h3>Cash flow per S$250,000 face amount</h3><p><strong>S$2,527.50</strong> per regular half-year (S$250,000 × 2.022% ÷ 2), before tax and fees. At scheduled maturity, the holder is due S$250,000 principal plus the final coupon if the bond remains outstanding and HDB pays as scheduled.</p></article>
+      <article class="panel"><h3>Coupon and yield answer different questions</h3><p>The coupon determines the cash payment on face value. Yield to maturity depends on the price you pay, settlement date and remaining payments. The quoted clean price excludes accrued interest, which is added to arrive at the settlement price before fees.</p></article>
+      <article class="panel"><h3>What the offering documents leave open</h3><p id="report-limitations">Current executable bid and offer, yield to maturity, bid–ask spread, and spread versus a similar-maturity Singapore Government Security (SGS). Those market inputs determine how to compare today’s price with alternatives.</p></article>
+    </div>
+  </div>
+<section class="interactive-panel" id="bond-lab" data-mih-visual="diagram" aria-labelledby="bond-lab-title">
+  <header class="interactive-heading">
+    <h3 id="bond-lab-title">Build a Series 122 cash-flow scenario</h3>
+    <p id="bond-lab-read">Set a hypothetical clean price and settlement date. Then select any scheduled payment.</p>
+  </header>
+  <p class="plain-only">At a hypothetical clean price of 100 on the issue date, the annualised yield to maturity equals the 2.022% coupon, with 14 scheduled half-yearly payments.</p>
+<div data-bond-controls hidden>
+  <div class="bond-controls">
+    <label>Clean price (% of face value)<input type="number" id="bond-price" min="20" max="200" step="0.01" value="100.00" inputmode="decimal" aria-describedby="price-range"></label>
+    <label>Settle at issue or just after a coupon<select id="bond-settlement"><option value="0">18 Nov 2025 · issue date</option></select></label>
+  </div>
+  <div class="choice-row price-presets" role="group" aria-label="Example clean prices">
+    <button type="button" data-price="95" aria-pressed="false">95 · discount</button>
+    <button type="button" data-price="100" aria-pressed="true">100 · par</button>
+    <button type="button" data-price="105" aria-pressed="false">105 · premium</button>
+  </div>
+  <p class="chart-scale" id="price-range">Enter 20 to 200, with up to two decimal places. The model uses one S$250,000 denomination and assumes zero accrued interest on the selected date.</p>
+  <p class="lab-error" id="lab-error" role="status" hidden>Enter a valid price between 20 and 200.</p>
+  <dl class="bond-results" aria-live="polite">
+    <div><dt>Purchase cost</dt><dd id="bond-cost">S$250,000</dd></div>
+    <div><dt>Yield to maturity p.a.</dt><dd id="bond-yield">2.022%</dd></div>
+    <div><dt>Scheduled cash still due</dt><dd id="bond-future">S$285,385</dd></div>
+  </dl>
+  <div class="timeline-caption"><h4>Scheduled payment timeline</h4><p id="bond-count">14 payments remaining</p></div>
+  <p class="chart-scale">Select a date to see what is payable. The last payment includes principal.</p>
+  <ol class="bond-timeline" id="bond-timeline" aria-label="Scheduled Series 122 payments"></ol>
+  <p class="lab-selected" id="bond-payment-detail" aria-live="polite"></p>
+  <details class="bond-method"><summary>How yield is calculated</summary><p>The model discounts each remaining semi-annual coupon and the principal at maturity to the hypothetical purchase price. It doubles the solved half-year rate to quote an annualised yield. It assumes scheduled payment, standard coupon dates, and excludes tax, fees and business-day adjustments.</p></details>
+</div>
+  <p class="diagram-source"><span id="bond-lab-date">18 Nov 2025 to 18 Nov 2032</span> · <span id="bond-lab-instrument">Series 122 · SGXF33504451</span> · <span id="bond-lab-units">SGD and % per year</span>. <span id="bond-lab-finding">The fixed coupon stays the same as the hypothetical purchase price changes.</span> <span id="bond-lab-limit">Illustrative scenarios use the contractual schedule and no live quote.</span> <a id="bond-lab-source" href="https://links.sgx.com/1.0.0/prospectus-circulars/56150">Series 122 pricing supplement</a></p>
+</section>
+  <aside class="callout"><p><strong>Programme versus issue.</strong> The S$42bn cap describes total permitted programme principal outstanding. The S$1bn issue has its own coupon, denomination, maturity and rating. Other HDB notes can have different terms.</p></aside>
+  <footer class="foot"><div class="source">Sources <a href="https://links.sgx.com/1.0.0/prospectus-circulars/56150">Series 122 pricing supplement</a>, pp. 1–6 · <a href="https://www.hdb.gov.sg/hdb-pulse/news/2025/hdb-issues-rated-fixed-rate-notes-nov25">HDB issue announcement</a> · <a href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">Oct 2025 IM</a>, pp. 14–16, 37, 42, 66–69 · <a href="#risks">Risk watchlist →</a></div><span>03 / 05</span></footer>
+</section>
+
+<section class="sheet" id="risks">
+  <header class="page-head"><div><span class="eyebrow">Credit and market risk</span><h2>What could change the credit view?</h2><p>Read the risk language alongside the balance sheet, cash-flow statement and conditions of the notes.</p></div></header>
+<section class="interactive-panel" id="risk-paths" data-mih-visual="diagram" aria-labelledby="risk-paths-title">
+  <header class="interactive-heading">
+    <h3 id="risk-paths-title">Trace how risk reaches the bondholder</h3>
+    <p id="risk-paths-read">Open a scenario to follow its effect from the issuer’s accounts to the bond.</p>
+  </header>
+  <div class="flow-options"><details name="risk-path" open><summary>Higher construction costs</summary><ol class="flow-nodes"><li><strong>Trigger</strong><span>Materials or construction contracts become more expensive</span></li><li><strong>Accounts</strong><span>Higher costs can raise development provisions and cash needs</span></li><li><strong>Credit check</strong><span>Review Note 14, contractual commitments and grant timing</span></li></ol><p class="flow-note">HDB’s development provision balance reached S$17.31bn by Mar 2026. Provisions and the timing of cash payments use different measures.</p></details>
+<details name="risk-path"><summary>More expensive refinancing</summary><ol class="flow-nodes"><li><strong>Trigger</strong><span>Market yields or funding spreads rise</span></li><li><strong>Funding</strong><span>New borrowing may cost more as existing debt matures</span></li><li><strong>Bondholder</strong><span>Check maturity buckets, funding access and market price sensitivity</span></li></ol><p class="flow-note">The Mar 2026 accounts distinguish S$10.21bn of carrying value due within a year from S$12.25bn of undiscounted contractual loan payments in the same bucket.</p></details>
+<details name="risk-path"><summary>Change in government funding</summary><ol class="flow-nodes"><li><strong>Trigger</strong><span>Grant timing or terms of funding change</span></li><li><strong>Liquidity</strong><span>HDB may need other liquidity to meet payments as they fall due</span></li><li><strong>Bondholder</strong><span>Check the issuer’s funding sources and the bond’s legal terms</span></li></ol><p class="flow-note">HDB owes the scheduled payments. Government support is discretionary and the notes carry no sovereign guarantee.</p></details></div>
+  <p class="diagram-source"><span id="risk-paths-date">Financial anchors at 31 Mar 2026</span> · <span id="risk-paths-instrument">HDB and its notes</span> · <span id="risk-paths-units">Qualitative scenarios</span>. <span id="risk-paths-finding">Cash timing and funding access matter across the three cases.</span> <span id="risk-paths-limit">These paths describe possible mechanisms.</span> <a id="risk-paths-source" href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf">FY26 audited statements</a></p>
+</section>
+  <div class="risk-table" id="risk-checks" data-mih-visual="table">
+      <div class="vis-note"><strong id="risk-checks-title">Risk exposures</strong> · <span id="risk-checks-date">2 Dec 2026 edition</span> · <span id="risk-checks-units">Qualitative and SGD amounts</span>. <span id="risk-checks-instrument">HDB and its notes</span>. <span id="risk-checks-read">Read across from exposure to the relevant checks.</span> <span id="risk-checks-finding">Government funding is a central credit factor.</span> <span id="risk-checks-limit">The financial figures refer to their stated dates.</span> <a id="risk-checks-source" href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">October 2025 IM</a></div>
+    <table aria-label="HDB credit and market risk watchlist">
+      <thead><tr><th scope="col">Exposure</th><th scope="col">Why it matters for HDB</th><th scope="col">What to check</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Government support</th><td>Grants fund the deficit and government loans finance key programmes. MOF is identified as lender of last resort, with funding and amounts subject to government discretion. There is no government guarantee of the notes.</td><td>Grant policy, grant receivable or advance, loan terms and rating announcements. Ask who has a legal duty to pay.</td></tr>
+        <tr><th scope="row">Refinancing and liquidity</th><td>S$10.21bn of loans payable were due within a year at Mar 2026 on a carrying-value basis. In the contractual cash-flow table, undiscounted loan payments in the same bucket were S$12.25bn.</td><td>Map 12-month maturities against cash, committed lines, expected receipts and funding access. Compare new issuance, redemptions and borrowing costs.</td></tr>
+        <tr><th scope="row">Development costs</th><td>Subsidised selling prices and construction costs shape loss provisions. The provision balance for properties under development rose from S$15.82bn to S$17.31bn by Mar 2026. It was a key audit matter.</td><td>Read the development provision, the auditor’s discussion of selling-price and completion-cost assumptions, and contracted building commitments.</td></tr>
+        <tr><th scope="row">Mortgage exposure</th><td>Housing loans are a large asset, backed by flat collateral. Slower collections or falling collateral values can weaken cash flow and increase expected credit losses.</td><td>Track collections, arrears, impairment allowances and collateral assumptions. The Mar 2025 auditor highlighted the loan impairment allowance as a key audit matter.</td></tr>
+        <tr><th scope="row">Rates and trading</th><td>A fixed-rate note can lose value when yields rise. A listed bond can trade infrequently. Large denominations can constrain position sizing and exit choices.</td><td>Check dealer bid depth and spread for your size, sensitivity to yield changes and the ability to hold through maturity.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="protection">
+    <article class="panel"><h3>Read the default triggers</h3><p>Condition 8 allows a holder to give written notice to the fiscal agent to accelerate a note if a default is continuing. Examples include an unpaid coupon or principal after seven business days and specified defaults on other borrowing of at least S$30m in aggregate.</p></article>
+    <article class="panel"><h3>Identify the statutory-change protection</h3><p>The IM gives holders a purchase right in specified cases when a statutory change ends HDB’s public-authority status or the notes cease to be HDB obligations, subject to material adverse effect on noteholders. See Condition 4(c)(iii) for the trigger and notice procedure.</p></article>
+  </div>
+  <footer class="foot"><div class="source">Sources <a href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">Oct 2025 IM</a>, pp. 15–18, 25, 67–68, 72–73 and FY25 auditors’ report · <a href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf">FY26 audited statements</a>, auditor p. 3 and Notes 4(e), 8, 14, 19 and 29 · <a href="#reading">Reading guide →</a></div><span>04 / 05</span></footer>
+</section>
+
+<section class="sheet" id="reading">
+  <header class="page-head"><div><span class="eyebrow">Reusable reading guide</span><h2>How to understand an issuer from its prospectus</h2><p>Start with the business and its cash flows. Then read the legal terms to see what the specific bond gives you.</p></div></header>
+  <div class="read-table" id="prospectus-map" data-mih-visual="table">
+      <div class="vis-note"><strong id="prospectus-map-title">Prospectus reading map</strong> · <span id="prospectus-map-date">24 Oct 2025 IM</span> · <span id="prospectus-map-units">Printed page references</span>. <span id="prospectus-map-instrument">HDB programme memorandum</span>. <span id="prospectus-map-read">Use the last column to find each disclosure.</span> <span id="prospectus-map-finding">The checklist also applies to corporate bond research.</span> <span id="prospectus-map-limit">Page references vary by document.</span> <a id="prospectus-map-source" href="https://links.sgx.com/1.0.0/prospectus-circulars/56008">October 2025 IM</a></div>
+    <table aria-label="Reusable bond prospectus reading guide">
+      <thead><tr><th scope="col">Question to answer</th><th scope="col">What to record</th><th scope="col">Where to read in HDB’s Oct 2025 IM</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who owes me money?</th><td>Exact legal issuer, parent, guarantor if any, and whether the figures cover the issuer or the whole group.</td><td>Cover, Programme Summary pp. 14–16, Status p. 42.</td></tr>
+        <tr><th scope="row">What does the business do?</th><td>What it sells, who pays, where it operates, and which segments drive profit, loss and cash consumption. Note regulation or policy that sets prices.</td><td>History and Business pp. 28–36, Financial Highlights p. 38.</td></tr>
+        <tr><th scope="row">Where does repayment cash come from?</th><td>Review three to five years of earnings, cash from operations, working capital and capital spending. Identify recurring funding, refinancing and one-offs.</td><td>Audited appendix from p. 96. Read the cash-flow statement, grant and debt notes, and maturity table.</td></tr>
+        <tr><th scope="row">Why is the issuer borrowing?</th><td>Development, new investment, working capital, refinancing or another purpose. Note any designated use of proceeds and where it is documented.</td><td>Use of Proceeds p. 37 and the pricing supplement.</td></tr>
+        <tr><th scope="row">What could go wrong?</th><td>Pick the largest risks and write down the numbers or events you would track. Read the auditor’s opinion, key audit matters and the assumptions behind major assets and provisions.</td><td>Risk Factors pp. 17–27 and audited appendix from p. 96.</td></tr>
+        <tr><th scope="row">What rights does the bond give me?</th><td>Currency, coupon, maturity, denomination, ranking, collateral, guarantee, calls and puts, covenants, remedies, eligibility and tax.</td><td>Terms and Conditions pp. 39–76, selling restrictions pp. 77–83, taxation pp. 86–90, and the pricing supplement.</td></tr>
+        <tr><th scope="row">What needs a newer source?</th><td>Check later filings, audited results, rating actions and amendments. For valuation, get a live quote and compare yield and liquidity with similar bonds.</td><td>IM Notice and Ratings p. 84, the applicable supplement, subsequent SGX disclosures and market quotes.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <aside class="callout"><p><strong>Write a one-sentence credit summary.</strong> “I’m lending to HDB, a public-housing statutory board whose funding depends on government grants, government loans and market borrowing. My claim is an unsecured obligation of HDB.”</p></aside>
+  <p class="small"><strong>Choose measures that fit the business.</strong> For a commercial company, start with segment margins, operating cash after capital spending, and debt falling due. For HDB, follow grants, government financing, mortgage collections and the funding needs of the housing programme.</p>
+  <div class="source-links" aria-label="Source documents">
+    <p><a href="https://links.sgx.com/1.0.0/prospectus-circulars/56008" id="source-im25">SGX · Information memorandum, 24 Oct 2025</a></p>
+    <p><a href="https://links.sgx.com/1.0.0/prospectus-circulars/58217" id="source-im26">SGX · Information memorandum, 14 Sep 2026</a></p>
+    <p><a href="https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-Financial-Statements-for-the-year-ended-31st-March-2026.pdf" id="source-fy26">HDB · Audited financial statements, 31 Mar 2026</a></p>
+    <p><a href="https://links.sgx.com/1.0.0/prospectus-circulars/56150" id="source-series">SGX · Series 122 pricing supplement, 17 Nov 2025</a></p>
+  </div>
+  <footer class="foot"><div class="source">Page numbers refer to the printed numbers in each source. In the attached IM, printed p. 1 is PDF page 6. · <a href="#issuer">Back to issuer ↑</a></div><span>05 / 05</span></footer>
+</section>
+</main>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-008",
+  "route_rationale": "The principal subject is the credit and contractual terms of an SGD medium-term note programme.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-02T17:04:42+08:00",
+  "cutoff_id": "report-cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "credit-takeaway"
+  ],
+  "source_ids": [
+    "debt-profile-source",
+    "series-terms-source",
+    "risk-checks-source",
+    "prospectus-map-source",
+    "source-im25",
+    "source-im26",
+    "source-fy26",
+    "source-series",
+    "funding-map-source",
+    "finance-explorer-source",
+    "bond-lab-source",
+    "risk-paths-source"
+  ],
+  "limitations_id": "report-limitations",
+  "semantic_tags": [
+    {
+      "id": "asset.fixed_income_bonds",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.investment_grade_credit",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "sector.property_real_estate",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "macro.debt_issuance_supply",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "sector.property_real_estate",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "macro.debt_issuance_supply",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "debt-profile",
+      "kind": "table",
+      "title_id": "debt-profile-title",
+      "date_id": "debt-profile-date",
+      "units_id": "debt-profile-units",
+      "source_id": "debt-profile-source",
+      "finding_id": "debt-profile-finding",
+      "limitations_id": "debt-profile-limit",
+      "instrument_id": "debt-profile-instrument",
+      "how_to_read_id": "debt-profile-read"
+    },
+    {
+      "id": "series-terms",
+      "kind": "table",
+      "title_id": "series-terms-title",
+      "date_id": "series-terms-date",
+      "units_id": "series-terms-units",
+      "source_id": "series-terms-source",
+      "finding_id": "series-terms-finding",
+      "limitations_id": "series-terms-limit",
+      "instrument_id": "series-terms-instrument",
+      "how_to_read_id": "series-terms-read"
+    },
+    {
+      "id": "risk-checks",
+      "kind": "table",
+      "title_id": "risk-checks-title",
+      "date_id": "risk-checks-date",
+      "units_id": "risk-checks-units",
+      "source_id": "risk-checks-source",
+      "finding_id": "risk-checks-finding",
+      "limitations_id": "risk-checks-limit",
+      "instrument_id": "risk-checks-instrument",
+      "how_to_read_id": "risk-checks-read"
+    },
+    {
+      "id": "prospectus-map",
+      "kind": "table",
+      "title_id": "prospectus-map-title",
+      "date_id": "prospectus-map-date",
+      "units_id": "prospectus-map-units",
+      "source_id": "prospectus-map-source",
+      "finding_id": "prospectus-map-finding",
+      "limitations_id": "prospectus-map-limit",
+      "instrument_id": "prospectus-map-instrument",
+      "how_to_read_id": "prospectus-map-read"
+    },
+    {
+      "id": "funding-map",
+      "kind": "diagram",
+      "title_id": "funding-map-title",
+      "date_id": "funding-map-date",
+      "units_id": "funding-map-units",
+      "instrument_id": "funding-map-instrument",
+      "how_to_read_id": "funding-map-read",
+      "finding_id": "funding-map-finding",
+      "limitations_id": "funding-map-limit",
+      "source_id": "funding-map-source"
+    },
+    {
+      "id": "finance-explorer",
+      "kind": "chart",
+      "title_id": "finance-explorer-title",
+      "date_id": "finance-explorer-date",
+      "units_id": "finance-explorer-units",
+      "instrument_id": "finance-explorer-instrument",
+      "how_to_read_id": "finance-explorer-read",
+      "finding_id": "finance-explorer-finding",
+      "limitations_id": "finance-explorer-limit",
+      "source_id": "finance-explorer-source"
+    },
+    {
+      "id": "bond-lab",
+      "kind": "diagram",
+      "title_id": "bond-lab-title",
+      "date_id": "bond-lab-date",
+      "units_id": "bond-lab-units",
+      "instrument_id": "bond-lab-instrument",
+      "how_to_read_id": "bond-lab-read",
+      "finding_id": "bond-lab-finding",
+      "limitations_id": "bond-lab-limit",
+      "source_id": "bond-lab-source"
+    },
+    {
+      "id": "risk-paths",
+      "kind": "diagram",
+      "title_id": "risk-paths-title",
+      "date_id": "risk-paths-date",
+      "units_id": "risk-paths-units",
+      "instrument_id": "risk-paths-instrument",
+      "how_to_read_id": "risk-paths-read",
+      "finding_id": "risk-paths-finding",
+      "limitations_id": "risk-paths-limit",
+      "source_id": "risk-paths-source"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Dashboard metric tiles label overview values. The report develops its analysis in the registered chart and tables.",
+  "editorial_review": {
+    "reviewer": "Codex publication review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body>
+</html>
