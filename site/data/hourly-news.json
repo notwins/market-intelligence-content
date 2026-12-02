@@ -2,13 +2,160 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-02T00:32:22+08:00",
+  "publisher_checked_at": "2026-12-02T12:04:40+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261202T080647-SGT",
+      "report_at": "2026-12-02T08:09:37+08:00",
+      "cutoff": "2026-12-02T08:06:47+08:00",
+      "window_start": "2026-12-02T04:06:47+08:00",
+      "coverage": "partial",
+      "summary": "Five Reuters-verified previews cover Warren Buffett, Marvell’s outlook, South Korean inflation, US permitting legislation and Singapore Airlines’ Air India investment. Fed v6 and oil v25 remain held for missing retained predecessors. Full detailed publication remains held separately.",
+      "limitations": [
+        "Partial targeted report: cutoff 2 December 2026 08:06:47 SGT, completed 08:09:37. Target window 04:06:47–08:06:47, primary hour from 07:06:47 and recovery overlap from 03:32. Earlier coverage gaps remain unfilled; last_complete_cutoff is not advanced.",
+        "Five previews were checked against accessible, explicitly Reuters-attributed syndications. Original Reuters article bodies were unavailable to this publisher. Only original publication calendar dates are independently verified; the producer’s exact original timestamps and later revision clocks are not independently attested. Source timestamps are therefore not fabricated from syndication update headers. The source labelled Buffett breaking, but the metadata breaking flag is withheld without an independently verified exact development time. The entire source report and all eight register entries were read, including END UPDATE.",
+        "Fed hike-pricing v6 is held because its retained predecessor chain, including v5, is absent. Oil v25 is also held because its predecessor chain, including v24, is absent. Neither event is renamed or reset to version one. Associated yields, probabilities, FX/index observations and oil settlements are not imported as connected follow-ups.",
+        "Marvell fiscal 2028 and Q4 figures are management guidance and consensus estimates, not actual results. Regular-session and extended-session reactions are separate dated historical observations with unavailable exact clocks. The Lumentum transaction remains pending. SIA’s INR87bn is a maximum approval, not a completed payment or a Temasek debt guarantee.",
+        "Metadata previews are not the full detailed report. The complete source body, diagram, supplied chart values, comparisons, emphasis and checklist remain private because the approved process lacks an hourly channel, immutable time-aware identity for multiple daily editions and matching full-report/card/search links. The matching JSON attachment and native presentation assets could not be retrieved through the unavailable browser connection. Native diagram/chart/panel fidelity, rights, accessibility and desktop/mobile full-report approvals remain pending.",
+        "The browser connection was unavailable during this run. Live Hub display, runtime search, relevant logos and first-display subject tags cannot be attested. Derived search labels are checked in the content build; any browser verification gap remains open. Source schedule state is preserved without fresh direct status verification."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/",
+          "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+          "published_at": null,
+          "publication_precision": "date",
+          "published_date": "2026-12-01",
+          "updated_at": null,
+          "verification_url": "https://ca.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-4989244"
+        },
+        {
+          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+          "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+          "published_at": null,
+          "publication_precision": "date",
+          "published_date": "2026-12-01",
+          "updated_at": null,
+          "verification_url": "https://uk.marketscreener.com/news/marvell-lifts-full-year-revenue-outlook-shares-slip-on-lumentum-deal-worries-ce7851dfd08df721"
+        },
+        {
+          "url": "https://www.reuters.com/markets/europe/south-korea-november-inflation-27-yy-below-forecast-2026-12-01/",
+          "title": "South Korea November inflation softens to 7-month low",
+          "published_at": null,
+          "publication_precision": "date",
+          "published_date": "2026-12-02",
+          "updated_at": null,
+          "verification_url": "https://www.channelnewsasia.com/business/south-korea-november-inflation-softens-7-month-low-6597591"
+        },
+        {
+          "url": "https://www.reuters.com/legal/litigation/us-house-passes-landmark-energy-permitting-bill-2026-12-01/",
+          "title": "US House passes landmark energy permitting bill",
+          "published_at": null,
+          "publication_precision": "date",
+          "published_date": "2026-12-01",
+          "updated_at": null,
+          "verification_url": "https://www.investing.com/news/commodities-news/us-house-passes-landmark-energy-permitting-bill-5059970"
+        },
+        {
+          "url": "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
+          "title": "Singapore Airlines backs Air India with up to $936 million capital injection",
+          "published_at": null,
+          "publication_precision": "date",
+          "published_date": "2026-12-01",
+          "updated_at": null,
+          "verification_url": "https://ca.marketscreener.com/news/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake-ce7851dfdc80fe25"
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261201-BUFFETT-DEATH-BERKSHIRE",
+          "version": 1,
+          "status": "new",
+          "topic": "US / Berkshire Hathaway / BRK.A / BRK.B / Warren Buffett / Leadership succession",
+          "headline": "Warren Buffett dies aged 96",
+          "body": "Berkshire Hathaway announced Warren Buffett’s death on 1 December, aged 96. Reuters reports that he retired as chief executive at the end of 2025 and later became chairman emeritus.",
+          "analysis": "Analysis: established leadership succession separates the loss of an influential investor from an automatically inferred new management crisis.",
+          "watch_next": "Berkshire board communications, capital allocation and subsequent market reaction.",
+          "freshness": "current",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-MARVELL-FY2028-GUIDANCE",
+          "version": 1,
+          "status": "new",
+          "topic": "US / AI / Semiconductors / Marvell / MRVL / Lumentum / LITE / Nvidia / NVDA / Matt Murphy / Earnings outlook",
+          "headline": "Marvell raises revenue outlook, but acquisition concerns weigh on shares",
+          "body": "Marvell raised fiscal 2028 revenue guidance from US$20bn to more than US$22bn. Fourth-quarter revenue guidance is US$3.9bn ±5%, versus a US$3.75bn LSEG consensus. Its proposed US$115bn all-stock Lumentum acquisition is targeted to close by the end of calendar 2027. Reuters reported a 6% regular-session gain followed by a 6% extended-session decline; exact observation times were not established. These are separate trading sessions and forecasts, not realised fiscal 2028 revenue.",
+          "analysis": "Analysis: AI connectivity and custom-silicon demand benefits Marvell while overlapping parts of Nvidia’s market. Acquisition dilution and execution risk can offset stronger operating expectations; industry growth alone does not ensure shareholder returns.",
+          "watch_next": "Transaction approvals, share issuance, custom-chip revenue and cash-flow conversion.",
+          "freshness": "catch-up",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261202-KOREA-NOV-CPI",
+          "version": 1,
+          "status": "new",
+          "topic": "South Korea / BOK / KRW / CPI / Inflation",
+          "headline": "South Korean headline inflation eases while core inflation rises",
+          "body": "November headline CPI rose 2.7% year on year, below a 2.85% Reuters forecast and October’s 2.8%. Month-on-month CPI fell 0.3%, versus a 0.15% decline forecast. Core inflation increased from 2.8% to 2.9% year on year. The headline and core measures point in different directions; annual and monthly changes are separate comparisons.",
+          "analysis": "Analysis: softer headline inflation does not establish that underlying price pressure has disappeared or that the Bank of Korea will reverse its recent tightening.",
+          "watch_next": "Bank of Korea guidance, core prices and wages.",
+          "freshness": "catch-up",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/europe/south-korea-november-inflation-27-yy-below-forecast-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-US-ENERGY-PERMITTING-BILL",
+          "version": 1,
+          "status": "new",
+          "topic": "US / Trump administration / Energy / Infrastructure / AI / Nvidia ecosystem",
+          "headline": "US House passes energy and infrastructure permitting legislation",
+          "body": "The US House voted 249–176 to pass legislation intended to accelerate approvals for power plants, transmission lines, data centres and other infrastructure. House passage is a legislative step; it is not proof that projects have received permits or that the bill has been enacted.",
+          "analysis": "Analysis: faster permitting could ease electricity and approval constraints on AI infrastructure. Financing and construction still matter, and this does not establish new confirmed Nvidia orders.",
+          "watch_next": "Enactment, implementation rules and actual project approvals.",
+          "freshness": "catch-up",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/legal/litigation/us-house-passes-landmark-energy-permitting-bill-2026-12-01/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261201-SIA-AIR-INDIA-CAPITAL",
+          "version": 1,
+          "status": "new",
+          "topic": "Singapore / Singapore Airlines / SIA / India / Air India / Tata / Temasek / Corporate financing",
+          "headline": "Singapore Airlines approves up to US$935.58m for Air India",
+          "body": "Singapore Airlines approved up to INR87bn (US$935.58m in the Reuters report) of new equity investment in Air India to maintain its 25.1% holding. It intends to finance the contribution from internal cash resources. This is a maximum approved capital injection, not confirmation that the entire amount has already been paid.",
+          "analysis": "Analysis: the investment creates capital-allocation and turnaround execution risks for SIA. It does not by itself establish a new direct debt obligation or guarantee by Temasek; the issuer and legal exposure must be assessed separately.",
+          "watch_next": "Actual investment tranches, Air India operating results and SIA liquidity.",
+          "freshness": "catch-up",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261201T235753-SGT",
       "report_at": "2026-12-02T00:00:47+08:00",
