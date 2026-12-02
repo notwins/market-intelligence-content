@@ -1,7 +1,49 @@
 {
   "schema_version": 1,
-  "through": "2026-12-01T20:00:00+08:00",
+  "through": "2026-12-02T08:00:00+08:00",
   "entries": [
+    {
+      "id": "R-20261201-ECB-OIL-SHOCK-BANK-CREDIT-LAG",
+      "version": 1,
+      "headline": "ECB supervisor warns bank credit losses may lag oil shock",
+      "href": "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/",
+      "topic": "Europe / ECB / credit / banks / oil / Claudia Buch / Non-bank financial institutions",
+      "cutoff": "2026-12-01T23:57:53+08:00",
+      "published": "2026-12-01T22:14+08:00",
+      "selected": "2026-12-02T08:00:00+08:00",
+      "reasons": [
+        "Credit stress"
+      ],
+      "score": 12
+    },
+    {
+      "id": "R-20261201-AMZN-CONVERTIBLE-NOTES-2030",
+      "version": 1,
+      "headline": "Amazon seeks $13bn convertible-note funding",
+      "href": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/",
+      "topic": "US / AMZN / AI ecosystem / credit / issuance / Amazon / Convertible bonds / Corporate financing",
+      "cutoff": "2026-12-01T23:57:53+08:00",
+      "published": "2026-12-01T21:52+08:00",
+      "selected": "2026-12-02T08:00:00+08:00",
+      "reasons": [
+        "Watchlist · AMZN"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261201-NVDA-ORBITAL-DATACENTRE",
+      "version": 1,
+      "headline": "Nvidia unveils Kyber Galaxy for a planned 2027 orbital deployment",
+      "href": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
+      "topic": "US / Nvidia / NVDA / SpaceX / Elon Musk / AI / Data centres / Orbital computing / Execution risk",
+      "cutoff": "2026-12-01T19:48:01+08:00",
+      "published": "2026-12-01T18:03:00+08:00",
+      "selected": "2026-12-01T20:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA"
+      ],
+      "score": 8
+    },
     {
       "id": "R-20261130-NVDA-ISRAEL-AI-INFRASTRUCTURE",
       "version": 1,
@@ -45,6 +87,20 @@
       "score": 8
     },
     {
+      "id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
+      "version": 3,
+      "headline": "Euro-area November inflation slows to 3.7%, below the 3.9% forecast",
+      "href": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/",
+      "topic": "Eurozone / Europe / ECB / EUR / CPI / Inflation / Bonds / Duration",
+      "cutoff": "2026-12-01T19:48:01+08:00",
+      "published": "2026-12-01T18:11:00+08:00",
+      "selected": "2026-12-01T08:00:00+08:00",
+      "reasons": [
+        "Global rates"
+      ],
+      "score": 6
+    },
+    {
       "id": "R-20261130-UK-HOUSEHOLD-INFLATION-EXPECTATIONS",
       "version": 1,
       "headline": "UK household inflation expectations rise",
@@ -59,27 +115,13 @@
       "score": 6
     },
     {
-      "id": "R-20261130-EUROPE-NOVEMBER-PRELIMINARY-INFLATION",
-      "version": 2,
-      "headline": "German inflation eases; Lagarde sees stronger growth",
-      "href": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
-      "topic": "Germany / Eurozone / ECB / Lagarde / HICP / Bonds / EUR",
-      "cutoff": "2026-11-30T23:31:50+08:00",
-      "published": "2026-11-30",
-      "selected": "2026-12-01T08:00:00+08:00",
-      "reasons": [
-        "Global rates"
-      ],
-      "score": 6
-    },
-    {
       "id": "R-20261105-NVDA-CONGRESS-CHINA-SECURITY-BRIEFING",
-      "version": 4,
-      "headline": "Nvidia clarifies compliance chief reporting to CEO and board",
-      "href": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
-      "topic": "US / NVDA / Corporate governance / Export controls",
-      "cutoff": "2026-12-01T04:18:43+08:00",
-      "published": "2026-11-30",
+      "version": 6,
+      "headline": "Nvidia CFO maintains growth outlook; CEO responds to scrutiny",
+      "href": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "topic": "US / China / NVDA / AI / SEC / export controls / Nvidia / Jensen Huang / Colette Kress / Corporate governance",
+      "cutoff": "2026-12-01T23:57:53+08:00",
+      "published": "2026-12-01T23:19+08:00",
       "selected": "2026-11-30T20:00:00+08:00",
       "reasons": [
         "Watchlist · NVDA"
