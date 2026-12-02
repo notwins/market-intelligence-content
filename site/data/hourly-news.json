@@ -2,13 +2,153 @@
   "schema_version": 1,
   "source_name": "Reuters Hourly News",
   "source_url": null,
-  "publisher_checked_at": "2026-12-02T12:04:40+08:00",
+  "publisher_checked_at": "2026-12-02T13:39:15+08:00",
   "last_complete_cutoff": null,
   "source_schedule": {
     "status": "Active",
     "checked_at": "2026-11-03T18:21:21+08:00"
   },
   "editions": [
+    {
+      "id": "reuters-20261202T120343-SGT",
+      "report_at": "2026-12-02T12:07:36+08:00",
+      "cutoff": "2026-12-02T12:03:43+08:00",
+      "window_start": "2026-12-02T08:03:43+08:00",
+      "coverage": "partial",
+      "summary": "Four new verified previews cover attributed OpenAI/SB Energy financing discussions, the rupiah record low, Korea’s potential-growth estimate and UBS’s gold forecast revision. A retained India v2 follow-up adds the partial reversal of emergency FX support. Nvidia v8 and Fed v7 remain held for missing predecessors; the detailed companion remains unavailable.",
+      "limitations": [
+        "Partial targeted source report: cutoff 2 December 2026 12:03:43 SGT, completed 12:07:36. Target window 08:03:43–12:03:43; primary hour from 11:03:43 and discovery overlap from 07:48:43. Earlier coverage gaps remain unfilled and no complete-scan cutoff is established.",
+        "The entire generated research body, all eleven source-register entries and END UPDATE were retrieved from the original report. Its matching 39975-byte JSON was downloaded and checksum verified. Five imported previews were independently checked against six original Reuters article bodies. Displayed publication clocks have minute resolution; zero seconds represent that displayed minute, not independently measured second-level precision. Exact subsequent revision and most event-development clocks remain unavailable.",
+        "OpenAI/SB Energy discussions are The Information reporting relayed by Reuters, which could not immediately verify the underlying report. Companies did not immediately comment. High-teens financing costs are under discussion, not a final coupon, issuance yield or completed loan; about 300 MW is proposed capacity. No completed deployment or cancelled Nvidia order is established.",
+        "The rupiah observation is a historical Wednesday rate with an unavailable exact market clock. A possible market-classification downgrade is not a confirmed sovereign credit downgrade. Korea’s overlapping potential-growth estimates are neither realised GDP nor a policy-rate commitment. UBS’s end-2026 target is a forecast; the producer’s earlier US$3,586.70/oz spot observation is held because the accessible Reuters article now shows a later quote. That later observation is not substituted into this earlier cutoff.",
+        "India v2 is connected to retained v1 and adds a Reuters-source account of refiners splitting dollar purchases equally between the open market and state-owned lenders. RBI and SBI did not immediately comment. The 91.56 intraday high and 92.50 closing USD/INR rate refer to Tuesday 1 December, not fresh executable Wednesday quotations.",
+        "Nvidia v8 is held because retained v7 is absent; Fed pricing v7 is held because its retained predecessor chain, including v6, is absent. Neither is renamed or reset to version one. Their regulatory allegations, yield observations and rate probabilities are not imported as connected follow-ups. Previously withheld oil follow-ups and older gaps remain outstanding.",
+        "Metadata is a preview only. The complete detailed companion remains unavailable. The original research, matching attachment, supplied diagrams, chart data, comparisons and emphasis have been retained privately for review; complete presentation, factual, rights, accessibility and desktop/mobile approval remains pending. Source-schedule state is unchanged without new direct verification."
+      ],
+      "original_url": null,
+      "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+          "title": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports",
+          "published_at": "2026-12-02T09:09+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/markets/asia/indonesias-rupiah-hits-record-low-18400-per-us-dollar-2026-12-02/",
+          "title": "Indonesia's rupiah hits a record low of 18,400 per US dollar",
+          "published_at": "2026-12-02T10:40+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/markets/asia/south-korea-central-bank-sees-2026-2028-potential-economic-growth-rate-24-ai-2026-12-02/",
+          "title": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
+          "published_at": "2026-12-02T11:03+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/",
+          "title": "Gold drops as dollar firms; US jobs data in focus",
+          "published_at": "2026-12-02T11:14+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/",
+          "title": "Firmer dollar, RBI's partial easing of FX measures may temper rupee rally",
+          "published_at": "2026-12-02T10:46+08:00",
+          "updated_at": null
+        },
+        {
+          "url": "https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/",
+          "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market",
+          "published_at": "2026-12-01T15:29+08:00",
+          "updated_at": null
+        }
+      ],
+      "stories": [
+        {
+          "story_id": "R-20261202-OPENAI-SB-ENERGY-JALAPENO-FUNDING",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "US / OpenAI / SB Energy / SoftBank / AVGO / NVDA_RELATED / credit / AI / Broadcom / Nvidia / Project finance / Artificial intelligence",
+          "headline": "OpenAI reportedly discusses custom-chip deployment and high-cost data-centre borrowing",
+          "body": "Reuters relayed The Information’s report of talks to install about 300 MW of OpenAI’s Broadcom-designed Jalapeno inference chips at an SB Energy facility. The developer is reportedly discussing billions in borrowing at interest rates in the high teens; no final rate has been set. Reuters could not immediately verify the report, and the companies did not immediately comment. These are attributed discussions: neither an executed loan, final borrowing rate, completed deployment nor cancelled Nvidia order is established. Approximately 300 MW describes proposed computing power capacity, not a count of chips.",
+          "analysis": "If confirmed, unusually expensive project borrowing and custom chips create distinct funding and competitive risks for the GPU ecosystem. This is not an executed loan or proof of cancelled Nvidia orders.",
+          "watch_next": "Signed lease, final loan terms, financing close and chip deliveries.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261202-IDR-RECORD-LOW",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Indonesia / ASEAN / USD/IDR / FX / fiscal risk / equities",
+          "headline": "Indonesia’s rupiah reaches a record low",
+          "body": "The rupiah fell to 18,400 per US dollar. Reuters cited ongoing foreign equity outflows, fiscal concerns and the risk of a market downgrade. This is rupiah per US dollar in Wednesday trading, not a live executable quotation; its exact observation minute was not established.",
+          "analysis": "For SGD-based investors, currency depreciation can offset local bond income and equity gains. A market downgrade risk is not a confirmed sovereign credit-rating downgrade.",
+          "watch_next": "Bank Indonesia response, foreign flows and any index-provider decision.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/asia/indonesias-rupiah-hits-record-low-18400-per-us-dollar-2026-12-02/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261202-KOREA-POTENTIAL-GROWTH-AI",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "South Korea / BOK / AI / semiconductors / macro / GDP",
+          "headline": "Bank of Korea estimates higher potential growth through 2028",
+          "body": "The BOK estimates annual potential growth of 2.4% for 2026–2028, compared with an estimate of around 2% for the three years to 2026 made in 2024. AI-related chip demand has helped underpin growth. The 2026–2028 and 2024–2026 periods overlap and the earlier estimate was made in 2024. Potential growth is a model-based estimate of sustainable growth capacity, not released GDP growth.",
+          "analysis": "Higher productive capacity could support growth without an equivalent increase in inflation, but this estimate is not actual GDP growth or a monetary policy commitment.",
+          "watch_next": "Investment, productivity data and BOK policy guidance.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/markets/asia/south-korea-central-bank-sees-2026-2028-potential-economic-growth-rate-24-ai-2026-12-02/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261202-UBS-GOLD-TARGET-REVISION",
+          "version": 1,
+          "status": "new",
+          "freshness": "catch-up",
+          "topic": "Gold / XAU / USD / UBS / commodities / rates",
+          "headline": "UBS lowers year-end gold price target",
+          "body": "In a Tuesday, 1 December note, UBS lowered its end-2026 gold forecast from US$4,500 to US$4,250 per troy ounce, citing recent price performance. These are bank forecasts, not spot prices or guaranteed outcomes. The completed report’s earlier US$3,586.70 spot observation was not imported because the currently accessible Reuters article has advanced to a later observation.",
+          "analysis": "Higher rates and dollar strength can pressure gold. The revised target is a bank forecast, not a guaranteed return or evidence of forced liquidations.",
+          "watch_next": "US employment data and Fed guidance.",
+          "earlier": "",
+          "source_urls": [
+            "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/"
+          ],
+          "development_at": null
+        },
+        {
+          "story_id": "R-20261130-INDIA-GDP-RUPEE-NOVEMBER",
+          "version": 2,
+          "status": "follow-up",
+          "freshness": "catch-up",
+          "topic": "India / RBI / INR / USD/INR / oil / FX",
+          "headline": "India partially unwinds emergency FX support for oil refiners",
+          "body": "A Reuters source said RBI asked state oil refiners to buy half their dollars in the open market and half via state-owned lenders, partially reversing October emergency support. RBI and SBI did not immediately comment. The rupee closed Tuesday at 92.50 per dollar after an intraday high of 91.56 per dollar. These are separate Tuesday, 1 December observations: 91.56 is an intraday rupee high and 92.50 is the closing rate, both rupees per US dollar. Wednesday opening forecasts are not imported as realised prices.",
+          "analysis": "Restoring normal dollar demand could temper the rupee rally. Higher oil costs remain a risk to the currency.",
+          "watch_next": "Friday RBI policy decision and actual refiners’ FX flows.",
+          "earlier": "30 November 7:42 PM SGT report, v1: strong GDP and capital inflows supported rupee’s 2.8% November gain.",
+          "source_urls": [
+            "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/",
+            "https://www.reuters.com/business/energy/india-central-bank-asks-state-run-refiners-source-half-dollar-needs-state-banks-2026-12-01/"
+          ],
+          "development_at": null
+        }
+      ]
+    },
     {
       "id": "reuters-20261202T080647-SGT",
       "report_at": "2026-12-02T08:09:37+08:00",
