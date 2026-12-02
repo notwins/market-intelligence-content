@@ -7,6 +7,7 @@ from import_hourly_news import validate,merge,empty_feed
 from public_data_projection import private_url
 from verify_research_destinations import verify_staged
 from archive_navigation import NVDA_LAYMAN_EDITION, NVDA_TECHNICAL_EDITION, decorate, restore
+import bond_intel
 import read_ups
 
 BASE='https://notwins.github.io/market-intelligence-content/'
@@ -36,6 +37,7 @@ def preserve(repo,before,after):
 def validate_site(site):
     site=Path(site);feed=compile_feed(site)
     read_ups.collect(site)
+    bond_intel.validate_site(site)
     registered={r['id'] for r in feed['records']}
     if (site/'research').exists():
         require(all(p.is_dir() and p.name in registered for p in (site/'research').iterdir()),'Unregistered report destination')

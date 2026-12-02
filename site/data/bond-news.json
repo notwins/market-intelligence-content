@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": "news",
+  "checked_at": "2026-12-02T18:09:25+08:00",
+  "rows": [
+    {
+      "id": "bsm-rss544",
+      "date": "2026-12-01",
+      "title": "Aspial prices a S$36.5m addition to its 2030 notes",
+      "summary": "The additional tranche carries a 5.60% coupon and was priced at par. The exchange and additional tranche move funding out to 2030. For credit review, track cash conversion in the jewellery and pawnbroking businesses and funding needs in property.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/new-issue-aspial-corporation-upsizes-5-60-2030-sgd-note-alongside-exchange-offer-RSS544",
+      "verified_url": "https://links.sgx.com/1.0.0/corporate-announcements/38NOW6RMK68SDB5R/1cd16533e532711340a245391ba3f704996430e844a8adc41c488d5547a86eec"
+    },
+    {
+      "id": "bsm-rss543",
+      "date": "2026-11-30",
+      "title": "IOI Properties prices three-year SGD notes at 3.88%",
+      "summary": "Singapore subsidiary Progressive View priced S$200 million of notes. The borrower’s larger Singapore office portfolio makes debt and refinancing worth following. The 3.88% final coupon supersedes the 4% initial guidance in the article title.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/new-issue-ioi-properties-announces-new-3-year-sgd-senior-notes-at-ipg-of-4-RSS543",
+      "verified_url": "https://www.thestar.com.my/business/business-news/2026/11/30/ioi-properties-prices-s200mil-medium-term-notes-at-388"
+    },
+    {
+      "id": "bsm-rss542",
+      "date": "2026-11-30",
+      "title": "BNP Paribas credit after its third-quarter results",
+      "summary": "Bondsupermart looks at BNP’s capital buffer and what higher shareholder payouts could mean for creditors. Compare the senior and subordinated bonds separately because their claims and loss-absorption terms differ.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/bnp-credit-update-a-steady-credit-offering-quality-income-with-yields-of-up-to-8-RSS542"
+    },
+    {
+      "id": "bsm-rss539",
+      "date": "2026-11-25",
+      "title": "DBS, OCBC and UOB bond credit after 3Q26",
+      "summary": "Bondsupermart compares the three Singapore banks’ bond capital structures after their results. Compare covered, senior and Tier 2 issues within the same currency and maturity range before interpreting a yield gap.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/dbs-ocbc-and-uob-whose-bonds-come-out-ahead-after-3q2026-RSS539"
+    }
+  ]
+}
