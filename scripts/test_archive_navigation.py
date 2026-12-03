@@ -1,6 +1,8 @@
 import unittest
 
-from archive_navigation import NAVIGATION, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate, restore
+from archive_navigation import (
+    NAVIGATION, NVDA_ACCUMULATOR_ENTRY, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate, restore,
+)
 
 
 class ArchiveNavigationTests(unittest.TestCase):
@@ -41,3 +43,12 @@ class ArchiveNavigationTests(unittest.TestCase):
         self.assertNotIn(USD_ILLUSTRATED_ENTRY, decorate(original))
         with self.assertRaises(ValueError):
             restore(published.replace(USD_ILLUSTRATED_ENTRY, b'', 1) + USD_ILLUSTRATED_ENTRY)
+
+    def test_accumulator_v2_entry_restores_the_exact_original(self):
+        original = b'<head><title>NVDA accumulator</title></head><main id="paths">Scenarios</main>'
+        published = decorate(original, nvda_accumulator_entry=True)
+        self.assertIn(NVDA_ACCUMULATOR_ENTRY + NAVIGATION, published)
+        self.assertEqual(restore(published), original)
+        self.assertNotIn(NVDA_ACCUMULATOR_ENTRY, decorate(original))
+        with self.assertRaises(ValueError):
+            restore(published.replace(NVDA_ACCUMULATOR_ENTRY, b'', 1) + NVDA_ACCUMULATOR_ENTRY)
