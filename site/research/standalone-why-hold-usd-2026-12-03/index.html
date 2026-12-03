@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en-SG"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Five plain-English stories about USD and SGD, MAS reserve losses, NIRC, CPF and GIC, and how to test the extra yield on a USD bond.">
+<meta property="og:type" content="article">
+<title>Why hold USD? Five Singapore stories, from JB receipts to bond coupons</title>
+<style>
+:root{--canvas:#FEFDFB;--card:#FFFFFF;--panel:#F4F5F1;--focus:#EBF4F6;--border:#D8E9EE;--ink:#222D31;--sub:#45535A;--accent:#007190;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--canvas);color:var(--ink);font:1.04rem/1.65 system-ui,sans-serif}
+main{width:min(100% - 2rem,1000px);margin:1.4rem auto 3rem}
+a{color:var(--accent);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero,.story,.bibliography{background:var(--card);border:1px solid var(--border);border-radius:1.15rem;padding:clamp(1rem,4vw,2.8rem);margin:1rem 0}
+.hero{background:var(--panel);border-top:.32rem solid var(--accent)}
+.crumbs{font-size:.91rem;color:var(--sub)}
+h1,h2,h3,p{margin:0 0 .7rem}
+h1,h2{font-family:Georgia,serif;font-weight:700;line-height:1.12}
+h1{font-size:clamp(2.4rem,6.7vw,4.5rem);letter-spacing:-.035em;max-width:18ch}
+h2{font-size:clamp(1.8rem,4vw,2.65rem);letter-spacing:-.018em}
+h3{font-size:1.1rem;line-height:1.34}
+.lead{font-size:1.15rem;max-width:64ch}
+.cutoff,.notes,.sources,footer{font-size:.91rem;color:var(--sub)}
+.story>p:not(.sources),.story>.money-note{max-width:72ch}
+.story-nav ol{display:flex;flex-wrap:wrap;gap:.45rem 1.45rem;padding-left:1.4rem;margin:.6rem 0 0}
+.story-nav a{display:inline-block;padding:.18rem .1rem}
+.takeaway{font-weight:700}
+.scene{font-weight:650}
+.money-note{padding:.8rem .95rem;background:var(--focus);border-left:.28rem solid var(--accent);margin:1rem 0;border-radius:0 .55rem .55rem 0}
+.money-note p:last-child,.notes p:last-child{margin-bottom:0}
+.exhibit{background:var(--panel);border:1px solid var(--border);border-radius:.85rem;padding:clamp(.8rem,2.5vw,1.4rem);margin:1.25rem 0}
+.notes{margin-top:.8rem}
+.notes p{margin-bottom:.22rem}
+.table-wrap{max-width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;font-size:.96rem}
+th,td{padding:.52rem .5rem;border-bottom:1px solid var(--border);vertical-align:top}
+thead{background:var(--focus)}
+tbody th{font-weight:630}
+.amount-bars{list-style:none;padding:0;margin:.7rem 0;display:grid;gap:.65rem}
+.amount-bars li{display:grid;grid-template-columns:minmax(8rem,1.1fr) minmax(5rem,1fr) minmax(11rem,auto);align-items:center;gap:.55rem}
+.bar-track{display:block;background:var(--border);border-radius:.22rem;overflow:hidden;min-height:.62rem}
+.bar-fill{display:block;width:calc(var(--value) * 1%);height:.62rem;background:var(--accent)}
+.bar-fill.alt{background:var(--sub)}
+.bibliography ol{padding-left:1.45em}
+.bibliography li{margin-bottom:.38rem}
+footer{padding:0 .5rem}
+@media(max-width:570px){main{width:calc(100% - 1.1rem)}.amount-bars li{grid-template-columns:minmax(0,1fr) auto}.amount-bars .bar-track{grid-row:2;grid-column:1/-1}.amount-bars strong{grid-column:2;grid-row:1;font-size:.88rem}th,td{padding:.46rem .33rem}.hero,.story,.bibliography{border-radius:.78rem}}
+@media print{.hero,.story,.bibliography,.exhibit{background:white;color:black}.story{break-inside:auto}.exhibit{break-inside:avoid}.story-nav,.crumbs{display:none}}
+</style>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-008",
+  "route_rationale": "The primary question is how to compare SGD and USD fixed-income investments for a Singapore investor.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-03T17:06:11+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "takeaway-1",
+    "takeaway-2",
+    "takeaway-3",
+    "takeaway-4",
+    "takeaway-5"
+  ],
+  "source_ids": [
+    "ref-policy",
+    "ref-weights",
+    "ref-trade",
+    "ref-tax23",
+    "ref-tax26",
+    "ref-mas22",
+    "ref-mas23",
+    "ref-mas26",
+    "ref-temasek",
+    "ref-nirc",
+    "ref-gic",
+    "ref-cpf_link",
+    "ref-cpf_rate",
+    "ref-fx",
+    "ref-bonds",
+    "ref-risk",
+    "ref-usd",
+    "source-mas-losses",
+    "source-sgd-returns",
+    "source-tax-mix",
+    "source-same-issuer"
+  ],
+  "limitations_id": "report-limitations",
+  "semantic_tags": [
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.monetary_authority_of_singapore",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0F766E",
+      "dark": "#5EEAD4",
+      "lightChip": "#F0FDFA",
+      "darkChip": "#042F2E"
+    },
+    {
+      "id": "institution.gic",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.temasek",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.fixed_income_bonds",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.temasek",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "mas-losses",
+      "kind": "table",
+      "title_id": "mas-losses-title",
+      "date_id": "mas-losses-date",
+      "units_id": "mas-losses-units",
+      "instrument_id": "mas-losses-instrument",
+      "finding_id": "mas-losses-finding",
+      "how_to_read_id": "mas-losses-how",
+      "limitations_id": "mas-losses-limits",
+      "source_id": "source-mas-losses"
+    },
+    {
+      "id": "sgd-returns",
+      "kind": "table",
+      "title_id": "sgd-returns-title",
+      "date_id": "sgd-returns-date",
+      "units_id": "sgd-returns-units",
+      "instrument_id": "sgd-returns-instrument",
+      "finding_id": "sgd-returns-finding",
+      "how_to_read_id": "sgd-returns-how",
+      "limitations_id": "sgd-returns-limits",
+      "source_id": "source-sgd-returns"
+    },
+    {
+      "id": "tax-mix",
+      "kind": "chart",
+      "title_id": "tax-mix-title",
+      "date_id": "tax-mix-date",
+      "units_id": "tax-mix-units",
+      "instrument_id": "tax-mix-instrument",
+      "finding_id": "tax-mix-finding",
+      "how_to_read_id": "tax-mix-how",
+      "limitations_id": "tax-mix-limits",
+      "source_id": "source-tax-mix"
+    },
+    {
+      "id": "same-issuer",
+      "kind": "table",
+      "title_id": "same-issuer-title",
+      "date_id": "same-issuer-date",
+      "units_id": "same-issuer-units",
+      "instrument_id": "same-issuer-instrument",
+      "finding_id": "same-issuer-finding",
+      "how_to_read_id": "same-issuer-how",
+      "limitations_id": "same-issuer-limits",
+      "source_id": "source-same-issuer"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Five editorial sections use research exhibits with their own data, sources and findings.",
+  "editorial_review": {
+    "reviewer": "Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body>
+<main>
+<header class="hero">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://notwins.github.io/market-intelligence-hub/market-understanding/">My Blog</a> / Research</nav>
+<h1 id="report-title">Why hold USD? Five Singapore stories, from JB receipts to bond coupons</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="geo.singapore" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a><a id="mih-auto-tag-2" data-mih-semantic="institution.monetary_authority_of_singapore" class="mih-colour-chip" style="--tag-text:#0F766E;--tag-bg:#F0FDFA;--tag-dark-text:#5EEAD4;--tag-dark-bg:#042F2E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Monetary%20Authority%20of%20Singapore%22">Monetary Authority of Singapore</a><a id="mih-auto-tag-3" data-mih-semantic="institution.gic" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22GIC%22">GIC</a><a id="mih-auto-tag-4" data-mih-semantic="institution.temasek" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Temasek%22">Temasek</a><a id="mih-auto-tag-5" data-mih-semantic="asset.fixed_income_bonds" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Fixed%20income%20%2F%20bonds%22">Fixed income / bonds</a></div>
+<p class="lead">A stronger Singapore dollar can save you money at a Johor checkout, squeeze an exporter’s margin and change what your US bond earns in SGD. Here’s what those effects have to do with each other, in five short stories.</p>
+<p class="cutoff" id="research-cutoff">Research checked on <time datetime="2026-12-03T17:06:11+08:00">2026-12-03T17:06:11+08:00</time></p>
+<nav class="story-nav" aria-label="Jump to a story"><ol>
+  <li><a href="#receipt">The JB receipt</a></li>
+  <li><a href="#reservations">Reserve judgment</a></li>
+  <li><a href="#budget">The Budget envelope</a></li>
+  <li><a href="#cpf">The CPF photo album</a></li>
+  <li><a href="#bonds">Both sides of the bond</a></li>
+</ol></nav>
+</header>
+
+<section class="story" id="receipt" aria-labelledby="receipt-title">
+<h2 id="receipt-title">1. Ringgit and run</h2>
+<p class="scene">At a JB supermarket, a RM105 basket gets cheaper without a single price sticker changing. The cashier has nothing to do with the discount. The exchange rate just went shopping.</p>
+<p>At <strong>RM3.00 per S$1</strong>, the basket costs <strong>S$35</strong>. At <strong>RM3.50</strong>, it costs <strong>S$30</strong>. That S$5 saving is real. For a <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a> supplier invoicing in USD and paying salaries and rent in SGD, the arithmetic can run the other way. If USD falls 1% against SGD, an unhedged USD invoice converts into 1% fewer Singapore dollars at the same invoice amount. A business paying USD for inputs or debt can benefit from the same move.</p>
+<p id="takeaway-1" class="takeaway">The exchange rate can help shoppers and importers while squeezing some exporters. Corporate tax matters to the Budget, and the economy-wide effect depends on which businesses gain, which lose and what is taxable.</p>
+
+    <figure class="exhibit" id="tax-mix" data-mih-visual>
+      <figcaption><h3 id="tax-mix-title">Corporate income tax is a larger revenue line</h3><p id="tax-mix-finding">Corporate income tax raised more than personal income tax in the audited year.</p></figcaption>
+      
+      <ul class="amount-bars">
+        <li><span>Corporate income tax</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:100"></span></span><strong>S$34,432,183,115.06</strong></li>
+        <li><span>Personal income tax</span><span class="bar-track" aria-hidden="true"><span class="bar-fill alt" style="--value:60.617"></span></span><strong>S$20,871,858,089.66</strong></li>
+      </ul>
+      <div class="notes">
+        <p id="tax-mix-how">Bars share a zero baseline and show the relative size of the receipts. The labels give the exact values.</p>
+        <p><span id="tax-mix-instrument">Government corporate and personal income tax receipts</span> · <span id="tax-mix-date">Singapore FY2025/26, ended 31 March 2026</span> · <span id="tax-mix-units">S$ as audited</span></p>
+        <p id="tax-mix-limits">The comparison measures fiscal scale. It does not estimate the effect of a change in FX on receipts.</p>
+        <a id="source-tax-mix" href="https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17">Accountant-General’s Department · Government Financial Statements FY2025/26</a>
+      </div>
+    </figure>
+<div class="money-note"><p><strong>What MAS watches.</strong> Singapore manages the S$NEER, an index of the Singapore dollar against a trade-weighted basket. MAS keeps the basket’s membership and weights private. Global use of the USD tells us why the pair matters, while the exact USD weight in this policy basket remains undisclosed. A big move against the ringgit or US dollar alone tells us only part of what happened to the basket.</p></div>
+<p class="sources"><a href="#ref-policy">MAS</a> · <a href="#ref-weights">MAS</a> · <a href="#ref-trade">MAS</a> · <a href="#ref-usd">Federal Reserve</a></p>
+</section>
+
+<section class="story" id="reservations" aria-labelledby="reservations-title">
+<h2 id="reservations-title">2. MAS had some reservations</h2>
+<p class="scene">Imagine a foreign-currency account with the same amount of USD on Monday and Tuesday. The SGD value on the screen can still shrink. The dollars stayed put. The measuring tape moved.</p>
+<p>MAS holds official foreign reserves across currencies and reports in SGD. If USD drops <strong>1%</strong> against SGD, each <strong>S$100</strong> of unchanged, unhedged net USD exposure translates into <strong>S$99</strong>, all else equal. Other currencies, liabilities, hedging and asset-price moves change the actual outcome. The available disclosures don’t support a single dollar-loss estimate for MAS from a bilateral 1% shock.</p>
+
+    <figure class="exhibit" id="mas-losses" data-mih-visual>
+      <figcaption><h3 id="mas-losses-title">The losses made headlines. FX was one part of the accounts.</h3><p id="mas-losses-finding">In FY2025/26, MAS still made a profit despite a negative currency translation effect.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="MAS net results and FX translation"><table><thead><tr><th scope="col">Financial year</th><th scope="col">Reported net result</th><th scope="col">Currency translation effect</th></tr></thead><tbody><tr><th scope="row">FY2021/22</th><td>−S$7.4bn</td><td>−S$8.7bn</td></tr><tr><th scope="row">FY2022/23</th><td>−S$30.8bn</td><td>−S$21.4bn</td></tr><tr><th scope="row">FY2025/26</th><td>+S$20.0bn</td><td>−S$16.4bn</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="mas-losses-how">Read each row across. The net result also reflects investment performance and operating expenses.</p>
+        <p><span id="mas-losses-instrument">MAS financial results</span> · <span id="mas-losses-date">Years ended 31 March 2022, 2023 and 2026</span> · <span id="mas-losses-units">S$ billion as published</span></p>
+        <p id="mas-losses-limits">Translation covers multiple currencies and does not measure realised cash losses or isolate USD.</p>
+        <a id="source-mas-losses" href="https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023">MAS · FY2022/23 annual report remarks, via BIS</a>
+      </div>
+    </figure>
+<p id="takeaway-2" class="takeaway">In FY2022/23, MAS’s S$30.8 billion net loss included a S$21.4 billion currency translation hit. A stronger SGD against several reserve currencies and higher money-market expenses both mattered.</p>
+<p><strong>The tax comparison.</strong> That year Singapore collected <strong>S$23,071,841,428.40</strong> in corporate income tax and <strong>S$15,524,191,569.04</strong> in personal income tax, for <strong>S$38,596,032,997.44</strong> combined. The MAS loss exceeded either line on its own. The combined figure was larger. This is a comparison of scale across two different accounts.</p>
+<p><strong><a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="institution.temasek" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Temasek%22">Temasek</a> had the same translation problem in a different portfolio.</strong> In FY2025/26 its one-year shareholder return was <strong>10.5% in SGD</strong> and <strong>12.9% at constant exchange rates</strong>, a difference of <strong>2.4 percentage points</strong> on the published figures. The effect covered several foreign currencies. At GIC, where headline nominal performance is published in USD, converting the return into SGD gives an SGD reporting equivalent. This conversion alone reveals no net USD position.</p>
+<p class="sources"><a href="#ref-mas22">MOF (22)</a> · <a href="#ref-mas23">MAS (23)</a> · <a href="#ref-mas26">MAS (26)</a> · <a href="#ref-tax23">Accountant-General’s Department (23)</a> · <a href="#ref-temasek">Temasek Review 2026</a> · <a href="#ref-gic">GIC</a></p>
+</section>
+
+<section class="story" id="budget" aria-labelledby="budget-title">
+<h2 id="budget-title">3. Don’t spend it all in one fiscal place</h2>
+<p class="scene">Imagine using a good year’s bonus to set the grocery budget for every year. You’d be eating steak in a boom and explaining to the family why the menu suddenly says instant noodles.</p>
+<p>Singapore’s <strong>Net Investment Returns Contribution (NIRC)</strong> lets the Government spend up to <strong>50%</strong> of expected long-term returns after inflation, including capital gains, on the relevant net assets invested by GIC, MAS and Temasek. It also includes up to <strong>50%</strong> of net investment income from the remaining past reserves. Government liabilities such as SGS and SSGS enter the relevant net-asset calculation.</p>
+<p id="takeaway-3" class="takeaway">A large FX hit shows up in MAS’s accounts immediately. NIRC uses long-term expected rates to avoid making the Budget move with that year’s reported result.</p>
+<p>At the end of the FY2021/22 loss, MOF said the loss did not affect the Net Investment Returns available to the Government for that Budget. MAS’s separate contribution to the Consolidated Fund has its own smoothing arrangements. In FY2025/26 the audited NIRC was <strong>S$27,522,875,864.50</strong>. A lasting change in the relevant net asset base or expected long-term returns can matter over time.</p>
+<p class="sources"><a href="#ref-nirc">MOF</a> · <a href="#ref-mas22">MOF (22)</a> · <a href="#ref-tax26">Accountant-General’s Department (26)</a></p>
+</section>
+
+<section class="story" id="cpf" aria-labelledby="cpf-title">
+<h2 id="cpf-title">4. GIC’s passport and CPF’s pay slip</h2>
+<p class="scene">Think of GIC’s performance report as a passport with years of stamps. Your CPF statement is closer to a pay slip. You can read both without expecting the numbers to match.</p>
+<p>CPF Board invests CPF savings in government-guaranteed Special Singapore Government Securities. The Government pools their proceeds with its other assets and invests through GIC. Government payments on those securities follow CPF rates, independently of GIC’s results. The CPF Ordinary Account base rate for October to December 2026 is <strong>2.5% in SGD</strong>.</p>
+<p>GIC’s global portfolio returned <strong>5.6% a year in nominal USD</strong> over the 20 years to 31 March 2026, or <strong>3.4% a year after global inflation</strong>. USD is the reporting unit for the nominal figure. The underlying assets span markets and currencies.</p>
+<p id="takeaway-4" class="takeaway">Yes, USD can fall by 1% a year on average. Federal Reserve data show US$1 went from S$1.6157 on 31 March 2006 to S$1.2893 on 31 March 2026, a compounded decline of more than 1% a year over those endpoints.</p>
+<p>The path can rise or fall in any individual year. Exchange rates can change as relative interest rates, economic conditions and global demand for USD change. For a one-year example, a 5.6% USD return with a 1% fall in USD gives <strong>(1.056 × 0.99 − 1) × 100 = 4.544% in SGD</strong>, before costs.</p>
+
+    <figure class="exhibit" id="sgd-returns" data-mih-visual>
+      <figcaption><h3 id="sgd-returns-title">The same USD return can tell two different stories in SGD</h3><p id="sgd-returns-finding">At 1% USD depreciation, the illustration returns 4.544% in SGD. At 3%, it returns 2.432%.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="SGD returns under different USD declines"><table><thead><tr><th scope="col">USD weakens</th><th scope="col">SGD equivalent</th><th scope="col">Vs 2.5% OA</th></tr></thead><tbody><tr><th scope="row">0%</th><td>5.600%</td><td>Above</td></tr><tr><th scope="row">1%</th><td>4.544%</td><td>Above</td></tr><tr><th scope="row">2%</th><td>3.488%</td><td>Above</td></tr><tr><th scope="row">3%</th><td>2.432%</td><td>Below</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="sgd-returns-how">Move down the rows to see how weakening USD changes the SGD equivalent of a fixed 5.6% USD return.</p>
+        <p><span id="sgd-returns-instrument">USD return sensitivity and CPF OA base-rate reference</span> · <span id="sgd-returns-date">GIC 20 years ended 31 March 2026; CPF rate for October–December 2026</span> · <span id="sgd-returns-units">Annual percentages</span></p>
+        <p id="sgd-returns-limits">Each row is a calculation before costs. GIC’s published portfolio return is historical and CPF OA is a household reference.</p>
+        <a id="source-sgd-returns" href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC · Management of the Government’s Portfolio FY2025/26</a>
+      </div>
+    </figure>
+<p class="sources"><a href="#ref-cpf_link">MOF</a> · <a href="#ref-cpf_rate">CPF Board</a> · <a href="#ref-gic">GIC</a> · <a href="#ref-fx">Federal Reserve via FRED</a></p>
+</section>
+
+<section class="story" id="bonds" aria-labelledby="bonds-title">
+<h2 id="bonds-title">5. Bond. Currency bond.</h2>
+<p class="scene">Two Temasek bonds walk into a café. One orders in US dollars, the other in Singapore dollars. The same issuer picks up both tabs. Your SGD bank account still wants to see both receipts.</p>
+<p>The USD market gives Singapore investors a broader choice of US Treasuries and corporate bonds across issuers and maturities. Each investment still has its own credit, interest-rate and liquidity exposure. Temasek Financial (I) offers a useful same-issuer example with two fixed-rate bonds maturing within weeks of each other in 2039.</p>
+
+    <figure class="exhibit" id="same-issuer" data-mih-visual>
+      <figcaption><h3 id="same-issuer-title">Two Temasek 2039 bonds, two currencies</h3><p id="same-issuer-finding">The USD and SGD bonds let you compare the same issuer with maturities close together.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="USD and SGD Temasek bond terms"><table><thead><tr><th scope="col">Currency</th><th scope="col">Coupon</th><th scope="col">Maturity</th></tr></thead><tbody><tr><th scope="row">USD</th><td>5.375%</td><td>23 Nov 2039</td></tr><tr><th scope="row">SGD</th><td>4.200%</td><td>7 Dec 2039</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="same-issuer-how">The coupon tells you how interest is calculated. Compare the yield from the purchase price and the cash flows converted into SGD.</p>
+        <p><span id="same-issuer-instrument">Temasek Financial (I) Limited fixed-rate bonds</span> · <span id="same-issuer-date">Contractual maturities shown</span> · <span id="same-issuer-units">Coupon per annum in the bond currency</span></p>
+        <p id="same-issuer-limits">Coupon is not yield. Market prices, FX, liquidity, fees and cash-flow timing can change the comparison.</p>
+        <a id="source-same-issuer" href="https://www.temasek.com.sg/en/our-financials/temasek-bonds/overview-of-temasek-bonds">Temasek · Outstanding bond series and contract terms</a>
+      </div>
+    </figure>
+<p id="takeaway-5" class="takeaway">The trade is worth comparing when the extra USD yield survives a plausible FX decline and still gives you enough compensation for the risks.</p>
+<div class="money-note">
+<p><strong>Run the comparison in SGD.</strong> Match the horizon and credit quality. Ask for the total purchase cost and current yield, when each coupon is paid, and the FX cost on entry and exit. Compare the SGD cash flows under several exchange-rate paths and look at what happens if you need to sell early.</p>
+<p>For a simplified single-period cash flow, the break-even USD decline equals <strong>1 − (1 + comparable SGD return) ÷ (1 + USD return)</strong>. For a coupon bond, apply FX and costs to each cash flow. A bond’s stated coupon alone cannot supply either return input.</p>
+</div>
+<p>For SGD spending needs, match assets to those SGD commitments first. Where a longer-term allocation or future USD expense leaves room for USD exposure, Treasuries and investment-grade bonds are starting points for comparison. For any other USD product, check what drives the payoff, whether principal is at risk and how you can exit.</p>
+<p class="sources"><a href="#ref-bonds">Temasek</a> · <a href="#ref-risk">MoneySense</a> · <a href="#ref-usd">Federal Reserve</a></p>
+</section>
+
+<section class="bibliography" aria-labelledby="source-title">
+<h2 id="source-title">Sources and methods</h2>
+<p id="report-limitations">The shopping scenes are illustrations. Financial figures use the dated primary sources below. FX examples hold other variables constant and exclude transaction costs unless specified. Historical returns are not projections. The bond table describes security terms and contains no executable prices.</p>
+<ol><li><a id="ref-policy" href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-2">MAS · Singapore’s monetary policy and currency basket</a></li><li><a id="ref-weights" href="https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/singapores-monetary-policy-framework/faqs/mp_faqs.pdf#page=23">MAS · Monetary policy FAQ, including basket disclosure</a></li><li><a id="ref-trade" href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-5">MAS · Trade competitiveness and imported costs</a></li><li><a id="ref-tax23" href="https://isomer-user-content.by.gov.sg/368/04fa5032-7788-4472-aca4-d2b2b46f19e4/fy2022_government_financial_statements.pdf#page=16">Accountant-General’s Department · Government Financial Statements FY2022/23</a></li><li><a id="ref-tax26" href="https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17">Accountant-General’s Department · Government Financial Statements FY2025/26</a></li><li><a id="ref-mas22" href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-monetary-authority-of-singapore-s-7-4-billion-loss-on-government-budget/">MOF · Parliamentary reply on MAS’s FY2021/22 loss</a></li><li><a id="ref-mas23" href="https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023">MAS · FY2022/23 annual report remarks, via BIS</a></li><li><a id="ref-mas26" href="https://www.mas.gov.sg/news/speeches/2026/md-remarks-for-mas-ar-2025-2026/">MAS · FY2025/26 financial results and reserve translation</a></li><li><a id="ref-temasek" href="https://www.temasekreview.com.sg/performance-and-portfolio.html">Temasek Review 2026 · Portfolio and currency effects</a></li><li><a id="ref-nirc" href="https://www.mof.gov.sg/policies/reserves/net-investment-returns-contribution/">MOF · Net Investment Returns Contribution framework</a></li><li><a id="ref-gic" href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC · Management of the Government’s Portfolio FY2025/26</a></li><li><a id="ref-cpf_link" href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-increased-volatility-in-gic-s-returns-on-interest-rates-of-special-singapore-government-securities/">MOF · How CPF government securities and GIC are linked</a></li><li><a id="ref-cpf_rate" href="https://www.cpf.gov.sg/service/article/what-are-the-cpf-interest-rates">CPF Board · CPF base interest rates, October to December 2026</a></li><li><a id="ref-fx" href="https://fred.stlouisfed.org/data/DEXSIUS">Federal Reserve via FRED · SGD per USD daily history, DEXSIUS</a></li><li><a id="ref-bonds" href="https://www.temasek.com.sg/en/our-financials/temasek-bonds/overview-of-temasek-bonds">Temasek · Outstanding bond series and contract terms</a></li><li><a id="ref-risk" href="https://www.moneysense.gov.sg/understanding-bonds/">MoneySense · Bond yields, credit risk and early-sale risk</a></li><li><a id="ref-usd" href="https://www.federalreserve.gov/econres/notes/feds-notes/fifth-conference-on-the-international-roles-of-the-u-s-dollar-stablecoins-digital-payments-and-the-ir-of-the-usd-20260716.html">Federal Reserve · The USD’s international role and market depth</a></li></ol>
+</section>
+<footer><p>Market Intelligence Hub · Research for general information. This article does not provide personal investment advice.</p></footer>
+</main>
+</body></html>
