@@ -14,6 +14,16 @@ NVDA_LAYMAN_ENTRY = (
     'next.search=location.search;location.replace(next.href);'
     '})();</script>'
 ).encode('ascii')
+USD_STORIES_EDITION = 'standalone-why-hold-usd-2026-12-03'
+USD_ILLUSTRATED_EDITION = USD_STORIES_EDITION + '-r2'
+USD_ILLUSTRATED_ENTRY = (
+    '<script data-mih-illustrated-edition>(()=>{'
+    'if(new URLSearchParams(location.search).get("view")==="original")return;'
+    f'const next=new URL("../{USD_ILLUSTRATED_EDITION}/index.html",location.href);'
+    'next.search=location.search;next.hash=location.hash;location.replace(next.href);'
+    '})();</script>'
+    f'<noscript><meta http-equiv="refresh" content="0;url=../{USD_ILLUSTRATED_EDITION}/index.html"></noscript>'
+).encode('ascii')
 INSERT_BEFORE = (
     re.compile(rb'</head\s*>', re.IGNORECASE),
     re.compile(rb'</body\s*>', re.IGNORECASE),
@@ -21,10 +31,11 @@ INSERT_BEFORE = (
 )
 
 
-def decorate(original, *, nvda_layman_entry=False):
-    if NAVIGATION in original or NVDA_LAYMAN_ENTRY in original:
+def decorate(original, *, nvda_layman_entry=False, usd_illustrated_entry=False):
+    if any(tag in original for tag in (NAVIGATION, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY)):
         raise ValueError('Archive navigation is already present')
-    navigation = (NVDA_LAYMAN_ENTRY if nvda_layman_entry else b'') + NAVIGATION
+    entry = USD_ILLUSTRATED_ENTRY if usd_illustrated_entry else NVDA_LAYMAN_ENTRY if nvda_layman_entry else b''
+    navigation = entry + NAVIGATION
     for pattern in INSERT_BEFORE:
         tag = pattern.search(original)
         if tag:
@@ -37,8 +48,10 @@ def restore(deployed):
     if deployed.count(NAVIGATION) != 1:
         raise ValueError('Expected one shared archive navigation script')
     layman_entry = NVDA_LAYMAN_ENTRY in deployed
-    navigation = (NVDA_LAYMAN_ENTRY if layman_entry else b'') + NAVIGATION
+    illustrated_entry = USD_ILLUSTRATED_ENTRY in deployed
+    entry = USD_ILLUSTRATED_ENTRY if illustrated_entry else NVDA_LAYMAN_ENTRY if layman_entry else b''
+    navigation = entry + NAVIGATION
     original = deployed.replace(navigation, b'', 1)
-    if decorate(original, nvda_layman_entry=layman_entry) != deployed:
+    if decorate(original, nvda_layman_entry=layman_entry, usd_illustrated_entry=illustrated_entry) != deployed:
         raise ValueError('Shared archive navigation script is out of position')
     return original

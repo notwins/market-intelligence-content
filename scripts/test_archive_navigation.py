@@ -1,6 +1,6 @@
 import unittest
 
-from archive_navigation import NAVIGATION, NVDA_LAYMAN_ENTRY, decorate, restore
+from archive_navigation import NAVIGATION, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate, restore
 
 
 class ArchiveNavigationTests(unittest.TestCase):
@@ -32,3 +32,12 @@ class ArchiveNavigationTests(unittest.TestCase):
         self.assertEqual(restore(published), original)
         with self.assertRaises(ValueError):
             restore(published.replace(NVDA_LAYMAN_ENTRY, b'', 1) + NVDA_LAYMAN_ENTRY)
+
+    def test_illustrated_blog_entry_preserves_archive_and_navigation(self):
+        original = b'<head></head><h1>Why hold USD?</h1>'
+        published = decorate(original, usd_illustrated_entry=True)
+        self.assertIn(USD_ILLUSTRATED_ENTRY + NAVIGATION, published)
+        self.assertEqual(restore(published), original)
+        self.assertNotIn(USD_ILLUSTRATED_ENTRY, decorate(original))
+        with self.assertRaises(ValueError):
+            restore(published.replace(USD_ILLUSTRATED_ENTRY, b'', 1) + USD_ILLUSTRATED_ENTRY)
