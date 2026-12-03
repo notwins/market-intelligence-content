@@ -1,7 +1,65 @@
 {
   "schema_version": 1,
-  "through": "2026-12-02T08:00:00+08:00",
+  "through": "2026-12-03T08:00:00+08:00",
   "entries": [
+    {
+      "id": "R-20261202-AI-CREDIT-SPREAD-DIVERGENCE",
+      "version": 1,
+      "headline": "AI credit selloff separates stronger borrowers from project financing",
+      "href": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "topic": "AI / credit / bonds / US / ORCL / CRWV / AVGO / CoreWeave / Oracle / Broadcom / Alphabet / Amazon / Meta / Microsoft / Artificial intelligence / Corporate bonds",
+      "cutoff": "2026-12-02T15:30:33+08:00",
+      "published": "2026-12-02T13:03+08:00",
+      "selected": "2026-12-02T20:00:00+08:00",
+      "reasons": [
+        "Watchlist · MSFT, GOOGL, AMZN",
+        "Company financing"
+      ],
+      "score": 16
+    },
+    {
+      "id": "R-20261202-OPENAI-SB-ENERGY-JALAPENO-FUNDING",
+      "version": 1,
+      "headline": "OpenAI reportedly discusses custom-chip deployment and high-cost data-centre borrowing",
+      "href": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "topic": "US / OpenAI / SB Energy / SoftBank / AVGO / NVDA_RELATED / credit / AI / Broadcom / Nvidia / Project finance / Artificial intelligence",
+      "cutoff": "2026-12-02T12:03:43+08:00",
+      "published": "2026-12-02T09:09+08:00",
+      "selected": "2026-12-02T20:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA, AVGO",
+        "Company financing"
+      ],
+      "score": 16
+    },
+    {
+      "id": "R-20261202-CHINA-NVDA-BUDGET-REALLOCATION",
+      "version": 1,
+      "headline": "Chinese technology groups reconsider 2027 Nvidia budgets",
+      "href": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "topic": "China / US / NVDA / Tencent / Alibaba / ByteDance / AI / export controls / Nvidia / Alibaba / Tencent / ByteDance / Semiconductors / Trade restrictions",
+      "cutoff": "2026-12-02T15:30:33+08:00",
+      "published": "2026-12-02T12:19+08:00",
+      "selected": "2026-12-02T20:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA, BABA"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261201-MARVELL-FY2028-GUIDANCE",
+      "version": 1,
+      "headline": "Marvell raises revenue outlook, but acquisition concerns weigh on shares",
+      "href": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+      "topic": "US / AI / Semiconductors / Marvell / MRVL / Lumentum / LITE / Nvidia / NVDA / Matt Murphy / Earnings outlook",
+      "cutoff": "2026-12-02T08:06:47+08:00",
+      "published": "2026-12-01",
+      "selected": "2026-12-02T20:00:00+08:00",
+      "reasons": [
+        "Watchlist · NVDA"
+      ],
+      "score": 8
+    },
     {
       "id": "R-20261201-ECB-OIL-SHOCK-BANK-CREDIT-LAG",
       "version": 1,
