@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPX floors and caps V2: What lower USD rates change</title>
+<meta name="description" content="How a fall in one-year USD rates changes a zero-premium SPX collar and a principal-protected payoff, with six historical option snapshots and 120 monthly Treasury yields.">
+<style>
+:root{color-scheme:light dark;--paper:#f1f5f9;--panel:#fff;--ink:#172554;--text:#334155;--muted:#475569;--line:#cbd5e1;--basin:#e8eef7;--rates:#1e40af;--put:#86198f;--bond:#166534;--risk:#b91c1c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.62 system-ui,sans-serif}header,main,footer{max-width:1080px;margin:auto;padding:24px clamp(16px,4vw,44px)}header{padding-top:clamp(25px,6vw,68px);padding-bottom:10px}h1,h2,h3,summary{color:var(--ink);line-height:1.18}h1{font-size:clamp(2.1rem,6vw,4rem);letter-spacing:-.045em;max-width:19ch;margin:.25em 0}h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 1rem}h3{font-size:1.12rem;margin:1.2rem 0 .6rem}p{max-width:80ch;margin:.75rem 0}a{color:var(--rates);text-underline-offset:.17em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--rates);outline-offset:4px}.meta{color:var(--muted);font-size:.9rem}.lede{font-size:clamp(1.05rem,2vw,1.25rem)}.taglist,.jump{display:flex;gap:.5rem .75rem;flex-wrap:wrap;padding:0;list-style:none}.taglist li{font-size:.84rem;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:.2rem .65rem}.us{color:var(--rates)}.bonds{color:var(--bond)}.options{color:var(--put)}.data-gap{color:var(--muted)}.jump{gap:.6rem 1.1rem;margin-top:1.3rem}.jump a{font-weight:650;font-size:.95rem}
+section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3.8vw,32px);margin:0 0 22px;scroll-margin-top:16px}.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:1.2rem 0 0}.highlights p{background:var(--basin);border-radius:10px;margin:0;padding:14px}.highlights b{display:block;color:var(--ink);font-size:1.3rem}.source,.subtle{color:var(--muted);font-size:.91rem}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;min-width:480px;font-size:.94rem}th,td{padding:.62rem .75rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}thead th{background:var(--basin);color:var(--ink)}tbody tr:last-child>*{border-bottom:0}.num{white-space:nowrap;font-variant-numeric:tabular-nums}.warn{color:var(--risk);font-weight:700}figure{margin:1rem 0 1.25rem}figcaption{margin:.5rem 0}figcaption p{margin:.35rem 0}details{margin:1rem 0}summary{cursor:pointer;font-weight:700}ol,ul{padding-left:1.35rem}li+li{margin-top:.35rem}.taglist li,.jump li{margin:0}
+.yield-chart{display:grid;grid-template-columns:3.3rem minmax(0,1fr);grid-template-rows:185px auto;column-gap:.45rem;margin:1.25rem 0 .5rem}.axis{display:flex;flex-direction:column;justify-content:space-between;text-align:right;font-size:.82rem;color:var(--muted)}.bars{grid-column:2;display:flex;position:relative;align-items:end;gap:1px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),var(--line) calc(25% - 1px),var(--line) 25%);height:100%}.bars span{height:calc(var(--yield) * 100% / 6);flex:1;min-width:0;background:var(--rates);opacity:.82}.x-axis{grid-column:2;display:flex;justify-content:space-between;color:var(--muted);font-size:.82rem}.formulas{background:var(--basin);border-radius:8px;padding:.75rem 1rem;margin:1rem 0}.formulas p{margin:.3rem 0}footer{padding-top:0}.paid{border-left:3px solid var(--put);padding-left:1rem}.table-notes p{margin:.28rem 0}
+@media(max-width:560px){.yield-chart{grid-template-rows:145px auto}.bars{gap:0}.bars span:nth-child(even){opacity:.62}}
+@media(prefers-color-scheme:dark){:root{--paper:#111827;--panel:#182235;--ink:#dbeafe;--text:#e2e8f0;--muted:#cbd5e1;--line:#52627a;--basin:#23344d;--rates:#bfdbfe;--put:#f0abfc;--bond:#86efac;--risk:#fca5a5}}
+@media print{:root{color-scheme:light;--paper:white;--panel:white;--text:#111;--ink:#111;--muted:#333;--line:#999;--basin:#eee;--rates:#222;--put:#222;--bond:#222;--risk:#111}header,main,footer{padding:0}nav{display:none}h2,h3{break-after:avoid}figure,table{break-inside:avoid}.bars span,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<header>
+<p class="meta">Market Intel · Research Explained · V2</p>
+<h1 id="research-title">SPX floors and caps V2: What lower USD rates change</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-2" data-mih-semantic="macro.treasury_yields_rates" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Treasury%20yields%20%2F%20rates%22">Treasury yields / rates</a><a id="mih-auto-tag-3" data-mih-semantic="asset.us_treasuries" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22US%20Treasuries%22">US Treasuries</a><a id="mih-auto-tag-4" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a><a id="mih-auto-tag-5" data-mih-semantic="event.buybacks_dividends" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">Buybacks / dividends</a></div>
+<p class="meta" id="research-cutoff">Research cutoff · <time datetime="2026-12-03T21:11:00+08:00">2026-12-03T21:11:00+08:00</time> (SGT)</p>
+<p class="lede" id="takeaway-1">If the 1-year U.S. Treasury yield falls from <strong>4.67% to 1.50%</strong>, a new one-year SPX payoff with a 0% gross floor can become harder to fund. A lower cap or an extra charge is plausible. The yield move alone cannot establish a <strong>6% cap</strong> or a <strong>3% fee</strong>.</p>
+<nav aria-label="Report sections"><ul class="jump">
+<li><a href="#structures">How protection is funded</a></li><li><a href="#fees">The 3% fee</a></li><li><a href="#historical-options">Historical option quotes</a></li><li><a href="#treasury-history">10-year rate history</a></li><li><a href="#model">Rate-only model</a></li><li><a href="#comparison">Dealer comparison</a></li><li><a href="#sources">Sources</a></li>
+</ul></nav>
+</header>
+<main>
+<section id="structures">
+<h2>Two ways to build a 0% floor</h2>
+<p><strong>Principal-protected payoff.</strong> A simplified one-year replication sets aside the present value of USD 100 owed at maturity, then buys an at-the-money SPX call and sells a higher-strike call. The lower the funding yield, the more capital the principal reserve needs and the less remains for the call spread. A real issuer uses its own funding curve, hedge prices and commercial terms. The principal promise depends on the issuer and the contract.</p>
+<p><strong>Zero-premium equity collar.</strong> Hold the equity exposure, buy an at-the-money put and sell an out-of-the-money call. The call premium funds some or all of the put. Holding spot, expected dividends, expiry and volatility fixed, lower rates make the put dearer and the call cheaper. To recover zero premium, the investor may need to sell a lower-strike call, accept a lower put strike or leave one of the terms fixed and pay a debit. <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="event.buybacks_dividends" class="mih-colour-term" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">Dividend</a> expectations, implied volatility skew and market spreads can change the result.</p>
+<div class="formulas">
+<p>Principal reserve per USD 100 due in one year = 100 ÷ (1 + annual effective funding rate).</p>
+<p>Option budget before costs = 100 − principal reserve.</p>
+<p>Conservative collar debit in index points = put ask − call bid. A negative debit is a quoted credit before trading costs.</p>
+</div>
+<div class="highlights">
+<p><b>USD 4.4616</b>Option budget per USD 100 at 4.67%*</p>
+<p><b>USD 1.4778</b>Option budget per USD 100 at 1.50%*</p>
+<p><b>USD 2.9838</b>Reduction in budget per USD 100*</p>
+</div>
+<p class="source">*Approximate model outputs. The rate fell by exactly 3.17 percentage points in this scenario. The budget change follows the discounting formula. The Treasury yield is a funding proxy here. Sources: <a href="https://fred.stlouisfed.org/series/DGS1">FRED 1-year Treasury yield</a>, <a href="https://www.optionseducation.org/advancedconcepts/rho">Options Industry Council on rho</a> and <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/structured">SEC and FINRA on principal-protected notes</a>.</p>
+<p class="subtle">Rate cuts can change an existing position’s interim market value and the terms available on a new issue or reset. A cap and floor already fixed in the contract follow its terms, including any reset or call provisions.</p>
+</section>
+<section id="fees">
+<h2>What a 3% charge does to the floor</h2>
+<p id="takeaway-2">A 9% gross cap with a flat 3% maturity deduction gives a <strong>−3% to +6% net range</strong>. A 6% gross cap with a 0% floor and no fee gives <strong>0% to +6% net</strong>. On the same maturity, credit terms and payout formula, the fee-free 6% cap pays more whenever SPX gains less than 9%. The two tie from a 9% SPX gain onward.</p>
+<figure id="fee-table" data-mih-visual="table">
+<figcaption>
+<h3 id="fee-table-title">Net returns under three fee conventions</h3>
+<p id="fee-table-date">Hypothetical one-year outcomes · 3 December 2026</p>
+<p id="fee-table-units">Percent of total initial USD cash paid</p>
+</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable net return comparison"><table>
+<thead><tr><th scope="col">SPX price return</th><th scope="col">6% cap<br>Fee-free</th><th scope="col">9% cap<br>USD 3 deducted at maturity</th><th scope="col">9% cap<br>USD 3 paid upfront on top</th></tr></thead>
+<tbody>
+<tr><th scope="row">−20%</th><td>0%</td><td class="warn">−3%</td><td>≈ −2.9126%</td></tr>
+<tr><th scope="row">0%</th><td>0%</td><td class="warn">−3%</td><td>≈ −2.9126%</td></tr>
+<tr><th scope="row">+3%</th><td>+3%</td><td>0%</td><td>0%</td></tr>
+<tr><th scope="row">+6%</th><td>+6%</td><td>+3%</td><td>≈ +2.9126%</td></tr>
+<tr><th scope="row">+9% or higher</th><td>+6%</td><td>+6%</td><td>≈ +5.8252%</td></tr>
+</tbody>
+</table></div>
+<div class="table-notes source">
+<p id="fee-table-instrument">Instrument · Hypothetical one-year USD SPX-linked payoff, 100% price participation within its floor and cap.</p>
+<p id="fee-table-read">Read across a row to see how different fee timing changes the return for the same SPX move.</p>
+<p id="fee-table-finding">A USD 3 upfront charge on top means USD 103 out and USD 100–109 back. The maximum net return is below 6%.</p>
+<p id="fee-table-limitations">Illustrative USD 100 face value, before tax, FX and any other charges. See the actual term sheet for fee timing, fee base and whether the fee reduces the protected amount.</p>
+<p id="fee-table-source">Source · Original payoff arithmetic and <a id="fee-table-source-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/structured">SEC and FINRA guidance on note fees and protection</a>.</p>
+</div>
+</figure>
+<p class="paid">If a fee is taken <em>out of</em> the USD 100 upfront and only USD 97 becomes protected notional, a 9% gross cap instead pays USD 97–105.73 at maturity. The net range is <strong>−3% to +5.73%</strong>. A deduction applied only to gains, with the 0% floor applied after the deduction, leaves a 0% to 6% range. If the charge is instead 3% of the credited gain, the maximum net return is 8.73%.</p>
+</section>
+<section id="historical-options">
+<h2>What the historical SPX quotes show</h2>
+<p id="takeaway-3">Across six observed month-ends in July–December 2022, the near-9% collar required a debit every time. The near-6% collar also required a debit in all six observations on the same buy-at-ask, sell-at-bid basis. These observations cover a rising-rate period.</p>
+<figure id="quotes-table" data-mih-visual="table">
+<figcaption>
+<h3 id="quotes-table-title">Near-one-year SPX structures at six 2022 month-ends</h3>
+<p id="quotes-table-date">29 July–30 December 2022 · six dates</p>
+<p id="quotes-table-units">Treasury yield in % p.a. · options and funding gaps in % of reference notional · tenor in calendar days · derived percentages shown to four decimals</p>
+</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable historical SPX collar and note results"><table>
+<thead><tr><th rowspan="2" scope="col">Quote date</th><th rowspan="2" scope="col">Days to expiry</th><th rowspan="2" scope="col">1Y UST</th><th colspan="3" scope="colgroup">Equity collar</th><th colspan="2" scope="colgroup">Protected payoff funding gap</th></tr>
+<tr><th scope="col">≈6% cap debit</th><th scope="col">≈9% cap debit</th><th scope="col">Highest listed cap covered by call bid</th><th scope="col">≈6% cap</th><th scope="col">≈9% cap</th></tr></thead>
+<tbody><tr><th class="num" scope="row">29 Jul 2022</th><td class="num">357</td><td class="num">2.98%</td><td class="num">1.7214%</td><td class="num">2.8037%</td><td class="num">2.8983%</td><td class="num">0.8513%</td><td class="num">1.9336%</td></tr><tr><th class="num" scope="row">31 Aug 2022</th><td class="num">352</td><td class="num">3.50%</td><td class="num">1.0670%</td><td class="num">2.2680%</td><td class="num">3.6662%</td><td class="num">0.2337%</td><td class="num">1.4347%</td></tr><tr><th class="num" scope="row">30 Sep 2022</th><td class="num">350</td><td class="num">4.05%</td><td class="num">0.3821%</td><td class="num">1.7012%</td><td class="num">4.5844%</td><td class="num">−0.2744%</td><td class="num">1.0448%</td></tr><tr><th class="num" scope="row">31 Oct 2022</th><td class="num">354</td><td class="num">4.66%</td><td class="num">0.0362%</td><td class="num">1.5418%</td><td class="num">5.2433%</td><td class="num">−1.1265%</td><td class="num">0.3792%</td></tr><tr><th class="num" scope="row">30 Nov 2022</th><td class="num">352</td><td class="num">4.74%</td><td class="num">0.1078%</td><td class="num">1.5857%</td><td class="num">5.3893%</td><td class="num">−0.8263%</td><td class="num">0.6516%</td></tr><tr><th class="num" scope="row">30 Dec 2022</th><td class="num">350</td><td class="num">4.73%</td><td class="num">0.3204%</td><td class="num">1.5679%</td><td class="num">5.4825%</td><td class="num">−1.0766%</td><td class="num">0.1709%</td></tr></tbody>
+</table></div>
+<div class="table-notes source">
+<p id="quotes-table-instrument">Instrument · European SPX cash-settled AM series. Each row uses the expiry nearest 365 days. Strikes are the nearest eligible listed values to 100%, 106% and 109% of the vendor’s closing SPX reference. The exact floor is therefore approximate.</p>
+<p id="quotes-table-read">Read across one date. The collar debit is put ask minus call bid. The funding gap is ATM call ask minus the higher call bid minus the Treasury-based option budget for the actual number of days to expiry. A negative gap means budget remained before issuer costs. The highest covered listed strike can generate a credit.</p>
+<p id="quotes-table-finding">The near-9% collar debits ran from approximately 1.5418% to 2.8037% of SPX spot. The highest listed cap that covered the put ranged from 2.8983% to 5.4825%. The near-9% protected structure had a positive funding gap on all six dates before dealer costs. The near-6% structure had budget left on four dates and a gap on two.</p>
+<p id="quotes-table-limitations">Used positive, uncrossed bids and asks with positive quoted sizes. The vendor archive lacks quote timestamps for these dates. The standing quotes may differ from a simultaneous fill. Rates, skew, spot and dividends all moved across the sample.</p>
+<p id="quotes-table-source">Sources · <a id="quotes-table-source-link" href="https://historicaldata.net/samples.html">HistoricalData.net end-of-day options sample</a> and <a href="https://fred.stlouisfed.org/series/DGS1">daily Treasury yields via FRED DGS1</a>. Derived combinations only.</p>
+</div>
+</figure>
+<p>For example, on 31 October 2022 the reference SPX close was 3,871.98. For the 20 October 2023 AM expiry, the 3,875 put ask was 311.9 points and the 4,225 call bid was 252.2. The 59.7-point debit was approximately 1.5418% of spot. The listed strikes implied a +0.0780% floor and a +9.1173% cap relative to that close.</p>
+<p>An independent Cboe end-of-day sample for 25 August 2023 falls outside the month-end series. With 357 days to expiry and the 1-year Treasury yield at 5.44%, the near-6% collar showed a 0.4131% credit, the near-9% collar a 0.9669% debit, and the highest covered listed cap was approximately +6.6797%. Sources: <a href="https://datashop.cboe.com/option-eod-summary">Cboe DataShop sample</a> and <a href="https://fred.stlouisfed.org/series/DGS1">FRED DGS1</a>.</p>
+<p>A Cboe legacy quote sample provides a separate low-rate comparison, just before the decade window. On 4 January 2016 the 1-year Treasury yield was 0.61%. Using a 382-day SPX AM expiry, the near-6% collar showed a debit of approximately 4.3922% and the near-9% collar a debit of 5.8629%. No listed call at a strike above spot had enough bid premium to cover the sampled near-ATM put. The older file gives last bids and asks without quote sizes. Sources: <a href="https://datashop.cboe.com/end-of-day-options-summary">Cboe Legacy Index Options EOD sample</a> and <a href="https://fred.stlouisfed.org/series/DGS1">FRED DGS1</a>.</p>
+<p id="research-limitations"><strong>Coverage.</strong> The study reviewed <strong>6 of the 120 target monthly option dates</strong>, plus two separate Cboe sample dates. The six monthly observations span 2022. No sample here quotes a 12-month collar at exactly the 1.50% rate scenario. Cboe DataShop offers the required historical chain fields from January 2012, and OptionMetrics also documents long-run data. The remaining <strong>114 monthly snapshots</strong> were unavailable for this edition. The Treasury history, model estimates and benchmark indices answer different questions from a strike-by-strike quote study.</p>
+<p>To test the decade consistently, take the final U.S. trading day of each month from December 2016 through November 2026. Use a single snapshot time (such as 15:45 ET), the closest same-settlement expiry within a declared 320–410 days-to-expiry window, and the contemporaneous SPX value. Filter crossed and zero-size quotes where size is available, record missing legs and the actual selected strikes, and compute the 100%/106% and 100%/109% debit at ask/bid and midpoint. For zero upfront debit, report the highest <em>listed</em> call strike whose bid covers the put ask. Compare rates on the quote date, and examine volatility skew and dividends alongside the yields before attributing any relationship to rates.</p>
+</section>
+<section id="treasury-history">
+<h2>The 1.50% rate regime occurred in 37 of 120 months</h2>
+<p>From December 2016 through November 2026, 37 monthly average 1-year <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="macro.treasury_yields_rates" class="mih-colour-term" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Treasury%20yields%20%2F%20rates%22">Treasury yields</a> were at or below 1.50%, 21 were at or above 4.67%, and 62 were between those levels. The lowest was 0.05% in May 2021 and the highest was 5.44% in September 2023.</p>
+<p>Using daily observations on the last common trading date of each month, the median Cboe 1-year expected SPX volatility was 25.30 in the 37 months at or below 1.50%, versus 20.485 in the 20 months at or above 4.67%. Volatility and rates differed across these groups, and VIX1Y describes broad expected volatility across strikes. A historical premium test still needs the specific <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">calls</a> and puts. Sources: <a href="https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX1Y_History.csv">Cboe VIX1Y history</a>, <a href="https://fred.stlouisfed.org/series/DGS1">FRED daily Treasury yields</a>.</p>
+<figure id="yield-figure" data-mih-visual="chart">
+<figcaption>
+<h3 id="yield-figure-title">Monthly U.S. Treasury 1-year constant-maturity yield</h3>
+<p id="yield-figure-date">December 2016–November 2026 · 120 monthly averages</p>
+<p id="yield-figure-units">Percent per annum</p>
+</figcaption>
+<div class="yield-chart" role="img" aria-label="120 monthly bars. Yields fell near zero in 2020 and 2021, exceeded five percent in 2023 and 2024, and were 4.52 percent in November 2026.">
+<div class="axis" aria-hidden="true"><span>6%</span><span>4.5%</span><span>3%</span><span>1.5%</span><span>0%</span></div>
+<div class="bars" aria-hidden="true"><span style="--yield:0.87" title="2016-12 · 0.87%"></span><span style="--yield:0.83" title="2017-01 · 0.83%"></span><span style="--yield:0.82" title="2017-02 · 0.82%"></span><span style="--yield:1.01" title="2017-03 · 1.01%"></span><span style="--yield:1.04" title="2017-04 · 1.04%"></span><span style="--yield:1.12" title="2017-05 · 1.12%"></span><span style="--yield:1.20" title="2017-06 · 1.20%"></span><span style="--yield:1.22" title="2017-07 · 1.22%"></span><span style="--yield:1.23" title="2017-08 · 1.23%"></span><span style="--yield:1.28" title="2017-09 · 1.28%"></span><span style="--yield:1.40" title="2017-10 · 1.40%"></span><span style="--yield:1.56" title="2017-11 · 1.56%"></span><span style="--yield:1.70" title="2017-12 · 1.70%"></span><span style="--yield:1.80" title="2018-01 · 1.80%"></span><span style="--yield:1.96" title="2018-02 · 1.96%"></span><span style="--yield:2.06" title="2018-03 · 2.06%"></span><span style="--yield:2.15" title="2018-04 · 2.15%"></span><span style="--yield:2.27" title="2018-05 · 2.27%"></span><span style="--yield:2.33" title="2018-06 · 2.33%"></span><span style="--yield:2.39" title="2018-07 · 2.39%"></span><span style="--yield:2.45" title="2018-08 · 2.45%"></span><span style="--yield:2.56" title="2018-09 · 2.56%"></span><span style="--yield:2.65" title="2018-10 · 2.65%"></span><span style="--yield:2.70" title="2018-11 · 2.70%"></span><span style="--yield:2.66" title="2018-12 · 2.66%"></span><span style="--yield:2.58" title="2019-01 · 2.58%"></span><span style="--yield:2.55" title="2019-02 · 2.55%"></span><span style="--yield:2.49" title="2019-03 · 2.49%"></span><span style="--yield:2.42" title="2019-04 · 2.42%"></span><span style="--yield:2.34" title="2019-05 · 2.34%"></span><span style="--yield:2.00" title="2019-06 · 2.00%"></span><span style="--yield:1.96" title="2019-07 · 1.96%"></span><span style="--yield:1.77" title="2019-08 · 1.77%"></span><span style="--yield:1.80" title="2019-09 · 1.80%"></span><span style="--yield:1.61" title="2019-10 · 1.61%"></span><span style="--yield:1.57" title="2019-11 · 1.57%"></span><span style="--yield:1.55" title="2019-12 · 1.55%"></span><span style="--yield:1.53" title="2020-01 · 1.53%"></span><span style="--yield:1.41" title="2020-02 · 1.41%"></span><span style="--yield:0.33" title="2020-03 · 0.33%"></span><span style="--yield:0.18" title="2020-04 · 0.18%"></span><span style="--yield:0.16" title="2020-05 · 0.16%"></span><span style="--yield:0.18" title="2020-06 · 0.18%"></span><span style="--yield:0.15" title="2020-07 · 0.15%"></span><span style="--yield:0.13" title="2020-08 · 0.13%"></span><span style="--yield:0.13" title="2020-09 · 0.13%"></span><span style="--yield:0.13" title="2020-10 · 0.13%"></span><span style="--yield:0.12" title="2020-11 · 0.12%"></span><span style="--yield:0.10" title="2020-12 · 0.10%"></span><span style="--yield:0.10" title="2021-01 · 0.10%"></span><span style="--yield:0.07" title="2021-02 · 0.07%"></span><span style="--yield:0.08" title="2021-03 · 0.08%"></span><span style="--yield:0.06" title="2021-04 · 0.06%"></span><span style="--yield:0.05" title="2021-05 · 0.05%"></span><span style="--yield:0.07" title="2021-06 · 0.07%"></span><span style="--yield:0.08" title="2021-07 · 0.08%"></span><span style="--yield:0.07" title="2021-08 · 0.07%"></span><span style="--yield:0.08" title="2021-09 · 0.08%"></span><span style="--yield:0.11" title="2021-10 · 0.11%"></span><span style="--yield:0.18" title="2021-11 · 0.18%"></span><span style="--yield:0.30" title="2021-12 · 0.30%"></span><span style="--yield:0.55" title="2022-01 · 0.55%"></span><span style="--yield:1.00" title="2022-02 · 1.00%"></span><span style="--yield:1.34" title="2022-03 · 1.34%"></span><span style="--yield:1.89" title="2022-04 · 1.89%"></span><span style="--yield:2.06" title="2022-05 · 2.06%"></span><span style="--yield:2.65" title="2022-06 · 2.65%"></span><span style="--yield:3.02" title="2022-07 · 3.02%"></span><span style="--yield:3.28" title="2022-08 · 3.28%"></span><span style="--yield:3.89" title="2022-09 · 3.89%"></span><span style="--yield:4.43" title="2022-10 · 4.43%"></span><span style="--yield:4.73" title="2022-11 · 4.73%"></span><span style="--yield:4.68" title="2022-12 · 4.68%"></span><span style="--yield:4.69" title="2023-01 · 4.69%"></span><span style="--yield:4.93" title="2023-02 · 4.93%"></span><span style="--yield:4.68" title="2023-03 · 4.68%"></span><span style="--yield:4.68" title="2023-04 · 4.68%"></span><span style="--yield:4.91" title="2023-05 · 4.91%"></span><span style="--yield:5.24" title="2023-06 · 5.24%"></span><span style="--yield:5.37" title="2023-07 · 5.37%"></span><span style="--yield:5.37" title="2023-08 · 5.37%"></span><span style="--yield:5.44" title="2023-09 · 5.44%"></span><span style="--yield:5.42" title="2023-10 · 5.42%"></span><span style="--yield:5.28" title="2023-11 · 5.28%"></span><span style="--yield:4.96" title="2023-12 · 4.96%"></span><span style="--yield:4.79" title="2024-01 · 4.79%"></span><span style="--yield:4.92" title="2024-02 · 4.92%"></span><span style="--yield:4.99" title="2024-03 · 4.99%"></span><span style="--yield:5.14" title="2024-04 · 5.14%"></span><span style="--yield:5.16" title="2024-05 · 5.16%"></span><span style="--yield:5.11" title="2024-06 · 5.11%"></span><span style="--yield:4.90" title="2024-07 · 4.90%"></span><span style="--yield:4.43" title="2024-08 · 4.43%"></span><span style="--yield:4.03" title="2024-09 · 4.03%"></span><span style="--yield:4.20" title="2024-10 · 4.20%"></span><span style="--yield:4.33" title="2024-11 · 4.33%"></span><span style="--yield:4.23" title="2024-12 · 4.23%"></span><span style="--yield:4.18" title="2025-01 · 4.18%"></span><span style="--yield:4.19" title="2025-02 · 4.19%"></span><span style="--yield:4.06" title="2025-03 · 4.06%"></span><span style="--yield:3.95" title="2025-04 · 3.95%"></span><span style="--yield:4.09" title="2025-05 · 4.09%"></span><span style="--yield:4.06" title="2025-06 · 4.06%"></span><span style="--yield:4.08" title="2025-07 · 4.08%"></span><span style="--yield:3.89" title="2025-08 · 3.89%"></span><span style="--yield:3.66" title="2025-09 · 3.66%"></span><span style="--yield:3.61" title="2025-10 · 3.61%"></span><span style="--yield:3.66" title="2025-11 · 3.66%"></span><span style="--yield:3.54" title="2025-12 · 3.54%"></span><span style="--yield:3.51" title="2026-01 · 3.51%"></span><span style="--yield:3.48" title="2026-02 · 3.48%"></span><span style="--yield:3.67" title="2026-03 · 3.67%"></span><span style="--yield:3.69" title="2026-04 · 3.69%"></span><span style="--yield:3.79" title="2026-05 · 3.79%"></span><span style="--yield:3.91" title="2026-06 · 3.91%"></span><span style="--yield:4.05" title="2026-07 · 4.05%"></span><span style="--yield:4.03" title="2026-08 · 4.03%"></span><span style="--yield:4.37" title="2026-09 · 4.37%"></span><span style="--yield:4.46" title="2026-10 · 4.46%"></span><span style="--yield:4.52" title="2026-11 · 4.52%"></span></div>
+<div class="x-axis" aria-hidden="true"><span>Dec 2016</span><span>Dec 2021</span><span>Nov 2026</span></div>
+</div>
+<div class="table-notes source">
+<p id="yield-figure-instrument">Instrument · 1-year U.S. Treasury constant-maturity yield.</p>
+<p id="yield-figure-read">Each bar represents one month. Its height shows the average of that month’s business-day yields.</p>
+<p id="yield-figure-finding">May 2021 was the low at 0.05% and September 2023 was the high at 5.44%.</p>
+<p id="yield-figure-limitations">The rate series measures Treasury yields. Dealer funding and collar premiums require separate observations.</p>
+<p id="yield-figure-source">Source · <a id="yield-figure-source-link" href="https://fred.stlouisfed.org/data/GS1">Federal Reserve Board H.15, via FRED series GS1</a>.</p>
+</div>
+<details>
+<summary>View annual ranges and monthly counts</summary>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable Treasury rate counts"><table>
+<thead><tr><th scope="col">Year</th><th scope="col">Months</th><th scope="col">Low</th><th scope="col">High</th><th scope="col">Months ≤1.50%</th><th scope="col">Months ≥4.67%</th></tr></thead>
+<tbody><tr><th scope="row">2016</th><td>1</td><td>0.87%</td><td>0.87%</td><td>1</td><td>0</td></tr><tr><th scope="row">2017</th><td>12</td><td>0.82%</td><td>1.70%</td><td>10</td><td>0</td></tr><tr><th scope="row">2018</th><td>12</td><td>1.80%</td><td>2.70%</td><td>0</td><td>0</td></tr><tr><th scope="row">2019</th><td>12</td><td>1.55%</td><td>2.58%</td><td>0</td><td>0</td></tr><tr><th scope="row">2020</th><td>12</td><td>0.10%</td><td>1.53%</td><td>11</td><td>0</td></tr><tr><th scope="row">2021</th><td>12</td><td>0.05%</td><td>0.30%</td><td>12</td><td>0</td></tr><tr><th scope="row">2022</th><td>12</td><td>0.55%</td><td>4.73%</td><td>3</td><td>2</td></tr><tr><th scope="row">2023</th><td>12</td><td>4.68%</td><td>5.44%</td><td>0</td><td>12</td></tr><tr><th scope="row">2024</th><td>12</td><td>4.03%</td><td>5.16%</td><td>0</td><td>7</td></tr><tr><th scope="row">2025</th><td>12</td><td>3.54%</td><td>4.19%</td><td>0</td><td>0</td></tr><tr><th scope="row">2026</th><td>11</td><td>3.48%</td><td>4.52%</td><td>0</td><td>0</td></tr></tbody>
+</table></div>
+</details>
+</figure>
+</section>
+<section id="model">
+<h2>A rate-only test of the 6% and 9% caps</h2>
+<p>The European option model holds the SPX level at 100, expiry at one year, flat volatility at 20% and continuous dividend yield at 1.50%, consistent with the first edition’s illustration. It converts the annual-effective scenario yield <i>y</i> to a continuous rate <i>r</i> = ln(1 + <i>y</i>). Listed strike spacing, bid–ask spreads, fees, credit, skew and dealer funding are omitted.</p>
+<figure id="model-table" data-mih-visual="table">
+<figcaption>
+<h3 id="model-table-title">Same SPX, expiry and volatility, two rate scenarios</h3>
+<p id="model-table-date">Theoretical one-year scenarios · 3 December 2026</p>
+<p id="model-table-units">Approximate USD per USD 100 reference exposure, except rows marked %</p>
+</figcaption>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable option model results"><table>
+<thead><tr><th scope="col">Model output</th><th scope="col">4.67% rate</th><th scope="col">1.50% rate</th></tr></thead>
+<tbody>
+<tr><th scope="row">At-the-money protective put premium</th><td>6.3324</td><td>7.8529</td></tr>
+<tr><th scope="row">109-strike call premium</th><td>5.5663</td><td>4.5101</td></tr>
+<tr><th scope="row">0% / 9% equity collar</th><td>0.7661 debit</td><td>3.3428 debit</td></tr>
+<tr><th scope="row">0% / 6% equity collar</th><td>0.3203 credit</td><td>2.3905 debit</td></tr>
+<tr><th scope="row">Zero-premium cap with a 0% equity-collar floor</th><td>6.8419%</td><td>No nonnegative cap</td></tr>
+<tr><th scope="row">0% / 9% call spread for principal-protected payoff</th><td>3.7389 cost</td><td>3.3318 cost</td></tr>
+<tr><th scope="row">0% / 6% call spread for principal-protected payoff</th><td>2.6525 cost</td><td>2.3796 cost</td></tr>
+<tr><th scope="row">9% call spread versus principal-protected option budget</th><td>0.7227 remaining</td><td>1.8540 short</td></tr>
+<tr><th scope="row">6% call spread versus principal-protected option budget</th><td>1.8091 remaining</td><td>0.9017 short</td></tr>
+</tbody>
+</table></div>
+<div class="table-notes source">
+<p id="model-table-instrument">Instrument · Theoretical European options on SPX, with USD 100 due at maturity in the principal-protected example.</p>
+<p id="model-table-read">Compare each row across the two rate inputs. For the principal-protected payoff, subtract the call spread cost from the option budget shown above.</p>
+<p id="model-table-finding">The equity collar becomes more expensive as rates fall. The note’s 9% call spread becomes cheaper in this model, but its funding budget falls by more.</p>
+<p id="model-table-limitations">Sensitivity illustration. Volatility skew, dealer margins, spreads and commercial terms can produce materially different outcomes.</p>
+<p id="model-table-source">Source · Original Black–Scholes–Merton calculations, <a id="model-table-source-link" href="https://www.optionseducation.org/advancedconcepts/rho">Options Industry Council on rho</a> and <a href="https://www.optionseducation.org/advancedconcepts/put-call-parity">put–call parity</a>.</p>
+</div>
+</figure>
+<p>At 1.50%, the modelled 9% equity collar needs about USD 3.34 per USD 100 in premium, while the simplified 9% principal-protected payoff has a funding gap of about USD 1.85 before issuer costs. The figures price two different structures. Neither establishes a 3% product fee.</p>
+<p>For a second stress test, hold the six 2022 call-spread quotes fixed and reprice only the Treasury funding reserve at 1.50% over each actual expiry. The near-9% protected payoff would need approximately 3.09%–3.59% of extra notional funding, and the near-6% version 1.76%–2.24%. Because the option premiums are held fixed, these figures isolate the funding effect. The Black–Scholes–Merton scenario above also reprices the options.</p>
+<p>Put–call parity also explains the model’s low-rate result. At the same strike, the ATM call costs slightly less than the ATM put because ln(1.015) is below the assumed 1.50% continuous dividend yield. Calls with strikes above spot bring in still less. An ATM and out-of-the-money strike therefore cannot fund the 0% floor in this scenario even at model mid-prices.</p>
+</section>
+<section id="comparison">
+<h2>Compare the net dollars on the same quote date</h2>
+<p>Request three matched dealer indications for the same USD notional, 12-month expiry, SPX price reference, participation, settlement terms and issuer terms.</p>
+<ol>
+<li><strong>0% floor and 6% cap.</strong> Confirm total cash paid, principal repaid at maturity and any embedded or explicit charges.</li>
+<li><strong>0% floor and 9% cap.</strong> Request any upfront payment, annual charge or maturity deduction separately, and ask whether the protected amount includes those charges.</li>
+<li><strong>0% floor and zero option premium.</strong> Ask for the cap that actually matches the put, or the highest supported floor if the 9% cap is fixed. For a listed collar, request option strikes, expiry, settlement basis, ask for the put and bid for the call, plus other execution costs.</li>
+</ol>
+<p>Compare the USD cash required today and the USD maturity amount after charges at SPX outcomes of −20%, 0%, +6% and +9%. For an SGD investor, record currency effects separately. For equity exposure paired with cash-settled SPX options, account for dividends, tracking, margin and any mismatch between the option settlement index and the portfolio.</p>
+<p class="subtle">The product examples are hypothetical pricing research. Principal-protected notes carry issuer credit and early-exit risk. The terms govern any protection or reset at maturity.</p>
+</section>
+<section id="sources">
+<h2>Sources and methodology</h2>
+<ul>
+<li><a id="source-fred-monthly" href="https://fred.stlouisfed.org/series/GS1">Federal Reserve H.15 / FRED GS1</a>, monthly averages through November 2026. <a id="source-fred-daily" href="https://fred.stlouisfed.org/series/DGS1">FRED DGS1</a> supplies the same-date Treasury yields for the six quote observations.</li>
+<li><a id="source-historicaldata" href="https://historicaldata.net/samples.html">HistoricalData.net historical option sample</a> and its <a id="source-reference-5" href="https://historicaldata.net/methodology.html">quote methodology notes</a>, July–December 2022. Derived collar outputs are calculated from the sample.</li>
+<li><a id="source-cboe-eod" href="https://datashop.cboe.com/option-eod-summary">Cboe DataShop Option EOD Summary</a>, quotes from January 2012; <a id="source-optionmetrics" href="https://optionmetrics.com/united-states/">OptionMetrics IvyDB US</a>, closing prices and quotes from January 1996. These are documented sources for the full quote study.</li>
+<li><a id="source-cboe-contract" href="https://www.cboe.com/tradable_products/sp_500/spx_weekly_options/specifications/">Cboe SPX settlement and contract specifications</a> and <a id="source-reference-6" href="https://www.cboe.com/insights/posts/benchmark-indices-series-hedging-downside-exposure-with-pput-cll-and-cllz-indices/">Cboe CLL and CLLZ benchmark methodology</a>. CLL uses monthly calls and quarterly puts, while CLLZ uses a monthly put spread.</li>
+<li><a id="source-oic-rho" href="https://www.optionseducation.org/advancedconcepts/rho">Options Industry Council on rates</a>, <a id="source-reference-7" href="https://www.optionseducation.org/advancedconcepts/put-call-parity">put–call parity</a> and <a id="source-sec-notes" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/structured">SEC and FINRA investor bulletin on principal-protected notes</a>.</li>
+</ul>
+</section>
+</main>
+<footer><p class="meta">Market Intelligence Hub · Research Explained · Colour and Tagging Standard V1.2 Merged</p></footer>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "SPX equity option pricing and floor-and-cap structures are the primary subject.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-03T21:11:00+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "research-title",
+  "takeaways": [
+    "takeaway-1",
+    "takeaway-2",
+    "takeaway-3"
+  ],
+  "source_ids": [
+    "source-fred-monthly",
+    "source-fred-daily",
+    "source-historicaldata",
+    "source-reference-5",
+    "source-cboe-eod",
+    "source-optionmetrics",
+    "source-cboe-contract",
+    "source-reference-6",
+    "source-oic-rho",
+    "source-reference-7",
+    "source-sec-notes",
+    "fee-table-source-link",
+    "quotes-table-source-link",
+    "yield-figure-source-link",
+    "model-table-source-link"
+  ],
+  "limitations_id": "research-limitations",
+  "semantic_tags": [
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "macro.treasury_yields_rates",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.us_treasuries",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "macro.treasury_yields_rates",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "fee-table",
+      "title_id": "fee-table-title",
+      "date_id": "fee-table-date",
+      "units_id": "fee-table-units",
+      "source_id": "fee-table-source-link",
+      "finding_id": "fee-table-finding",
+      "limitations_id": "fee-table-limitations",
+      "kind": "table",
+      "instrument_id": "fee-table-instrument",
+      "how_to_read_id": "fee-table-read"
+    },
+    {
+      "id": "quotes-table",
+      "title_id": "quotes-table-title",
+      "date_id": "quotes-table-date",
+      "units_id": "quotes-table-units",
+      "source_id": "quotes-table-source-link",
+      "finding_id": "quotes-table-finding",
+      "limitations_id": "quotes-table-limitations",
+      "kind": "table",
+      "instrument_id": "quotes-table-instrument",
+      "how_to_read_id": "quotes-table-read"
+    },
+    {
+      "id": "yield-figure",
+      "title_id": "yield-figure-title",
+      "date_id": "yield-figure-date",
+      "units_id": "yield-figure-units",
+      "source_id": "yield-figure-source-link",
+      "finding_id": "yield-figure-finding",
+      "limitations_id": "yield-figure-limitations",
+      "kind": "chart",
+      "instrument_id": "yield-figure-instrument",
+      "how_to_read_id": "yield-figure-read"
+    },
+    {
+      "id": "model-table",
+      "title_id": "model-table-title",
+      "date_id": "model-table-date",
+      "units_id": "model-table-units",
+      "source_id": "model-table-source-link",
+      "finding_id": "model-table-finding",
+      "limitations_id": "model-table-limitations",
+      "kind": "table",
+      "instrument_id": "model-table-instrument",
+      "how_to_read_id": "model-table-read"
+    }
+  ],
+  "cards": [],
+  "editorial_review": {
+    "reviewer": "Market Intelligence research desk",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  },
+  "no_cards_reason": "Key takeaways are presented as a short reading summary, with evidence in the figures and tables."
+}</script>
+</body>
+</html>
