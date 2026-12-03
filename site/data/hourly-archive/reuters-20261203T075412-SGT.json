@@ -1,0 +1,119 @@
+{
+  "id": "reuters-20261203T075412-SGT",
+  "report_at": "2026-12-03T07:56:44+08:00",
+  "cutoff": "2026-12-03T07:54:12+08:00",
+  "window_start": "2026-12-03T03:54:00+08:00",
+  "coverage": "partial",
+  "summary": "Four independently checked previews cover Salesforce, Snowflake and C3.ai earnings and guidance, plus IMF approval of further Sri Lanka funding. Nvidia v12 and Fed/Treasury/FX v10 remain held for missing retained predecessors. The detailed companion remains held; the original producer reports that it has been paused.",
+  "limitations": [
+    "Partial targeted source report: cutoff 3 December 2026 07:54:12 SGT; completed 07:56:44. The target window begins at 03:54, supplied to minute precision and serialised as 03:54:00, not a verified second. Primary hour begins 06:54; discovery overlap begins 03:18. Earlier coverage gaps are unfilled; no complete-scan cutoff is established.",
+    "The newest complete original research body, nine-entry source register and END UPDATE were read. Reuters article bodies S4, S5, S6 and S8 were independently inspected. Their original article datelines establish 2 December; current displayed headers also show updates. Date-only original publication precision is retained rather than treating a displayed update clock as a verified first-publication time. Exact revision and development clocks remain unknown.",
+    "The NVDA v12 follow-up lacks retained v11 and the earlier missing chain; the Fed/Treasury/FX v10 follow-up lacks retained v9 and earlier predecessors. Both remain held, without renaming or resetting their versions. Earlier oil follow-ups and coverage gaps remain outstanding. Unimported intermediate source editions have not been reconstructed.",
+    "Salesforce adjusted EPS of US$4.14 versus US$3.44 consensus remains withheld: the accessible Reuters article independently established the revenue figures and outlook but not those EPS values. Subsequent article detail outside the original report is not substituted into this edition.",
+    "Share-price reactions are extended-trading observations from the original report, not current executable quotes or regular-session returns. Individual observation minutes were not established. Quarterly actuals, annual forecasts and commercial commitments remain separate; IMF funding approval is not confirmation of disbursement.",
+    "Metadata is only a preview. The full detailed companion is held: the approved process lacks an hourly channel, immutable exact-cutoff identities for several daily editions, and matching full-report/card/search links. The entire source body, supplied chart values, tables, meaningful emphasis and all nine source-register links are preserved privately. The matching JSON attachment was visible but browser download and copy did not deliver a local file, so its checksum and exact window seconds are not attested. Several native source visuals lack accessible supporting data. Complete factual, rights, presentation, accessibility and desktop/mobile approval remains held.",
+    "The original producer explicitly reports that its task has been paused because updates have not been viewed. The public source-schedule state is updated from this direct observation; this publishing run does not resume or alter the source task."
+  ],
+  "original_url": null,
+  "source_report_key": "a462661a5cb1bdc73d8e6d42ebb193ad85bcbf1e753781aa6cb43571f6df8449",
+  "sources": [
+    {
+      "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/",
+      "title": "Salesforce shares slide on weaker-than-expected revenue forecast",
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "publication_precision": "date",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "publication_precision": "date",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/technology/c3ai-withdraws-full-year-forecast-it-shifts-new-c3-code-business-model-2026-12-02/",
+      "title": "C3.ai withdraws full-year forecast as it shifts to new C3 Code business model",
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "publication_precision": "date",
+      "updated_at": null
+    },
+    {
+      "url": "https://www.reuters.com/world/asia-pacific/imf-approves-340-million-program-funding-sri-lanka-2026-12-02/",
+      "title": "IMF approves $340 million program funding for Sri Lanka",
+      "published_at": null,
+      "published_date": "2026-12-02",
+      "publication_precision": "date",
+      "updated_at": null
+    }
+  ],
+  "stories": [
+    {
+      "story_id": "R-20261203-CRM-Q4-GUIDANCE",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "US / Salesforce / CRM / OpenAI / Artificial intelligence / Software / Earnings / Guidance",
+      "headline": "Salesforce beats quarterly revenue estimates but disappoints on its outlook",
+      "body": "Salesforce reported third-quarter revenue of US$11.63 billion, compared with the US$11.45 billion analyst estimate, while its fourth-quarter revenue outlook fell short of expectations. Reuters reported an approximately 11% fall in extended trading and an expanded OpenAI partnership. The extended-trading move is separate from the regular-session close; its exact observation minute was not established. The source report's adjusted-EPS figures are withheld because the accessible Reuters article did not independently establish them.",
+      "analysis": "A strong completed quarter and a weaker future outlook can coexist. AI adoption is distinct from realised revenue, margins and operating cash generation.",
+      "watch_next": "AI product monetisation, customer adoption, operating cash flow and the next quarterly release.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261203-SNOW-FY2027-GUIDANCE",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "US / Snowflake / SNOW / Microsoft / MSFT / Artificial intelligence / Cloud / Earnings / Guidance",
+      "headline": "Snowflake raises product-revenue guidance and expands its Microsoft partnership",
+      "body": "Snowflake raised its fiscal 2027 product-revenue forecast to US$6.23 billion from US$6.07 billion. Third-quarter total revenue was US$1.74 billion, against the US$1.65 billion estimate. Reuters reported a multi-billion-dollar, five-year Microsoft Azure commitment and an 8% extended-trading share-price rise. Product-revenue forecasts and completed-quarter total revenue have different periods and definitions; the commitment is not immediate revenue or profit. The precise trading observation minute was unavailable.",
+      "analysis": "Cloud consumption supports the adoption case, while infrastructure costs and cash conversion determine how much activity translates into returns.",
+      "watch_next": "Consumption growth, cloud infrastructure costs and operating cash flow.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261203-C3AI-GUIDANCE-WITHDRAWAL",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "US / C3.ai / AI software / Artificial intelligence / Software / Earnings / Guidance / Execution risk",
+      "headline": "C3.ai withdraws fiscal 2027 guidance as its business model changes",
+      "body": "C3.ai withdrew its fiscal 2027 outlook as the transition to C3 Code made near-term results less predictable. Second-quarter revenue was US$53.2 million, versus US$75.1 million a year earlier, an approximately 29% decline. Third-quarter revenue guidance was US$47 million–US$57 million. Reuters reported a 16% extended-trading share-price fall; the exact observation minute was unavailable. The annual withdrawal, quarterly actual and next-quarter forecast are distinct measures. No contractual default was established.",
+      "analysis": "Industry demand for AI does not guarantee execution or predictable revenue at every supplier. Reduced visibility adds valuation risk.",
+      "watch_next": "Next-quarter results, customer retention and any reinstatement of annual guidance.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/technology/c3ai-withdraws-full-year-forecast-it-shifts-new-c3-code-business-model-2026-12-02/"
+      ],
+      "development_at": null
+    },
+    {
+      "story_id": "R-20261203-SRI-LANKA-IMF-FUNDING",
+      "version": 1,
+      "status": "new",
+      "freshness": "current",
+      "topic": "Sri Lanka / IMF / Sovereign credit / Inflation / Monetary policy / Energy imports",
+      "headline": "IMF approves another US$340 million under Sri Lanka's existing programme",
+      "body": "The IMF executive board approved US$340 million in funding under Sri Lanka's existing US$2.9 billion Extended Fund Facility programme. Reuters reported November inflation of 9.4% and a policy rate of 9%, following November's increase. Imported-fuel exposure remains a risk. The new approval is part of the existing programme and must not be added to it as a separate total; approval is not confirmation of disbursement.",
+      "analysis": "External support can ease immediate liquidity pressure while fiscal performance, reserves and energy costs continue to determine longer-term solvency.",
+      "watch_next": "Actual disbursement, fiscal targets, foreign reserves and energy import costs.",
+      "earlier": "",
+      "source_urls": [
+        "https://www.reuters.com/world/asia-pacific/imf-approves-340-million-program-funding-sri-lanka-2026-12-02/"
+      ],
+      "development_at": null
+    }
+  ]
+}
