@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en-SG"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Follow Uncle Hock and Auntie Mei from a JB seafood dinner to a USD bond decision. Includes the worked maths, charts, official source screenshots and the full 10-page PDF.">
+<meta property="og:type" content="article">
+<title>Why hold USD? Five illustrated Singapore stories</title>
+<style>
+:root{--canvas:#FEFDFB;--card:#FFFFFF;--panel:#F4F5F1;--focus:#EBF4F6;--border:#D8E9EE;--ink:#222D31;--sub:#45535A;--accent:#007190;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--canvas);color:var(--ink);font:1.04rem/1.65 system-ui,sans-serif}
+main{width:min(100% - 2rem,1000px);margin:1.4rem auto 3rem}
+a{color:var(--accent);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero,.story,.bibliography{background:var(--card);border:1px solid var(--border);border-radius:1.15rem;padding:clamp(1rem,4vw,2.8rem);margin:1rem 0}
+.hero{background:var(--panel);border-top:.32rem solid var(--accent)}
+.crumbs{font-size:.91rem;color:var(--sub)}
+h1,h2,h3,p{margin:0 0 .7rem}
+h1,h2{font-family:Georgia,serif;font-weight:700;line-height:1.12}
+h1{font-size:clamp(2.4rem,6.7vw,4.5rem);letter-spacing:-.035em;max-width:18ch}
+h2{font-size:clamp(1.8rem,4vw,2.65rem);letter-spacing:-.018em}
+h3{font-size:1.1rem;line-height:1.34}
+.lead{font-size:1.15rem;max-width:64ch}
+.cutoff,.notes,.sources,footer{font-size:.91rem;color:var(--sub)}
+.story>p:not(.sources),.story>.money-note{max-width:72ch}
+.story-nav ol{display:flex;flex-wrap:wrap;gap:.45rem 1.45rem;padding-left:1.4rem;margin:.6rem 0 0}
+.story-nav a{display:inline-block;padding:.18rem .1rem}
+.takeaway{font-weight:700}
+.scene{font-weight:650}
+.money-note{padding:.8rem .95rem;background:var(--focus);border-left:.28rem solid var(--accent);margin:1rem 0;border-radius:0 .55rem .55rem 0}
+.money-note p:last-child,.notes p:last-child{margin-bottom:0}
+.exhibit{background:var(--panel);border:1px solid var(--border);border-radius:.85rem;padding:clamp(.8rem,2.5vw,1.4rem);margin:1.25rem 0}
+.notes{margin-top:.8rem}
+.notes p{margin-bottom:.22rem}
+.table-wrap{max-width:100%;overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;font-size:.96rem}
+th,td{padding:.52rem .5rem;border-bottom:1px solid var(--border);vertical-align:top}
+thead{background:var(--focus)}
+tbody th{font-weight:630}
+.amount-bars{list-style:none;padding:0;margin:.7rem 0;display:grid;gap:.65rem}
+.amount-bars li{display:grid;grid-template-columns:minmax(8rem,1.1fr) minmax(5rem,1fr) minmax(11rem,auto);align-items:center;gap:.55rem}
+.bar-track{display:block;background:var(--border);border-radius:.22rem;overflow:hidden;min-height:.62rem}
+.bar-fill{display:block;width:calc(var(--value) * 1%);height:.62rem;background:var(--accent)}
+.bar-fill.alt{background:var(--sub)}
+.bibliography ol{padding-left:1.45em}
+.bibliography li{margin-bottom:.38rem}
+footer{padding:0 .5rem}
+@media(max-width:570px){main{width:calc(100% - 1.1rem)}.amount-bars li{grid-template-columns:minmax(0,1fr) auto}.amount-bars .bar-track{grid-row:2;grid-column:1/-1}.amount-bars strong{grid-column:2;grid-row:1;font-size:.88rem}th,td{padding:.46rem .33rem}.hero,.story,.bibliography{border-radius:.78rem}}
+@media print{.hero,.story,.bibliography,.exhibit{background:white;color:black}.story{break-inside:auto}.exhibit{break-inside:avoid}.story-nav,.crumbs{display:none}}
+</style>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-008",
+  "route_rationale": "The primary question is how to compare SGD and USD fixed-income investments for a Singapore investor.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-03T17:06:11+08:00",
+  "cutoff_id": "research-cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "takeaway-1",
+    "takeaway-2",
+    "takeaway-3",
+    "takeaway-4",
+    "takeaway-5"
+  ],
+  "source_ids": [
+    "ref-policy",
+    "ref-weights",
+    "ref-trade",
+    "ref-tax23",
+    "ref-tax26",
+    "ref-mas22",
+    "ref-mas23",
+    "ref-mas26",
+    "ref-temasek",
+    "ref-nirc",
+    "ref-gic",
+    "ref-cpf_link",
+    "ref-cpf_rate",
+    "ref-fx",
+    "ref-bonds",
+    "ref-risk",
+    "ref-usd",
+    "source-mas-losses",
+    "source-sgd-returns",
+    "source-tax-mix",
+    "source-same-issuer",
+    "illustrated-chart-2-source",
+    "illustrated-chart-4-source",
+    "illustrated-chart-6-source",
+    "illustrated-chart-8-source",
+    "illustrated-table-10-source",
+    "illustrated-chart-10-source"
+  ],
+  "limitations_id": "report-limitations",
+  "semantic_tags": [
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.monetary_authority_of_singapore",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0F766E",
+      "dark": "#5EEAD4",
+      "lightChip": "#F0FDFA",
+      "darkChip": "#042F2E"
+    },
+    {
+      "id": "institution.gic",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.temasek",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.fixed_income_bonds",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "institution.temasek",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "mas-losses",
+      "kind": "table",
+      "title_id": "mas-losses-title",
+      "date_id": "mas-losses-date",
+      "units_id": "mas-losses-units",
+      "instrument_id": "mas-losses-instrument",
+      "finding_id": "mas-losses-finding",
+      "how_to_read_id": "mas-losses-how",
+      "limitations_id": "mas-losses-limits",
+      "source_id": "source-mas-losses"
+    },
+    {
+      "id": "sgd-returns",
+      "kind": "table",
+      "title_id": "sgd-returns-title",
+      "date_id": "sgd-returns-date",
+      "units_id": "sgd-returns-units",
+      "instrument_id": "sgd-returns-instrument",
+      "finding_id": "sgd-returns-finding",
+      "how_to_read_id": "sgd-returns-how",
+      "limitations_id": "sgd-returns-limits",
+      "source_id": "source-sgd-returns"
+    },
+    {
+      "id": "tax-mix",
+      "kind": "chart",
+      "title_id": "tax-mix-title",
+      "date_id": "tax-mix-date",
+      "units_id": "tax-mix-units",
+      "instrument_id": "tax-mix-instrument",
+      "finding_id": "tax-mix-finding",
+      "how_to_read_id": "tax-mix-how",
+      "limitations_id": "tax-mix-limits",
+      "source_id": "source-tax-mix"
+    },
+    {
+      "id": "same-issuer",
+      "kind": "table",
+      "title_id": "same-issuer-title",
+      "date_id": "same-issuer-date",
+      "units_id": "same-issuer-units",
+      "instrument_id": "same-issuer-instrument",
+      "finding_id": "same-issuer-finding",
+      "how_to_read_id": "same-issuer-how",
+      "limitations_id": "same-issuer-limits",
+      "source_id": "source-same-issuer"
+    },
+    {
+      "id": "illustrated-chart-2",
+      "kind": "chart",
+      "title_id": "illustrated-chart-2-title",
+      "date_id": "illustrated-chart-2-date",
+      "units_id": "illustrated-chart-2-units",
+      "source_id": "illustrated-chart-2-source",
+      "finding_id": "illustrated-chart-2-finding",
+      "limitations_id": "illustrated-chart-2-limitations",
+      "instrument_id": "illustrated-chart-2-instrument",
+      "how_to_read_id": "illustrated-chart-2-how_to_read"
+    },
+    {
+      "id": "illustrated-chart-4",
+      "kind": "chart",
+      "title_id": "illustrated-chart-4-title",
+      "date_id": "illustrated-chart-4-date",
+      "units_id": "illustrated-chart-4-units",
+      "source_id": "illustrated-chart-4-source",
+      "finding_id": "illustrated-chart-4-finding",
+      "limitations_id": "illustrated-chart-4-limitations",
+      "instrument_id": "illustrated-chart-4-instrument",
+      "how_to_read_id": "illustrated-chart-4-how_to_read"
+    },
+    {
+      "id": "illustrated-chart-6",
+      "kind": "chart",
+      "title_id": "illustrated-chart-6-title",
+      "date_id": "illustrated-chart-6-date",
+      "units_id": "illustrated-chart-6-units",
+      "source_id": "illustrated-chart-6-source",
+      "finding_id": "illustrated-chart-6-finding",
+      "limitations_id": "illustrated-chart-6-limitations",
+      "instrument_id": "illustrated-chart-6-instrument",
+      "how_to_read_id": "illustrated-chart-6-how_to_read"
+    },
+    {
+      "id": "illustrated-chart-8",
+      "kind": "chart",
+      "title_id": "illustrated-chart-8-title",
+      "date_id": "illustrated-chart-8-date",
+      "units_id": "illustrated-chart-8-units",
+      "source_id": "illustrated-chart-8-source",
+      "finding_id": "illustrated-chart-8-finding",
+      "limitations_id": "illustrated-chart-8-limitations",
+      "instrument_id": "illustrated-chart-8-instrument",
+      "how_to_read_id": "illustrated-chart-8-how_to_read"
+    },
+    {
+      "id": "illustrated-table-10",
+      "kind": "table",
+      "title_id": "illustrated-table-10-title",
+      "date_id": "illustrated-table-10-date",
+      "units_id": "illustrated-table-10-units",
+      "source_id": "illustrated-table-10-source",
+      "finding_id": "illustrated-table-10-finding",
+      "limitations_id": "illustrated-table-10-limitations",
+      "instrument_id": "illustrated-table-10-instrument",
+      "how_to_read_id": "illustrated-table-10-how_to_read"
+    },
+    {
+      "id": "illustrated-chart-10",
+      "kind": "chart",
+      "title_id": "illustrated-chart-10-title",
+      "date_id": "illustrated-chart-10-date",
+      "units_id": "illustrated-chart-10-units",
+      "source_id": "illustrated-chart-10-source",
+      "finding_id": "illustrated-chart-10-finding",
+      "limitations_id": "illustrated-chart-10-limitations",
+      "instrument_id": "illustrated-chart-10-instrument",
+      "how_to_read_id": "illustrated-chart-10-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Five editorial sections use research exhibits with their own data, sources and findings.",
+  "editorial_review": {
+    "reviewer": "Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<link rel="stylesheet" href="illustrated.css"><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body>
+<main>
+<header class="hero">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="https://notwins.github.io/market-intelligence-hub/market-understanding/">My Blog</a> / Research</nav>
+<h1 id="report-title">Why hold USD? Five illustrated Singapore stories</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="geo.singapore" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a><a id="mih-auto-tag-2" data-mih-semantic="institution.monetary_authority_of_singapore" class="mih-colour-chip" style="--tag-text:#0F766E;--tag-bg:#F0FDFA;--tag-dark-text:#5EEAD4;--tag-dark-bg:#042F2E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Monetary%20Authority%20of%20Singapore%22">Monetary Authority of Singapore</a><a id="mih-auto-tag-3" data-mih-semantic="institution.gic" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22GIC%22">GIC</a><a id="mih-auto-tag-4" data-mih-semantic="institution.temasek" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Temasek%22">Temasek</a><a id="mih-auto-tag-5" data-mih-semantic="asset.fixed_income_bonds" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Fixed%20income%20%2F%20bonds%22">Fixed income / bonds</a></div>
+<p class="lead">USD drops 1%. Uncle Hock celebrates skipping a bond before checking what it pays. Five Singapore stories follow the money, from a JB seafood bill to the return he would actually take home.</p><a class="pdf-download" href="USD-Down-1pct-Jialat-or-Not-5.40pm-03-dec-26-SGT.pdf" download>Download the full 10-page PDF</a>
+<p class="cutoff" id="research-cutoff">Research checked on <time datetime="2026-12-03T17:06:11+08:00">2026-12-03T17:06:11+08:00</time></p>
+<nav class="story-nav" aria-label="Jump to a story"><ol><li><a href="#jb-seafood">Auntie wins in JB. Who loses?</a></li><li><a href="#uncle-gic">Uncle wants GIC’s interest rate</a></li><li><a href="#sambal-prices">Same dollar. Two different bosses.</a></li><li><a href="#budget-voice-note">Did the Budget lose S$15.4 billion?</a></li><li><a href="#usd-bond">So, would I buy the USD bond?</a></li></ol></nav>
+</header>
+
+<section class="story illustrated" id="jb-seafood" aria-labelledby="illustrated-title-0"><h2 id="illustrated-title-0">1. Auntie wins in JB. Who loses?</h2>
+<div class="scene-layout"><p>Uncle Hock sends the family WhatsApp group a screenshot. USD is down 1% against SGD. “See lah! Heng I never buy that US dollar bond.”<br/><br/>“How much interest does the bond pay?” asks Auntie Mei.<br/>“Dunno.”<br/>“How much does your <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a> deposit pay?”<br/>“Also dunno.”<br/>“Then what exactly are you heng about?”</p><img loading="lazy" decoding="async" width="506" height="506" src="art0.jpg" alt="Uncle Hock and Auntie Mei at a seafood dinner."></div>
+<blockquote class="meaning"><strong>What it means</strong><p>A 1% move in USD/SGD tells us the change in the currency. To judge Uncle’s investment decision, we also need the bond income and what the same money could earn in SGD.</p></blockquote>
+<p>Uncle changes the subject. “Anyone going JB this weekend?” Fine. The family orders a <b>RM420 seafood dinner</b>. At RM3.00 per S$1, it costs <b>S$140</b>. At RM3.50 per S$1, it costs <b>S$120</b>. Auntie saves S$20. Naturally, she orders another <b>RM70 of prawns</b>. Final bill back to S$140. The entire benefit of the stronger dollar is now sitting on a plate with garlic.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>The same Singapore dollars bought more dinner. Auntie could keep the S$20 saving or spend it on another dish. Both outcomes reflect greater purchasing power in Malaysia.</p></blockquote>
+<figure class="diagram row"><figcaption>Follow the seafood receipt</figcaption><ol><li><strong>ORIGINAL DINNER</strong><span>RM420 ÷ 3.00<br/>= <b>S$140</b></span></li><li><strong>BETTER RATE</strong><span>RM420 ÷ 3.50<br/>= <b>S$120</b></span></li><li><strong>ADD THE PRAWNS</strong><span>RM70 ÷ 3.50 = S$20<br/>Total = <b>S$140</b></span></li></ol></figure>
+<p>“SGD beats the ringgit, so surely it beats USD too?” Auntie looks at him. “You beat your brother-in-law at badminton. Tomorrow you can beat Loh Kean Yew?”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>MAS manages a trade-weighted currency basket for price stability. Its weights are confidential. MAS usually intervenes through USD/SGD, but a JB dinner receipt cannot forecast that exchange rate.</p></blockquote>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-4">MAS exchange-rate framework</a></p>
+<h3 class="second-half">Where did the S$1,300 go?</h3>
+<p>Uncle leaves <b>US$100,000</b> untouched. At S$1.3000 per US$1, his statement shows S$130,000. At S$1.2870 it shows S$128,700. He refreshes three times. Still down S$1,300. The USD balance still says US$100,000. “So where my money go?” Auntie says, “Try counting the prawns in ringgit and see whether one grows back.”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Uncle can still settle a US$100,000 bill in full. If he needs SGD today, conversion buys S$1,300 less. MAS also reports foreign reserves in SGD. Its annual accounts include translation effects, investment income and operating expenses.</p></blockquote>
+<figure class="diagram fork"><figcaption>One balance, two possible bills</figcaption><ol><li><strong>IN THE WALLET</strong><span>US$100,000 throughout</span></li><li><strong>USD BILL</strong><span>US$100,000 available to pay it.</span></li><li><strong>SGD BILL</strong><span>US$100,000 × 1.2870 = S$128,700.</span></li></ol></figure>
+<figure class="exhibit chart-figure" id="illustrated-chart-2" data-mih-visual><figcaption><h3 id="illustrated-chart-2-title">MAS recorded two very different loss figures</h3><p>Reported net losses and adverse FX translation effects, S$ billion. Bars show loss magnitudes.</p></figcaption><ul class="number-bars"><li><span>FY21/22 · net loss</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:23.125000%;background:#0F766E"></i></span><strong>7.4</strong></li><li><span>FY21/22 · FX effect</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:27.187500%;background:#6D28D9"></i></span><strong>8.7</strong></li><li><span>FY22/23 · net loss</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:96.250000%;background:#0F766E"></i></span><strong>30.8</strong></li><li><span>FY22/23 · FX effect</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:66.875000%;background:#6D28D9"></i></span><strong>21.4</strong></li></ul><p class="chart-take" id="illustrated-chart-2-finding">FX translation contributed to each net loss. The bars cannot be added. Higher domestic interest expenses also affected FY2022/23. Sources below.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-chart-2-how_to_read">Read the value next to each bar. Bars share a zero baseline.</p><p><span id="illustrated-chart-2-instrument">MAS annual accounts</span> · <span id="illustrated-chart-2-date">FY2021/22 and FY2022/23</span> · <span id="illustrated-chart-2-units">S$ billion</span></p><p id="illustrated-chart-2-limitations">The bars use absolute magnitudes. Net losses already incorporate FX effects.</p><a href="https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2023/mas-financial-statement-2022_2023.pdf#page=3" id="illustrated-chart-2-source">MAS financial statements</a></details></figure>
+<figure class="source-crop"><figcaption><strong>From the official PDF</strong>MAS financial statements, FY2021/22 and FY2022/23, p. 3 of each. The two excerpts record the respective annual net losses.</figcaption><div class="crop-images "><a href="mas21.png" aria-label="Enlarge source excerpt. MAS reported a S$7.4 billion net loss for the year ended 31 March 2022."><img loading="lazy" decoding="async" width="1224" height="54" src="mas21.png" alt="MAS reported a S$7.4 billion net loss for the year ended 31 March 2022."></a><a href="mas22.png" aria-label="Enlarge source excerpt. MAS reported a S$30.8 billion net loss for the year ended 31 March 2023."><img loading="lazy" decoding="async" width="1278" height="54" src="mas22.png" alt="MAS reported a S$30.8 billion net loss for the year ended 31 March 2023."></a></div></figure>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-monetary-authority-of-singapore-s-7-4-billion-loss-on-government-budget/">MOF on FY2021/22</a> · <a href="https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2023/mas-financial-statement-2022_2023.pdf#page=3">MAS FY2022/23</a> · <a href="https://www.channelnewsasia.com/singapore/mas-record-net-loss-s308-billion-annual-report-sing-dollar-inflation-higher-interest-3606691">FX effects at MAS briefing</a> · <a href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-4">MAS basket FAQ</a></p>
+</section>
+<section class="story illustrated" id="uncle-gic" aria-labelledby="illustrated-title-1"><h2 id="illustrated-title-1">2. Uncle wants GIC’s interest rate</h2>
+<div class="scene-layout"><p>Over kopi, Uncle reads that GIC earned <b>5.6% a year in USD</b> over the 20 years ended 31 March 2026. Then he opens his CPF app. The Ordinary Account base rate for October to December 2026 is <b>2.5% a year</b>. “Five point six minus two point five. Eh, where’s my other <b>3.1 percentage points</b>?” Auntie takes his phone away before he emails CPF asking them to PayNow the difference.</p><img loading="lazy" decoding="async" width="506" height="506" src="art2.jpg" alt="The family compares figures on a calculator over a meal."></div>
+<blockquote class="meaning"><strong>What it means</strong><p>GIC’s 5.6% was a historical annualised USD return on a global portfolio. Its return after global inflation was 3.4% a year over the same period. OA interest follows CPF’s rate rules. The two figures describe different arrangements and time periods.</p></blockquote>
+<figure class="diagram row"><figcaption>How CPF savings connect to GIC</figcaption><ol><li><strong>CPF BOARD</strong><span>Buys special Singapore Government securities.</span></li><li><strong>GOVERNMENT</strong><span>Pools the proceeds with other assets.</span></li><li><strong>GIC</strong><span>Invests the pooled assets globally.</span></li></ol></figure>
+<p>“So if GIC has a lousy year, my housing money kena also?” Uncle asks. This time Auntie gives him his phone back. “Open the CPF rules, lah. You keep checking the football score to see whether your bus is on time.”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>The Government guarantees CPF savings and pays interest on the special securities according to the CPF framework. It bears the investment risk across good and bad market years.</p></blockquote>
+<figure class="source-crop"><figcaption><strong>From the official PDF</strong>GIC FY2025/26 report, Table 1, p. 12. The nominal return column is in USD and annualised. Volatility is reported separately.</figcaption><div class="crop-images "><a href="gicall.png" aria-label="Enlarge source excerpt. GIC nominal USD returns over 20, 10 and 5 years were 5.6%, 6.2% and 3.6%."><img loading="lazy" decoding="async" width="1684" height="424" src="gicall.png" alt="GIC nominal USD returns over 20, 10 and 5 years were 5.6%, 6.2% and 3.6%."></a></div></figure>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC FY2025/26</a> · <a href="https://www.cpf.gov.sg/service/article/what-are-the-cpf-interest-rates">CPF OA interest rates</a> · <a href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-increased-volatility-in-gic-s-returns-on-interest-rates-of-special-singapore-government-securities/">MOF on CPF and GIC</a></p>
+<h3 class="second-half">Even the interest kena exchange rate</h3>
+<p>Uncle asks a better question. “Suppose an investment earns <b>5.6% in USD</b> but USD falls <b>1%</b> against SGD each year. Still earn or not?” Start with one year and S$10,000. At the original exchange rate, the investment grows to <b>S$10,000 × 1.056 = S$10,560</b>. Apply the weaker USD and it becomes <b>S$10,560 × 0.99 = S$10,454.40</b>.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>The SGD gain is S$454.40, or exactly 4.544%, before costs. Subtracting one percentage point from 5.6% would overstate the gain. The 1% currency decline also affects the investment income.</p></blockquote>
+<figure class="diagram row"><figcaption>What happened to each S$10,000?</figcaption><ol><li><strong>OPENING VALUE</strong><span>S$10,000</span></li><li><strong>INVESTMENT GAIN</strong><span>S$10,000 × 5.6%<br/>= +S$560</span></li><li><strong>FX REDUCTION</strong><span>S$10,560 × 1%<br/>= −S$105.60</span></li></ol></figure>
+<figure class="exhibit chart-figure" id="illustrated-chart-4" data-mih-visual><figcaption><h3 id="illustrated-chart-4-title">How the S$454.40 gain is built</h3><p>One-year illustration, Singapore dollars. Signed bars show change from opening value.</p></figcaption><ul class="number-bars"><li><span>Asset gain</span><span class="axis" aria-hidden="true" style="--zero:18.309859%"><i style="left:18.309859%;width:78.873239%;background:#047857"></i></span><strong>+560.00</strong></li><li><span>FX reduction</span><span class="axis" aria-hidden="true" style="--zero:18.309859%"><i style="left:3.436620%;width:14.873239%;background:#B91C1C"></i></span><strong>−105.60</strong></li><li><span>Final SGD gain</span><span class="axis" aria-hidden="true" style="--zero:18.309859%"><i style="left:18.309859%;width:64.000000%;background:#047857"></i></span><strong>+454.40</strong></li></ul><p class="chart-take" id="illustrated-chart-4-finding">S$560.00 − S$105.60 = S$454.40. The FX reduction comprises S$100 on starting capital and S$5.60 on income.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-chart-4-how_to_read">Read the value next to each bar. Bars share a zero baseline.</p><p><span id="illustrated-chart-4-instrument">Unhedged USD investment</span> · <span id="illustrated-chart-4-date">One-year worked example</span> · <span id="illustrated-chart-4-units">SGD</span></p><p id="illustrated-chart-4-limitations">The 5.6% asset return and 1% USD decline are assumed for this one-year example.</p><a href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/" id="illustrated-chart-4-source">GIC’s historical reference rate</a></details></figure>
+<p>“Wait. I was expecting S$460. Where’s my S$5.60?” Auntie circles the interest. “It went through the same money changer as the rest of your money. You think the coupon got diplomatic passport?”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>If both assumptions repeated every year, the SGD value would multiply by 1.056 × 0.99 = 1.04544 each year. This is a hypothetical compounding result. GIC’s historical return supplies a reference number, not a forecast for the bond or the currency.</p></blockquote>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC investment return and period</a> · <a href="https://www.cpf.gov.sg/service/article/what-are-the-cpf-interest-rates">CPF rate rules</a></p>
+</section>
+<section class="story illustrated" id="sambal-prices" aria-labelledby="illustrated-title-2"><h2 id="illustrated-title-2">3. Same dollar. Two different bosses.</h2>
+<div class="scene-layout"><p>Uncle’s American customer pays <b>US$100,000</b> for sambal. His Singapore wages, kitchen rent and other costs total <b>S$117,000</b>. At 1.3000 he collects S$130,000 and keeps S$13,000. At 1.2870 he collects S$128,700 and keeps S$11,700. Same jars. Same recipe. Same customer who says “payment processing” until Uncle chases him.</p><img loading="lazy" decoding="async" width="506" height="506" src="art1.jpg" alt="Auntie Mei checking a customer invoice beside export cartons."></div>
+<blockquote class="meaning"><strong>What it means</strong><p>Uncle receives USD and pays fixed SGD costs. The 1% decline cuts revenue by S$1,300. Because his original profit was only S$13,000, it cuts profit by S$1,300 ÷ S$13,000 = 10%.</p></blockquote>
+<figure class="diagram row"><figcaption>How a 1% currency move becomes a 10% profit move</figcaption><ol><li><strong>SALES BEFORE</strong><span>US$100,000 × 1.3000<br/>= S$130,000</span></li><li><strong>SALES AFTER</strong><span>US$100,000 × 1.2870<br/>= S$128,700</span></li><li><strong>PROFIT AFTER</strong><span>S$128,700 − S$117,000<br/>= <b>S$11,700</b></span></li></ol></figure>
+<p>The wife has already noticed their anniversary booking changed from seafood to zi char. Meanwhile, Auntie Mei across the road sells prawns locally for <b>S$130,000</b> and pays her supplier <b>US$90,000</b>. At 1.3000 her stock costs S$117,000. At 1.2870 it costs S$115,830. Same family. Same exchange rate. Auntie is asking whether the seafood place has a private room.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Ignoring other costs, her margin rises from S$13,000 to S$14,170. The gain is S$1,170 ÷ S$13,000 = 9%. Her fixed SGD receipts stay the same while her USD supplier invoice becomes cheaper.</p></blockquote>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.iras.gov.sg/docs/default-source/annual-report/iras-fy2022-annual-report.pdf#page=11">IRAS tax and earnings context</a></p>
+<h3 class="second-half">Who collects USD? Who pays USD?</h3>
+<figure class="diagram fork"><figcaption>Follow the invoices before guessing the winner</figcaption><ol><li><strong>USD FALLS 1%</strong><span>1.3000 to 1.2870 SGD per USD.</span></li><li><strong>EXPORTER · RECEIVES USD</strong><span>Profit S$13,000 → S$11,700 (−10%).</span></li><li><strong>IMPORTER · PAYS USD</strong><span>Margin S$13,000 → S$14,170 (+9%).</span></li></ol></figure>
+<p>Uncle points at the national tax figures. “So if my sambal business suffers, Singapore suffers?” Auntie nods at the first part. “Your business matters. But before you announce the whole country is bankrupt, remember my prawns.”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Companies have different revenue, cost and hedge currencies. The profit impact depends on net exposure and margins. Corporate earnings matter to Singapore’s tax base, but one exporter cannot speak for all firms.</p></blockquote>
+<figure class="exhibit chart-figure" id="illustrated-chart-6" data-mih-visual><figcaption><h3 id="illustrated-chart-6-title">How big was the MAS loss beside income tax?</h3><p>FY2022/23, S$ billion. The MAS bar shows the magnitude of the reported net loss.</p></figcaption><ul class="number-bars"><li><span>Corporate tax</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:57.750000%;background:#047857"></i></span><strong>23.1</strong></li><li><span>Individual tax</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:38.750000%;background:#334155"></i></span><strong>15.5</strong></li><li><span>Both taxes</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:96.500000%;background:#047857"></i></span><strong>38.6</strong></li><li><span>MAS net loss</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:77.000000%;background:#0F766E"></i></span><strong>30.8</strong></li></ul><p class="chart-take" id="illustrated-chart-6-finding">Corporate tax exceeded individual tax by S$7.6bn. The combined collections exceeded the MAS loss by S$38.6bn − S$30.8bn = S$7.8bn. This comparison measures scale.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-chart-6-how_to_read">Read the value next to each bar. Bars share a zero baseline.</p><p><span id="illustrated-chart-6-instrument">IRAS income taxes and MAS net loss</span> · <span id="illustrated-chart-6-date">FY2022/23</span> · <span id="illustrated-chart-6-units">S$ billion</span></p><p id="illustrated-chart-6-limitations">The comparison measures scale. It does not estimate lost tax revenue.</p><a href="https://www.iras.gov.sg/docs/default-source/annual-report/iras-fy2022-annual-report.pdf#page=11" id="illustrated-chart-6-source">IRAS FY2022/23</a></details></figure>
+<figure class="source-crop"><figcaption><strong>From the official PDF</strong>IRAS Annual Report FY2022/23, p. 11. The percentages are shares of all IRAS collections. The dollar amounts support the comparison above.</figcaption><div class="crop-images paired"><a href="tax1.png" aria-label="Enlarge source excerpt. Corporate income tax, S$23.1 billion, 33.7% of IRAS collections."><img loading="lazy" decoding="async" width="314" height="254" src="tax1.png" alt="Corporate income tax, S$23.1 billion, 33.7% of IRAS collections."></a><a href="tax2.png" aria-label="Enlarge source excerpt. Individual income tax, S$15.5 billion, 22.6% of collections."><img loading="lazy" decoding="async" width="314" height="254" src="tax2.png" alt="Individual income tax, S$15.5 billion, 22.6% of collections."></a></div></figure>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.iras.gov.sg/docs/default-source/annual-report/iras-fy2022-annual-report.pdf#page=11">IRAS annual report, p. 11</a> · <a href="https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2023/mas-financial-statement-2022_2023.pdf#page=3">MAS financial statements, p. 3</a></p>
+</section>
+<section class="story illustrated" id="budget-voice-note" aria-labelledby="illustrated-title-3"><h2 id="illustrated-title-3">4. Did the Budget lose S$15.4 billion?</h2>
+<div class="scene-layout"><p>Uncle hears Singapore can spend up to <b>50%</b> of certain investment returns. Straight away he types <b>S$30.8 billion × 50% = S$15.4 billion</b>. Then comes the family voice note. “Confirmed. Budget short S$15.4 billion.” His daughter replies, “Papa, your multiplication is correct. You multiplied the wrong thing.” Somewhere in Singapore, a primary-school maths teacher feels vindicated.</p><img loading="lazy" decoding="async" width="506" height="506" src="art3.jpg" alt="Uncle Hock arguing his case on a Singapore street."></div>
+<blockquote class="meaning"><strong>What it means</strong><p>Under the Net Investment Returns (NIR) component of NIRC, the Government may spend up to 50% of expected long-term real returns on relevant net assets invested by GIC, MAS and <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="institution.temasek" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Temasek%22">Temasek</a>. A single year’s reported net loss does not pass straight into the spending calculation.</p></blockquote>
+<figure class="diagram row"><figcaption>Which number actually gets multiplied?</figcaption><ol><li><strong>1  /  ASSET BASE</strong><span>Start with the relevant net assets.</span></li><li><strong>2  /  REAL RETURN</strong><span>Apply the expected long-term rate after inflation.</span></li><li><strong>3  /  SPENDING</strong><span>Up to 50% of that expected return.</span></li></ol></figure>
+<p>His daughter draws a pretend family fund worth <b>S$1,000,000</b>. At an expected annual real return of 3%, that is S$30,000. Half is <b>S$15,000</b>. Now let the asset base fall to <b>S$990,000</b> and stay there. Same assumed 3% return gives S$29,700. Half is <b>S$14,850</b>. Uncle was about to cancel S$5,000 of dinners. Actual change in the example? <b>S$150 a year</b>. Auntie can put the prawns back.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Holding the assumed return and spending share fixed, S$10,000 × 3% × 50% = S$150. The example isolates how a persistent change in the asset base can affect future support for spending.</p></blockquote>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.mof.gov.sg/policies/reserves/net-investment-returns-contribution/">MOF NIRC framework</a> · <a href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-monetary-authority-of-singapore-s-7-4-billion-loss-on-government-budget/">MOF on MAS losses and the Budget</a></p>
+<h3 class="second-half">Same portfolio, two report cards</h3>
+<p>“Wait, which return do I even use?” Uncle asks. Temasek gives the family a real example. For the year ended <b>31 March 2026</b>, Temasek’s one-year shareholder return on a mark-to-market basis was <b>10.5% in SGD</b> and <b>14.8% in USD</b>. Auntie says, “One portfolio, two report cards. If your son’s maths score worked like this, he’d have been applying to change currency since Primary 4.”</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Changing the currency in which performance is measured changes the reported return. The published gap was 14.8% − 10.5% = 4.3 percentage points. Neither figure alone gives the Budget contribution.</p></blockquote>
+<figure class="exhibit chart-figure" id="illustrated-chart-8" data-mih-visual><figcaption><h3 id="illustrated-chart-8-title">Temasek’s one-year shareholder return</h3><p>%, same portfolio and year ended 31 March 2026, mark-to-market basis.</p></figcaption><ul class="number-bars"><li><span>Measured in SGD</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:65.625000%;background:#047857"></i></span><strong>10.5%</strong></li><li><span>Measured in USD</span><span class="axis" aria-hidden="true" style="--zero:0.000000%"><i style="left:0.000000%;width:92.500000%;background:#6D28D9"></i></span><strong>14.8%</strong></li></ul><p class="chart-take" id="illustrated-chart-8-finding">The 4.3 percentage-point difference shows why the measurement currency matters. Source: Temasek Review 2026, p. 46.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-chart-8-how_to_read">Read the value next to each bar. Bars share a zero baseline.</p><p><span id="illustrated-chart-8-instrument">Temasek shareholder return</span> · <span id="illustrated-chart-8-date">Year ended 31 March 2026</span> · <span id="illustrated-chart-8-units">Percent per year</span></p><p id="illustrated-chart-8-limitations">Both observations are on the same mark-to-market basis.</p><a href="https://www.temasekreview.com.sg/downloads/Temasek-Review-2026-full-version.pdf#page=46" id="illustrated-chart-8-source">Temasek Review 2026, p. 46</a></details></figure>
+<figure class="diagram fork"><figcaption>Two sources contribute to NIRC</figcaption><ol><li><strong>NIRC FRAMEWORK</strong><span>The annual Budget receives a contribution from reserves.</span></li><li><strong>NIR COMPONENT</strong><span>Up to 50% of expected long-term real returns.</span></li><li><strong>NII COMPONENT</strong><span>Up to 50% of net investment income on remaining assets.</span></li></ol></figure>
+<figure class="source-crop"><figcaption><strong>From the official PDF</strong>Singapore Government Financial Statements FY2024/25, PDF p. 17. The statement of budget outturn reports NIRC in SGD for FY2024/25 (left) and FY2023/24 (right).</figcaption><div class="crop-images "><a href="nirc24.png" aria-label="Enlarge source excerpt. Net Investment Returns Contribution of S$24,073,071,695.24 for FY2024/25 and S$22,973,523,825.38 for FY2023/24."><img loading="lazy" decoding="async" width="2190" height="75" src="nirc24.png" alt="Net Investment Returns Contribution of S$24,073,071,695.24 for FY2024/25 and S$22,973,523,825.38 for FY2023/24."></a></div></figure>
+<blockquote class="meaning"><strong>What it means</strong><p>The reported FY2024/25 contribution was S$24,073,071,695.24. The family fund exercise explains one mechanism. Singapore’s actual NIRC also includes investment income from remaining assets under a separate rule.</p></blockquote>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.temasekreview.com.sg/downloads/Temasek-Review-2026-full-version.pdf#page=46">Temasek Review, p. 46</a> · <a href="https://www.mof.gov.sg/policies/reserves/net-investment-returns-contribution/">MOF NIRC framework</a> · <a href="https://isomer-user-content.by.gov.sg/368/76d96448-b4a4-402f-bf27-9844c82b031f/FY2024%20Government%20Financial%20Statements.pdf#page=15">Government financial statements</a></p>
+</section>
+<section class="story illustrated" id="usd-bond" aria-labelledby="illustrated-title-4"><h2 id="illustrated-title-4">5. So, would I buy the USD bond?</h2>
+<div class="scene-layout"><p>Back to that screenshot. Auntie finally gets Uncle to write down <b>two choices for S$130,000 over the same one year</b>. One is an SGD deposit paying <b>1.7%</b>. The other is a one-year USD bond bought at face value. It pays a single <b>5% coupon at maturity</b>. The issuer pays in full. “Finally,” Auntie says. “Two numbers I can compare. Your original screenshot got more battery percentage than investment information.”</p><img loading="lazy" decoding="async" width="506" height="506" src="art4.jpg" alt="Auntie Mei and Uncle Hock considering what they can afford at a food stall."></div>
+<blockquote class="meaning"><strong>What it means</strong><p>The rates are illustrative. The example excludes fees, taxes and conversion spreads. Actual purchase prices, costs and payment dates affect the outcome.</p></blockquote>
+<figure class="diagram fork"><figcaption>Choose a currency for the same S$130,000</figcaption><ol><li><strong>AT THE START</strong><span>One year. Opening rate 1.3000 SGD per USD.</span></li><li><strong>CHOICE A · SGD DEPOSIT</strong><span>S$130,000 × 1.017 = S$132,210 at maturity.</span></li><li><strong>CHOICE B · USD BOND</strong><span>US$100,000 × 1.05 = US$105,000 at maturity.</span></li></ol></figure>
+<p>The issuer owes him <b>US$100,000 principal + US$5,000 coupon</b>. If Uncle is paying a US$100,000 university bill, the principal can cover it. If he is paying a S$130,000 renovation bill, the contractor wants SGD. Telling him “bro, GIC invests globally” is unlikely to get the kitchen cabinets installed.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Match the currency and date of the payment to the cash you expect. An earlier sale may fetch a different price. If the issuer defaults, even the expected USD cash may never arrive.</p></blockquote>
+<figure class="source-crop"><figcaption><strong>From the official PDF</strong>U.S. Treasury, June 2025 FX report, PDF p. 31. SGD fell 3.4% against USD over the four quarters to December 2024. The next page uses hypothetical rates.</figcaption><div class="crop-images "><a href="basket.png" aria-label="Enlarge source excerpt. The U.S. Treasury reports the Singapore dollar depreciated 3.4% against the U.S. dollar."><img loading="lazy" decoding="async" width="600" height="176" src="basket.png" alt="The U.S. Treasury reports the Singapore dollar depreciated 3.4% against the U.S. dollar."></a></div></figure>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.moneysense.gov.sg/understanding-bonds/">MoneySense on bond risk</a> · <a href="https://home.treasury.gov/system/files/136/June-2025-FX-Report.pdf#page=31">U.S. Treasury FX report, p. 31</a></p>
+<h3 class="second-half">How wrong can Uncle afford to be?</h3>
+<figure class="exhibit chart-figure" id="illustrated-table-10" data-mih-visual><figcaption><h3 id="illustrated-table-10-title">What US$105,000 buys at maturity</h3><p>Same starting capital of S$130,000. SGD deposit proceeds are S$132,210.</p></figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Bond proceeds in Singapore dollars"><table><thead><tr><th scope="col">USD move</th><th scope="col">Exit USD/SGD</th><th scope="col">Bond proceeds</th><th scope="col">vs SGD deposit</th></tr></thead><tbody><tr><th scope="row">Flat</th><td>1.3000</td><td>S$136,500</td><td>+S$4,290</td></tr><tr><th scope="row">Down 1%</th><td>1.2870</td><td>S$135,135</td><td>+S$2,925</td></tr><tr><th scope="row">Down 3%</th><td>1.2610</td><td>S$132,405</td><td>+S$195</td></tr><tr><th scope="row">Down 5%</th><td>1.2350</td><td>S$129,675</td><td>−S$2,535</td></tr></tbody></table></div><p class="chart-take" id="illustrated-table-10-finding">At a 1% USD fall the bond finishes S$2,925 ahead. At a 5% fall it finishes S$2,535 behind.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-table-10-how_to_read">Follow each exit rate across to proceeds and the difference against the deposit.</p><p><span id="illustrated-table-10-instrument">SGD deposit and unhedged USD bond</span> · <span id="illustrated-table-10-date">Hypothetical one-year holding period</span> · <span id="illustrated-table-10-units">SGD return or SGD cash as labelled</span></p><p id="illustrated-table-10-limitations">Assumes purchase at par, full payment at maturity and no fees, tax or FX spreads.</p><a href="https://www.moneysense.gov.sg/understanding-bonds/" id="illustrated-table-10-source">MoneySense on bond cash flows</a></details></figure>
+<figure class="diagram row"><figcaption>How to read the 3% row</figcaption><ol><li><strong>USD CASH</strong><span>US$105,000 principal plus coupon.</span></li><li><strong>CONVERT TO SGD</strong><span>US$105,000 × 1.2610<br/>= S$132,405</span></li><li><strong>COMPARE</strong><span>S$132,405 − S$132,210<br/>= <b>S$195 ahead</b></span></li></ol></figure>
+<figure class="exhibit chart-figure" id="illustrated-chart-10" data-mih-visual><figcaption><h3 id="illustrated-chart-10-title">What Uncle earns on his original S$130,000</h3><p>One-year SGD return, %, before fees, tax and conversion spreads.</p></figcaption><ul class="number-bars"><li><span>USD down 1%</span><span class="axis" aria-hidden="true" style="--zero:10.638298%"><i style="left:10.638298%;width:84.042553%;background:#166534"></i></span><strong>+3.95%</strong></li><li><span>USD down 3%</span><span class="axis" aria-hidden="true" style="--zero:10.638298%"><i style="left:10.638298%;width:39.361702%;background:#166534"></i></span><strong>+1.85%</strong></li><li><span>SGD deposit</span><span class="axis" aria-hidden="true" style="--zero:10.638298%"><i style="left:10.638298%;width:36.170213%;background:#047857"></i></span><strong>+1.70%</strong></li><li><span>USD down 5%</span><span class="axis" aria-hidden="true" style="--zero:10.638298%"><i style="left:5.319149%;width:5.319149%;background:#B91C1C"></i></span><strong>−0.25%</strong></li></ul><p class="chart-take" id="illustrated-chart-10-finding">At −3% FX, the bond is just S$195 ahead. Conversion costs could use up the remaining advantage.</p><details class="chart-notes"><summary>Chart notes and source</summary><p id="illustrated-chart-10-how_to_read">Read the value next to each bar. Bars share a zero baseline.</p><p><span id="illustrated-chart-10-instrument">SGD deposit and unhedged USD bond</span> · <span id="illustrated-chart-10-date">Hypothetical one-year holding period</span> · <span id="illustrated-chart-10-units">SGD return or SGD cash as labelled</span></p><p id="illustrated-chart-10-limitations">Assumes purchase at par, full payment at maturity and no fees, tax or FX spreads.</p><a href="https://www.moneysense.gov.sg/understanding-bonds/" id="illustrated-chart-10-source">MoneySense on bond cash flows</a></details></figure>
+<p>At a 1% USD fall, Uncle still gains <b>S$5,135</b>. At 3%, he orders one crab. Auntie tells him to check the FX spread before ordering the second. At 5%, he is <b>S$325 below</b> his starting money. “But 5% coupon minus 5% currency loss should be zero what?” His daughter circles the coupon. <b>1.05 × 0.95 = 0.9975</b>. Even the interest had to come home.</p>
+<blockquote class="meaning"><strong>What it means</strong><p>Keep the SGD needed for near-term bills in SGD. For the portion available to invest, compare the actual SGD alternative with bond proceeds at several exit rates, including a rate that would hurt. I can be wrong about USD’s direction and still earn a worthwhile SGD return. The question before buying is how wrong I can afford to be.</p></blockquote>
+<p><b>The exact break-even against the deposit</b> is a USD fall of <b>3 and 1/7 percent</b> before costs. Working: 1 − (1.017 ÷ 1.05) = 11/350 of the opening exchange rate.</p>
+<p class="story-sources"><strong>Sources</strong> <a href="https://www.moneysense.gov.sg/understanding-bonds/">MoneySense on maturity, coupon and credit risk</a></p>
+</section>
+<a class="pdf-download" href="USD-Down-1pct-Jialat-or-Not-5.40pm-03-dec-26-SGT.pdf" download>Download the full 10-page PDF</a>
+<details class="original-analysis" id="original-analysis"><summary>Further research from the original article</summary><section class="story" id="receipt" aria-labelledby="receipt-title">
+<h2 id="receipt-title">1. Ringgit and run</h2>
+<p class="scene">At a JB supermarket, a RM105 basket gets cheaper without a single price sticker changing. The cashier has nothing to do with the discount. The exchange rate just went shopping.</p>
+<p>At <strong>RM3.00 per S$1</strong>, the basket costs <strong>S$35</strong>. At <strong>RM3.50</strong>, it costs <strong>S$30</strong>. That S$5 saving is real. For a Singapore supplier invoicing in USD and paying salaries and rent in SGD, the arithmetic can run the other way. If USD falls 1% against SGD, an unhedged USD invoice converts into 1% fewer Singapore dollars at the same invoice amount. A business paying USD for inputs or debt can benefit from the same move.</p>
+<p id="takeaway-1" class="takeaway">The exchange rate can help shoppers and importers while squeezing some exporters. Corporate tax matters to the Budget, and the economy-wide effect depends on which businesses gain, which lose and what is taxable.</p>
+
+    <figure class="exhibit" id="tax-mix" data-mih-visual>
+      <figcaption><h3 id="tax-mix-title">Corporate income tax is a larger revenue line</h3><p id="tax-mix-finding">Corporate income tax raised more than personal income tax in the audited year.</p></figcaption>
+      
+      <ul class="amount-bars">
+        <li><span>Corporate income tax</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:100"></span></span><strong>S$34,432,183,115.06</strong></li>
+        <li><span>Personal income tax</span><span class="bar-track" aria-hidden="true"><span class="bar-fill alt" style="--value:60.617"></span></span><strong>S$20,871,858,089.66</strong></li>
+      </ul>
+      <div class="notes">
+        <p id="tax-mix-how">Bars share a zero baseline and show the relative size of the receipts. The labels give the exact values.</p>
+        <p><span id="tax-mix-instrument">Government corporate and personal income tax receipts</span> · <span id="tax-mix-date">Singapore FY2025/26, ended 31 March 2026</span> · <span id="tax-mix-units">S$ as audited</span></p>
+        <p id="tax-mix-limits">The comparison measures fiscal scale. It does not estimate the effect of a change in FX on receipts.</p>
+        <a id="source-tax-mix" href="https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17">Accountant-General’s Department · Government Financial Statements FY2025/26</a>
+      </div>
+    </figure>
+<div class="money-note"><p><strong>What MAS watches.</strong> Singapore manages the S$NEER, an index of the Singapore dollar against a trade-weighted basket. MAS keeps the basket’s membership and weights private. Global use of the USD tells us why the pair matters, while the exact USD weight in this policy basket remains undisclosed. A big move against the ringgit or US dollar alone tells us only part of what happened to the basket.</p></div>
+<p class="sources"><a href="#ref-policy">MAS</a> · <a href="#ref-weights">MAS</a> · <a href="#ref-trade">MAS</a> · <a href="#ref-usd">Federal Reserve</a></p>
+</section>
+
+<section class="story" id="reservations" aria-labelledby="reservations-title">
+<h2 id="reservations-title">2. MAS had some reservations</h2>
+<p class="scene">Imagine a foreign-currency account with the same amount of USD on Monday and Tuesday. The SGD value on the screen can still shrink. The dollars stayed put. The measuring tape moved.</p>
+<p>MAS holds official foreign reserves across currencies and reports in SGD. If USD drops <strong>1%</strong> against SGD, each <strong>S$100</strong> of unchanged, unhedged net USD exposure translates into <strong>S$99</strong>, all else equal. Other currencies, liabilities, hedging and asset-price moves change the actual outcome. The available disclosures don’t support a single dollar-loss estimate for MAS from a bilateral 1% shock.</p>
+
+    <figure class="exhibit" id="mas-losses" data-mih-visual>
+      <figcaption><h3 id="mas-losses-title">The losses made headlines. FX was one part of the accounts.</h3><p id="mas-losses-finding">In FY2025/26, MAS still made a profit despite a negative currency translation effect.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="MAS net results and FX translation"><table><thead><tr><th scope="col">Financial year</th><th scope="col">Reported net result</th><th scope="col">Currency translation effect</th></tr></thead><tbody><tr><th scope="row">FY2021/22</th><td>−S$7.4bn</td><td>−S$8.7bn</td></tr><tr><th scope="row">FY2022/23</th><td>−S$30.8bn</td><td>−S$21.4bn</td></tr><tr><th scope="row">FY2025/26</th><td>+S$20.0bn</td><td>−S$16.4bn</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="mas-losses-how">Read each row across. The net result also reflects investment performance and operating expenses.</p>
+        <p><span id="mas-losses-instrument">MAS financial results</span> · <span id="mas-losses-date">Years ended 31 March 2022, 2023 and 2026</span> · <span id="mas-losses-units">S$ billion as published</span></p>
+        <p id="mas-losses-limits">Translation covers multiple currencies and does not measure realised cash losses or isolate USD.</p>
+        <a id="source-mas-losses" href="https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023">MAS · FY2022/23 annual report remarks, via BIS</a>
+      </div>
+    </figure>
+<p id="takeaway-2" class="takeaway">In FY2022/23, MAS’s S$30.8 billion net loss included a S$21.4 billion currency translation hit. A stronger SGD against several reserve currencies and higher money-market expenses both mattered.</p>
+<p><strong>The tax comparison.</strong> That year Singapore collected <strong>S$23,071,841,428.40</strong> in corporate income tax and <strong>S$15,524,191,569.04</strong> in personal income tax, for <strong>S$38,596,032,997.44</strong> combined. The MAS loss exceeded either line on its own. The combined figure was larger. This is a comparison of scale across two different accounts.</p>
+<p><strong>Temasek had the same translation problem in a different portfolio.</strong> In FY2025/26 its one-year shareholder return was <strong>10.5% in SGD</strong> and <strong>12.9% at constant exchange rates</strong>, a difference of <strong>2.4 percentage points</strong> on the published figures. The effect covered several foreign currencies. At GIC, where headline nominal performance is published in USD, converting the return into SGD gives an SGD reporting equivalent. This conversion alone reveals no net USD position.</p>
+<p class="sources"><a href="#ref-mas22">MOF (22)</a> · <a href="#ref-mas23">MAS (23)</a> · <a href="#ref-mas26">MAS (26)</a> · <a href="#ref-tax23">Accountant-General’s Department (23)</a> · <a href="#ref-temasek">Temasek Review 2026</a> · <a href="#ref-gic">GIC</a></p>
+</section>
+
+<section class="story" id="budget" aria-labelledby="budget-title">
+<h2 id="budget-title">3. Don’t spend it all in one fiscal place</h2>
+<p class="scene">Imagine using a good year’s bonus to set the grocery budget for every year. You’d be eating steak in a boom and explaining to the family why the menu suddenly says instant noodles.</p>
+<p>Singapore’s <strong>Net Investment Returns Contribution (NIRC)</strong> lets the Government spend up to <strong>50%</strong> of expected long-term returns after inflation, including capital gains, on the relevant net assets invested by GIC, MAS and Temasek. It also includes up to <strong>50%</strong> of net investment income from the remaining past reserves. Government liabilities such as SGS and SSGS enter the relevant net-asset calculation.</p>
+<p id="takeaway-3" class="takeaway">A large FX hit shows up in MAS’s accounts immediately. NIRC uses long-term expected rates to avoid making the Budget move with that year’s reported result.</p>
+<p>At the end of the FY2021/22 loss, MOF said the loss did not affect the Net Investment Returns available to the Government for that Budget. MAS’s separate contribution to the Consolidated Fund has its own smoothing arrangements. In FY2025/26 the audited NIRC was <strong>S$27,522,875,864.50</strong>. A lasting change in the relevant net asset base or expected long-term returns can matter over time.</p>
+<p class="sources"><a href="#ref-nirc">MOF</a> · <a href="#ref-mas22">MOF (22)</a> · <a href="#ref-tax26">Accountant-General’s Department (26)</a></p>
+</section>
+
+<section class="story" id="cpf" aria-labelledby="cpf-title">
+<h2 id="cpf-title">4. GIC’s passport and CPF’s pay slip</h2>
+<p class="scene">Think of GIC’s performance report as a passport with years of stamps. Your CPF statement is closer to a pay slip. You can read both without expecting the numbers to match.</p>
+<p>CPF Board invests CPF savings in government-guaranteed Special Singapore Government Securities. The Government pools their proceeds with its other assets and invests through GIC. Government payments on those securities follow CPF rates, independently of GIC’s results. The CPF Ordinary Account base rate for October to December 2026 is <strong>2.5% in SGD</strong>.</p>
+<p>GIC’s global portfolio returned <strong>5.6% a year in nominal USD</strong> over the 20 years to 31 March 2026, or <strong>3.4% a year after global inflation</strong>. USD is the reporting unit for the nominal figure. The underlying assets span markets and currencies.</p>
+<p id="takeaway-4" class="takeaway">Yes, USD can fall by 1% a year on average. Federal Reserve data show US$1 went from S$1.6157 on 31 March 2006 to S$1.2893 on 31 March 2026, a compounded decline of more than 1% a year over those endpoints.</p>
+<p>The path can rise or fall in any individual year. Exchange rates can change as relative interest rates, economic conditions and global demand for USD change. For a one-year example, a 5.6% USD return with a 1% fall in USD gives <strong>(1.056 × 0.99 − 1) × 100 = 4.544% in SGD</strong>, before costs.</p>
+
+    <figure class="exhibit" id="sgd-returns" data-mih-visual>
+      <figcaption><h3 id="sgd-returns-title">The same USD return can tell two different stories in SGD</h3><p id="sgd-returns-finding">At 1% USD depreciation, the illustration returns 4.544% in SGD. At 3%, it returns 2.432%.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="SGD returns under different USD declines"><table><thead><tr><th scope="col">USD weakens</th><th scope="col">SGD equivalent</th><th scope="col">Vs 2.5% OA</th></tr></thead><tbody><tr><th scope="row">0%</th><td>5.600%</td><td>Above</td></tr><tr><th scope="row">1%</th><td>4.544%</td><td>Above</td></tr><tr><th scope="row">2%</th><td>3.488%</td><td>Above</td></tr><tr><th scope="row">3%</th><td>2.432%</td><td>Below</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="sgd-returns-how">Move down the rows to see how weakening USD changes the SGD equivalent of a fixed 5.6% USD return.</p>
+        <p><span id="sgd-returns-instrument">USD return sensitivity and CPF OA base-rate reference</span> · <span id="sgd-returns-date">GIC 20 years ended 31 March 2026; CPF rate for October–December 2026</span> · <span id="sgd-returns-units">Annual percentages</span></p>
+        <p id="sgd-returns-limits">Each row is a calculation before costs. GIC’s published portfolio return is historical and CPF OA is a household reference.</p>
+        <a id="source-sgd-returns" href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC · Management of the Government’s Portfolio FY2025/26</a>
+      </div>
+    </figure>
+<p class="sources"><a href="#ref-cpf_link">MOF</a> · <a href="#ref-cpf_rate">CPF Board</a> · <a href="#ref-gic">GIC</a> · <a href="#ref-fx">Federal Reserve via FRED</a></p>
+</section>
+
+<section class="story" id="bonds" aria-labelledby="bonds-title">
+<h2 id="bonds-title">5. Bond. Currency bond.</h2>
+<p class="scene">Two Temasek bonds walk into a café. One orders in US dollars, the other in Singapore dollars. The same issuer picks up both tabs. Your SGD bank account still wants to see both receipts.</p>
+<p>The USD market gives Singapore investors a broader choice of US Treasuries and corporate bonds across issuers and maturities. Each investment still has its own credit, interest-rate and liquidity exposure. Temasek Financial (I) offers a useful same-issuer example with two fixed-rate bonds maturing within weeks of each other in 2039.</p>
+
+    <figure class="exhibit" id="same-issuer" data-mih-visual>
+      <figcaption><h3 id="same-issuer-title">Two Temasek 2039 bonds, two currencies</h3><p id="same-issuer-finding">The USD and SGD bonds let you compare the same issuer with maturities close together.</p></figcaption>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="USD and SGD Temasek bond terms"><table><thead><tr><th scope="col">Currency</th><th scope="col">Coupon</th><th scope="col">Maturity</th></tr></thead><tbody><tr><th scope="row">USD</th><td>5.375%</td><td>23 Nov 2039</td></tr><tr><th scope="row">SGD</th><td>4.200%</td><td>7 Dec 2039</td></tr></tbody></table></div>
+      <div class="notes">
+        <p id="same-issuer-how">The coupon tells you how interest is calculated. Compare the yield from the purchase price and the cash flows converted into SGD.</p>
+        <p><span id="same-issuer-instrument">Temasek Financial (I) Limited fixed-rate bonds</span> · <span id="same-issuer-date">Contractual maturities shown</span> · <span id="same-issuer-units">Coupon per annum in the bond currency</span></p>
+        <p id="same-issuer-limits">Coupon is not yield. Market prices, FX, liquidity, fees and cash-flow timing can change the comparison.</p>
+        <a id="source-same-issuer" href="https://www.temasek.com.sg/en/our-financials/temasek-bonds/overview-of-temasek-bonds">Temasek · Outstanding bond series and contract terms</a>
+      </div>
+    </figure>
+<p id="takeaway-5" class="takeaway">The trade is worth comparing when the extra USD yield survives a plausible FX decline and still gives you enough compensation for the risks.</p>
+<div class="money-note">
+<p><strong>Run the comparison in SGD.</strong> Match the horizon and credit quality. Ask for the total purchase cost and current yield, when each coupon is paid, and the FX cost on entry and exit. Compare the SGD cash flows under several exchange-rate paths and look at what happens if you need to sell early.</p>
+<p>For a simplified single-period cash flow, the break-even USD decline equals <strong>1 − (1 + comparable SGD return) ÷ (1 + USD return)</strong>. For a coupon bond, apply FX and costs to each cash flow. A bond’s stated coupon alone cannot supply either return input.</p>
+</div>
+<p>For SGD spending needs, match assets to those SGD commitments first. Where a longer-term allocation or future USD expense leaves room for USD exposure, Treasuries and investment-grade bonds are starting points for comparison. For any other USD product, check what drives the payoff, whether principal is at risk and how you can exit.</p>
+<p class="sources"><a href="#ref-bonds">Temasek</a> · <a href="#ref-risk">MoneySense</a> · <a href="#ref-usd">Federal Reserve</a></p>
+</section>
+
+</details><section class="bibliography" aria-labelledby="source-title">
+<h2 id="source-title">Sources and methods</h2>
+<p id="report-limitations">The shopping scenes are illustrations. Financial figures use the dated primary sources below. FX examples hold other variables constant and exclude transaction costs unless specified. Historical returns are not projections. The bond table describes security terms and contains no executable prices.</p>
+<ol><li><a id="ref-policy" href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-2">MAS · Singapore’s monetary policy and currency basket</a></li><li><a id="ref-weights" href="https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/singapores-monetary-policy-framework/faqs/mp_faqs.pdf#page=23">MAS · Monetary policy FAQ, including basket disclosure</a></li><li><a id="ref-trade" href="https://www.mas.gov.sg/monetary-policy/Singapores-Monetary-Policy-Framework/faqs/section-5">MAS · Trade competitiveness and imported costs</a></li><li><a id="ref-tax23" href="https://isomer-user-content.by.gov.sg/368/04fa5032-7788-4472-aca4-d2b2b46f19e4/fy2022_government_financial_statements.pdf#page=16">Accountant-General’s Department · Government Financial Statements FY2022/23</a></li><li><a id="ref-tax26" href="https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17">Accountant-General’s Department · Government Financial Statements FY2025/26</a></li><li><a id="ref-mas22" href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-monetary-authority-of-singapore-s-7-4-billion-loss-on-government-budget/">MOF · Parliamentary reply on MAS’s FY2021/22 loss</a></li><li><a id="ref-mas23" href="https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023">MAS · FY2022/23 annual report remarks, via BIS</a></li><li><a id="ref-mas26" href="https://www.mas.gov.sg/news/speeches/2026/md-remarks-for-mas-ar-2025-2026/">MAS · FY2025/26 financial results and reserve translation</a></li><li><a id="ref-temasek" href="https://www.temasekreview.com.sg/performance-and-portfolio.html">Temasek Review 2026 · Portfolio and currency effects</a></li><li><a id="ref-nirc" href="https://www.mof.gov.sg/policies/reserves/net-investment-returns-contribution/">MOF · Net Investment Returns Contribution framework</a></li><li><a id="ref-gic" href="https://www.gic.com.sg/newsroom/reports/report-on-the-management-of-the-governments-portfolio-for-the-year-2025-26/">GIC · Management of the Government’s Portfolio FY2025/26</a></li><li><a id="ref-cpf_link" href="https://www.mof.gov.sg/news-resources/newsroom/impact-of-increased-volatility-in-gic-s-returns-on-interest-rates-of-special-singapore-government-securities/">MOF · How CPF government securities and GIC are linked</a></li><li><a id="ref-cpf_rate" href="https://www.cpf.gov.sg/service/article/what-are-the-cpf-interest-rates">CPF Board · CPF base interest rates, October to December 2026</a></li><li><a id="ref-fx" href="https://fred.stlouisfed.org/data/DEXSIUS">Federal Reserve via FRED · SGD per USD daily history, DEXSIUS</a></li><li><a id="ref-bonds" href="https://www.temasek.com.sg/en/our-financials/temasek-bonds/overview-of-temasek-bonds">Temasek · Outstanding bond series and contract terms</a></li><li><a id="ref-risk" href="https://www.moneysense.gov.sg/understanding-bonds/">MoneySense · Bond yields, credit risk and early-sale risk</a></li><li><a id="ref-usd" href="https://www.federalreserve.gov/econres/notes/feds-notes/fifth-conference-on-the-international-roles-of-the-u-s-dollar-stablecoins-digital-payments-and-the-ir-of-the-usd-20260716.html">Federal Reserve · The USD’s international role and market depth</a></li></ol>
+</section>
+<footer><p>Market Intelligence Hub · Research for general information. This article does not provide personal investment advice.</p></footer>
+</main>
+</body></html>
