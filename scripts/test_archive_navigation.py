@@ -1,7 +1,9 @@
 import unittest
 
 from archive_navigation import (
-    NAVIGATION, NVDA_ACCUMULATOR_ENTRY, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate, restore,
+    NAVIGATION, NVDA_ACCUMULATOR_EDITION, NVDA_ACCUMULATOR_ENTRIES, NVDA_ACCUMULATOR_V2,
+    NVDA_ACCUMULATOR_V3, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate,
+    nvda_accumulator_routes, restore,
 )
 
 
@@ -44,11 +46,23 @@ class ArchiveNavigationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             restore(published.replace(USD_ILLUSTRATED_ENTRY, b'', 1) + USD_ILLUSTRATED_ENTRY)
 
-    def test_accumulator_v2_entry_restores_the_exact_original(self):
+    def test_latest_registered_accumulator_edition_routes_older_links(self):
+        self.assertEqual(nvda_accumulator_routes({NVDA_ACCUMULATOR_EDITION}), {})
+        earlier = {NVDA_ACCUMULATOR_EDITION, NVDA_ACCUMULATOR_V2}
+        self.assertEqual(nvda_accumulator_routes(earlier), {NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V2})
+        self.assertEqual(nvda_accumulator_routes(earlier | {NVDA_ACCUMULATOR_V3}), {
+            NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V3,
+            NVDA_ACCUMULATOR_V2: NVDA_ACCUMULATOR_V3,
+        })
+
+    def test_accumulator_entries_restore_the_exact_original(self):
         original = b'<head><title>NVDA accumulator</title></head><main id="paths">Scenarios</main>'
-        published = decorate(original, nvda_accumulator_entry=True)
-        self.assertIn(NVDA_ACCUMULATOR_ENTRY + NAVIGATION, published)
-        self.assertEqual(restore(published), original)
-        self.assertNotIn(NVDA_ACCUMULATOR_ENTRY, decorate(original))
-        with self.assertRaises(ValueError):
-            restore(published.replace(NVDA_ACCUMULATOR_ENTRY, b'', 1) + NVDA_ACCUMULATOR_ENTRY)
+        for target, entry in NVDA_ACCUMULATOR_ENTRIES.items():
+            with self.subTest(target=target):
+                published = decorate(original, nvda_accumulator_target=target)
+                self.assertIn(entry + NAVIGATION, published)
+                self.assertIn(f'../{target}/index.html'.encode('ascii'), entry)
+                self.assertEqual(restore(published), original)
+                self.assertNotIn(entry, decorate(original))
+                with self.assertRaises(ValueError):
+                    restore(published.replace(entry, b'', 1) + entry)

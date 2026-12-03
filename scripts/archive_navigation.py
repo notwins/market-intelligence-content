@@ -26,14 +26,18 @@ USD_ILLUSTRATED_ENTRY = (
 ).encode('ascii')
 NVDA_ACCUMULATOR_EDITION = 'standalone-nvda-accumulator-in-plain-english-2026-12-03'
 NVDA_ACCUMULATOR_V2 = NVDA_ACCUMULATOR_EDITION + '-r2'
-NVDA_ACCUMULATOR_ENTRY = (
-    '<script data-mih-accumulator-edition>(()=>{'
-    'if(new URLSearchParams(location.search).get("view")==="original")return;'
-    f'const next=new URL("../{NVDA_ACCUMULATOR_V2}/index.html",location.href);'
-    'next.search=location.search;next.hash=location.hash;location.replace(next.href);'
-    '})();</script>'
-).encode('ascii')
-EDITION_ENTRIES = (NVDA_ACCUMULATOR_ENTRY, USD_ILLUSTRATED_ENTRY, NVDA_LAYMAN_ENTRY)
+NVDA_ACCUMULATOR_V3 = NVDA_ACCUMULATOR_EDITION + '-r3'
+NVDA_ACCUMULATOR_ENTRIES = {
+    edition: (
+        '<script data-mih-accumulator-edition>(()=>{'
+        'if(new URLSearchParams(location.search).get("view")==="original")return;'
+        f'const next=new URL("../{edition}/index.html",location.href);'
+        'next.search=location.search;next.hash=location.hash;location.replace(next.href);'
+        '})();</script>'
+    ).encode('ascii')
+    for edition in (NVDA_ACCUMULATOR_V2, NVDA_ACCUMULATOR_V3)
+}
+EDITION_ENTRIES = (*NVDA_ACCUMULATOR_ENTRIES.values(), USD_ILLUSTRATED_ENTRY, NVDA_LAYMAN_ENTRY)
 INSERT_BEFORE = (
     re.compile(rb'</head\s*>', re.IGNORECASE),
     re.compile(rb'</body\s*>', re.IGNORECASE),
@@ -41,11 +45,26 @@ INSERT_BEFORE = (
 )
 
 
-def decorate(original, *, nvda_layman_entry=False, usd_illustrated_entry=False, nvda_accumulator_entry=False):
+def nvda_accumulator_routes(record_ids):
+    if NVDA_ACCUMULATOR_V3 in record_ids:
+        return {
+            NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V3,
+            NVDA_ACCUMULATOR_V2: NVDA_ACCUMULATOR_V3,
+        }
+    if NVDA_ACCUMULATOR_V2 in record_ids:
+        return {NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V2}
+    return {}
+
+
+def decorate(original, *, nvda_layman_entry=False, usd_illustrated_entry=False, nvda_accumulator_target=None):
     if any(tag in original for tag in (NAVIGATION, *EDITION_ENTRIES)):
         raise ValueError('Archive navigation is already present')
-    enabled = (nvda_accumulator_entry, usd_illustrated_entry, nvda_layman_entry)
-    entry = next((entry for entry, active in zip(EDITION_ENTRIES, enabled) if active), b'')
+    entries = (
+        NVDA_ACCUMULATOR_ENTRIES[nvda_accumulator_target] if nvda_accumulator_target else b'',
+        USD_ILLUSTRATED_ENTRY if usd_illustrated_entry else b'',
+        NVDA_LAYMAN_ENTRY if nvda_layman_entry else b'',
+    )
+    entry = next(filter(None, entries), b'')
     navigation = entry + NAVIGATION
     for pattern in INSERT_BEFORE:
         tag = pattern.search(original)
@@ -58,13 +77,13 @@ def restore(deployed):
     """Require the exact navigation insertion at the renderer's chosen position."""
     if deployed.count(NAVIGATION) != 1:
         raise ValueError('Expected one shared archive navigation script')
-    layman_entry = NVDA_LAYMAN_ENTRY in deployed
-    illustrated_entry = USD_ILLUSTRATED_ENTRY in deployed
-    accumulator_entry = NVDA_ACCUMULATOR_ENTRY in deployed
     entry = next((entry for entry in EDITION_ENTRIES if entry in deployed), b'')
+    accumulator_target = next((edition for edition, script in NVDA_ACCUMULATOR_ENTRIES.items()
+                               if script == entry), None)
     navigation = entry + NAVIGATION
     original = deployed.replace(navigation, b'', 1)
-    if decorate(original, nvda_layman_entry=layman_entry, usd_illustrated_entry=illustrated_entry,
-                nvda_accumulator_entry=accumulator_entry) != deployed:
+    if decorate(original, nvda_layman_entry=entry == NVDA_LAYMAN_ENTRY,
+                usd_illustrated_entry=entry == USD_ILLUSTRATED_ENTRY,
+                nvda_accumulator_target=accumulator_target) != deployed:
         raise ValueError('Shared archive navigation script is out of position')
     return original
