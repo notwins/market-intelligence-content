@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
   "source": "news",
-  "checked_at": "2026-12-02T18:09:25+08:00",
+  "checked_at": "2026-12-04T17:43:53+08:00",
   "rows": [
+    {
+      "id": "bsm-rss545",
+      "date": "2026-12-03",
+      "title": "Alibaba’s equity raise cushions cash burn as earnings recover",
+      "summary": "Alibaba’s 19 Nov filing showed September-quarter adjusted EBITDA rose 167% to RMB46.1 billion and free cash outflow widened to RMB34.5 billion from RMB21.8 billion a year earlier. Bondsupermart sees the HK$80 billion August equity raise as a buffer for USD bondholders. Cloud investment continues to absorb cash that would otherwise be available to service debt.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/credit-update-alibaba-2qfy2027-equity-funded-resilience-but-ai-cash-burn-remains-the-test-RSS545",
+      "verified_url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm"
+    },
     {
       "id": "bsm-rss544",
       "date": "2026-12-01",
