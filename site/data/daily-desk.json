@@ -2,256 +2,282 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-02",
-      "cutoff": "2026-12-02T11:47:23+08:00",
+      "date": "2026-12-04",
+      "cutoff": "2026-12-04T12:18:28+08:00",
       "reports": {
         "news": {
-          "summary": "US stocks and Treasury yields rose together. The Nasdaq led the major equity indexes, and two chip suppliers released double-digit sales growth after the closing bell.",
-          "coverage": "Singapore midnight through 11:47:23. The index figures are 1 December US regular-session closes. No after-hours stock prices are used.",
+          "summary": "Bitcoin was the clearest move by midday. It traded at US$50,895.57 on Coinbase before recovering part of the drop. US equities were mixed, with the Nasdaq up and the Dow down.",
+          "coverage": "Crypto trades around the clock. Coinbase prices are USD trades on one venue. The final partial minute and later US trading are excluded. US index levels are the 3 December New York close.",
           "happened": [
-            "The Nasdaq Composite closed at 24,800.05, up 1.3%. The S&P 500 added 0.8% to 7,404.20 and the Dow gained 0.2% to 50,935.33. The regular session ended at 05:00 Singapore time.",
-            "The US Treasury’s 10-year par yield reached 5.06%, up from 4.93% the previous trading day.",
-            "Marvell and Credo subsequently reported quarterly revenue growth of 52% and 101.5% year on year, respectively."
+            "BTC/USD opened the Singapore calendar day at US$54,602.01 on Coinbase. It traded as low as US$50,895.57 during the 03:00–04:00 SGT hour. The last complete minute before cutoff ended at 12:18 SGT at US$51,702.76.",
+            "At the 05:00 SGT US cash close, the Nasdaq Composite added 84.01 points to 24,773.02. The S&P 500 gained 4.72 to 7,405.98, while the Dow lost 100.42 to 51,156.90.",
+            "NVIDIA closed at US$150.57, down from US$151.72 at the previous US close, despite the gain in the Nasdaq."
           ],
           "key_points": [
-            "The chipmakers’ filings arrived after the index closes. The session’s gains therefore preceded those earnings disclosures.",
-            "The Nasdaq gained more than a percentage point more than the Dow. An investor following tech shares saw a different session from one following the Dow."
+            "The 5.3% Bitcoin decline uses the same exchange and starts at Singapore midnight. A rolling 24-hour return uses a different starting price.",
+            "Reuters reported investor concern about encryption after public warnings. The price observations establish the move; they cannot establish a single cause or show that a network was compromised."
           ],
           "watch": [
-            "See whether the chipmakers’ revenue outlooks and the higher Treasury yields carry through into the next US cash session."
+            "Watch whether BTC/USD holds above the overnight low as European trading begins. The next scheduled US employment release gives equities and rates a separate test."
           ],
           "sources": [
             {
-              "title": "Associated Press · US index closes for 1 December",
-              "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-tuesday-12-1-2026-22559093.php"
+              "title": "Coinbase Exchange · BTC/USD hourly trades, 4 December SGT",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-03T16:00:00Z&end=2026-12-04T04:00:00Z"
             },
             {
-              "title": "US Treasury · 2026 dated par yield observations",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+              "title": "Coinbase Exchange · BTC/USD one-minute trades near cutoff",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-04T04:15:00Z&end=2026-12-04T04:18:00Z"
             },
             {
-              "title": "Marvell · third-quarter results",
-              "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf"
+              "title": "Associated Press · 3 December US market close",
+              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
             },
             {
-              "title": "Credo · second-quarter results",
-              "url": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results-2026.pdf"
+              "title": "Yahoo Finance · NVIDIA dated US closing observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&period1=1796083200&period2=1796342400"
+            },
+            {
+              "title": "Reuters via Investing.com · 3 December encryption and markets coverage",
+              "url": "https://ca.investing.com/news/stock-market-news/explainerwhy-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers-4993921"
+            },
+            {
+              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
+              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
             }
           ]
         },
         "bonds": {
-          "summary": "The US 10-year par yield rose 13 basis points to 5.06%. Yields rose at the short and long ends too, and the 10-year moved slightly further above the two-year.",
-          "coverage": "The 1 December Treasury curve uses indicative US quotes near 15:30 Eastern, around 04:30 on 2 December in Singapore. The ICE corporate spread series checked through FRED still ended on 30 November at the cutoff.",
+          "summary": "The US ten-year yield reached 5.08%, with little movement at the short and long ends. Spire closed a convertible refinancing, and Japan auctioned three-month bills at a 1.3524% yield at the average price.",
+          "coverage": "The Treasury row is dated 3 December in New York and falls in the 4 December SGT window. Japan’s figures are auction results. The latest US spreads returned by FRED were dated 2 December: 94 basis points for investment grade and 348 for high yield. A 3 December spread move was unavailable.",
           "happened": [
-            "Between the 30 November and 1 December US observations, the two-year rose from 4.74% to 4.84%, the 10-year from 4.93% to 5.06%, and the 30-year from 5.31% to 5.41%.",
-            "The New York Fed’s 13:45 Eastern operation accepted US$1 million of overnight repo funding, settling on 1 December and maturing on 2 December."
+            "The US Treasury’s 3 December curve showed 4.86% at two years, 5.08% at ten years and 5.42% at thirty years. The ten-year rose one basis point from the preceding US trading date. The other two were unchanged.",
+            "Spire reported the sale of US$500 million of 3.75% convertible senior notes due 2029, including a US$50 million purchaser option. The SEC accepted the filing at 05:51 SGT on 4 December.",
+            "Japan received ¥8.3215 trillion in competitive bids for three-month bill issue 1423 and accepted ¥2.4445 trillion in that category. The yield was 1.3524% at the average accepted price and 1.3925% at the lowest accepted price."
           ],
           "key_points": [
-            "The 10-year premium over the two-year widened from 19 to 22 basis points. Those figures measure the slope of the Treasury curve.",
-            "The repo figure covers the afternoon operation alone. Earlier US operations fall in a different Singapore reporting window."
+            "The US ten-year stood 22 basis points above the two-year. The figures are interpolated par yields, so they are benchmarks for financing costs rather than a particular bond’s execution price.",
+            "Spire estimated US$493.4 million in net proceeds and earmarked US$350 million to repay its term loan. The remainder is for general corporate purposes. The conversion feature makes the 3.75% coupon a poor standalone benchmark for straight corporate debt."
           ],
           "watch": [
-            "Watch whether the 10-year remains above 5% on the next published curve and whether the next corporate spread observations move with it."
+            "Watch the US curve following the November payroll release. A subsequent corporate spread observation will help distinguish Treasury-rate moves from credit repricing."
           ],
           "sources": [
             {
-              "title": "US Treasury · 2026 par yield curve table, CSV",
+              "title": "US Treasury · 2026 daily par yields, US trading dates",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
             },
             {
-              "title": "US Treasury · methodology and indicative quote time",
+              "title": "US Treasury · observation and publication conventions",
               "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
             },
             {
-              "title": "New York Fed · 1 December repo operation results",
-              "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2026-12-01&endDate=2026-12-01"
+              "title": "Spire · 3 December Form 8-K, financing completion",
+              "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526487114/sr-20261203.htm"
             },
             {
-              "title": "ICE via FRED · investment-grade and high-yield spread observations",
-              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM,BAMLH0A0HYM2&cosd=2026-11-27&coed=2026-12-01"
+              "title": "Japan Ministry of Finance · 4 December bill auction, issue 1423",
+              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/etbill/etbillresul/eresul20261204.htm"
+            },
+            {
+              "title": "FRED / ICE BofA · US investment-grade and high-yield option-adjusted spreads",
+              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM,BAMLH0A0HYM2&cosd=2026-11-30&coed=2026-12-03"
+            },
+            {
+              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
+              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
             }
           ]
         },
         "earnings": {
-          "summary": "Marvell and Credo reported sharp revenue growth and each guided to higher sales next quarter. Okta grew more slowly but increased GAAP operating income to US$103 million.",
-          "coverage": "Three US issuers filed after the 1 December regular-session close. All monetary amounts are US dollars. Profit figures here use GAAP, and forecasts are identified separately.",
+          "summary": "Ulta raised its fiscal-year earnings outlook as more customers transacted. Docusign grew revenue 9.6% and widened its GAAP operating margin by 5.2 percentage points.",
+          "coverage": "Both companies released results after the 3 December US close. Docusign issued its release at 05:05 SGT. Ulta’s SEC filing was accepted at 05:07 SGT. The companies use different fiscal-year labels.",
           "happened": [
-            "Marvell’s fiscal third-quarter sales rose 52% year on year to US$3.155 billion. GAAP net income was US$693.1 million. Its fourth-quarter revenue guidance is US$3.9 billion, plus or minus 5%.",
-            "Credo’s fiscal second-quarter revenue rose 101.5% to US$540.2 million. GAAP net income was US$157.0 million. It guided to US$645–655 million of revenue in its fiscal third quarter.",
-            "Okta’s fiscal third-quarter revenue rose 12% to US$834 million. GAAP operating income rose to US$103 million from US$23 million. Subscription revenue was US$819 million."
+            "Ulta reported fiscal third-quarter sales of US$3.1 billion, up 7.8%. Comparable sales rose 5.8%, with transactions up 4.0%. Diluted EPS was US$5.90 versus US$5.14 a year earlier.",
+            "Docusign reported US$896.9 million in fiscal third-quarter revenue. GAAP operating margin rose to 15.6% from 10.4%, and GAAP diluted EPS rose to US$0.57 from US$0.40."
           ],
           "key_points": [
-            "Marvell attributed its sales growth in part to a 75% year-on-year rise in data-center revenue. Its outlook and its targets for the proposed Lumentum combination are forward-looking.",
-            "Okta reported US$2.671 billion of contracted revenue it expects to recognise in the next 12 months, up 15%. That backlog spans future quarters."
+            "Ulta raised its fiscal 2026 diluted EPS outlook to US$29.05–29.25 from US$28.70–29.00. Its diluted share count fell 5.1%, so the EPS gain reflects both operating results and fewer shares.",
+            "Docusign’s Intelligent Agreement Management platform supplied 17.4% of annual recurring revenue at 31 October, up from 15.1% at 31 July. That is a product-mix measure, distinct from quarterly sales growth."
           ],
           "watch": [
-            "Compare the two chipmakers’ next reported sales with their guidance. For Okta, track recognised subscription sales alongside the growth of contracted backlog."
+            "For Ulta, compare holiday-period traffic and margins with the higher annual outlook. For Docusign, follow whether a higher platform share continues alongside GAAP margin gains."
           ],
           "sources": [
             {
-              "title": "Marvell · SEC filing with third-quarter results and Lumentum update",
-              "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133342/tm2630233d4_425.htm"
+              "title": "Ulta Beauty · fiscal Q3 2026 results, 3 December US date",
+              "url": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and"
             },
             {
-              "title": "Credo · SEC results filing",
-              "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/crdo-20261201.htm"
-            },
-            {
-              "title": "Credo · financial tables and third-quarter guidance",
-              "url": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Technology-Group-Holding-Ltd-Reports-Second-Quarter-of-Fiscal-Year-2027-Financial-Results-2026.pdf"
-            },
-            {
-              "title": "Okta · earnings exhibit filed with the SEC",
-              "url": "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm"
+              "title": "Docusign via PR Newswire · fiscal Q3 2027 release, 3 December at 16:05 ET",
+              "url": "https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html"
             }
           ]
         },
         "economy": {
-          "summary": "Australian output grew 0.3% in the September quarter despite a substantial drag from trade. South Korean consumer prices fell in November from October but remained 2.7% higher than a year earlier.",
-          "coverage": "Australia released its September-quarter accounts at 08:30 Singapore time. Korea’s ministry dated the November CPI release 2 December. Quarterly output and monthly inflation cover different periods.",
+          "summary": "Philippine annual inflation eased to 7.4% in November from 7.8% in October. Transport and food inflation slowed, but core inflation held at 5.4% and lower-income households still faced a higher rate.",
+          "coverage": "All Philippine figures are from the November CPI releases available on 4 December. Annual and seasonally adjusted monthly changes use different comparisons. The US jobs result is outside this window.",
           "happened": [
-            "Australia’s seasonally adjusted real GDP rose 0.3% quarter on quarter and 1.9% year on year. Imports rose 3.6% while exports grew 0.1%, subtracting 0.9 percentage points from quarterly GDP growth.",
-            "Korea’s November headline CPI fell 0.3% month on month and rose 2.7% year on year. Inflation excluding food and energy edged up to 2.9% year on year from 2.8% in October."
+            "The Philippine Statistics Authority reported transport inflation of 16.1%, down from 20.1%. Food and non-alcoholic beverage inflation eased to 5.6% from 6.1%.",
+            "Core inflation remained 5.4% year on year. The seasonally adjusted all-items index was flat from October, following a 0.7% monthly rise.",
+            "For the lowest 30% of households by income, annual inflation was 9.1%, down from 9.5%. The gap against the national headline rate was 1.7 percentage points."
           ],
           "key_points": [
-            "Australia still recorded positive GDP growth because other components outweighed the trade drag. The household saving-to-income ratio fell from 5.3% to 5.1%.",
-            "Korea’s monthly decline and positive annual inflation refer to different comparison periods. The rise in core inflation adds information about prices outside food and energy."
+            "The national price level was still higher than a year earlier even though the pace of increase slowed. The unchanged core rate shows why slower transport costs alone do not settle the inflation outlook."
           ],
           "watch": [
-            "For Australia, track whether imports continue to outpace exports. For Korea, compare core and headline inflation in the December release."
+            "Compare the next core and transport readings to see whether the slowdown broadens. The US November employment report is scheduled for 21:30 SGT on 4 December, after this edition’s cutoff."
           ],
           "sources": [
             {
-              "title": "Australian Bureau of Statistics · September-quarter national accounts",
-              "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/sep-2026"
+              "title": "Philippine Statistics Authority · November headline and core CPI, 4 December",
+              "url": "https://psa.gov.ph/content/summary-inflation-report-consumer-price-index-2018100-november-2026"
             },
             {
-              "title": "Korean Ministry of Finance and Economy · November CPI",
-              "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6544"
+              "title": "Philippine Statistics Authority · November seasonally adjusted CPI",
+              "url": "https://psa.gov.ph/content/seasonally-adjusted-consumer-price-index-2018100-november-2026"
             },
             {
-              "title": "Korean Ministry of Finance and Economy · core and component inflation",
-              "url": "https://english.mofe.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=6543"
+              "title": "Philippine Statistics Authority · November CPI for the bottom 30% of income households",
+              "url": "https://psa.gov.ph/price-indices/bottom-30/node/1684084614"
+            },
+            {
+              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
+              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
             }
           ]
         }
       }
     },
     {
-      "date": "2026-12-01",
-      "cutoff": "2026-12-01T23:59:59+08:00",
+      "date": "2026-12-03",
+      "cutoff": "2026-12-03T23:59:59+08:00",
       "reports": {
         "news": {
-          "summary": "South Korea reported a record month for exports, led by semiconductors. Two separate NVIDIA announcements outlined how new AI infrastructure would be deployed.",
-          "coverage": "Full Singapore calendar day, expanded from the original 09:28 morning edition. The Israeli release was dated 30 November in the US and reached the Singapore reporting window at 01:00 on 1 December.",
+          "summary": "Digital-security warnings weighed on crypto markets. Japan and the US discussed the yen, and the US Senate opened a public hearing on chip export controls with NVIDIA’s chief executive.",
+          "coverage": "Reconstructed for the full 3 December Singapore day from the official statement, hearing materials, ministry accounts and Reuters reporting. The security statement bears a 2 December US date. Subsequent US closing prices and testimony after Singapore midnight are outside this edition.",
           "happened": [
-            "Korea’s November exports rose 100.2% year on year to US$121.64 billion. Semiconductor exports rose 265%. Imports reached US$73.03 billion, leaving a US$48.61 billion trade surplus.",
-            "Cerebras and NVIDIA announced a multiyear collaboration. NVIDIA systems will process prompts and Cerebras systems will generate the output tokens. The companies said customer deployments had begun.",
-            "Separately, NVIDIA and four infrastructure partners announced plans for more than 200,000 GPUs in Israel, with sites expected to open in phases through 2030."
+            "During the 3 December Asian and European trading day, Reuters reported selling in bitcoin after US officials and major technology companies urged upgrades to digital security. The US statement said that recent AI advances could affect some widely used cryptography while stopping short of identifying an immediate, widespread threat.",
+            "At 22:00 SGT, Japan’s finance minister and the US Treasury secretary held a virtual meeting. Japan’s account said they agreed to monitor financial markets closely and continue coordinating. The US readout confirms discussion of the yen outlook.",
+            "The Senate Banking Committee scheduled Jensen Huang as the witness at its 10:00 ET public export-controls hearing, 23:00 SGT. Its published agenda and witness materials identify the oversight issue facing NVIDIA."
           ],
           "key_points": [
-            "The Korean trade figures measure goods shipped during November. The Israeli GPU number covers planned capacity over several years.",
-            "The Cerebras announcement describes a division of work between two chip systems. It gives no contract value to translate into revenue."
+            "The security warning matters for companies that hold digital assets or depend on secure payments. Neither its publication nor the market reaction establishes that bitcoin’s network was breached.",
+            "The two finance ministries described policy coordination. Neither readout announced a new currency transaction, a target exchange rate or a new intervention amount."
           ],
           "watch": [
-            "Watch for overseas customer deployments and disclosed orders, alongside Korea’s next monthly semiconductor shipment figures."
+            "Watch for a dated intervention disclosure from the Japanese authorities and formal export-control decisions following the Senate hearing."
           ],
           "sources": [
             {
-              "title": "Korean trade ministry · November export and import release",
-              "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1c518cc2b46be58447d92230951193ec/778bdbf5db9ced7c8fd52756c00bf0cd"
+              "title": "US Office of the National Cyber Director · statement dated 2 December US time",
+              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
             },
             {
-              "title": "Cerebras and NVIDIA · timestamped collaboration announcement",
-              "url": "https://www.globenewswire.com/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+              "title": "Reuters via Kitco · 3 December London and Singapore markets report",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/stocks-fall-and-bitcoin-tumbles-security-and-nvidia-fears-weigh"
             },
             {
-              "title": "NVIDIA · timestamped Israel infrastructure announcement",
-              "url": "https://www.stockwatch.com/News/Item/U-z9886422-U%21NVDA-20261130/U/NVDA"
+              "title": "Japan Ministry of Finance · 3 December finance ministers’ meeting, 23:00 JST",
+              "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+            },
+            {
+              "title": "US Treasury · Bessent–Katayama call, 3 December",
+              "url": "https://home.treasury.gov/news/press-releases/sb0703/"
+            },
+            {
+              "title": "Senate Banking Committee · 3 December export-controls hearing and witness materials",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
             }
           ]
         },
         "bonds": {
-          "summary": "Amazon proposed raising US$13 billion through convertible notes. In the UK, Thames Water outlined how much existing creditors could lose under the latest rescue proposal.",
-          "coverage": "Full Singapore day through 23:59:59. Both announcements described proposed transactions. The bond sizes and write-offs were still conditional on the processes described by the issuers.",
+          "summary": "Japan’s ten-year auction priced its benchmark issue at a yield of 2.779% at the average accepted price. Sri Lanka gained access to another US$340 million under its existing IMF programme.",
+          "coverage": "Full-day reconstruction. Japan’s figures are primary auction levels and the US figures are par-curve observations. The IMF amount is a programme disbursement entitlement. A same-window market spread for Sri Lanka was not verified.",
           "happened": [
-            "Amazon proposed privately placed senior convertible notes due in January 2030, with an option for initial purchasers to buy up to US$2 billion more. The opening announcement left the initial conversion rate to negotiation.",
-            "Thames Water said the London & Valley Water proposal would write off about £6.4 billion of Class A debt, roughly 40%, and about £1 billion of Class B debt, the full Class B balance. It envisaged over £10 billion of new investment capital."
+            "At Japan’s 3 December auction, the Ministry of Finance received ¥6.606 trillion in competitive bids for ten-year issue 385 and accepted ¥1.9998 trillion in that category. The average accepted price was ¥100.16 per ¥100 face value.",
+            "Sri Lanka’s government confirmed completion of the IMF’s seventh programme review and the 2026 Article IV consultation. The review made SDR254 million available, about US$340 million, taking programme disbursements to approximately US$2.7 billion.",
+            "For comparison, the US par curve available in the Singapore morning had the two-year at 4.86%, ten-year at 5.07% and thirty-year at 5.42%. These are the 2 December US observations."
           ],
           "key_points": [
-            "Amazon’s US$13 billion is a proposed principal amount. The extra US$2 billion depends on an option.",
-            "Under the Thames proposal the two debt classes would absorb losses at different rates. The board and regulators had yet to approve implementation."
+            "Japan’s issue pays a 2.8% coupon. The auction yield was slightly lower because the average accepted price exceeded face value.",
+            "The IMF tranche provides official funding under an existing programme. It does not measure the yield at which Sri Lanka could issue a new bond in the market."
           ],
           "watch": [
-            "Look for Amazon’s pricing or closing notice and the final conversion terms. For Thames Water, follow Ofwat’s response and any revised creditor recovery terms."
+            "Track the next Japanese auction for demand at the new yield levels. For Sri Lanka, revenue collection and debt management remain important for subsequent programme reviews."
           ],
           "sources": [
             {
-              "title": "Amazon · proposed convertible senior notes due 2030",
-              "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
+              "title": "Japan Ministry of Finance · 3 December ten-year JGB auction, issue 385",
+              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm"
             },
             {
-              "title": "Thames Water · proposed creditor treatment and conditions",
-              "url": "https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-lvw-proposal-recommendation"
+              "title": "Sri Lanka Department of Government Information · seventh IMF review, 3 December",
+              "url": "https://www.news.lk/news/economy-development/imf-completes-seventh-review-of-sri-lankas-eff-programme-approves-us-340-million-in-funding"
+            },
+            {
+              "title": "US Treasury · 2026 daily par yields, US trading dates",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
             }
           ]
         },
         "earnings": {
-          "summary": "Air New Zealand expects stronger passenger revenue per unit of capacity but a higher fuel bill. US retailer Citi Trends reported higher sales and a smaller quarterly net loss.",
-          "coverage": "Full Singapore-day recap. The airline figures are a trading outlook. The US retailer filed its quarterly results at 20:00 Singapore time.",
+          "summary": "Salesforce grew fiscal third-quarter revenue 13%, including an Informatica contribution. Snowflake’s product revenue grew 45% and the company raised its full-year product-sales forecast.",
+          "coverage": "Reconstructed using both issuers’ 2 December US releases. The SEC accepted both earnings filings shortly after 05:06 SGT on 3 December. No analyst-consensus comparison or after-hours price reaction is assumed.",
           "happened": [
-            "Air New Zealand forecast first-half FY2027 passenger revenue per available seat kilometre up 11–13% year on year, with capacity up 0–1%. Fuel costs after hedging were expected to reach NZ$1.1–1.2 billion against NZ$774 million a year earlier.",
-            "Citi Trends’ third-quarter net sales reached US$212.6 million, up 7.9% year on year. Comparable-store sales rose 7.3%, and the net loss narrowed to US$6.4 million from US$6.9 million."
+            "Salesforce reported US$11.6 billion in quarterly revenue, including US$470 million from Informatica. Subscription and support revenue reached US$11.1 billion. Management raised the midpoint of its fiscal 2027 revenue range by US$75 million, to a range of US$46.25–46.40 billion.",
+            "Snowflake reported US$1.74 billion in total revenue, of which US$1.68 billion was product revenue. It raised the fiscal 2027 product revenue forecast from US$6.070 billion to US$6.232 billion.",
+            "Snowflake reported a 129% net revenue retention rate, versus 126% the preceding quarter. Salesforce reported US$1.6 billion in operating cash flow, down 29% year on year."
           ],
           "key_points": [
-            "The airline adjusted its growth comparisons for different numbers of accounting days and gave no first-half earnings forecast.",
-            "Citi Trends recorded stronger comparable-store sales while remaining loss-making for the quarter ended 31 October."
+            "The two growth rates measure different things. Salesforce’s 13% is growth in total revenue including an acquisition. Snowflake’s 45% is growth in product revenue.",
+            "Salesforce guided to fourth-quarter revenue of US$12.14–12.29 billion. Snowflake guided to fourth-quarter product revenue of US$1.719–1.724 billion. Both ranges are management forecasts."
           ],
           "watch": [
-            "Compare the airline’s next update with its fuel assumptions. For Citi Trends, watch holiday sales against its full-year comparable-store sales outlook of 9–10% growth."
+            "Compare Salesforce’s acquisition contribution and cash conversion with reported sales growth. At Snowflake, watch whether higher customer retention translates into product revenue within guidance."
           ],
           "sources": [
             {
-              "title": "Air New Zealand · NZX investor update",
-              "url": "https://announcements.nzx.com/announcement/484727"
+              "title": "Salesforce · fiscal Q3 2027 earnings release, 2 December US date",
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
             },
             {
-              "title": "Air New Zealand · first-half operating assumptions, slide 8",
-              "url": "https://announcements.nzx.com/attachment/482829.pdf"
-            },
-            {
-              "title": "Citi Trends · third-quarter earnings exhibit",
-              "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm"
+              "title": "Snowflake · fiscal Q3 2027 earnings, SEC Exhibit 99.1",
+              "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
             }
           ]
         },
         "economy": {
-          "summary": "Euro-area inflation slowed, US employers reported little change in job openings, and Australia recorded a wider current account deficit.",
-          "coverage": "Full Singapore day. The US release appeared at 23:00 Singapore time. Australia’s subsequent GDP release belongs to the 2 December edition.",
+          "summary": "US services activity and new orders accelerated, but the employment component fell below 50. Initial jobless claims fell while continued claims rose. Australia’s goods surplus narrowed as exports fell and imports increased.",
+          "coverage": "Full-day reconstruction from the December 3 ABS, US Labor Department and ISM releases. Claims are advance weekly estimates and can be revised. The November US payroll result had not been published in this window.",
           "happened": [
-            "Eurostat’s November flash estimate put annual inflation at 3.7%, down from 4.0% in October. Energy inflation slowed from 21.0% to 18.1%, and services inflation from 3.3% to 3.1%.",
-            "The US Bureau of Labor Statistics reported 7.7 million job openings at the end of October, versus a revised 7.5 million in September. It characterised the monthly change as small. October hires were 5.4 million and separations 5.2 million.",
-            "Australia’s seasonally adjusted current account deficit widened from a revised A$32.8 billion in June to A$37.7 billion in the September quarter. The ABS estimated that net trade would subtract 0.9 percentage points from quarterly GDP growth."
+            "ISM’s November services index rose to 55.8 from 54.5. New orders rose to 61.9 from 55.9, while employment fell to 48.9 from 51.4. The prices index eased to 68.5 from 73.0.",
+            "At 21:30 SGT, the US Labor Department reported 181,000 seasonally adjusted initial claims for the week ended 28 November, down 10,000 from a revised 191,000. Continued claims for the week ended 21 November rose 44,000 to 1.730 million.",
+            "Australia’s October seasonally adjusted goods surplus narrowed to A$1.538 billion from A$2.775 billion. Goods exports fell A$435 million and imports rose A$802 million. Metal ores led the export decline and fuels and lubricants led the import increase."
           ],
           "key_points": [
-            "The US vacancy figure is a count at month-end. Hires and separations count activity throughout the month.",
-            "Eurostat’s release is preliminary. Australia’s trade-volume contribution is an estimate of one component of GDP growth."
+            "ISM measures the balance of survey responses. Its employment component can signal contraction while service-sector activity expands. Initial and continued unemployment claims also refer to different weeks.",
+            "Australia’s release covers goods trade. It does not establish the result for services trade or the full current account."
           ],
           "watch": [
-            "Compare Australia’s trade estimate with the national accounts due on 2 December. Eurostat scheduled the final November inflation release for 17 December."
+            "Use the November US jobs release to check the mixed employment signals. Compare Australia’s next trade release with the October fall in ore exports and increase in fuel imports."
           ],
           "sources": [
             {
-              "title": "Eurostat · November flash inflation estimate",
-              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
+              "title": "Institute for Supply Management · November 2026 Services PMI",
+              "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
             },
             {
-              "title": "US BLS · archived October JOLTS release and revisions",
-              "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+              "title": "US Department of Labor · weekly claims, 3 December at 08:30 ET",
+              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
             },
             {
-              "title": "Australian Bureau of Statistics · September-quarter balance of payments",
-              "url": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/sep-2026"
+              "title": "Australian Bureau of Statistics · October goods trade, 3 December at 11:30 AEDT",
+              "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026"
+            },
+            {
+              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
+              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
             }
           ]
         }
