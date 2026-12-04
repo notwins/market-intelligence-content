@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "through": "2026-12-03T08:00:00+08:00",
+  "through": "2026-12-04T08:00:00+08:00",
   "entries": [
+    {
+      "id": "R-20261203-SNOW-FY2027-GUIDANCE",
+      "version": 1,
+      "headline": "Snowflake raises product-revenue guidance and expands its Microsoft partnership",
+      "href": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "topic": "US / Snowflake / SNOW / Microsoft / MSFT / Artificial intelligence / Cloud / Earnings / Guidance",
+      "cutoff": "2026-12-03T07:54:12+08:00",
+      "published": "2026-12-02",
+      "selected": "2026-12-03T08:00:00+08:00",
+      "reasons": [
+        "Watchlist · MSFT"
+      ],
+      "score": 8
+    },
+    {
+      "id": "R-20261203-CRM-Q4-GUIDANCE",
+      "version": 1,
+      "headline": "Salesforce beats quarterly revenue estimates but disappoints on its outlook",
+      "href": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/",
+      "topic": "US / Salesforce / CRM / OpenAI / Artificial intelligence / Software / Earnings / Guidance",
+      "cutoff": "2026-12-03T07:54:12+08:00",
+      "published": "2026-12-02",
+      "selected": "2026-12-03T08:00:00+08:00",
+      "reasons": [
+        "Major companies"
+      ],
+      "score": 7
+    },
     {
       "id": "R-20261202-AI-CREDIT-SPREAD-DIVERGENCE",
       "version": 1,
