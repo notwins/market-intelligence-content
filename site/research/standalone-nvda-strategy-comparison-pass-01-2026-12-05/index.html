@@ -1,0 +1,201 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NVDA Strategy Comparison · Pass 01 · Whole contracts and the cash hurdle</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge">MY THOUGHTS · PASS 01 OF 12 · ICE BLUE</p><h1 id="title">NVDA Strategy Comparison: Whole contracts and the cash hurdle</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-2" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a><a id="mih-auto-tag-3" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a></div><p id="cut"><strong>Added at:</strong> 2026-12-05T22:00:07+08:00 Singapore time.</p><p id="take"><strong>Contract sizing flips the winner on a choppy path.</strong> Under a strict $25,000-per-expiry cap, the 90% put ladder earns $4,504 on the alternating 20% path, versus $5,000 in the 5% cash control.</p><nav class="nav" aria-label="In this report"><a href="#sizing">Sizing</a><a href="#grid">Five paths</a><a href="#replay">Ranking flip</a><a href="#chain">Modeled chain</a><a href="#carry">Carry and fees</a><a href="#sources">Sources and assumptions</a></nav></header>
+<section id="sizing" class="panel" data-mih-visual><h2 id="sizing-title">The $25,000 limit buys one contract per expiry</h2>
+<p id="sizing-finding"><strong>Both ladders leave six figures of principal free at inception.</strong></p><div class="meta"><time id="sizing-date">2026-12-05T22:00:07+08:00</time> ·
+<span id="sizing-units">USD unless labelled</span> · <span id="sizing-instrument">NVDA cash-secured puts</span> · <a id="sizing-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC contract specifications</a></div>
+<p id="sizing-how_to_read"><strong>How to read:</strong> Positive P&amp;L is a gain; a short option mark is a liability.</p><div class="scroll" tabindex="0" role="region" aria-label="Collateral at entry"><table><caption>Collateral at entry</caption><thead><tr><th scope="col">Sizing assumption</th><th scope="col">90% put</th><th scope="col">95% put</th></tr></thead><tbody><tr><th scope="row">Theoretical strike</th><td>$135.00</td><td>$142.50</td></tr><tr><th scope="row">One contract collateral</th><td>$13,500</td><td>$14,250</td></tr><tr><th scope="row">Two contracts collateral</th><td>$27,000</td><td>$28,500</td></tr><tr><th scope="row">Whole contracts per expiry</th><td>1</td><td>1</td></tr><tr><th scope="row">Twelve expiries held at entry</th><td>$162,000</td><td>$171,000</td></tr><tr><th scope="row">Unreserved principal</th><td>$138,000</td><td>$129,000</td></tr><tr><th scope="row">Modeled entry credits</th><td>$14,653.87</td><td>$18,664.27</td></tr></tbody></table></div>
+<p class="note" id="sizing-limitations"><strong>Model limit:</strong> Conceptual strikes may not be listed; adjusted contracts can have different deliverables.</p></section><section id="replay" class="panel" data-mih-visual><h2 id="replay-title">Alternating 20%: the ranking flips</h2>
+<p id="replay-finding"><strong>Both fractional ladders beat <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a>; neither whole-contract ladder does at zero carry and fees.</strong></p><div class="meta"><time id="replay-date">2026-12-05T22:00:07+08:00</time> ·
+<span id="replay-units">USD unless labelled</span> · <span id="replay-instrument">NVDA cash-secured puts</span> · <a id="replay-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC contract specifications</a></div>
+<p id="replay-how_to_read"><strong>How to read:</strong> Positive P&amp;L is a gain; a short option mark is a liability.</p><div class="bar"><span>90% fractional</span><div aria-hidden="true" class="track"><b style="width:92.681%"></b></div><strong>$8,341</strong></div><div class="bar"><span>95% fractional</span><div aria-hidden="true" class="track"><b style="width:64.749%"></b></div><strong>$5,827</strong></div><div class="bar"><span>5% cash</span><div aria-hidden="true" class="track"><b style="width:55.556%"></b></div><strong>$5,000</strong></div><div class="bar"><span>90% whole</span><div aria-hidden="true" class="track"><b style="width:50.048%"></b></div><strong>$4,504</strong></div><div class="bar"><span>95% whole</span><div aria-hidden="true" class="track"><b style="width:36.907%"></b></div><strong>$3,322</strong></div>
+<p class="note" id="replay-limitations"><strong>Model limit:</strong> Hypothetical closes: $150 → $120 → $144 → $115.20 → $138.24. The fractional rows simply scale economic exposure and are not executable.</p></section><section id="grid" class="panel" data-mih-visual><h2 id="grid-title">Five paths, two strike ladders</h2>
+<p id="grid-finding"><strong>Whole contracts beat 5% cash in three of five paths for either strike.</strong></p><div class="meta"><time id="grid-date">2026-12-05T22:00:07+08:00</time> ·
+<span id="grid-units">USD unless labelled</span> · <span id="grid-instrument">NVDA cash-secured puts</span> · <a id="grid-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC contract specifications</a></div>
+<p id="grid-how_to_read"><strong>How to read:</strong> Positive P&amp;L is a gain; a short option mark is a liability.</p><div class="scroll" tabindex="0" role="region" aria-label="Four-month ledger by price path"><table><caption>Four-month ledger by price path</caption><thead><tr><th scope="col">Path</th><th scope="col">Strike</th><th scope="col">M4 spot</th><th scope="col">Shares</th><th scope="col">Free cash</th><th scope="col">Reserved</th><th scope="col">Open liability</th><th scope="col">Whole P&amp;L</th><th scope="col">Fractional P&amp;L</th><th scope="col">vs 2% cash</th><th scope="col">vs 5% cash</th></tr></thead><tbody><tr><th scope="row">Steady rally</th><td>135.00</td><td>$219.62</td><td>0</td><td>$206,654</td><td>$108,000</td><td>−$1,093</td><td>+$13,561</td><td>+$25,114</td><td>+$11,561</td><td>+$8,561</td></tr><tr><th scope="row">Steady rally</th><td>142.50</td><td>$219.62</td><td>0</td><td>$204,664</td><td>$114,000</td><td>−$1,567</td><td>+$17,097</td><td>+$29,995</td><td>+$15,097</td><td>+$12,097</td></tr><tr><th scope="row">Steady decline</th><td>135.00</td><td>$98.42</td><td>300</td><td>$166,154</td><td>$108,000</td><td>−$30,679</td><td>−$27,000</td><td>−$50,000</td><td>−$29,000</td><td>−$32,000</td></tr><tr><th scope="row">Steady decline</th><td>142.50</td><td>$98.42</td><td>400</td><td>$147,664</td><td>$114,000</td><td>−$36,156</td><td>−$35,125</td><td>−$61,623</td><td>−$37,125</td><td>−$40,125</td></tr><tr><th scope="row">Alternating 10%</th><td>135.00</td><td>$147.01</td><td>100</td><td>$193,154</td><td>$108,000</td><td>−$8,348</td><td>+$7,508</td><td>+$13,903</td><td>+$5,508</td><td>+$2,508</td></tr><tr><th scope="row">Alternating 10%</th><td>142.50</td><td>$147.01</td><td>200</td><td>$176,164</td><td>$114,000</td><td>−$11,057</td><td>+$8,511</td><td>+$14,931</td><td>+$6,511</td><td>+$3,511</td></tr><tr><th scope="row">Alternating 20%</th><td>135.00</td><td>$138.24</td><td>200</td><td>$179,654</td><td>$108,000</td><td>−$10,798</td><td>+$4,504</td><td>+$8,341</td><td>+$2,504</td><td>−$496</td></tr><tr><th scope="row">Alternating 20%</th><td>142.50</td><td>$138.24</td><td>300</td><td>$161,914</td><td>$114,000</td><td>−$14,065</td><td>+$3,322</td><td>+$5,827</td><td>+$1,322</td><td>−$1,678</td></tr><tr><th scope="row">Flat</th><td>135.00</td><td>$150.00</td><td>0</td><td>$206,654</td><td>$108,000</td><td>−$7,646</td><td>+$7,008</td><td>+$12,978</td><td>+$5,008</td><td>+$2,008</td></tr><tr><th scope="row">Flat</th><td>142.50</td><td>$150.00</td><td>0</td><td>$204,664</td><td>$114,000</td><td>−$10,180</td><td>+$8,484</td><td>+$14,885</td><td>+$6,484</td><td>+$3,484</td></tr></tbody></table></div>
+<p class="note" id="grid-limitations"><strong>Model limit:</strong> <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="geo.united_states" class="mih-colour-term" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">American</a> put marks use a 600-step tree; assignment is applied only at the model expiry below strike. Four-month marks are not realized exit proceeds.</p></section><section id="chain" class="panel" data-mih-visual><h2 id="chain-title">A theoretical 1–12 month option chain</h2>
+<p id="chain-finding"><strong>A modeled credit is not the same as an observed bid.</strong></p><div class="meta"><time id="chain-date">2026-12-05T22:00:07+08:00</time> ·
+<span id="chain-units">USD unless labelled</span> · <span id="chain-instrument">NVDA cash-secured puts</span> · <a id="chain-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC contract specifications</a></div>
+<p id="chain-how_to_read"><strong>How to read:</strong> Positive P&amp;L is a gain; a short option mark is a liability.</p><div class="scroll" tabindex="0" role="region" aria-label="Theoretical premium chain, per whole contract"><table><caption>Theoretical premium chain, per whole contract</caption><thead><tr><th scope="col">Expiry</th><th scope="col">90% modeled premium</th><th scope="col">95% modeled premium</th></tr></thead><tbody><tr><th scope="row">Month 1</th><td>$267.70</td><td>$502.50</td></tr><tr><th scope="row">Month 2</th><td>$531.55</td><td>$814.08</td></tr><tr><th scope="row">Month 3</th><td>$745.17</td><td>$1,053.05</td></tr><tr><th scope="row">Month 4</th><td>$928.26</td><td>$1,250.83</td></tr><tr><th scope="row">Month 5</th><td>$1,087.82</td><td>$1,422.57</td></tr><tr><th scope="row">Month 6</th><td>$1,233.53</td><td>$1,576.70</td></tr><tr><th scope="row">Month 7</th><td>$1,365.38</td><td>$1,716.15</td></tr><tr><th scope="row">Month 8</th><td>$1,486.28</td><td>$1,843.97</td></tr><tr><th scope="row">Month 9</th><td>$1,598.57</td><td>$1,962.26</td></tr><tr><th scope="row">Month 10</th><td>$1,705.14</td><td>$2,072.55</td></tr><tr><th scope="row">Month 11</th><td>$1,805.11</td><td>$2,176.03</td></tr><tr><th scope="row">Month 12</th><td>$1,899.37</td><td>$2,273.58</td></tr></tbody></table></div>
+<p class="note" id="chain-limitations"><strong>Model limit:</strong> No market quotes republished or used. See Cboe for actual expiries, listed strikes, timestamp, bid/ask and size.</p></section><section id="carry" class="panel" data-mih-visual><h2 id="carry-title">What if unused cash earns interest?</h2>
+<p id="carry-finding"><strong>Change free cash yield, collateral yield and costs separately.</strong></p><div class="meta"><time id="carry-date">2026-12-05T22:00:07+08:00</time> ·
+<span id="carry-units">USD unless labelled</span> · <span id="carry-instrument">NVDA cash-secured puts</span> · <a id="carry-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC contract specifications</a></div>
+<p id="carry-how_to_read"><strong>How to read:</strong> Positive P&amp;L is a gain; a short option mark is a liability.</p><div class="inputs"><label>Free cash yield (% p.a.) <input id="fRate" type="number" min="0" max="20" step=".05" value="0"></label><label>Reserved cash yield (% p.a.) <input id="rRate" type="number" min="0" max="20" step=".05" value="0"></label><label>Total four-month costs (USD) <input id="fees" type="number" min="0" max="50000" step="1" value="0"></label></div><div id="sensitivity" class="result" role="status" aria-live="polite"></div>
+<p class="note" id="carry-limitations"><strong>Model limit:</strong> Uses simple accrual on each opening monthly balance for 1/12 year, no interest-on-interest. It is not a statement of broker remuneration.</p></section>
+<section class="panel"><h2>What changed in Pass 01</h2><p id="explain"><strong>Market availability now limits theoretical size.</strong> The baseline used fractional exposure to fill each $25,000 rung. Here the whole-contract ladder reserves only $162,000 or $171,000, keeps the balance free and values the eight still-open contracts separately. The new 600-step pricing is an independent calculation, not a claim to reproduce every cent of a different numerical implementation.</p><p><strong>The rest of the comparison stays in scope.</strong> This addition focuses on the two put arms and cash benchmarks. Buy-and-hold, the three covered <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">calls</a>, the 110%/120% KO accumulator variants and the three decumulators remain separate baseline strategies, not retested in this pass.</p></section>
+<footer id="sources"><h2>Model, sources and limitations</h2><p id="limits"><strong>Illustrative, not a quote, backtest or recommendation.</strong> Start with $300,000 and spot $150. Sell 12 separate hypothetical puts at entry. Assume 50% volatility, 4% risk-free, zero dividends, and American-style tree marks, but simulate assignment only after each monthly expiry when below strike. No fills, early assignment, financing frictions or broker rules are evidenced. No private terms or price series are republished.</p><p><strong>Reconcile cash and risk separately:</strong> P&amp;L = free cash + reserved principal + marked shares − open put liability − initial capital. All collected premiums are already in free cash and counted once. The two benchmark returns, $2,000 and $5,000, are simple 2% and 5% over four months.</p><p><strong>Reference links:</strong> <a id="orig" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-accumulator-in-plain-english-2026-12-03-r3/index.html">Existing accumulator explainer</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA historical research</a> · <a id="market" href="https://www.cboe.com/data/quotes/nvda/options">Cboe listed option chain</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC standard equity option terms</a>.</p></footer>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "The primary question is option sizing and downside scenario risk, not equity news. Pass accent is decorative.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-05T22:00:07+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "orig",
+    "history",
+    "acc",
+    "market",
+    "occ",
+    "sizing-source",
+    "grid-source",
+    "replay-source",
+    "chain-source",
+    "carry-source"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "sizing",
+      "kind": "table",
+      "title_id": "sizing-title",
+      "date_id": "sizing-date",
+      "units_id": "sizing-units",
+      "source_id": "sizing-source",
+      "finding_id": "sizing-finding",
+      "limitations_id": "sizing-limitations",
+      "instrument_id": "sizing-instrument",
+      "how_to_read_id": "sizing-how_to_read"
+    },
+    {
+      "id": "grid",
+      "kind": "table",
+      "title_id": "grid-title",
+      "date_id": "grid-date",
+      "units_id": "grid-units",
+      "source_id": "grid-source",
+      "finding_id": "grid-finding",
+      "limitations_id": "grid-limitations",
+      "instrument_id": "grid-instrument",
+      "how_to_read_id": "grid-how_to_read"
+    },
+    {
+      "id": "replay",
+      "kind": "chart",
+      "title_id": "replay-title",
+      "date_id": "replay-date",
+      "units_id": "replay-units",
+      "source_id": "replay-source",
+      "finding_id": "replay-finding",
+      "limitations_id": "replay-limitations",
+      "instrument_id": "replay-instrument",
+      "how_to_read_id": "replay-how_to_read"
+    },
+    {
+      "id": "chain",
+      "kind": "table",
+      "title_id": "chain-title",
+      "date_id": "chain-date",
+      "units_id": "chain-units",
+      "source_id": "chain-source",
+      "finding_id": "chain-finding",
+      "limitations_id": "chain-limitations",
+      "instrument_id": "chain-instrument",
+      "how_to_read_id": "chain-how_to_read"
+    },
+    {
+      "id": "carry",
+      "kind": "diagram",
+      "title_id": "carry-title",
+      "date_id": "carry-date",
+      "units_id": "carry-units",
+      "source_id": "carry-source",
+      "finding_id": "carry-finding",
+      "limitations_id": "carry-limitations",
+      "instrument_id": "carry-instrument",
+      "how_to_read_id": "carry-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
