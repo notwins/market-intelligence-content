@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 07 · Strike and expiry grid</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge">MY THOUGHTS · PASS 07 OF 12 · PALE AMBER</p><h1 id="title">NVDA Strategy Comparison: Strike and expiry grid</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-4" data-mih-semantic="extra.021" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Theta%22">Theta</a></div><p id="cut"><strong>Added at:</strong> 2026-12-06T04:04:25+08:00 Singapore time.</p><p id="take"><strong>Compare the price of the same contract, not a fresh expiry.</strong> For the hypothetical $135 put with 90 days initially remaining, the model moves from $7.32 at $150 spot and 50% volatility to $0.91 after 30 days at $168 and 40% volatility. Nothing here is a live quote.</p><nav class="nav" aria-label="In this report"><a href="#worked">Worked puts</a><a href="#bars">Premium chart</a><a href="#lab">Editable chain</a><a href="#fund">Cash needed</a><a href="#sources">Methods</a></nav></header><section class="panel" id="worked" data-mih-visual><h2 id="worked-title">Bigger premium also means longer exposure</h2><p id="worked-finding"><strong>The $135 put is $2.63 at 30 days versus $18.45 at 360 days per share.</strong></p><div class="meta"><time id="worked-date">2026-12-06T04:04:25+08:00</time> · <span id="worked-units">USD and whole shares</span> · <span id="worked-instrument">NVDA synthetic options</span> · <a id="worked-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="worked-how_to_read"><strong>How to read:</strong> At entry use $150 spot and 50% model IV. At day 30 use $168 and 40% model IV. Longer contracts are repriced with 30 fewer days, not renewed. Sale proceeds are illustrative gross credit, not P&L.</p><div class="scroll" tabindex="0" role="region" aria-label="Original $135 and $142.50 puts"><table><caption>Original $135 and $142.50 puts</caption><thead><tr><th scope="col">Strike</th><th scope="col">Original days</th><th scope="col">Opening per share</th><th scope="col">Day 30 per share</th><th scope="col">Gross credit / contract</th><th scope="col">Credit / collateral</th><th scope="col">Loss if stock is $0</th></tr></thead><tbody><tr><th scope="row">$135.00</th><td>30</td><td>$2.63</td><td>$0.00</td><td>$263.08</td><td>1.95%</td><td>$13,236.92</td></tr><tr><th scope="row">$135.00</th><td>90</td><td>$7.32</td><td>$0.91</td><td>$732.34</td><td>5.42%</td><td>$12,767.66</td></tr><tr><th scope="row">$135.00</th><td>360</td><td>$18.45</td><td>$8.37</td><td>$1,845.09</td><td>13.67%</td><td>$11,654.91</td></tr><tr><th scope="row">$142.50</th><td>30</td><td>$4.96</td><td>$0.00</td><td>$495.55</td><td>3.48%</td><td>$13,754.45</td></tr><tr><th scope="row">$142.50</th><td>90</td><td>$10.36</td><td>$1.87</td><td>$1,036.22</td><td>7.27%</td><td>$13,213.78</td></tr><tr><th scope="row">$142.50</th><td>360</td><td>$22.09</td><td>$10.84</td><td>$2,208.91</td><td>15.50%</td><td>$12,041.09</td></tr></tbody></table></div><p id="worked-limitations"><strong>Model limit:</strong> Day-30 value for the 30-day option is at expiry only. Gross credit/collateral is not annualized or an expected return. Zero-price loss is at expiry, before fees and assuming assignment.</p></section><section class="panel" id="bars" data-mih-visual><h2 id="bars-title">Original contract, new mark</h2><p id="bars-finding"><strong>The original 90-day $135 put goes from $7.32 to $0.91 after 30 days in this scenario.</strong></p><div class="meta"><time id="bars-date">2026-12-06T04:04:25+08:00</time> · <span id="bars-units">USD and whole shares</span> · <span id="bars-instrument">NVDA synthetic options</span> · <a id="bars-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="bars-how_to_read"><strong>How to read:</strong> Teal is the opening premium; amber is the later value per share. The 90-day contract has 60 days remaining at day 30.</p><svg role="img" aria-label="Model put premiums by original expiry: entry premiums exceed the day 30 marks" viewBox="0 0 460 220"><title>Modelled $135 put by original term</title><path d="M51 173H444 M51 123H444 M51 73H444 M51 23H444" stroke="#9b8b76" stroke-dasharray="4 4"/><text x="4" y="177">$0</text><text x="4" y="127">$10</text><text x="4" y="77">$20</text><text x="4" y="27">$30</text><rect x="59" y="159.85" width="10" height="13.15" fill="#207066"/><rect x="70" y="173.00" width="10" height="0.00" fill="#7d4f18"/><text x="56" y="195">30</text><rect x="91" y="146.88" width="10" height="26.12" fill="#207066"/><rect x="102" y="172.13" width="10" height="0.87" fill="#7d4f18"/><rect x="123" y="136.38" width="10" height="36.62" fill="#207066"/><rect x="134" y="168.44" width="10" height="4.56" fill="#7d4f18"/><text x="120" y="195">90</text><rect x="155" y="127.46" width="10" height="45.54" fill="#207066"/><rect x="166" y="163.80" width="10" height="9.20" fill="#7d4f18"/><rect x="187" y="119.62" width="10" height="53.38" fill="#207066"/><rect x="198" y="159.06" width="10" height="13.94" fill="#7d4f18"/><rect x="219" y="112.61" width="10" height="60.39" fill="#207066"/><rect x="230" y="154.45" width="10" height="18.55" fill="#7d4f18"/><text x="216" y="195">180</text><rect x="251" y="106.24" width="10" height="66.76" fill="#207066"/><rect x="262" y="150.05" width="10" height="22.95" fill="#7d4f18"/><rect x="283" y="100.39" width="10" height="72.61" fill="#207066"/><rect x="294" y="145.87" width="10" height="27.13" fill="#7d4f18"/><rect x="315" y="94.97" width="10" height="78.03" fill="#207066"/><rect x="326" y="141.91" width="10" height="31.09" fill="#7d4f18"/><text x="312" y="195">270</text><rect x="347" y="89.92" width="10" height="83.08" fill="#207066"/><rect x="358" y="138.15" width="10" height="34.85" fill="#7d4f18"/><rect x="379" y="85.20" width="10" height="87.80" fill="#207066"/><rect x="390" y="134.57" width="10" height="38.43" fill="#7d4f18"/><rect x="411" y="80.75" width="10" height="92.25" fill="#207066"/><rect x="422" y="131.16" width="10" height="41.84" fill="#7d4f18"/><text x="408" y="195">360</text><text x="170" y="216">Original term in days</text></svg><p id="bars-limitations"><strong>Model limit:</strong> Spot, volatility and time all changed in this example. The chart does not attribute the difference to <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="extra.021" class="mih-colour-term" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Theta%22">time decay</a> alone and does not show observed prices.</p></section><section class="panel" id="lab" data-mih-visual><h2 id="lab-title">Change stock price, volatility or time</h2><p id="lab-finding"><strong>Keep the same strike and expiry when you compare two marks.</strong></p><div class="meta"><time id="lab-date">2026-12-06T04:04:25+08:00</time> · <span id="lab-units">USD and whole shares</span> · <span id="lab-instrument">NVDA synthetic options</span> · <a id="lab-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="lab-how_to_read"><strong>How to read:</strong> Switch <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">puts</a> and calls to see the grid, then inspect intrinsic and the difference at your chosen strike and expiry. Change fees and slippage to estimate net option-writing proceeds in that single cell.</p><div class="inputs"><label>Stock price (USD) <input id="spot" type="number" min="20" max="500" step="1" value="150"></label><label>Assumed volatility (% annual) <input id="vol" type="number" min="5" max="150" step="1" value="50"></label><label>Days elapsed <input id="elapsed" type="number" min="0" max="360" step="1" value="0"></label><label>Interest rate (%) <input id="rate" type="number" min="0" max="15" step="0.25" value="4"></label><label>Dividend yield (%) <input id="dividend" type="number" min="0" max="10" step="0.25" value="0"></label><label>Option side <select id="side"><option value="put">Puts</option><option value="call">Calls</option></select></label><label>Focus strike ($) <select id="strike"><option>120</option><option selected>135</option><option>142.5</option><option>150</option><option>165</option><option>180</option></select></label><label>Original term (days) <select id="term"><option>30</option><option>60</option><option selected>90</option><option>120</option><option>150</option><option>180</option><option>210</option><option>240</option><option>270</option><option>300</option><option>330</option><option>360</option></select></label><label>Cost per contract (USD) <input id="fee" type="number" min="0" max="25" step="1" value="0"></label><label>Assumed slippage per share (USD) <input id="slip" type="number" min="0" max="2" step="0.01" value="0"></label></div><button id="later" type="button">Apply $168 / 40% / day 30</button> <button id="reset" type="button">Reset to opening</button><p id="result" class="result" aria-live="polite"><strong>Focus value:</strong> available after the grid loads.</p><div class="scroll" tabindex="0" role="region" aria-label="Theoretical chain by strike"><table><caption id="grid-caption">Option value per share, USD</caption><thead><tr><th scope="col">Original days</th><th scope="col">Remaining</th><th scope="col">$120.00</th><th scope="col">$135.00</th><th scope="col">$142.50</th><th scope="col">$150.00</th><th scope="col">$165.00</th><th scope="col">$180.00</th></tr></thead><tbody id="rows"></tbody></table></div><p id="lab-limitations"><strong>Model limit:</strong> Open values are a European benchmark, not bids or offers. At expiry use intrinsic; after expiry this tool shows no mark, since your selected stock price is not the past settlement price.</p></section><section class="panel" id="fund" data-mih-visual><h2 id="fund-title">Whole contracts and cash required</h2><p id="fund-finding"><strong>A $25,000 sleeve fits one standard put at every displayed strike, not two except at $120.</strong></p><div class="meta"><time id="fund-date">2026-12-06T04:04:25+08:00</time> · <span id="fund-units">USD and whole shares</span> · <span id="fund-instrument">NVDA synthetic options</span> · <a id="fund-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="fund-how_to_read"><strong>How to read:</strong> Reserve strike × 100 per contract, without using the premium. At $120 two contracts cost $24,000 in assignment <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a>. At $135 one costs $13,500, leaving $11,500 of the sleeve free.</p><div class="scroll" tabindex="0" role="region" aria-label="Illustrative $25,000 sleeve"><table><caption>Illustrative $25,000 sleeve</caption><thead><tr><th scope="col">Strike</th><th scope="col">Reserve per contract</th><th scope="col">Whole contracts</th><th scope="col">Sleeve free after reserve</th></tr></thead><tbody><tr><th scope="row">$120.00</th><td>$12,000</td><td>2</td><td>$1,000</td></tr><tr><th scope="row">$135.00</th><td>$13,500</td><td>1</td><td>$11,500</td></tr><tr><th scope="row">$142.50</th><td>$14,250</td><td>1</td><td>$10,750</td></tr><tr><th scope="row">$150.00</th><td>$15,000</td><td>1</td><td>$10,000</td></tr><tr><th scope="row">$165.00</th><td>$16,500</td><td>1</td><td>$8,500</td></tr><tr><th scope="row">$180.00</th><td>$18,000</td><td>1</td><td>$7,000</td></tr></tbody></table></div><p id="fund-limitations"><strong>Model limit:</strong> Put collateral does not cap losses below cost; when the stock goes to zero the loss is collateral minus net credit. Covered calls, by contrast, require the shares, not $25,000 cash.</p></section><section class="panel"><h2>What changed in Pass 07</h2><p id="explain"><strong>The fixed grid separates strike, original term and remaining life.</strong> You can see exactly which price assumption moved, whether a contract is expired and how much cash each strike would require on assignment. The premiums are not cash yield: losses can exceed them and the reserve stays tied up until the obligation ends.</p></section><footer id="sources"><h2>Methods and sources</h2><p id="limits"><strong>This is a hypothetical model, not an options feed or trading recommendation.</strong> Calendar days on an ACT/365 basis, constant annual volatility, rates and dividend yield, no discrete dividends, no fees or slippage in the opening examples. Standard-listed equity options can be exercised early, unlike this benchmark. Fees and slippage in the focus box are assumptions.</p><p><strong>Parity verifies the European model, not an executable spread.</strong> Call minus put = spot discounted by dividend yield minus strike discounted by the rate. Subtracting immediate intrinsic from a European mark can be negative; that does not mean an early-exercise contract has negative time value.</p><p><strong>Public references:</strong> <a id="paper" href="https://doi.org/10.1086/260062">Black and Scholes pricing paper</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC equity option specifications</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq options chain</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA share history</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a>. No actual contract quotes, actual expiries, market IV or historical prices were copied.</p><p><strong>Earlier additions:</strong> <a id="p1" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">01 · Whole contracts</a> · <a id="p2" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">02 · KO timing</a> · <a id="p3" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-03-2026-12-06/index.html">03 · Crash paths</a> · <a id="p4" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-04-2026-12-06/index.html">04 · Time decay</a> · <a id="p5" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-05-2026-12-06/index.html">05 · Rally and re-entry</a> · <a id="p6" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-06-2026-12-06/index.html">06 · Dip and recovery</a>.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "Editable theoretical equity options pricing; pale amber is a decorative edition marker.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T04:04:25+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "worked-source",
+    "bars-source",
+    "lab-source",
+    "fund-source",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "paper",
+    "occ",
+    "chain",
+    "history",
+    "acc"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "extra.021",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "extra.021",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "worked",
+      "kind": "table",
+      "title_id": "worked-title",
+      "date_id": "worked-date",
+      "units_id": "worked-units",
+      "source_id": "worked-source",
+      "finding_id": "worked-finding",
+      "limitations_id": "worked-limitations",
+      "instrument_id": "worked-instrument",
+      "how_to_read_id": "worked-how_to_read"
+    },
+    {
+      "id": "bars",
+      "kind": "chart",
+      "title_id": "bars-title",
+      "date_id": "bars-date",
+      "units_id": "bars-units",
+      "source_id": "bars-source",
+      "finding_id": "bars-finding",
+      "limitations_id": "bars-limitations",
+      "instrument_id": "bars-instrument",
+      "how_to_read_id": "bars-how_to_read"
+    },
+    {
+      "id": "lab",
+      "kind": "diagram",
+      "title_id": "lab-title",
+      "date_id": "lab-date",
+      "units_id": "lab-units",
+      "source_id": "lab-source",
+      "finding_id": "lab-finding",
+      "limitations_id": "lab-limitations",
+      "instrument_id": "lab-instrument",
+      "how_to_read_id": "lab-how_to_read"
+    },
+    {
+      "id": "fund",
+      "kind": "table",
+      "title_id": "fund-title",
+      "date_id": "fund-date",
+      "units_id": "fund-units",
+      "source_id": "fund-source",
+      "finding_id": "fund-finding",
+      "limitations_id": "fund-limitations",
+      "instrument_id": "fund-instrument",
+      "how_to_read_id": "fund-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
