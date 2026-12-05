@@ -1,0 +1,189 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 08 · IV shock and execution</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge">MY THOUGHTS · PASS 08 OF 12 · DUSTY BLUE</p><h1 id="title">NVDA Strategy Comparison: IV shock and execution</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-4" data-mih-semantic="extra.021" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Theta%22">Theta</a><a id="mih-auto-tag-5" data-mih-semantic="event.buybacks_dividends" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">Buybacks / dividends</a></div><p id="cut"><strong>Added:</strong> 2026-12-06T04:59:56+08:00 Singapore time.</p><p id="take"><strong>The stock can stay flat and the put seller can still lose money.</strong> At a $150 stock price on day 30, the $135 put goes from $177.94 net at 50% IV to −$336.10 at 75% IV, with the same $0.30 exit spread.</p><nav class="nav" aria-label="In this report"><a href="#stress">Exit comparisons</a><a href="#bridge">P&amp;L bridge</a><a href="#lab">Editable model</a><a href="#fund">Cash reserve</a><a href="#sources">Methods</a></nav></header><section class="panel" id="stress" data-mih-visual><h2 id="stress-title">Same stock, different buyback</h2><p id="stress-finding"><strong>A stock that has not fallen can still produce a loss for a put seller.</strong></p><div class="meta"><time id="stress-date">2026-12-06T04:59:56+08:00</time> · <span id="stress-units">USD per standard contract unless marked per share</span> · <span id="stress-instrument">Hypothetical NVDA puts</span> · <a id="stress-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="stress-how_to_read"><strong>How to read:</strong> Compare the same contract after 30 days. Exit widths are full bid–ask spreads quoted per share in the model, not observed market prices. Compare Normal $0.30 with Wide $1.20 while holding other inputs fixed.</p><div class="scroll" tabindex="0" role="region" aria-label="Close at day 30 (USD per contract)"><table><caption>Close at day 30 (USD per contract)</caption><thead><tr><th scope="col">Scenario</th><th scope="col">Strike</th><th scope="col">Spot</th><th scope="col">IV</th><th scope="col">Exit full spread / share</th><th scope="col">Close debit incl. fee</th><th scope="col">Mid-to-mid</th><th scope="col">Net close P&amp;L</th></tr></thead><tbody><tr><th scope="row">Lower IV</th><td>$135.00</td><td>$150</td><td>35%</td><td>$0.30</td><td>$262.39</td><td>$485.95</td><td><strong class="pos">$453.95</strong></td></tr><tr><th scope="row">Lower IV</th><td>$142.50</td><td>$150</td><td>35%</td><td>$0.30</td><td>$486.41</td><td>$565.81</td><td><strong class="pos">$533.81</strong></td></tr><tr><th scope="row">Same IV</th><td>$135.00</td><td>$150</td><td>50%</td><td>$0.30</td><td>$538.40</td><td>$209.94</td><td><strong class="pos">$177.94</strong></td></tr><tr><th scope="row">Same IV</th><td>$142.50</td><td>$150</td><td>50%</td><td>$0.30</td><td>$818.75</td><td>$233.48</td><td><strong class="pos">$201.48</strong></td></tr><tr><th scope="row">Higher IV</th><td>$135.00</td><td>$150</td><td>75%</td><td>$0.30</td><td>$1,052.45</td><td>−$304.10</td><td><strong class="neg">−$336.10</strong></td></tr><tr><th scope="row">Higher IV</th><td>$142.50</td><td>$150</td><td>75%</td><td>$0.30</td><td>$1,387.57</td><td>−$335.35</td><td><strong class="neg">−$367.35</strong></td></tr><tr><th scope="row">Wide spread only</th><td>$135.00</td><td>$150</td><td>50%</td><td>$1.20</td><td>$583.40</td><td>$209.94</td><td><strong class="pos">$132.94</strong></td></tr><tr><th scope="row">Wide spread only</th><td>$142.50</td><td>$150</td><td>50%</td><td>$1.20</td><td>$863.75</td><td>$233.48</td><td><strong class="pos">$156.48</strong></td></tr><tr><th scope="row">Higher IV and wide</th><td>$135.00</td><td>$150</td><td>75%</td><td>$1.20</td><td>$1,097.45</td><td>−$304.10</td><td><strong class="neg">−$381.10</strong></td></tr><tr><th scope="row">Higher IV and wide</th><td>$142.50</td><td>$150</td><td>75%</td><td>$1.20</td><td>$1,432.57</td><td>−$335.35</td><td><strong class="neg">−$412.35</strong></td></tr><tr><th scope="row">Stock down, higher IV and wide</th><td>$135.00</td><td>$120</td><td>75%</td><td>$1.20</td><td>$2,402.84</td><td>−$1,609.49</td><td><strong class="neg">−$1,686.49</strong></td></tr><tr><th scope="row">Stock down, higher IV and wide</th><td>$142.50</td><td>$120</td><td>75%</td><td>$1.20</td><td>$2,945.23</td><td>−$1,848.01</td><td><strong class="neg">−$1,925.01</strong></td></tr></tbody></table></div><p id="stress-limitations"><strong>Model limit:</strong> Initial model spot $150 and annual IV 50%; 90 calendar days initially and 60 left at close. Opening spread $0.30/share, $1 each leg, 4% interest, 0% <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="event.buybacks_dividends" class="mih-colour-term" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">dividend</a>. One 100-share put per separate $25,000 sleeve.</p></section><section class="panel" id="bridge" data-mih-visual><h2 id="bridge-title">Where the loss came from</h2><p id="bridge-finding"><strong><a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="extra.021" class="mih-colour-term" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Theta%22">Time decay</a> helps by $209.94, but the wide-spread downside closes at −$1,686.49 net.</strong></p><div class="meta"><time id="bridge-date">2026-12-06T04:59:56+08:00</time> · <span id="bridge-units">USD per standard contract unless marked per share</span> · <span id="bridge-instrument">Hypothetical NVDA puts</span> · <a id="bridge-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="bridge-how_to_read"><strong>How to read:</strong> Follow the four parts from entry midpoint: time first, then stock, then IV, then the spread and fees. The signed pieces add to net P&amp;L before display rounding.</p><svg role="img" aria-label="Profit bridge at 120 dollar spot and 75 percent volatility: time helps, spot and IV dominate losses" viewBox="0 0 430 209"><title>Day-30 P&amp;L bridge, USD per contract</title><path d="M292 14V190" stroke="#425a71" stroke-dasharray="3 3"/><text x="4" y="34">Elapsed time</text><rect x="292.00" y="22" width="18.30" height="16" fill="#176044"/><text x="337" y="34">$209.94</text><text x="4" y="69">Stock move</text><rect x="173.54" y="57" width="118.46" height="16" fill="#9d334a"/><text x="337" y="69">−$1,359.06</text><text x="4" y="104">IV change</text><rect x="251.87" y="92" width="40.13" height="16" fill="#9d334a"/><text x="337" y="104">−$460.38</text><text x="4" y="139">Spread + fees</text><rect x="285.29" y="127" width="6.71" height="16" fill="#9d334a"/><text x="337" y="139">−$77.00</text><text x="4" y="174">Net P&L</text><rect x="145.00" y="162" width="147.00" height="16" fill="#9d334a"/><text x="337" y="174">−$1,686.49</text><text x="139" y="204">Loss</text><text x="297" y="204">Gain</text></svg><p id="bridge-limitations"><strong>Model limit:</strong> The individual attributions depend on the order; net P&amp;L does not. This is not a prediction of which change would happen first.</p></section><section class="panel" id="lab" data-mih-visual><h2 id="lab-title">Change one input at a time</h2><p id="lab-finding"><strong>Do not mistake an entry credit for the profit you can actually close at.</strong></p><div class="meta"><time id="lab-date">2026-12-06T04:59:56+08:00</time> · <span id="lab-units">USD per standard contract unless marked per share</span> · <span id="lab-instrument">Hypothetical NVDA puts</span> · <a id="lab-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="lab-how_to_read"><strong>How to read:</strong> Compare close debit and net P&amp;L as IV or spreads change independently; the exit price and stock volatility are separate inputs. Enter a hypothetical strike; no fractional lots or borrowing.</p><div class="inputs"><label for="k">Strike ($) <input id="k" type="number" min="100" max="250" step="0.5" value="135"></label><label for="s">Exit stock ($) <input id="s" type="number" min="20" max="450" step="1" value="120"></label><label for="v">Exit annual IV (%) <input id="v" type="number" min="5" max="150" step="1" value="75"></label><label for="d">Days elapsed <input id="d" type="number" min="0" max="89" step="1" value="30"></label><label for="w">Exit full spread / share ($) <input id="w" type="number" min="0" max="10" step="0.05" value="1.2"></label><label for="o">Entry full spread / share ($) <input id="o" type="number" min="0" max="10" step="0.05" value="0.3"></label><label for="f">Fee per leg ($) <input id="f" type="number" min="0" max="25" step="0.25" value="1"></label><label for="r">Annual rate (%) <input id="r" type="number" min="0" max="15" step="0.25" value="4"></label><label for="q">Annual dividend yield (%) <input id="q" type="number" min="0" max="10" step="0.25" value="0"></label></div><button type="button" id="flat">Flat stock, normal spread</button><button type="button" id="shock">Downside + IV + wide spread</button><p id="lab-value" class="result" aria-live="polite"><strong>Modelled net P&amp;L:</strong> −$1,686.49</p><p id="lab-fill"><strong><a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash</a> ledger:</strong> Spread-inclusive fee and collateral details load with the controls.</p><p id="lab-parts"><strong>Attribution:</strong> Time → stock → IV → execution.</p><p id="lab-limitations"><strong>Model limit:</strong> Only days 0–89 are editable, so an open option cannot be confused with settlement. No cash interest, FX, taxes, or early assignment is modeled. Net after fees is shown in USD, before financing and FX.</p></section><section class="panel" id="fund" data-mih-visual><h2 id="fund-title">Closing cash is not the same as collateral</h2><p id="fund-finding"><strong>At the $135 strike, $13,500 of $25,000 stays reserved until the position is closed and the broker releases it.</strong></p><div class="meta"><time id="fund-date">2026-12-06T04:59:56+08:00</time> · <span id="fund-units">USD per standard contract unless marked per share</span> · <span id="fund-instrument">Hypothetical NVDA puts</span> · <a id="fund-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="fund-how_to_read"><strong>How to read:</strong> Opening net credit is tracked apart from the strike reserve; it does not permit another contract here. After confirmed close and release, funding is the original $25,000 plus net closing P&amp;L. Before release, the initial free sleeve excludes the credit.</p><div class="scroll" tabindex="0" role="region" aria-label="Downside cash ledger at day 30"><table><caption>Downside cash ledger at day 30</caption><thead><tr><th scope="col">Strike</th><th scope="col">Reserve</th><th scope="col">Free before premium</th><th scope="col">Net opening credit</th><th scope="col">Close debit</th><th scope="col">After confirmed close/release</th><th scope="col">Loss if $0 at expiry</th></tr></thead><tbody><tr><th scope="row">$135.00</th><td>$13,500</td><td>$11,500</td><td>$716.34</td><td>$2,402.84</td><td>$23,313.51</td><td>$12,783.66</td></tr><tr><th scope="row">$142.50</th><td>$14,250</td><td>$10,750</td><td>$1,020.22</td><td>$2,945.23</td><td>$23,074.99</td><td>$13,229.78</td></tr></tbody></table></div><p id="fund-limitations"><strong>Model limit:</strong> Expiry at stock price $0 is a distinct hypothetical assignment, using the entry credit after its fee and no separate assignment fee. Actual release timing and early exercise vary.</p></section><section class="panel"><h2>What changed in Pass 08</h2><p id="explain"><strong>Pass 07 compared model marks; this pass shows what the modeled exit costs.</strong> Use the cash ledger to separate money you can redeploy from collateral you still owe. Compare a wider spread and a higher IV independently before considering a joint stress. If a close would cost more than expected, check actual executable quotes and collateral-release timing before comparing alternatives.</p></section><footer id="sources"><h2>Methods and sources</h2><p id="limits"><strong>Hypothetical, not an observed option chain or a recommendation.</strong> The European Black–Scholes benchmark uses calendar ACT/365, constant rates/dividends and assumed annual IV. Actual listed equity options can be exercised early. Entry is max(0, midpoint less half the full spread); exit is midpoint plus half the full spread. Fees are charged separately. A hypothetical bid at zero is a scenario convention, not a guaranteed fill.</p><p><strong>Implied and realized volatility answer different questions.</strong> Implied volatility is the input that matches a market option price; the 35/50/75% figures here are assumptions. Realized volatility uses historical price changes. For example, five daily log returns from the synthetic sequence 150, 148, 151, 147, 154, 150 give 51.20% annualized sample volatility (×√252). This tiny example is not an estimate or a forecast for NVDA.</p><p><strong>Public references:</strong> <a id="paper" href="https://doi.org/10.1086/260062">Black–Scholes paper</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC equity option terms</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq option chain</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA share history</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a>. No vendor series, actual bid/ask, client data or market IV is republished.</p><p><strong>Earlier additions:</strong> <a id="p1" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">01 · Whole contracts</a> · <a id="p2" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">02 · KO timing</a> · <a id="p3" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-03-2026-12-06/index.html">03 · Crash paths</a> · <a id="p4" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-04-2026-12-06/index.html">04 · Time decay</a> · <a id="p5" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-05-2026-12-06/index.html">05 · Rally and re-entry</a> · <a id="p6" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-06-2026-12-06/index.html">06 · Dip and recovery</a> · <a id="p7" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-07-2026-12-06/index.html">07 · Strike and expiry grid</a>.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "Hypothetical equity option stress and cash-secured exit values; dusty blue is decorative.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T04:59:56+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "stress-source",
+    "bridge-source",
+    "lab-source",
+    "fund-source",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "paper",
+    "occ",
+    "chain",
+    "history",
+    "acc"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "extra.021",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "extra.021",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "stress",
+      "kind": "table",
+      "title_id": "stress-title",
+      "date_id": "stress-date",
+      "units_id": "stress-units",
+      "source_id": "stress-source",
+      "finding_id": "stress-finding",
+      "limitations_id": "stress-limitations",
+      "instrument_id": "stress-instrument",
+      "how_to_read_id": "stress-how_to_read"
+    },
+    {
+      "id": "bridge",
+      "kind": "chart",
+      "title_id": "bridge-title",
+      "date_id": "bridge-date",
+      "units_id": "bridge-units",
+      "source_id": "bridge-source",
+      "finding_id": "bridge-finding",
+      "limitations_id": "bridge-limitations",
+      "instrument_id": "bridge-instrument",
+      "how_to_read_id": "bridge-how_to_read"
+    },
+    {
+      "id": "lab",
+      "kind": "diagram",
+      "title_id": "lab-title",
+      "date_id": "lab-date",
+      "units_id": "lab-units",
+      "source_id": "lab-source",
+      "finding_id": "lab-finding",
+      "limitations_id": "lab-limitations",
+      "instrument_id": "lab-instrument",
+      "how_to_read_id": "lab-how_to_read"
+    },
+    {
+      "id": "fund",
+      "kind": "table",
+      "title_id": "fund-title",
+      "date_id": "fund-date",
+      "units_id": "fund-units",
+      "source_id": "fund-source",
+      "finding_id": "fund-finding",
+      "limitations_id": "fund-limitations",
+      "instrument_id": "fund-instrument",
+      "how_to_read_id": "fund-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
