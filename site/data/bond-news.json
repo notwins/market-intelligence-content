@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "news",
-  "checked_at": "2026-12-04T17:43:53+08:00",
+  "checked_at": "2026-12-05T17:51:32+08:00",
   "rows": [
     {
       "id": "bsm-rss545",
@@ -18,6 +18,22 @@
       "summary": "The additional tranche carries a 5.60% coupon and was priced at par. The exchange and additional tranche move funding out to 2030. For credit review, track cash conversion in the jewellery and pawnbroking businesses and funding needs in property.",
       "source_url": "https://www.bondsupermart.com/bsm/article-detail/new-issue-aspial-corporation-upsizes-5-60-2030-sgd-note-alongside-exchange-offer-RSS544",
       "verified_url": "https://links.sgx.com/1.0.0/corporate-announcements/38NOW6RMK68SDB5R/1cd16533e532711340a245391ba3f704996430e844a8adc41c488d5547a86eec"
+    },
+    {
+      "id": "bsm-rss547",
+      "date": "2026-11-30",
+      "title": "Agile’s offshore debt plan ties bond recoveries to equity",
+      "summary": "Agile’s 16 Nov HKEX filing confirmed a support agreement with key offshore bank lenders. Bondsupermart notes that the proposed senior-note options include 364-day zero-coupon exchangeable bonds. Perpetual securities would be swapped for shares, tying recovery to equity value. The filing sets a 14 Dec deadline at 5 p.m. Hong Kong time for a conditional early consent fee of 0.20% of eligible principal.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/bond-update-agile-debt-restructuring-plan-details-broken-down-for-you-RSS547",
+      "verified_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111601315.pdf"
+    },
+    {
+      "id": "bsm-rss546",
+      "date": "2026-11-30",
+      "title": "Vertiv’s UIG acquisition draws on its liquidity buffer",
+      "summary": "Vertiv’s 27 Oct filing disclosed about US$1.45 billion upfront for UtilityInnovation Group and up to US$1.15 billion more in cash tied to earnings targets. Bondsupermart notes that higher deferred revenue helped cash flow through September. The acquisition uses part of the liquidity available to service Vertiv’s USD debt.",
+      "source_url": "https://www.bondsupermart.com/bsm/article-detail/idea-of-the-week-vertiv-can-credit-strength-withstand-data-centre-headwinds-RSS546",
+      "verified_url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067393/vrt-20261027.htm"
     },
     {
       "id": "bsm-rss543",
