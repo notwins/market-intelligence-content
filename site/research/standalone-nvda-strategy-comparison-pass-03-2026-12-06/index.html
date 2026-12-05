@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 03 · Gap-down versus slow crash</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge">MY THOUGHTS · PASS 03 OF 12 · PALE LAVENDER</p><h1 id="title">NVDA Strategy Comparison: Gap-down versus slow crash</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a></div><p id="cut"><strong>Added at:</strong> 2026-12-06T00:07:22+08:00 Singapore time.</p><p id="take"><strong>A discount does not make a crash harmless.</strong> At the same $90 finish, outright shares lose $120,000. In the early gap, the $135 put ladder is already down $41,101 at the day-one theoretical mark, while it still has no assigned shares.</p><nav class="nav" aria-label="In this report"><a href="#paths">Price paths</a><a href="#ending">Month four</a><a href="#ledger">Put ledger</a><a href="#note">Accumulator</a><a href="#lab">Stress controls</a><a href="#sources">Methods</a></nav></header><section class="panel" id="paths" data-mih-visual><h2 id="paths-title">Same 40% stock loss, different speed</h2><p id="paths-finding"><strong>A gap creates an immediate mark-to-market loss even before the first assignment.</strong></p><div class="meta"><time id="paths-date">2026-12-06T00:07:22+08:00</time> · <span id="paths-units">USD and shares, unless labelled</span> · <span id="paths-instrument">NVDA synthetic stress test</span> · <a id="paths-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC standard equity option terms</a></div><p id="paths-how_to_read"><strong>How to read:</strong> Read the day-one gap separately from the expiry fixings.</p><figure><svg viewBox="0 0 530 260" role="img" aria-label="Both price paths finish at 90. The gap is abrupt; the slow scenario falls in stages."><path d="M60 35H470 M60 120H470 M60 205H470" stroke="#9c94a9" stroke-dasharray="4 4"/><text x="6" y="41" font-size="18">$150</text><text x="6" y="125" font-size="18">$120</text><text x="15" y="211" font-size="18">$90</text><path d="M60 35 L83 205 H468" fill="none" stroke="#583872" stroke-width="5"/><path d="M60 35 L171 61 L270 107 L369 163 L468 205" fill="none" stroke="#285d72" stroke-width="5" stroke-dasharray="9 5"/><text x="60" y="248" font-size="17">Entry</text><text x="432" y="248" font-size="17">Month 4</text></svg><figcaption>Solid plum: early gap. Dashed blue: slow path at sampled fixes. Intermediate slow-path prices are not modelled.</figcaption></figure><div class="scroll" tabindex="0" role="region" aria-label="Hypothetical regular closes"><table><caption>Hypothetical regular closes</caption><thead><tr><th scope="col">Path</th><th scope="col">Entry</th><th scope="col">Day 1</th><th scope="col">M1</th><th scope="col">M2</th><th scope="col">M3</th><th scope="col">M4</th></tr></thead><tbody><tr><th scope="row">Early gap</th><td>$150</td><td>$90</td><td>$90</td><td>$90</td><td>$90</td><td>$90</td></tr><tr><th scope="row">Slow crash</th><td>$150</td><td>Not modelled</td><td>$141</td><td>$125</td><td>$105</td><td>$90</td></tr></tbody></table></div><p class="note" id="paths-limitations"><strong>Model limit:</strong> Only scenario marks shown; no market quotes, intraday low or continuous drawdown is inferred.</p></section><section class="panel" id="ending" data-mih-visual><h2 id="ending-title">Four months later, not all risk is settled</h2><p id="ending-finding"><strong>The slow path avoids one $135 assignment, improving the 90% ladder’s four-month P&amp;L by $4,500.</strong></p><div class="meta"><time id="ending-date">2026-12-06T00:07:22+08:00</time> · <span id="ending-units">USD and shares, unless labelled</span> · <span id="ending-instrument">NVDA synthetic stress test</span> · <a id="ending-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC standard equity option terms</a></div><p id="ending-how_to_read"><strong>How to read:</strong> The put marks are eight open liabilities. The note’s $199,800 is committed, not a loss already realised.</p><div class="scroll" tabindex="0" role="region" aria-label="Month-four reconciliation"><table><caption>Month-four reconciliation</caption><thead><tr><th scope="col">Strategy</th><th scope="col">Shares</th><th scope="col">Free cash</th><th scope="col">Reserved</th><th scope="col">Open put mark</th><th scope="col">P&amp;L</th></tr></thead><tbody><tr><th scope="row">Gap · shares</th><td>2,000</td><td>$0</td><td>$0</td><td>—</td><td>−$120,000</td></tr><tr><th scope="row">Gap · $135 puts</th><td>400</td><td>$152,656</td><td>$108,000</td><td>−$36,573</td><td>−$39,917</td></tr><tr><th scope="row">Gap · $142.5 puts</th><td>400</td><td>$147,663</td><td>$114,000</td><td>−$42,303</td><td>−$44,641</td></tr><tr><th scope="row">Gap · either KO note</th><td>740</td><td>$300</td><td>$199,800</td><td>Not valued</td><td>−$33,300 share leg</td></tr><tr><th scope="row">Slow · shares</th><td>2,000</td><td>$0</td><td>$0</td><td>—</td><td>−$120,000</td></tr><tr><th scope="row">Slow · $135 puts</th><td>300</td><td>$166,156</td><td>$108,000</td><td>−$36,573</td><td>−$35,417</td></tr><tr><th scope="row">Slow · $142.5 puts</th><td>400</td><td>$147,663</td><td>$114,000</td><td>−$42,303</td><td>−$44,641</td></tr><tr><th scope="row">Slow · either KO note</th><td>740</td><td>$300</td><td>$199,800</td><td>Not valued</td><td>−$33,300 share leg</td></tr><tr><th scope="row">Cash 2%</th><td>0</td><td>$302,000</td><td>$0</td><td>—</td><td>+$2,000</td></tr><tr><th scope="row">Cash 5%</th><td>0</td><td>$305,000</td><td>$0</td><td>—</td><td>+$5,000</td></tr></tbody></table></div><p class="note" id="ending-limitations"><strong>Model limit:</strong> Accumulator share-leg P&amp;L is not full-note exit value. The 110%/120% upside KO levels never hit; both leave the same future purchase obligation. The <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a> rows include benchmark interest only.</p></section><section class="panel" id="ledger" data-mih-visual><h2 id="ledger-title">Assignments happen at different times</h2><p id="ledger-finding"><strong>Both strike levels are in the money at the first expiry in the gap scenario.</strong></p><div class="meta"><time id="ledger-date">2026-12-06T00:07:22+08:00</time> · <span id="ledger-units">USD and shares, unless labelled</span> · <span id="ledger-instrument">NVDA synthetic stress test</span> · <a id="ledger-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC standard equity option terms</a></div><p id="ledger-how_to_read"><strong>How to read:</strong> The slow decline’s first close of $141 misses the $135 strike but is below $142.50. Positive reserve still belongs to the account and is counted separately.</p><div class="scroll" tabindex="0" role="region" aria-label="Put ladder monthly cash and open-mark ledger"><table><caption>Put ladder monthly cash and open-mark ledger</caption><thead><tr><th scope="col">Path</th><th scope="col">Strike</th><th scope="col">Month</th><th scope="col">Close</th><th scope="col">Shares</th><th scope="col">Free cash</th><th scope="col">Reserved</th><th scope="col">Open mark</th><th scope="col">Net P&amp;L</th></tr></thead><tbody><tr><th scope="row">Gap</th><td>$135.00</td><td>1</td><td>$90</td><td>100</td><td>$152,656</td><td>$148,500</td><td>−$50,913</td><td>−$40,756</td></tr><tr><th scope="row">Gap</th><td>$135.00</td><td>2</td><td>$90</td><td>200</td><td>$152,656</td><td>$135,000</td><td>−$46,090</td><td>−$40,434</td></tr><tr><th scope="row">Gap</th><td>$135.00</td><td>3</td><td>$90</td><td>300</td><td>$152,656</td><td>$121,500</td><td>−$41,311</td><td>−$40,154</td></tr><tr><th scope="row">Gap</th><td>$135.00</td><td>4</td><td>$90</td><td>400</td><td>$152,656</td><td>$108,000</td><td>−$36,573</td><td>−$39,917</td></tr><tr><th scope="row">Slow</th><td>$135.00</td><td>1</td><td>$141</td><td>0</td><td>$166,156</td><td>$148,500</td><td>−$15,958</td><td>−$1,301</td></tr><tr><th scope="row">Slow</th><td>$135.00</td><td>2</td><td>$125</td><td>100</td><td>$166,156</td><td>$135,000</td><td>−$20,978</td><td>−$7,322</td></tr><tr><th scope="row">Slow</th><td>$135.00</td><td>3</td><td>$105</td><td>200</td><td>$166,156</td><td>$121,500</td><td>−$30,080</td><td>−$21,424</td></tr><tr><th scope="row">Slow</th><td>$135.00</td><td>4</td><td>$90</td><td>300</td><td>$166,156</td><td>$108,000</td><td>−$36,573</td><td>−$35,417</td></tr><tr><th scope="row">Gap</th><td>$142.50</td><td>1</td><td>$90</td><td>100</td><td>$147,663</td><td>$156,750</td><td>−$58,623</td><td>−$45,211</td></tr><tr><th scope="row">Gap</th><td>$142.50</td><td>2</td><td>$90</td><td>200</td><td>$147,663</td><td>$142,500</td><td>−$53,148</td><td>−$44,985</td></tr><tr><th scope="row">Gap</th><td>$142.50</td><td>3</td><td>$90</td><td>300</td><td>$147,663</td><td>$128,250</td><td>−$47,708</td><td>−$44,795</td></tr><tr><th scope="row">Gap</th><td>$142.50</td><td>4</td><td>$90</td><td>400</td><td>$147,663</td><td>$114,000</td><td>−$42,303</td><td>−$44,641</td></tr><tr><th scope="row">Slow</th><td>$142.50</td><td>1</td><td>$141</td><td>100</td><td>$147,663</td><td>$156,750</td><td>−$20,277</td><td>−$1,765</td></tr><tr><th scope="row">Slow</th><td>$142.50</td><td>2</td><td>$125</td><td>200</td><td>$147,663</td><td>$142,500</td><td>−$26,088</td><td>−$10,926</td></tr><tr><th scope="row">Slow</th><td>$142.50</td><td>3</td><td>$105</td><td>300</td><td>$147,663</td><td>$128,250</td><td>−$35,896</td><td>−$28,484</td></tr><tr><th scope="row">Slow</th><td>$142.50</td><td>4</td><td>$90</td><td>400</td><td>$147,663</td><td>$114,000</td><td>−$42,303</td><td>−$44,641</td></tr></tbody></table></div><p class="note" id="ledger-limitations"><strong>Model limit:</strong> Models assignment only at expiry when strictly below strike; actual early exercise and assignment, broker treatment and execution may differ.</p></section><section class="panel" id="note" data-mih-visual><h2 id="note-title">A falling market does not trigger an upside KO</h2><p id="note-finding"><strong>After four 185-share purchases, the model still has eight committed debits of $24,975.</strong></p><div class="meta"><time id="note-date">2026-12-06T00:07:22+08:00</time> · <span id="note-units">USD and shares, unless labelled</span> · <span id="note-instrument">NVDA synthetic stress test</span> · <a id="note-source" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Existing Market Intel accumulator guide</a></div><p id="note-how_to_read"><strong>How to read:</strong> Share-leg P&amp;L marks acquired shares against their $135 purchase cost. Future exposure is separate from current share P&amp;L.</p><div class="scroll" tabindex="0" role="region" aria-label="Accumulator no-KO monthly 1× ledger"><table><caption>Accumulator no-KO monthly 1× ledger</caption><thead><tr><th scope="col">Fix</th><th scope="col">Shares acquired</th><th scope="col">Cash still reserved</th><th scope="col">Free</th><th scope="col">Share-leg P&amp;L gap / slow</th></tr></thead><tbody><tr><th scope="row">1</th><td>185</td><td>$274,725</td><td>$300</td><td>−$8,325 / $1,110</td></tr><tr><th scope="row">2</th><td>370</td><td>$249,750</td><td>$300</td><td>−$16,650 / −$3,700</td></tr><tr><th scope="row">3</th><td>555</td><td>$224,775</td><td>$300</td><td>−$24,975 / −$16,650</td></tr><tr><th scope="row">4</th><td>740</td><td>$199,800</td><td>$300</td><td>−$33,300 / −$33,300</td></tr></tbody></table></div><p class="note" id="note-limitations"><strong>Model limit:</strong> Conventions: straight 1×, monthly fixes, all obligations retained without a KO. An all-$90 through M12 mechanical stress would leave 2,220 shares and a $99,900 share-leg loss; no issuer unwind quote, guarantee of execution or profit forecast.</p></section><section class="panel" id="lab" data-mih-visual><h2 id="lab-title">Stress day-one marks and accessible cash</h2><p id="lab-finding"><strong>Option liabilities can increase without the broker releasing any collateral.</strong></p><div class="meta"><time id="lab-date">2026-12-06T00:07:22+08:00</time> · <span id="lab-units">USD and shares, unless labelled</span> · <span id="lab-instrument">NVDA synthetic stress test</span> · <a id="lab-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC standard equity option terms</a></div><p id="lab-how_to_read"><strong>How to read:</strong> Adjust marking volatility and the blocked share of otherwise-free cash. Higher mark volatility lifts the short put liability.</p><div class="inputs"><label>Strike <select id="strike"><option value="135">$135 (90%)</option><option value="142.5">$142.50 (95%)</option></select></label><label>Marking volatility (% annualized) <select id="iv"><option value="40">40%</option><option value="50" selected>50%</option><option value="60">60%</option><option value="70">70%</option><option value="80">80%</option><option value="90">90%</option><option value="100">100%</option></select></label><label>Free cash temporarily unavailable (%) <input id="locked" type="number" min="0" max="100" step="1" value="0"></label></div><p id="impact" class="result" aria-live="polite"><strong>Day-one base mark:</strong> −$41,101.14 for the $135 put ladder before assignments.</p><p class="note" id="lab-limitations"><strong>Model limit:</strong> Entry premium stays fixed at 50% IV; selected IV changes only marks, not assigned shares or paid premium. The temporary cash control changes access, not net wealth. No broker capital demand is modeled.</p></section><section class="panel"><h2>What changed in Pass 03</h2><p id="explain"><strong>Added a cash-access stress and distinguished the immediate price gap from later assignments.</strong> Pass 01 explains sizing, Pass 02 explains upside KO timing. Neither note hits its knock-out on these paths. A put expires unassigned in this model when the expiry close is at or above its strike. A high option mark can matter long before cash leaves the account.</p><p><strong>Check available cash, not just the terminal P&amp;L.</strong> At the gap-day default, reserve is $162,000 for $135 and $171,000 for $142.50. These examples assume the reserve is segregated and the rest earns no carry. Capital may not be withdrawable on a real platform; obtain its treatment independently.</p></section><footer id="sources"><h2>Methods and sources</h2><p id="limits"><strong>All prices are hypothetical and educational.</strong> Equal capital is $300,000; spot initially $150. Each put strike uses one standard 100-share contract per monthly expiry, all twelve sold at entry. Entry IV is 50%, risk-free rate 4%, dividend yield zero. A 400-step Cox–Ross–Rubinstein American put tree takes the larger of intrinsic and discounted continuation at each step. Day one is 1/252 of a year after entry, before any modeled exercise; each monthly expiry removes that contract and either spends its strike cash or releases its collateral. Historical/future fills, spreads, issuer valuations, fees and cash yields not evidenced; no trading recommendations.</p><p><strong>Cash reserve is not subtracted twice.</strong> Put P&amp;L = total remaining cash (free + reserve) + share value − the outstanding short-put liability − initial $300,000. Premium is already inside cash. By month four the two controls earn $2,000 and $5,000 over four twelfths of a year; stock buy-and-hold falls $120,000 before costs.</p><p><strong>Reference links:</strong> <a id="one" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">Pass 01: Put sizing</a> · <a id="two" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">Pass 02: KO timing</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA history</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed equity options</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq option chain</a> · <a id="terms" href="https://www.sc.com/en/uploads/sites/66/content/docs/Accumulator.pdf#page=4">Illustrative issuer conventions</a>.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "Derivative mark sensitivity and cash reserve stress are central; lavender is a decorative pass marker.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T00:07:22+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "paths-source",
+    "ending-source",
+    "ledger-source",
+    "note-source",
+    "lab-source",
+    "one",
+    "two",
+    "history",
+    "acc",
+    "occ",
+    "chain",
+    "terms"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "paths",
+      "kind": "chart",
+      "title_id": "paths-title",
+      "date_id": "paths-date",
+      "units_id": "paths-units",
+      "source_id": "paths-source",
+      "finding_id": "paths-finding",
+      "limitations_id": "paths-limitations",
+      "instrument_id": "paths-instrument",
+      "how_to_read_id": "paths-how_to_read"
+    },
+    {
+      "id": "ending",
+      "kind": "table",
+      "title_id": "ending-title",
+      "date_id": "ending-date",
+      "units_id": "ending-units",
+      "source_id": "ending-source",
+      "finding_id": "ending-finding",
+      "limitations_id": "ending-limitations",
+      "instrument_id": "ending-instrument",
+      "how_to_read_id": "ending-how_to_read"
+    },
+    {
+      "id": "ledger",
+      "kind": "table",
+      "title_id": "ledger-title",
+      "date_id": "ledger-date",
+      "units_id": "ledger-units",
+      "source_id": "ledger-source",
+      "finding_id": "ledger-finding",
+      "limitations_id": "ledger-limitations",
+      "instrument_id": "ledger-instrument",
+      "how_to_read_id": "ledger-how_to_read"
+    },
+    {
+      "id": "note",
+      "kind": "table",
+      "title_id": "note-title",
+      "date_id": "note-date",
+      "units_id": "note-units",
+      "source_id": "note-source",
+      "finding_id": "note-finding",
+      "limitations_id": "note-limitations",
+      "instrument_id": "note-instrument",
+      "how_to_read_id": "note-how_to_read"
+    },
+    {
+      "id": "lab",
+      "kind": "diagram",
+      "title_id": "lab-title",
+      "date_id": "lab-date",
+      "units_id": "lab-units",
+      "source_id": "lab-source",
+      "finding_id": "lab-finding",
+      "limitations_id": "lab-limitations",
+      "instrument_id": "lab-instrument",
+      "how_to_read_id": "lab-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
