@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 11 · Split-aware replay and price cone</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge"><strong>MY THOUGHTS · PASS 11 OF 12 · LILAC GREY</strong></p><h1 id="title">NVDA Strategy Comparison: Split-aware replay and price cone</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="event.buybacks_dividends" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">Buybacks / dividends</a></div><p id="cut"><strong>Added:</strong> 2026-12-06T07:58:15+08:00 Singapore time.</p><p id="take"><strong>Fix the price basis before measuring a move.</strong> A 10-for-1 split turned one old share into ten, not a nearly 90% loss. The dated closes show about +0.75% and $902 on the example share lot. The separate interactive cone uses modeled volatility, not data from those two closes.</p><nav class="nav" aria-label="In this report"><a href="#split">Actual split replay</a><a href="#contract">Option adjustment</a><a href="#lab">Editable price cone</a><a href="#replay">Touch vs finish</a><a href="#sources">Sources</a></nav></header><section class="panel" id="split" data-mih-visual><h2 id="split-title">June 2024 replay: a split is not a loss</h2><p id="split-finding"><strong>The same shares gained 0.75%, not -89.93%.</strong></p><div class="meta"><time id="split-date">2026-12-06T07:58:15+08:00</time> · <span id="split-units">USD per share unless noted</span> · <span id="split-instrument">NVDA split / synthetic forward model</span> · <a id="split-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm">NVIDIA Form 8-K</a></div><p id="split-how_to_read"><strong>How to read:</strong> Friday June 7 traded on the old basis. The 10-for-1 split became effective at 4:01 p.m. Eastern; Monday June 10 traded on the new basis. Divide Friday’s close by ten before comparing.</p><div class="scroll" tabindex="0" role="region" aria-label="Split bridge, two verified dates"><table><caption>Split bridge, two verified dates</caption><thead><tr><th scope="col">Observation</th><th scope="col">USD per share</th><th scope="col">Shares held</th><th scope="col">USD position value</th></tr></thead><tbody><tr><th scope="row">7 Jun · old basis</th><td>$1,208.88</td><td>100</td><td>$120,888</td></tr><tr><th scope="row">7 Jun · equivalent new basis</th><td>$1,208.88 ÷ 10</td><td>1,000</td><td>$120,888</td></tr><tr><th scope="row">10 Jun · new basis</th><td>$121.79</td><td>1,000</td><td>$121,790</td></tr><tr><th scope="row">Change after conversion</th><td>+0.75%</td><td>Unchanged</td><td>+$902</td></tr></tbody></table></div><p id="split-limitations"><strong>Model limit:</strong> Two dated US regular closes only, price return not total return. Friday value is unchanged on conversion; actual Monday mark then moves. The two close observations are sourced at the end; they are not the cone calibration or a broker fixing.</p></section><section class="panel" id="contract" data-mih-visual><h2 id="contract-title">The option strike and contract count both change</h2><p id="contract-finding"><strong>Exercise notional stays $125,000, and example intrinsic stays $5,000.</strong></p><div class="meta"><time id="contract-date">2026-12-06T07:58:15+08:00</time> · <span id="contract-units">USD per share unless noted</span> · <span id="contract-instrument">NVDA split / synthetic forward model</span> · <a id="contract-source" href="https://infomemo.theocc.com/infomemos?number=54623">OCC adjustment memo 54623</a></div><p id="contract-how_to_read"><strong>How to read:</strong> Under OCC memo 54623 the example old $1,250 strike becomes $125 and one old contract becomes ten new contracts. Each new standard contract delivers 100 shares. The $1,300/$130 spots below are equal-value test inputs, not market quotes.</p><div class="scroll" tabindex="0" role="region" aria-label="Economic equivalence across the split"><table><caption>Economic equivalence across the split</caption><thead><tr><th scope="col">Basis</th><th scope="col">Contracts</th><th scope="col">Covered shares</th><th scope="col">Spot / strike</th><th scope="col">Exercise notional</th><th scope="col">Gross intrinsic</th></tr></thead><tbody><tr><th scope="row">Old</th><td>1</td><td>100</td><td>$1,300 / $1,250</td><td>$125,000</td><td>$5,000</td></tr><tr><th scope="row">New</th><td>10</td><td>1000</td><td>$130 / $125</td><td>$125,000</td><td>$5,000</td></tr></tbody></table></div><p id="contract-limitations"><strong>Model limit:</strong> This is an exchange-listed adjustment, not a rule for any over-the-counter accumulator. Under a separate fully consistent teaching adjustment, a 110% barrier based on June 7 is $1,208.88 ÷ 10 × 1.10 (about $132.98); June 10 did not reach it at the close.</p></section><section class="panel" id="lab" data-mih-visual><h2 id="lab-title">Toggle the ±1σ and ±2σ bands</h2><p id="lab-finding"><strong>The bands spread out with time, but do not predict where the stock will close.</strong></p><div class="meta"><time id="lab-date">2026-12-06T07:58:15+08:00</time> · <span id="lab-units">USD per share unless noted</span> · <span id="lab-instrument">NVDA split / synthetic forward model</span> · <a id="lab-source" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA History context</a></div><p id="lab-how_to_read"><strong>How to read:</strong> The anchor is $121.79, a dated reference used only as a model input. The default estimate comes from 20 synthetic daily log returns known before the model starts; edit volatility to stress it. Toggle either fill separately, or both off.</p><div class="inputs"><label for="s">Cone anchor (USD)<input type="number" id="s" min="10" max="500" step=".01" value="121.79"></label><label for="v">Annualized volatility (%)<input type="number" id="v" min="5" max="120" step="any" value="20.9477416831"></label><label for="h">Barrier (USD)<input type="number" id="h" min="10" max="1600" step=".01" value="140"></label><label for="n">Barrier horizon<select id="n"><option value="21">1 month</option><option value="63">3 months</option><option value="126">6 months</option><option value="252" selected>12 months</option></select></label></div>
+<div class="toggles"><label><input type="checkbox" id="one" checked> Show ±1σ</label><label><input type="checkbox" id="two" checked> Show ±2σ</label><button type="button" id="reset">Reset model</button></div>
+<p class="result" id="lab-value" aria-live="polite"><strong>Modeled bounds:</strong> loading.</p><figure><svg id="cone" viewBox="0 0 540 280" role="img" aria-labelledby="cone-label"><title id="cone-label">Projected USD stock bands</title><g id="cone-body"></g></svg><figcaption>Solid/inner band: one standard deviation. Dashed/outer band: two standard deviations. Neither band represents an observed future price path.</figcaption></figure><div class="scroll" tabindex="0" role="region" aria-label="Model band values"><table><caption>Hypothetical cones by trading horizon</caption><thead><tr><th scope="col">Trading days</th><th scope="col">−2σ</th><th scope="col">−1σ</th><th scope="col">Median</th><th scope="col">+1σ</th><th scope="col">+2σ</th></tr></thead><tbody id="cone-table"></tbody></table></div><p id="touch" aria-live="polite"><strong>Barrier:</strong> loading.</p><p id="lab-limitations"><strong>Model limit:</strong> Zero log drift, constant volatility, 252 trading days a year. At a fixed date, bands cover about 68% or 95% under the model; that is not the probability of staying inside. Barrier touch uses a continuous model, not a monthly contractual rule.</p></section><section class="panel" id="replay" data-mih-visual><h2 id="replay-title">Ending below a barrier does not mean it was never touched</h2><p id="replay-finding"><strong>Both synthetic paths end at $130. Only one hits the $140 level.</strong></p><div class="meta"><time id="replay-date">2026-12-06T07:58:15+08:00</time> · <span id="replay-units">USD per share unless noted</span> · <span id="replay-instrument">NVDA split / synthetic forward model</span> · <a id="replay-source" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA History context</a></div><p id="replay-how_to_read"><strong>How to read:</strong> These two monthly paths use the same start of $121.79 and end at month four. The same final price gives the same price-only return, about +6.74%. Monthly test uses at or above, checked only at these four dates.</p><div class="scroll" tabindex="0" role="region" aria-label="Synthetic four-month paths, USD"><table><caption>Synthetic four-month paths, USD</caption><thead><tr><th scope="col">Path</th><th scope="col">M1</th><th scope="col">M2</th><th scope="col">M3</th><th scope="col">M4</th><th scope="col">Monthly ≥ $140?</th><th scope="col">Ends ≥ $140?</th></tr></thead><tbody><tr><th scope="row">Never touches</th><td>128</td><td>132</td><td>138</td><td>130</td><td>No</td><td>No</td></tr><tr><th scope="row">Touches, then retreats</th><td>142</td><td>137</td><td>135</td><td>130</td><td>Yes · month 1</td><td>No</td></tr></tbody></table></div><p id="replay-limitations"><strong>Model limit:</strong> Not an extension of the June historical sample or a note payoff. Daily/intraday touches between fixes would need their own data and terms. <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="event.buybacks_dividends" class="mih-colour-term" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Buybacks%20%2F%20dividends%22">Dividend</a> reinvestment and option marks are not included.</p></section><section class="panel"><h2>What changed in Pass 11</h2><p id="explain"><strong>The same exposure survives a split, but a mislabeled chart may hide that.</strong> Pass 10 examined stock inventory under different sale rules. This edition checks that a corporate action does not create fake profit, loss or knock-out. Separately, the cone shows why a finish probability is not a barrier-hit probability, with simple toggles and a visible return sample.</p></section><footer id="sources"><h2>Assumptions and sources</h2><p id="limits"><strong>A historical print and a projected band are different things.</strong> The historical section uses two real closes. For the forward example only, start at a synthetic $120 and apply [1.01, 0.99, 1.02, 0.985, 1.005] four times. That produces 21 prices and 20 log returns. Take sample standard deviation (divide variance by n−1), then multiply by √252: 20.95%. No outcome after the anchor was used for calibration. This repeated pattern is a teaching fixture, not a market estimate.</p><p><strong>For a fixed horizon:</strong> lower or upper bound = S₀ × exp(± z × σ × √(days/252)), z = 1 or 2. Under a zero-log-drift Brownian model and barrier above spot, continuous crossing probability is twice the ending-above probability by reflection. If the starting price is at or above the barrier, the modeled touch has already happened. Discrete observations, volatility changes and gaps behave differently.</p><p><strong>Use the right basis:</strong> split-adjusted price is not dividend-adjusted total return. A separate dividend cash line belongs in a price-only ledger if entitled; do not double count it in total returns. A current chain cannot reconstruct old fills, implied volatility or historical bid/ask.</p><p><strong>Sources:</strong> <a id="filing" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000144/nvda-20240607.htm">NVIDIA Form 8-K, 7 June 2024</a> · <a id="memo" href="https://infomemo.theocc.com/infomemos?number=54623">OCC memo 54623</a> · <a id="prices" href="https://www.barrons.com/articles/stock-market-movers-bd367f8d">Contemporaneous close report</a> · <a id="check" href="https://finance.yahoo.com/quote/NVDA/history/?period1=1613687279&period2=1771453658">Split-normalized comparison</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA share history</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq current options chain</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a>. No third-party price series copied. Colour &amp; Tagging Standard V1.2 Merged; lilac grey denotes this addition. Educational only.</p><p><strong>Earlier passes:</strong> <a id="p1" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">01 · Whole contracts</a> · <a id="p2" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">02 · KO timing</a> · <a id="p3" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-03-2026-12-06/index.html">03 · Crash paths</a> · <a id="p4" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-04-2026-12-06/index.html">04 · Time decay</a> · <a id="p5" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-05-2026-12-06/index.html">05 · Rally and re-entry</a> · <a id="p6" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-06-2026-12-06/index.html">06 · Dip and recovery</a> · <a id="p7" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-07-2026-12-06/index.html">07 · Option grid</a> · <a id="p8" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-08-2026-12-06/index.html">08 · Volatility and execution</a> · <a id="p9" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-09-2026-12-06/index.html">09 · Roll or close</a> · <a id="p10" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-10-2026-12-06/index.html">10 · Covered calls and decumulator</a>.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "NVDA split-adjustment, exchange-listed option deliverable and synthetic stock volatility; lilac grey is decorative.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T07:58:15+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "split-source",
+    "contract-source",
+    "lab-source",
+    "replay-source",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9",
+    "p10",
+    "filing",
+    "memo",
+    "prices",
+    "check",
+    "history",
+    "chain",
+    "acc"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "event.buybacks_dividends",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "split",
+      "kind": "table",
+      "title_id": "split-title",
+      "date_id": "split-date",
+      "units_id": "split-units",
+      "source_id": "split-source",
+      "finding_id": "split-finding",
+      "limitations_id": "split-limitations",
+      "instrument_id": "split-instrument",
+      "how_to_read_id": "split-how_to_read"
+    },
+    {
+      "id": "contract",
+      "kind": "table",
+      "title_id": "contract-title",
+      "date_id": "contract-date",
+      "units_id": "contract-units",
+      "source_id": "contract-source",
+      "finding_id": "contract-finding",
+      "limitations_id": "contract-limitations",
+      "instrument_id": "contract-instrument",
+      "how_to_read_id": "contract-how_to_read"
+    },
+    {
+      "id": "lab",
+      "kind": "chart",
+      "title_id": "lab-title",
+      "date_id": "lab-date",
+      "units_id": "lab-units",
+      "source_id": "lab-source",
+      "finding_id": "lab-finding",
+      "limitations_id": "lab-limitations",
+      "instrument_id": "lab-instrument",
+      "how_to_read_id": "lab-how_to_read"
+    },
+    {
+      "id": "replay",
+      "kind": "table",
+      "title_id": "replay-title",
+      "date_id": "replay-date",
+      "units_id": "replay-units",
+      "source_id": "replay-source",
+      "finding_id": "replay-finding",
+      "limitations_id": "replay-limitations",
+      "instrument_id": "replay-instrument",
+      "how_to_read_id": "replay-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
