@@ -1,0 +1,166 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 04 · Sideways and time decay</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge">MY THOUGHTS · PASS 04 OF 12 · SAND</p><h1 id="title">NVDA Strategy Comparison: Sideways and time decay</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="extra.021" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Theta%22">Theta</a><a id="mih-auto-tag-4" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a></div><p id="cut"><strong>Added at:</strong> 2026-12-06T01:02:20+08:00 Singapore time.</p><p id="take"><strong>NVDA can go nowhere and the position can still gain value.</strong> At the same modeled $150 close, the two put ladders show modeled gains of $7,009.29 and $8,479.97 at month four, versus $5,000 for 5% cash. The ladders still have $7,647 and $10,183 of open short-option liabilities.</p><nav class="nav" aria-label="In this report"><a href="#compare">Month four</a><a href="#decay">Time-value chart</a><a href="#ledger">Cash ledger</a><a href="#sim">Cash and fees</a><a href="#sources">Sources</a></nav></header><section class="panel" id="compare" data-mih-visual><h2 id="compare-title">Four months at the same share price</h2><p id="compare-finding"><strong>A premium credit is not the same as profit.</strong></p><div class="meta"><time id="compare-date">2026-12-06T01:02:20+08:00</time> · <span id="compare-units">USD, unless stated</span> · <span id="compare-instrument">NVDA hypothetical option strategies</span> · <a id="compare-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC option specifications</a></div><p id="compare-how_to_read"><strong>How to read:</strong> Expired result is locked in under the scenario; open result includes the buyback cost of open options. <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash</a> rows include simple benchmark interest.</p><div class="scroll" tabindex="0" role="region" aria-label="Month-four USD P&L and outstanding option mark"><table><caption>Month-four USD P&L and outstanding option mark</caption><thead><tr><th scope="col">Strategy</th><th scope="col">Expired or cash income</th><th scope="col">Open buyback cost</th><th scope="col">Unrealised result</th><th scope="col">Total P&L</th></tr></thead><tbody><tr><th scope="row">Cash 2%</th><td>$2,000</td><td>$0</td><td>$0</td><td>$2,000</td></tr><tr><th scope="row">Cash 5%</th><td>$5,000</td><td>$0</td><td>$0</td><td>$5,000</td></tr><tr><th scope="row">Buy 2,000 shares</th><td>$0</td><td>$0</td><td>$0</td><td>$0</td></tr><tr><th scope="row">Put ladder · $135.00</th><td>$2,473</td><td>$7,647</td><td>$4,536</td><td>$7,009</td></tr><tr><th scope="row">Put ladder · $142.50</th><td>$3,621</td><td>$10,183</td><td>$4,859</td><td>$8,480</td></tr><tr><th scope="row">Covered calls · $165.00</th><td>$24,526</td><td>$0</td><td>$0</td><td>$24,526</td></tr><tr><th scope="row">Covered calls · $172.50</th><td>$19,974</td><td>$0</td><td>$0</td><td>$19,974</td></tr><tr><th scope="row">Covered calls · $180.00</th><td>$16,197</td><td>$0</td><td>$0</td><td>$16,197</td></tr></tbody></table></div><p id="compare-limitations"><strong>Model limit:</strong> Strategy rows before fees and cash carry. Covered <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">calls</a> are a new fixed-term illustration: 20 calls sold once for month four, not a series of monthly rolls. The shares remain owned at $150. This overlay still takes the full share-price fall below the premium buffer and caps sale proceeds at the strike in a rally.</p></section><section class="panel" id="decay" data-mih-visual><h2 id="decay-title">Short expiries drop out; long expiries still matter</h2><p id="decay-finding"><strong>Eight contracts still have time value at month four.</strong></p><div class="meta"><time id="decay-date">2026-12-06T01:02:20+08:00</time> · <span id="decay-units">USD, unless stated</span> · <span id="decay-instrument">NVDA hypothetical option strategies</span> · <a id="decay-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC option specifications</a></div><p id="decay-how_to_read"><strong>How to read:</strong> Compare the opening price with the month-four liability by original expiry. Spot and implied volatility stay fixed, so the difference reflects the clock and expired contracts.</p><figure><svg viewBox="0 0 465 255" role="img" aria-label="Both put buyback liabilities fall while the stock remains at 150 dollars."><title>Put ladder buyback cost by month, USD</title><path d="M60 35H438 M60 121H438 M60 207H438" stroke="#9b8f76" stroke-dasharray="4 4"/><text x="0" y="41" font-size="16">$20k</text><text x="0" y="127" font-size="16">$10k</text><text x="16" y="213" font-size="16">$0</text><polyline points="60,80.95 154,97.28 248,112.80 342,127.47 436,141.23" fill="none" stroke="#654301" stroke-width="5"/><polyline points="60,46.50 154,66.04 248,84.74 342,102.56 436,119.43" fill="none" stroke="#6d28d9" stroke-width="5" stroke-dasharray="8 5"/><text x="54" y="241" font-size="17">Entry</text><text x="377" y="241" font-size="17">Month 4</text></svg><figcaption>Solid brown: $135 put. Dashed purple: $142.50 put. Shorter expiries drop out at M1 through M4.</figcaption></figure><div class="scroll" tabindex="0" role="region" aria-label="What happened to each original put expiry"><table><caption>What happened to each original put expiry</caption><thead><tr><th scope="col">Expiry</th><th scope="col">Entry $135</th><th scope="col">M4 $135 mark</th><th scope="col">Entry $142.50</th><th scope="col">M4 $142.50 mark</th></tr></thead><tbody><tr><th scope="row">1</th><td>$268.06</td><td>$0.00</td><td>$502.72</td><td>$0.00</td></tr><tr><th scope="row">2</th><td>$531.29</td><td>$0.00</td><td>$814.98</td><td>$0.00</td></tr><tr><th scope="row">3</th><td>$745.39</td><td>$0.00</td><td>$1,052.01</td><td>$0.00</td></tr><tr><th scope="row">4</th><td>$928.45</td><td>$0.00</td><td>$1,251.20</td><td>$0.00</td></tr><tr><th scope="row">5</th><td>$1,088.96</td><td>$268.06</td><td>$1,423.98</td><td>$502.72</td></tr><tr><th scope="row">6</th><td>$1,232.13</td><td>$531.29</td><td>$1,577.52</td><td>$814.98</td></tr><tr><th scope="row">7</th><td>$1,365.36</td><td>$745.39</td><td>$1,716.45</td><td>$1,052.01</td></tr><tr><th scope="row">8</th><td>$1,487.47</td><td>$928.45</td><td>$1,843.80</td><td>$1,251.20</td></tr><tr><th scope="row">9</th><td>$1,600.49</td><td>$1,088.96</td><td>$1,961.67</td><td>$1,423.98</td></tr><tr><th scope="row">10</th><td>$1,705.90</td><td>$1,232.13</td><td>$2,071.59</td><td>$1,577.52</td></tr><tr><th scope="row">11</th><td>$1,804.81</td><td>$1,365.36</td><td>$2,174.72</td><td>$1,716.45</td></tr><tr><th scope="row">12</th><td>$1,898.10</td><td>$1,487.47</td><td>$2,271.99</td><td>$1,843.80</td></tr></tbody></table></div><p id="decay-limitations"><strong>Model limit:</strong> Option values use a 400-step tree with early exercise. No observed chain quotes or assignment benefits are represented.</p></section><section class="panel" id="ledger" data-mih-visual><h2 id="ledger-title">Collateral comes back one expiry at a time</h2><p id="ledger-finding"><strong>At $150 all four expired puts finish above strike, without a share purchase.</strong></p><div class="meta"><time id="ledger-date">2026-12-06T01:02:20+08:00</time> · <span id="ledger-units">USD, unless stated</span> · <span id="ledger-instrument">NVDA hypothetical option strategies</span> · <a id="ledger-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC option specifications</a></div><p id="ledger-how_to_read"><strong>How to read:</strong> Each $135 expiry releases $13,500; each $142.50 expiry releases $14,250. All 12 credits arrived at entry; they do not arrive again as the puts expire.</p><div class="scroll" tabindex="0" role="region" aria-label="Monthly cash and short-put liabilities"><table><caption>Monthly cash and short-put liabilities</caption><thead><tr><th scope="col">Strike</th><th scope="col">Month</th><th scope="col">Cash incl. credits</th><th scope="col">Reserved</th><th scope="col">Free</th><th scope="col">Buyback cost</th><th scope="col">P&L</th></tr></thead><tbody><tr><th scope="row">$135.00</th><td>0</td><td>$314,656</td><td>$162,000</td><td>$152,656</td><td>$14,656</td><td>$0</td></tr><tr><th scope="row">$135.00</th><td>1</td><td>$314,656</td><td>$148,500</td><td>$166,156</td><td>$12,758</td><td>$1,898</td></tr><tr><th scope="row">$135.00</th><td>2</td><td>$314,656</td><td>$135,000</td><td>$179,656</td><td>$10,953</td><td>$3,703</td></tr><tr><th scope="row">$135.00</th><td>3</td><td>$314,656</td><td>$121,500</td><td>$193,156</td><td>$9,248</td><td>$5,409</td></tr><tr><th scope="row">$135.00</th><td>4</td><td>$314,656</td><td>$108,000</td><td>$206,656</td><td>$7,647</td><td>$7,009</td></tr><tr><th scope="row">$142.50</th><td>0</td><td>$318,663</td><td>$171,000</td><td>$147,663</td><td>$18,663</td><td>$0</td></tr><tr><th scope="row">$142.50</th><td>1</td><td>$318,663</td><td>$156,750</td><td>$161,913</td><td>$16,391</td><td>$2,272</td></tr><tr><th scope="row">$142.50</th><td>2</td><td>$318,663</td><td>$142,500</td><td>$176,163</td><td>$14,216</td><td>$4,447</td></tr><tr><th scope="row">$142.50</th><td>3</td><td>$318,663</td><td>$128,250</td><td>$190,413</td><td>$12,144</td><td>$6,518</td></tr><tr><th scope="row">$142.50</th><td>4</td><td>$318,663</td><td>$114,000</td><td>$204,663</td><td>$10,183</td><td>$8,480</td></tr></tbody></table></div><p id="ledger-limitations"><strong>Model limit:</strong> Assumes theoretical cash treatment and expiry only. Collateral is still part of total cash. No financing charge or broker access guarantee.</p></section><section class="panel" id="sim" data-mih-visual><h2 id="sim-title">Can the options clear the cash hurdle?</h2><p id="sim-finding"><strong>Compare after costs, and do not assume reserved cash earns interest.</strong></p><div class="meta"><time id="sim-date">2026-12-06T01:02:20+08:00</time> · <span id="sim-units">USD, unless stated</span> · <span id="sim-instrument">NVDA hypothetical option strategies</span> · <a id="sim-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC option specifications</a></div><p id="sim-how_to_read"><strong>How to read:</strong> Enter annual rates separately. The calculator accrues simple interest on opening balances, deducts total opening costs from free cash, and shows theoretical month-four profit versus 5% cash.</p><div class="inputs"><label>Strategy <select id="arm"><option value="0">Put ladder · $135.00</option><option value="1">Put ladder · $142.50</option><option value="2">Covered calls · $165.00</option><option value="3">Covered calls · $172.50</option><option value="4">Covered calls · $180.00</option></select></label><label>Free cash yield (% p.a.) <input id="free" type="number" min="0" max="20" step="0.25" value="0"></label><label>Reserved cash yield (% p.a.) <input id="reserved" type="number" min="0" max="20" step="0.25" value="0"></label><label>Cost per contract sold ($) <input id="fees" type="number" min="0" max="100" step="1" value="0"></label></div><p class="result" id="result" aria-live="polite"><strong>Base:</strong> Select a strategy or change its cash and execution assumptions.</p><p id="sim-limitations"><strong>Model limit:</strong> Includes entered sale costs only. Outstanding positions are marked, not closed; real buyback commissions, spread, taxes and broker interest rules vary.</p></section><section class="panel"><h2>What changed in Pass 04</h2><p id="explain"><strong>Added a flat-path expiry ledger and a cash-rate hurdle.</strong> Pass 03 showed that a crash raises liabilities before cash leaves the account. This pass shows the reverse: time passing can improve the mark while most reservations remain in place.</p><p><strong>The higher strike adds about $1,471 here, but commits more cash.</strong> At entry, the $142.50 puts tie up $9,000 more than the $135 puts; at month four they still tie up $6,000 more. Compare the extra income with the lost flexibility and the loss on the crash paths, not just the premiums.</p></section><footer id="sources"><h2>Methods and sources</h2><p id="limits"><strong>This is an educational flat-price simulation, not an options quote.</strong> Starting capital $300,000; constant $150 spot at all intervals; 50% IV, 4% pricing rate, zero dividend; 400-step Cox–Ross–Rubinstein lattice with early exercise. Models exercise only at expiry in the cash ledger; no early assignment in this scenario. Cash controls return $2,000 and $5,000 over four twelfths of a year. No tax or shareholder cash distribution.</p><p><strong>Costs and carry are explicit.</strong> Base metrics start at zero strategy cash yield and execution costs. Benchmark interest is simple. Setting cash carry and sale costs in the calculator changes the book P&amp;L, not the option model. Opening P&amp;L is zero because cash received equals the modeled opening liability. Dollar figures round for display only.</p><p><strong>Read the earlier passes:</strong> <a id="p1" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">01 · Whole contracts</a> · <a id="p2" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">02 · Knock-out timing</a> · <a id="p3" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-03-2026-12-06/index.html">03 · Crash paths</a>.</p><p><strong>Reference pages:</strong> <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA history</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC Equity Options</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq options chain (live when available)</a>. None supplies the modeled premiums on this page.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "Cash-secured puts and covered calls are modelled; sand is an independent decorative pass marker.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T01:02:20+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "compare-source",
+    "ledger-source",
+    "decay-source",
+    "sim-source",
+    "p1",
+    "p2",
+    "p3",
+    "history",
+    "acc",
+    "occ",
+    "chain"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "extra.021",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "compare",
+      "kind": "table",
+      "title_id": "compare-title",
+      "date_id": "compare-date",
+      "units_id": "compare-units",
+      "source_id": "compare-source",
+      "finding_id": "compare-finding",
+      "limitations_id": "compare-limitations",
+      "instrument_id": "compare-instrument",
+      "how_to_read_id": "compare-how_to_read"
+    },
+    {
+      "id": "ledger",
+      "kind": "table",
+      "title_id": "ledger-title",
+      "date_id": "ledger-date",
+      "units_id": "ledger-units",
+      "source_id": "ledger-source",
+      "finding_id": "ledger-finding",
+      "limitations_id": "ledger-limitations",
+      "instrument_id": "ledger-instrument",
+      "how_to_read_id": "ledger-how_to_read"
+    },
+    {
+      "id": "decay",
+      "kind": "chart",
+      "title_id": "decay-title",
+      "date_id": "decay-date",
+      "units_id": "decay-units",
+      "source_id": "decay-source",
+      "finding_id": "decay-finding",
+      "limitations_id": "decay-limitations",
+      "instrument_id": "decay-instrument",
+      "how_to_read_id": "decay-how_to_read"
+    },
+    {
+      "id": "sim",
+      "kind": "diagram",
+      "title_id": "sim-title",
+      "date_id": "sim-date",
+      "units_id": "sim-units",
+      "source_id": "sim-source",
+      "finding_id": "sim-finding",
+      "limitations_id": "sim-limitations",
+      "instrument_id": "sim-instrument",
+      "how_to_read_id": "sim-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
