@@ -1,0 +1,191 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NVDA Strategy Comparison · Pass 10 · Covered calls, decumulator and hold</title><link rel="stylesheet" href="report.css"><script defer src="report.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><main id="main"><header><p class="badge"><strong>MY THOUGHTS · PASS 10 OF 12 · PALE LIME</strong></p><h1 id="title">NVDA Strategy Comparison: Covered calls, decumulator and hold</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-4" data-mih-semantic="extra.018" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Call%20option%22">Call option</a><a id="mih-auto-tag-5" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a></div><p id="cut"><strong>Added:</strong> 2026-12-06T07:04:13+08:00 Singapore time.</p><p id="take"><strong>What matters is when you give up your stock.</strong> Both example paths finish at $180. The $172.50 decumulator finishes at $344,980 when it sells all the shares in four tranches, versus $360,000 when an early stop leaves them untouched. An expiry-only covered call on the same shares has the same modeled result across those two paths.</p><nav class="nav" aria-label="In this report"><a href="#paths">Matching paths</a><a href="#compare">Payoff table</a><a href="#premium">Premium cost</a><a href="#lab">Editable ledger</a><a href="#sources">Sources</a></nav></header><section class="panel" id="paths" data-mih-visual><h2 id="paths-title">Same $180 finish, different shares left</h2><p id="paths-finding"><strong>At $172.50, early sales finish $15,020 behind the late path.</strong></p><div class="meta"><time id="paths-date">2026-12-06T07:04:13+08:00</time> · <span id="paths-units">USD and whole shares</span> · <span id="paths-instrument">NVDA simulated inventory paths</span> · <a id="paths-source" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator scenario reference</a></div><p id="paths-how_to_read"><strong>How to read:</strong> The late path touches the lower stop at month one, so it keeps all 2,000 shares; the early path sells 500 at each fixing. Hold and the expiry-only <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="extra.018" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Call%20option%22">covered call</a> finish identically across these two paths.</p><figure><svg viewBox="0 0 485 236" role="img" aria-label="Two paths finish at 180. The late path first hits the 135 stop."><title>Same $180 finish: early vs late</title><path d="M48 165H444 M48 59H444" stroke="#7a8270" stroke-dasharray="4 5"/><text x="2" y="170">$135</text><text x="2" y="64">$180</text><polyline points="48,129.5 147,47.2 246,70.8 345,94.2 444,59.0" fill="none" stroke="#285775" stroke-width="5"/><polyline points="48,129.5 147,164.8 246,129.5 345,94.2 444,59.0" fill="none" stroke="#7c3853" stroke-width="5" stroke-dasharray="10 6"/><text x="48" y="223">Start</text><text x="390" y="223">Month 4</text></svg><figcaption>Solid: early path. Dashed: late path. Horizontal guides mark $135 and $180.</figcaption></figure><div class="scroll" tabindex="0" role="region" aria-label="Seven synthetic price paths, USD per share"><table><caption>Seven synthetic price paths, USD per share</caption><thead><tr><th scope="col">Path</th><th scope="col">M1</th><th scope="col">M2</th><th scope="col">M3</th><th scope="col">M4</th></tr></thead><tbody><tr><th scope="row">Rally</th><td>$165.00</td><td>$181.50</td><td>$199.65</td><td>$219.62</td></tr><tr><th scope="row">Crash</th><td>$135.00</td><td>$121.50</td><td>$109.35</td><td>$98.42</td></tr><tr><th scope="row">Alternating 10%</th><td>$135.00</td><td>$148.50</td><td>$133.65</td><td>$147.01</td></tr><tr><th scope="row">Alternating 20%</th><td>$120.00</td><td>$144.00</td><td>$115.20</td><td>$138.24</td></tr><tr><th scope="row">Flat</th><td>$150.00</td><td>$150.00</td><td>$150.00</td><td>$150.00</td></tr><tr><th scope="row">Early $180 finish</th><td>$185.00</td><td>$175.00</td><td>$165.00</td><td>$180.00</td></tr><tr><th scope="row">Late $180 finish</th><td>$135.00</td><td>$150.00</td><td>$165.00</td><td>$180.00</td></tr></tbody></table></div><p id="paths-limitations"><strong>Model limit:</strong> The stop is checked on four synthetic monthly observations, not a real daily or intraday fixing. Zero <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a> carry in this tracked comparison.</p></section><section class="panel" id="compare" data-mih-visual><h2 id="compare-title">Seven paths across three matched strikes</h2><p id="compare-finding"><strong>A small premium offsets part of a fall; it does not set a floor.</strong></p><div class="meta"><time id="compare-date">2026-12-06T07:04:13+08:00</time> · <span id="compare-units">USD and whole shares</span> · <span id="compare-instrument">NVDA simulated inventory paths</span> · <a id="compare-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="compare-how_to_read"><strong>How to read:</strong> Each cell compares end wealth against the same $300,000 opening share value. It includes cash, remaining stock and modeled costs. The call settles at expiry only; the synthetic decumulator is checked monthly.</p><div class="scroll" tabindex="0" role="region" aria-label="Day-120 P&L and unsold shares"><table><caption>Day-120 P&L and unsold shares</caption><thead><tr><th scope="col">Path</th><th scope="col">Strike</th><th scope="col">Hold P&L</th><th scope="col">Call P&L</th><th scope="col">Decumulator P&L</th><th scope="col">Call shares left</th><th scope="col">Decu shares left</th><th scope="col">Decu KO</th></tr></thead><tbody><tr><th scope="row">Rally</th><td>$165.00</td><td>$139,230.00</td><td>$53,937.90</td><td>$29,980.00</td><td>0</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Rally</th><td>$172.50</td><td>$139,230.00</td><td>$64,409.40</td><td>$44,980.00</td><td>0</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Rally</th><td>$180.00</td><td>$139,230.00</td><td>$75,635.72</td><td>$59,980.00</td><td>0</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Crash</th><td>$165.00</td><td>−$103,170.00</td><td>−$79,232.10</td><td>−$103,170.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Crash</th><td>$172.50</td><td>−$103,170.00</td><td>−$83,760.60</td><td>−$103,170.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Crash</th><td>$180.00</td><td>−$103,170.00</td><td>−$87,534.28</td><td>−$103,170.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 10%</th><td>$165.00</td><td>−$5,970.00</td><td>$17,967.90</td><td>−$5,970.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 10%</th><td>$172.50</td><td>−$5,970.00</td><td>$13,439.40</td><td>−$5,970.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 10%</th><td>$180.00</td><td>−$5,970.00</td><td>$9,665.72</td><td>−$5,970.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 20%</th><td>$165.00</td><td>−$23,520.00</td><td>$417.90</td><td>−$23,520.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 20%</th><td>$172.50</td><td>−$23,520.00</td><td>−$4,110.60</td><td>−$23,520.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Alternating 20%</th><td>$180.00</td><td>−$23,520.00</td><td>−$7,884.28</td><td>−$23,520.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Flat</th><td>$165.00</td><td>$0.00</td><td>$23,937.90</td><td>$29,980.00</td><td>2,000</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Flat</th><td>$172.50</td><td>$0.00</td><td>$19,409.40</td><td>$44,980.00</td><td>2,000</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Flat</th><td>$180.00</td><td>$0.00</td><td>$15,635.72</td><td>$59,980.00</td><td>2,000</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Early $180 finish</th><td>$165.00</td><td>$60,000.00</td><td>$53,937.90</td><td>$29,980.00</td><td>0</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Early $180 finish</th><td>$172.50</td><td>$60,000.00</td><td>$64,409.40</td><td>$44,980.00</td><td>0</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Early $180 finish</th><td>$180.00</td><td>$60,000.00</td><td>$75,635.72</td><td>$59,980.00</td><td>2,000</td><td>0</td><td>No stop</td></tr><tr><th scope="row">Late $180 finish</th><td>$165.00</td><td>$60,000.00</td><td>$53,937.90</td><td>$60,000.00</td><td>0</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Late $180 finish</th><td>$172.50</td><td>$60,000.00</td><td>$64,409.40</td><td>$60,000.00</td><td>0</td><td>2,000</td><td>M1</td></tr><tr><th scope="row">Late $180 finish</th><td>$180.00</td><td>$60,000.00</td><td>$75,635.72</td><td>$60,000.00</td><td>2,000</td><td>2,000</td><td>M1</td></tr></tbody></table></div><p id="compare-limitations"><strong>Model limit:</strong> Twenty covered <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">calls</a>, 500 shares per monthly sale, no positive carry in this table. This hypothetical fixed-strike rule can exchange shares above or below the market; it is not executable pricing.</p></section><section class="panel" id="premium" data-mih-visual><h2 id="premium-title">What the premium buys, and what it costs</h2><p id="premium-finding"><strong>A covered call gives up gains above strike once the stock rise exceeds the premium buffer.</strong></p><div class="meta"><time id="premium-date">2026-12-06T07:04:13+08:00</time> · <span id="premium-units">USD and whole shares</span> · <span id="premium-instrument">NVDA simulated inventory paths</span> · <a id="premium-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="premium-how_to_read"><strong>How to read:</strong> The zero-carry stock break-even is $150 minus net premium per starting share. With all 2,000 shares covered, hold pulls ahead above strike plus the same premium per share. A down move to zero still loses almost the starting value.</p><div class="scroll" tabindex="0" role="region" aria-label="Full-inventory call economics"><table><caption>Full-inventory call economics</caption><thead><tr><th scope="col">Strike</th><th scope="col">Model midpoint/share</th><th scope="col">Net premium, 20 calls</th><th scope="col">Stock break-even</th><th scope="col">Hold catches up</th><th scope="col">Rally: upside missed</th></tr></thead><tbody><tr><th scope="row">$165.00</th><td>$12.13</td><td>$23,937.90</td><td>$138.03</td><td>$176.97</td><td>$85,292.10</td></tr><tr><th scope="row">$172.50</th><td>$9.86</td><td>$19,409.40</td><td>$140.30</td><td>$182.20</td><td>$74,820.60</td></tr><tr><th scope="row">$180.00</th><td>$7.98</td><td>$15,635.72</td><td>$142.18</td><td>$187.82</td><td>$63,594.28</td></tr></tbody></table></div><p id="premium-limitations"><strong>Model limit:</strong> Call midpoint is a 120-day European model, not a quote. The sale deducts $0.15 per share plus $1 per contract. No dividends, taxes or FX. Stock or covered calls can also have broker costs not modeled here.</p></section><section class="panel" id="lab" data-mih-visual><h2 id="lab-title">Change the coverage, delivery and cash yield</h2><p id="lab-finding"><strong>Compare expiry wealth and the cash you could actually access before then.</strong></p><div class="meta"><time id="lab-date">2026-12-06T07:04:13+08:00</time> · <span id="lab-units">USD and whole shares</span> · <span id="lab-instrument">NVDA simulated inventory paths</span> · <a id="lab-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC listed option terms</a></div><p id="lab-how_to_read"><strong>How to read:</strong> Monthly call liabilities are marks, not cash paid. Stocks and cash are counted once. Use a lower contract count to leave part of the rally uncapped, or 4% cash carry to value earlier receipts.</p><div class="inputs"><label for="path">Synthetic path<select id="path"><option value="0">Rally</option><option value="1">Crash</option><option value="2">Alternating 10%</option><option value="3">Alternating 20%</option><option value="4">Flat</option><option value="5" selected>Early $180 finish</option><option value="6">Late $180 finish</option></select></label><label for="k">Matched sale strike<select id="k"><option>165</option><option selected>172.5</option><option>180</option></select></label><label for="n">Covered contracts (0–20)<input id="n" type="number" value="20" min="0" max="20" step="1"></label><label for="q">Monthly decu delivery (shares)<input id="q" type="number" value="500" min="0" max="2000" step="1"></label><label for="ko">Decu lower KO (USD)<input id="ko" type="number" value="135" min="50" max="200" step="1"></label><label for="iv">Model volatility (%)<input id="iv" type="number" value="50" min="5" max="150" step="1"></label><label for="w">Opening call spread (USD/share)<input id="w" type="number" value="0.3" min="0" max="10" step="0.05"></label><label for="f">Call fee (USD/contract)<input id="f" type="number" value="1" min="0" max="30" step="0.25"></label><label for="df">Decu fee (USD/delivery)<input id="df" type="number" value="5" min="0" max="50" step="1"></label><label for="r">Simple cash carry (%)<input id="r" type="number" value="0" min="0" max="12" step="0.25"></label></div><button id="early" type="button">Early $180 finish</button><button id="late" type="button">Late $180 finish</button><button id="carry" type="button">Use 4% cash carry</button><p class="result" id="lab-value" aria-live="polite"><strong>Ending P&L:</strong> loading.</p><div id="bars" aria-hidden="true"></div><p id="inventory"><strong>Shares and cash:</strong> loading.</p><div class="scroll" tabindex="0" role="region" aria-label="Monthly model ledger"><table><caption>Elapsed days and USD ledger</caption><thead><tr><th scope="col">Day</th><th scope="col">Spot</th><th scope="col">Call delivered</th><th scope="col">Call shares</th><th scope="col">Call cash</th><th scope="col">Call open liability</th><th scope="col">Call wealth</th><th scope="col">Decu delivered</th><th scope="col">Decu shares</th><th scope="col">Decu cash</th><th scope="col">Decu wealth</th></tr></thead><tbody id="ledger"></tbody></table></div><p id="lab-limitations"><strong>Model limit:</strong> No buying or borrowing. A sale at or below the lower KO is excluded and stops the decumulator. No guarantee, upfront payment or extra leverage. Cash earns simple dated carry; no synthetic note valuation before expiry.</p></section><section class="panel"><h2>What changed in Pass 10</h2><p id="explain"><strong>Pass 09 used cash as collateral; this pass starts with shares already owned.</strong> It measures cash received, open call liability, and how many shares remain at each checkpoint. First decide how much stock can be sold; only then compare the net premium and modeled upside given up. Cash carry applies to actual modeled receipts, not to principal still invested. This teaching rule adds to the original comparison and does not replace its decumulator assumptions.</p></section><footer id="sources"><h2>Methods and sources</h2><p id="limits"><strong>Everything priced here is an illustration, not a transaction or an issuer term.</strong> Four fixes/120 calendar days, 30 days per model month. Quotes and actual early assignment, collateral or settlement are not inferred. The standard contract multiplier is 100; actual deliverables may be adjusted. Calls exercise strictly above strike at expiry in this simplified model; real listed contracts can be assigned earlier and at the strike. No separate assignment fee here. Calculations use unrounded synthetic closes; displays round to cents. If the modeled bid is zero, the ledger represents a cost stress, not an executable sale.</p><p><strong>Ledger check:</strong> early $172.50 decumulator sells 2,000 × $172.50 less four $5 fees = $344,980 with zero remaining shares. The late branch stops first at $135, leaves 2,000 shares worth $360,000 at day 120, and earns no delivery cash. Those paths use exactly the same terminal price.</p><p><strong>Public references:</strong> <a id="paper" href="https://doi.org/10.1086/260062">Black–Scholes paper</a> · <a id="occ" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC equity option terms</a> · <a id="chain" href="https://www.nasdaq.com/market-activity/stocks/nvda/option-chain">Nasdaq option chain</a> · <a id="history" href="https://notwins.github.io/market-intelligence-hub/nvda-history.html">NVDA share history</a> · <a id="acc" href="https://notwins.github.io/market-intelligence-hub/tools/accumulator-beta.html#nvda-game-plan">Accumulator game plan</a>. External price references are links, not copied data. Colour &amp; Tagging Standard V1.2 Merged; lime denotes this addition, not sentiment. No personalized recommendation.</p><p><strong>Earlier passes:</strong> <a id="p1" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-01-2026-12-05/index.html">01 · Whole contracts</a> · <a id="p2" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-02-2026-12-05/index.html">02 · KO timing</a> · <a id="p3" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-03-2026-12-06/index.html">03 · Crash paths</a> · <a id="p4" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-04-2026-12-06/index.html">04 · Time decay</a> · <a id="p5" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-05-2026-12-06/index.html">05 · Rally and re-entry</a> · <a id="p6" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-06-2026-12-06/index.html">06 · Dip and recovery</a> · <a id="p7" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-07-2026-12-06/index.html">07 · Strike and expiry grid</a> · <a id="p8" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-08-2026-12-06/index.html">08 · Volatility and execution</a> · <a id="p9" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-strategy-comparison-pass-09-2026-12-06/index.html">09 · Roll or close</a>.</p></footer><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "Hypothetical equity covered-call premium, fixed-share sale and inventory analysis. Pale lime is a decorative edition marker.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T07:04:13+08:00",
+  "cutoff_id": "cut",
+  "title_id": "title",
+  "takeaways": [
+    "take",
+    "explain"
+  ],
+  "source_ids": [
+    "paths-source",
+    "compare-source",
+    "premium-source",
+    "lab-source",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7",
+    "p8",
+    "p9",
+    "paper",
+    "occ",
+    "chain",
+    "history",
+    "acc"
+  ],
+  "limitations_id": "limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "extra.018",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "extra.018",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "paths",
+      "kind": "chart",
+      "title_id": "paths-title",
+      "date_id": "paths-date",
+      "units_id": "paths-units",
+      "source_id": "paths-source",
+      "finding_id": "paths-finding",
+      "limitations_id": "paths-limitations",
+      "instrument_id": "paths-instrument",
+      "how_to_read_id": "paths-how_to_read"
+    },
+    {
+      "id": "compare",
+      "kind": "table",
+      "title_id": "compare-title",
+      "date_id": "compare-date",
+      "units_id": "compare-units",
+      "source_id": "compare-source",
+      "finding_id": "compare-finding",
+      "limitations_id": "compare-limitations",
+      "instrument_id": "compare-instrument",
+      "how_to_read_id": "compare-how_to_read"
+    },
+    {
+      "id": "premium",
+      "kind": "table",
+      "title_id": "premium-title",
+      "date_id": "premium-date",
+      "units_id": "premium-units",
+      "source_id": "premium-source",
+      "finding_id": "premium-finding",
+      "limitations_id": "premium-limitations",
+      "instrument_id": "premium-instrument",
+      "how_to_read_id": "premium-how_to_read"
+    },
+    {
+      "id": "lab",
+      "kind": "chart",
+      "title_id": "lab-title",
+      "date_id": "lab-date",
+      "units_id": "lab-units",
+      "source_id": "lab-source",
+      "finding_id": "lab-finding",
+      "limitations_id": "lab-limitations",
+      "instrument_id": "lab-instrument",
+      "how_to_read_id": "lab-how_to_read"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The report uses clearly labelled full-width registered visual sections.",
+  "editorial_review": {
+    "reviewer": "Sunshine",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></main></body></html>
