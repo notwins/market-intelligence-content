@@ -2,282 +2,260 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-04",
-      "cutoff": "2026-12-04T12:18:28+08:00",
+      "date": "2026-12-06",
+      "cutoff": "2026-12-06T09:30:31.575+08:00",
       "reports": {
         "news": {
-          "summary": "Bitcoin was the clearest move by midday. It traded at US$50,895.57 on Coinbase before recovering part of the drop. US equities were mixed, with the Nasdaq up and the Dow down.",
-          "coverage": "Crypto trades around the clock. Coinbase prices are USD trades on one venue. The final partial minute and later US trading are excluded. US index levels are the 3 December New York close.",
+          "summary": "Bitcoin traded at US$43,420.92 at 09:30 SGT, up 2.86% from the first trade of Sunday on Coinbase. Ether also recovered. Saturday’s sell-off was much larger than the overnight bounce.",
+          "coverage": "Coinbase USD spot trades only. The last candle ran from 09:29 to 09:30 SGT. The partial minute after 09:30 is excluded.",
           "happened": [
-            "BTC/USD opened the Singapore calendar day at US$54,602.01 on Coinbase. It traded as low as US$50,895.57 during the 03:00–04:00 SGT hour. The last complete minute before cutoff ended at 12:18 SGT at US$51,702.76.",
-            "At the 05:00 SGT US cash close, the Nasdaq Composite added 84.01 points to 24,773.02. The S&P 500 gained 4.72 to 7,405.98, while the Dow lost 100.42 to 51,156.90.",
-            "NVIDIA closed at US$150.57, down from US$151.72 at the previous US close, despite the gain in the Nasdaq."
+            "Bitcoin opened the Singapore day at US$42,212.33. It traded between US$41,938.94 and US$44,936.97 through the last completed minute.",
+            "Ether rose from US$1,286.16 to US$1,346.00 over the same window, a gain of 4.65%."
           ],
           "key_points": [
-            "The 5.3% Bitcoin decline uses the same exchange and starts at Singapore midnight. A rolling 24-hour return uses a different starting price.",
-            "Reuters reported investor concern about encryption after public warnings. The price observations establish the move; they cannot establish a single cause or show that a network was compromised."
+            "Saturday took bitcoin from US$51,053.62 to US$42,209.26 on this venue. Even after the rebound it remained well below Saturday’s opening level."
           ],
           "watch": [
-            "Watch whether BTC/USD holds above the overnight low as European trading begins. The next scheduled US employment release gives equities and rates a separate test."
+            "Compare the next session with the overnight bitcoin high of US$44,936.97 and the low of US$41,938.94 to see whether the recovery holds."
           ],
           "sources": [
             {
-              "title": "Coinbase Exchange · BTC/USD hourly trades, 4 December SGT",
-              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-03T16:00:00Z&end=2026-12-04T04:00:00Z"
+              "title": "Coinbase Exchange · BTC-USD minute candles through 09:30 SGT",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-06T01:00:00Z&end=2026-12-06T01:30:00Z"
             },
             {
-              "title": "Coinbase Exchange · BTC/USD one-minute trades near cutoff",
-              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-04T04:15:00Z&end=2026-12-04T04:18:00Z"
+              "title": "Coinbase Exchange · BTC-USD hourly candles from Singapore midnight",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-05T16:00:00Z&end=2026-12-06T01:00:00Z"
             },
             {
-              "title": "Associated Press · 3 December US market close",
-              "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+              "title": "Coinbase Exchange · BTC-USD hourly candles, 5 December SGT",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-04T16:00:00Z&end=2026-12-05T16:00:00Z"
             },
             {
-              "title": "Yahoo Finance · NVIDIA dated US closing observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&period1=1796083200&period2=1796342400"
+              "title": "Coinbase Exchange · ETH-USD hourly candles from Singapore midnight",
+              "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2026-12-05T16:00:00Z&end=2026-12-06T01:00:00Z"
             },
             {
-              "title": "Reuters via Investing.com · 3 December encryption and markets coverage",
-              "url": "https://ca.investing.com/news/stock-market-news/explainerwhy-the-race-is-on-to-protect-encryption-from-ai-and-quantum-computers-4993921"
-            },
-            {
-              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
-              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              "title": "Coinbase Exchange · ETH-USD minute candles through 09:30 SGT",
+              "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=60&start=2026-12-06T01:00:00Z&end=2026-12-06T01:30:00Z"
             }
           ]
         },
         "bonds": {
-          "summary": "The US ten-year yield reached 5.08%, with little movement at the short and long ends. Spire closed a convertible refinancing, and Japan auctioned three-month bills at a 1.3524% yield at the average price.",
-          "coverage": "The Treasury row is dated 3 December in New York and falls in the 4 December SGT window. Japan’s figures are auction results. The latest US spreads returned by FRED were dated 2 December: 94 basis points for investment grade and 348 for high yield. A 3 December spread move was unavailable.",
+          "summary": "US Treasury yields and US corporate credit spreads had no new Sunday observation in the official series checked. The ten-year benchmark carried into the weekend at 5.01%.",
+          "coverage": "Weekend coverage. The Treasury and spread figures are carried forward with their original dates. No benchmark move or spread change is attributed to 6 December.",
           "happened": [
-            "The US Treasury’s 3 December curve showed 4.86% at two years, 5.08% at ten years and 5.42% at thirty years. The ten-year rose one basis point from the preceding US trading date. The other two were unchanged.",
-            "Spire reported the sale of US$500 million of 3.75% convertible senior notes due 2029, including a US$50 million purchaser option. The SEC accepted the filing at 05:51 SGT on 4 December.",
-            "Japan received ¥8.3215 trillion in competitive bids for three-month bill issue 1423 and accepted ¥2.4445 trillion in that category. The yield was 1.3524% at the average accepted price and 1.3925% at the lowest accepted price."
+            "The Treasury file still ended on Friday, 4 December, at 4.79% for two years, 5.01% for ten years and 5.37% for thirty years.",
+            "The latest ICE BofA readings visible on FRED were dated Thursday, 3 December: 93 basis points for investment-grade US corporate bonds and 348 basis points for US high yield."
           ],
           "key_points": [
-            "The US ten-year stood 22 basis points above the two-year. The figures are interpolated par yields, so they are benchmarks for financing costs rather than a particular bond’s execution price.",
-            "Spire estimated US$493.4 million in net proceeds and earmarked US$350 million to repay its term loan. The remainder is for general corporate purposes. The conversion feature makes the 3.75% coupon a poor standalone benchmark for straight corporate debt."
+            "The Treasury benchmark and the credit spreads have different observation dates. Friday’s lower government yields alone cannot establish how corporate credit risk changed."
           ],
           "watch": [
-            "Watch the US curve following the November payroll release. A subsequent corporate spread observation will help distinguish Treasury-rate moves from credit repricing."
+            "FRED lists 7 December as the next release date for both spread series. Check the observation date on the new row before comparing it with the Treasury close."
           ],
           "sources": [
             {
-              "title": "US Treasury · 2026 daily par yields, US trading dates",
+              "title": "US Treasury · Daily Treasury par yields, 2026",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
             },
             {
-              "title": "US Treasury · observation and publication conventions",
-              "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
+              "title": "ICE BofA US Corporate Index option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
             },
             {
-              "title": "Spire · 3 December Form 8-K, financing completion",
-              "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526487114/sr-20261203.htm"
-            },
-            {
-              "title": "Japan Ministry of Finance · 4 December bill auction, issue 1423",
-              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/etbill/etbillresul/eresul20261204.htm"
-            },
-            {
-              "title": "FRED / ICE BofA · US investment-grade and high-yield option-adjusted spreads",
-              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM,BAMLH0A0HYM2&cosd=2026-11-30&coed=2026-12-03"
-            },
-            {
-              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
-              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              "title": "ICE BofA US High Yield Index option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
             }
           ]
         },
         "earnings": {
-          "summary": "Ulta raised its fiscal-year earnings outlook as more customers transacted. Docusign grew revenue 9.6% and widened its GAAP operating margin by 5.2 percentage points.",
-          "coverage": "Both companies released results after the 3 December US close. Docusign issued its release at 05:05 SGT. Ulta’s SEC filing was accepted at 05:07 SGT. The companies use different fiscal-year labels.",
+          "summary": "An overnight Qatar News Agency account gave investors distinct operating milestones for QatarEnergy. Its chief expects the gas-to-liquids plant to return within weeks, while repairs to two LNG trains extend into 2029.",
+          "coverage": "Operating guidance from a Saturday event, detailed in an overnight state-wire release. No fresh quarterly results were verified for the US watchlist issuers checked. NVIDIA’s filing notice belongs to the 5 December Singapore edition.",
           "happened": [
-            "Ulta reported fiscal third-quarter sales of US$3.1 billion, up 7.8%. Comparable sales rose 5.8%, with transactions up 4.0%. Diluted EPS was US$5.90 versus US$5.14 a year earlier.",
-            "Docusign reported US$896.9 million in fiscal third-quarter revenue. GAAP operating margin rose to 15.6% from 10.4%, and GAAP diluted EPS rose to US$0.57 from US$0.40."
+            "QNA published its account at 05:35 SGT of the minister’s Saturday Doha Forum interview. He said mechanical repair of the gas-to-liquids plant was complete and commissioning was under way.",
+            "The separate LNG trains 4 and 6 accounted for 17% of Qatar’s LNG production, according to the minister. He expects them back in mid-to-late 2029 and said force majeure for those trains would continue through the repairs."
           ],
           "key_points": [
-            "Ulta raised its fiscal 2026 diluted EPS outlook to US$29.05–29.25 from US$28.70–29.00. Its diluted share count fell 5.1%, so the EPS gain reflects both operating results and fewer shares.",
-            "Docusign’s Intelligent Agreement Management platform supplied 17.4% of annual recurring revenue at 31 October, up from 15.1% at 31 July. That is a product-mix measure, distinct from quarterly sales growth."
+            "A plant entering commissioning still has to resume production. The weeks-long timetable applies to gas-to-liquids, and the multi-year timetable to two LNG units. The minister supplied no quarterly profit or cash-flow estimate."
           ],
           "watch": [
-            "For Ulta, compare holiday-period traffic and margins with the higher annual outlook. For Docusign, follow whether a higher platform share continues alongside GAAP margin gains."
+            "Look for confirmation of actual plant startup and deliveries. In US technology, Broadcom’s next scheduled results call is 10 December at 06:00 SGT, following its 9 December US release."
           ],
           "sources": [
             {
-              "title": "Ulta Beauty · fiscal Q3 2026 results, 3 December US date",
-              "url": "https://www.ulta.com/investor/news-events/press-releases/detail/239/ulta-beauty-announces-third-quarter-fiscal-2026-results-and"
+              "title": "Qatar News Agency · QatarEnergy chief on new trains, repairs and commissioning",
+              "url": "https://qna.org.qa/en/news/news-details?date=5%2F12%2F2026&id=minister-of-state-for-energy-affairs-first-north-field-east-lng-train-will-begin-production-in-first-half-of-2027"
             },
             {
-              "title": "Docusign via PR Newswire · fiscal Q3 2027 release, 3 December at 16:05 ET",
-              "url": "https://www.prnewswire.com/news-releases/docusign-announces-third-quarter-fiscal-2027-financial-results-company-increases-fiscal-year-2027-guidance-for-revenue-arr-and-iams-percentage-of-total-arr-302957313.html"
+              "title": "Broadcom · Fourth-quarter reporting date and webcast",
+              "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+            },
+            {
+              "title": "SEC EDGAR · NVIDIA filing history",
+              "url": "https://data.sec.gov/submissions/CIK0001045810.json"
             }
           ]
         },
         "economy": {
-          "summary": "Philippine annual inflation eased to 7.4% in November from 7.8% in October. Transport and food inflation slowed, but core inflation held at 5.4% and lower-income households still faced a higher rate.",
-          "coverage": "All Philippine figures are from the November CPI releases available on 4 December. Annual and seasonally adjusted monthly changes use different comparisons. The US jobs result is outside this window.",
+          "summary": "The first joint meeting of Nordic-Baltic and Gulf foreign ministers put shipping security and trade on the same agenda. Estonia’s overnight readout identified energy infrastructure and freedom of navigation as shared economic concerns.",
+          "coverage": "The ministry’s Saturday meeting is included for the timing of its official readout. The US releases are upcoming calendar items. No new US inflation or policy figure is reported for this Sunday window.",
           "happened": [
-            "The Philippine Statistics Authority reported transport inflation of 16.1%, down from 20.1%. Food and non-alcoholic beverage inflation eased to 5.6% from 6.1%.",
-            "Core inflation remained 5.4% year on year. The seasonally adjusted all-items index was flat from October, following a 0.7% monthly rise.",
-            "For the lowest 30% of households by income, annual inflation was 9.1%, down from 9.5%. The gap against the national headline rate was 1.7 percentage points."
+            "Estonia’s foreign ministry published its account at 20:03 on 5 December on its local site, early Sunday in Singapore. It said the ministers discussed scope for stronger trade and investment ties.",
+            "The Estonian chair singled out navigation and infrastructure protection in the Baltic Sea, Black Sea and Strait of Hormuz."
           ],
           "key_points": [
-            "The national price level was still higher than a year earlier even though the pace of increase slowed. The unchanged core rate shows why slower transport costs alone do not settle the inflation outlook."
+            "The readout gives importers and exporters specific routes to monitor. It announced no trade value, tariff change, reopening timetable or signed investment commitment."
           ],
           "watch": [
-            "Compare the next core and transport readings to see whether the slowdown broadens. The US November employment report is scheduled for 21:30 SGT on 4 December, after this edition’s cutoff."
+            "Watch for concrete shipping arrangements or financing commitments. The next US policy decision is scheduled for 10 December at 03:00 SGT, followed by the November US CPI release at 21:30 SGT that day."
           ],
           "sources": [
             {
-              "title": "Philippine Statistics Authority · November headline and core CPI, 4 December",
-              "url": "https://psa.gov.ph/content/summary-inflation-report-consumer-price-index-2018100-november-2026"
+              "title": "Estonian Ministry of Foreign Affairs · Nordic-Baltic and Gulf ministers’ first joint meeting",
+              "url": "https://www.vm.ee/en/news/foreign-minister-tsahkna-chairs-first-nordic-baltic-and-gulf-states-foreign-ministers-meeting"
             },
             {
-              "title": "Philippine Statistics Authority · November seasonally adjusted CPI",
-              "url": "https://psa.gov.ph/content/seasonally-adjusted-consumer-price-index-2018100-november-2026"
+              "title": "Federal Reserve · December 2026 policy and release calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
             },
             {
-              "title": "Philippine Statistics Authority · November CPI for the bottom 30% of income households",
-              "url": "https://psa.gov.ph/price-indices/bottom-30/node/1684084614"
-            },
-            {
-              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
-              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              "title": "Bureau of Labor Statistics · Consumer Price Index release schedule",
+              "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
             }
           ]
         }
       }
     },
     {
-      "date": "2026-12-03",
-      "cutoff": "2026-12-03T23:59:59+08:00",
+      "date": "2026-12-05",
+      "cutoff": "2026-12-05T23:59:59.999999+08:00",
       "reports": {
         "news": {
-          "summary": "Digital-security warnings weighed on crypto markets. Japan and the US discussed the yen, and the US Senate opened a public hearing on chip export controls with NVIDIA’s chief executive.",
-          "coverage": "Reconstructed for the full 3 December Singapore day from the official statement, hearing materials, ministry accounts and Reuters reporting. The security statement bears a 2 December US date. Subsequent US closing prices and testimony after Singapore midnight are outside this edition.",
+          "summary": "Bitcoin lost 17.32% across Saturday in Singapore, closing the day at US$42,209.26 on Coinbase. Earlier in the window, the Nasdaq Composite ended Friday’s US session down 2.37%.",
+          "coverage": "Reconstructed for the full 5 December Singapore day. Crypto values are Coinbase USD trades. US index closes retain the exchange session date of 4 December.",
           "happened": [
-            "During the 3 December Asian and European trading day, Reuters reported selling in bitcoin after US officials and major technology companies urged upgrades to digital security. The US statement said that recent AI advances could affect some widely used cryptography while stopping short of identifying an immediate, widespread threat.",
-            "At 22:00 SGT, Japan’s finance minister and the US Treasury secretary held a virtual meeting. Japan’s account said they agreed to monitor financial markets closely and continue coordinating. The US readout confirms discussion of the yen outlook.",
-            "The Senate Banking Committee scheduled Jensen Huang as the witness at its 10:00 ET public export-controls hearing, 23:00 SGT. Its published agenda and witness materials identify the oversight issue facing NVIDIA."
+            "On Coinbase, bitcoin started at US$51,053.62, traded as high as US$51,389.00 and reached US$40,810.66 during the 21:00–21:59 SGT hour.",
+            "At Friday’s US cash close, 05:00 Saturday in Singapore, the Nasdaq Composite finished at 24,186.78, down 586.24 points. The S&P 500 closed at 7,297.07, down 108.91 points or 1.47%."
           ],
           "key_points": [
-            "The security warning matters for companies that hold digital assets or depend on secure payments. Neither its publication nor the market reaction establishes that bitcoin’s network was breached.",
-            "The two finance ministries described policy coordination. Neither readout announced a new currency transaction, a target exchange rate or a new intervention amount."
+            "AP reported a 7.8% decline in NVIDIA shares in the regular session. NVIDIA’s late-filing notice appeared 45 minutes after the close, so its publication cannot explain that earlier price move.",
+            "Bitcoin kept trading for the rest of Saturday. Its Singapore calendar-day return and the US stock indexes’ session returns cover different intervals."
           ],
           "watch": [
-            "Watch for a dated intervention disclosure from the Japanese authorities and formal export-control decisions following the Senate hearing."
+            "At the next liquid US equity session, look for whether weakness remains concentrated in chip shares. In crypto, compare new trades with Saturday’s low."
           ],
           "sources": [
             {
-              "title": "US Office of the National Cyber Director · statement dated 2 December US time",
-              "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+              "title": "Coinbase Exchange · BTC-USD hourly candles, 5 December SGT",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-04T16:00:00Z&end=2026-12-05T16:00:00Z"
             },
             {
-              "title": "Reuters via Kitco · 3 December London and Singapore markets report",
-              "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/stocks-fall-and-bitcoin-tumbles-security-and-nvidia-fears-weigh"
+              "title": "Nasdaq Composite · Dated closing observations via Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&period1=1796256000&period2=1796515200"
             },
             {
-              "title": "Japan Ministry of Finance · 3 December finance ministers’ meeting, 23:00 JST",
-              "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+              "title": "S&P 500 · Dated closing observations via Yahoo Finance",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=1796256000&period2=1796515200"
             },
             {
-              "title": "US Treasury · Bessent–Katayama call, 3 December",
-              "url": "https://home.treasury.gov/news/press-releases/sb0703/"
+              "title": "Associated Press · US stock market close, 4 December",
+              "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"
             },
             {
-              "title": "Senate Banking Committee · 3 December export-controls hearing and witness materials",
-              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+              "title": "SEC EDGAR · NVIDIA filing and acceptance time",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
             }
           ]
         },
         "bonds": {
-          "summary": "Japan’s ten-year auction priced its benchmark issue at a yield of 2.779% at the average accepted price. Sri Lanka gained access to another US$340 million under its existing IMF programme.",
-          "coverage": "Full-day reconstruction. Japan’s figures are primary auction levels and the US figures are par-curve observations. The IMF amount is a programme disbursement entitlement. A same-window market spread for Sri Lanka was not verified.",
+          "summary": "US two- and ten-year Treasury yields fell seven basis points at Friday’s close. Amazon separately confirmed completion of its US$13 billion convertible bond sale.",
+          "coverage": "Reconstructed for 5 December SGT. Treasury observations carry the US date of 4 December and reflect indicative closing prices. FRED’s last verified spread observations were dated 3 December.",
           "happened": [
-            "At Japan’s 3 December auction, the Ministry of Finance received ¥6.606 trillion in competitive bids for ten-year issue 385 and accepted ¥1.9998 trillion in that category. The average accepted price was ¥100.16 per ¥100 face value.",
-            "Sri Lanka’s government confirmed completion of the IMF’s seventh programme review and the 2026 Article IV consultation. The review made SDR254 million available, about US$340 million, taking programme disbursements to approximately US$2.7 billion.",
-            "For comparison, the US par curve available in the Singapore morning had the two-year at 4.86%, ten-year at 5.07% and thirty-year at 5.42%. These are the 2 December US observations."
+            "The US Treasury’s 4 December par curve put two years at 4.79%, ten years at 5.01% and thirty years at 5.37%. The previous observations were 4.86%, 5.08% and 5.42%, respectively.",
+            "Amazon’s 8-K, accepted at 06:05 SGT, confirmed it had issued US$13 billion of 0.75% convertible senior notes due in 2030. It estimated proceeds of US$12.960 billion after purchasers’ discounts and before its offering expenses."
           ],
           "key_points": [
-            "Japan’s issue pays a 2.8% coupon. The auction yield was slightly lower because the average accepted price exceeded face value.",
-            "The IMF tranche provides official funding under an existing programme. It does not measure the yield at which Sri Lanka could issue a new bond in the market."
+            "The ten-year yield remained 22 basis points above the two-year yield. The thirty-year yield fell five basis points.",
+            "The filing establishes that the bond sale closed. Its coupon is contractual and does not measure the market-wide corporate credit spread."
           ],
           "watch": [
-            "Track the next Japanese auction for demand at the new yield levels. For Sri Lanka, revenue collection and debt management remain important for subsequent programme reviews."
+            "Compare the next corporate spread observations with 3 December’s 93 basis points for investment grade and 348 basis points for high yield before drawing conclusions about credit repricing."
           ],
           "sources": [
             {
-              "title": "Japan Ministry of Finance · 3 December ten-year JGB auction, issue 385",
-              "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm"
-            },
-            {
-              "title": "Sri Lanka Department of Government Information · seventh IMF review, 3 December",
-              "url": "https://www.news.lk/news/economy-development/imf-completes-seventh-review-of-sri-lankas-eff-programme-approves-us-340-million-in-funding"
-            },
-            {
-              "title": "US Treasury · 2026 daily par yields, US trading dates",
+              "title": "US Treasury · Daily Treasury par yields, 2026",
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv"
+            },
+            {
+              "title": "US Treasury · Interest rate statistics and closing methodology",
+              "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/"
+            },
+            {
+              "title": "Amazon · Form 8-K on closing the convertible note offering, 4 December US date",
+              "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+            },
+            {
+              "title": "ICE BofA US Corporate Index option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "ICE BofA US High Yield Index option-adjusted spread via FRED",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
             }
           ]
         },
         "earnings": {
-          "summary": "Salesforce grew fiscal third-quarter revenue 13%, including an Informatica contribution. Snowflake’s product revenue grew 45% and the company raised its full-year product-sales forecast.",
-          "coverage": "Reconstructed using both issuers’ 2 December US releases. The SEC accepted both earnings filings shortly after 05:06 SGT on 3 December. No analyst-consensus comparison or after-hours price reaction is assumed.",
+          "summary": "NVIDIA notified the SEC that it needed more time to complete its quarterly filing. The new information concerned reporting controls and the timing of the 10-Q.",
+          "coverage": "Reconstructed from NVIDIA’s signed notice and the SEC acceptance record. The US filing date was 4 December, after the regular US stock session ended.",
           "happened": [
-            "Salesforce reported US$11.6 billion in quarterly revenue, including US$470 million from Informatica. Subscription and support revenue reached US$11.1 billion. Management raised the midpoint of its fiscal 2027 revenue range by US$75 million, to a range of US$46.25–46.40 billion.",
-            "Snowflake reported US$1.74 billion in total revenue, of which US$1.68 billion was product revenue. It raised the fiscal 2027 product revenue forecast from US$6.070 billion to US$6.232 billion.",
-            "Snowflake reported a 129% net revenue retention rate, versus 126% the preceding quarter. Salesforce reported US$1.6 billion in operating cash flow, down 29% year on year."
+            "At 05:45:13 SGT, the SEC accepted NVIDIA’s Form NT 10-Q for the quarter ended 25 October. NVIDIA identified material weaknesses in internal control over financial reporting, including management oversight and escalation of certain internal reports.",
+            "NVIDIA said earlier conclusions about the effectiveness of specified controls could no longer be relied upon. It said it intended to file the quarterly report within the extension period."
           ],
           "key_points": [
-            "The two growth rates measure different things. Salesforce’s 13% is growth in total revenue including an acquisition. Snowflake’s 45% is growth in product revenue.",
-            "Salesforce guided to fourth-quarter revenue of US$12.14–12.29 billion. Snowflake guided to fourth-quarter product revenue of US$1.719–1.724 billion. Both ranges are management forecasts."
+            "The notice points back to the results furnished on 17 November. It did not provide a revised revenue or earnings figure.",
+            "Its warning about reliance concerns control-effectiveness conclusions. The notice does not announce a restatement of the financial statements."
           ],
           "watch": [
-            "Compare Salesforce’s acquisition contribution and cash conversion with reported sales growth. At Snowflake, watch whether higher customer retention translates into product revenue within guidance."
+            "Check EDGAR for the completed 10-Q, the scope of any remediation and any changes to figures previously reported. An intended filing timetable is still prospective."
           ],
           "sources": [
             {
-              "title": "Salesforce · fiscal Q3 2027 earnings release, 2 December US date",
-              "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+              "title": "NVIDIA · Original notification of late filing, 4 December US date",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf"
             },
             {
-              "title": "Snowflake · fiscal Q3 2027 earnings, SEC Exhibit 99.1",
-              "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+              "title": "SEC EDGAR · NVIDIA filing and acceptance time",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
             }
           ]
         },
         "economy": {
-          "summary": "US services activity and new orders accelerated, but the employment component fell below 50. Initial jobless claims fell while continued claims rose. Australia’s goods surplus narrowed as exports fell and imports increased.",
-          "coverage": "Full-day reconstruction from the December 3 ABS, US Labor Department and ISM releases. Claims are advance weekly estimates and can be revised. The November US payroll result had not been published in this window.",
+          "summary": "Qatar’s energy minister outlined a multi-year repair timetable for two LNG units. North American drilling activity showed a different near-term picture: the US rig count was flat while Canada’s increased.",
+          "coverage": "Reconstructed for 5 December Singapore time using the same-day Doha report and the dated Baker Hughes release. No later Sunday account was used to fill this edition.",
           "happened": [
-            "ISM’s November services index rose to 55.8 from 54.5. New orders rose to 61.9 from 55.9, while employment fell to 48.9 from 51.4. The prices index eased to 68.5 from 73.0.",
-            "At 21:30 SGT, the US Labor Department reported 181,000 seasonally adjusted initial claims for the week ended 28 November, down 10,000 from a revised 191,000. Continued claims for the week ended 21 November rose 44,000 to 1.730 million.",
-            "Australia’s October seasonally adjusted goods surplus narrowed to A$1.538 billion from A$2.775 billion. Goods exports fell A$435 million and imports rose A$802 million. Metal ores led the export decline and fuels and lubricants led the import increase."
+            "At the Doha Forum on Saturday, the QatarEnergy chief said two damaged Ras Laffan LNG trains represented 17% of Qatar’s production. He expected them back in mid-to-late 2029. The Peninsula reported the remarks during the Singapore evening.",
+            "Baker Hughes counted 607 active US rigs, unchanged from 25 November. Canada had 237, up eight. The report is dated Friday, 4 December in North America and was scheduled for noon Central time, or 02:00 Saturday SGT."
           ],
           "key_points": [
-            "ISM measures the balance of survey responses. Its employment component can signal contraction while service-sector activity expands. Initial and continued unemployment claims also refer to different weeks.",
-            "Australia’s release covers goods trade. It does not establish the result for services trade or the full current account."
+            "The LNG figure describes the two trains’ share of production. It does not measure a new 17% output decline on Saturday.",
+            "A rig count measures drilling activity. An increase in active rigs does not translate immediately into a corresponding increase in oil or gas production."
           ],
           "watch": [
-            "Use the November US jobs release to check the mixed employment signals. Compare Australia’s next trade release with the October fall in ore exports and increase in fuel imports."
+            "For LNG, look for commissioning and delivery milestones against management’s timetable. For North America, compare the next weekly rig count with this holiday-adjusted comparison interval."
           ],
           "sources": [
             {
-              "title": "Institute for Supply Management · November 2026 Services PMI",
-              "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/"
+              "title": "The Peninsula, Doha · Energy minister’s comments at the Doha Forum, 5 December",
+              "url": "https://thepeninsulaqatar.com/article/05/12/2026/hormuz-closure-cost-qatar-billions-and-billions-of-dollars-says-energy-minister"
             },
             {
-              "title": "US Department of Labor · weekly claims, 3 December at 08:30 ET",
-              "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+              "title": "Baker Hughes · 4 December North American weekly rig counts",
+              "url": "https://bakerhughesrigcount.gcs-web.com/"
             },
             {
-              "title": "Australian Bureau of Statistics · October goods trade, 3 December at 11:30 AEDT",
-              "url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2026"
-            },
-            {
-              "title": "US Bureau of Labor Statistics · December release calendar, Eastern time",
-              "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+              "title": "Baker Hughes · Weekly release timing and rig-count definitions",
+              "url": "https://rigcount.bakerhughes.com/rig-count-faqs"
             }
           ]
         }
