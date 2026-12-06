@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare 13 NVDA strategies on the same capital by moving the ending-price slider.">
+<title>NVDA Dashboard 3 — Strategy comparison</title>
+<style>:root {
+  color-scheme: light;
+  --ink:#0b1220; --muted:#475569; --slate:#334155;
+  --base:#f3f5f9; --white:#fff; --line:#dce2eb;
+  --violet:#6d28d9; --violet-light:#f5f3ff;
+  --magenta:#86198f; --magenta-light:#fdf4ff;
+  --info:#0e7490; --info-light:#ecfeff;
+  --green:#166534; --green-light:#f0fdf4;
+  --red:#b91c1c; --red-light:#fef2f2;
+  --r:18px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--base);color:var(--ink);line-height:1.48}
+button,input,select {font:inherit;color:inherit}
+:focus-visible {outline:3px solid var(--violet);outline-offset:3px}
+button,input[type=range],select,summary {cursor:pointer}
+a {color:var(--violet)}
+p,h1,h2,h3,figure {margin:0}
+h2 {font-size:1.25rem;line-height:1.25;letter-spacing:-.025em}
+.shell {width:min(1152px,calc(100% - 48px));margin-inline:auto}
+.skip {position:fixed;z-index:2;left:12px;top:12px;transform:translateY(-160%);padding:10px 16px;background:white;border-radius:8px}
+.skip:focus {transform:translateY(0)}
+.hero {
+  background:radial-gradient(ellipse at 92% -30%,#4c1d95,transparent 60%),#0b1220;
+  color:#fff;padding:23px 0 30px;border-bottom:4px solid var(--violet);
+}
+.hero-top {display:flex;align-items:center;gap:12px;color:#cbd5e1;font-weight:600;font-size:.875rem}
+.ticker {color:#ddd6fe;background:#2e1065;border:1px solid #8b5cf6;padding:4px 8px;border-radius:7px;letter-spacing:.04em;font-weight:800}
+.hero-body {display:flex;justify-content:space-between;align-items:end;gap:18px;margin-top:15px}
+h1 {font-size:clamp(2.15rem,5vw,3.8rem);letter-spacing:-.058em;line-height:1.05}
+.hero-body p {color:#dce3ee;margin-top:11px}
+.hero-body p strong {color:#fff}
+.hero-meta {display:grid;gap:3px;min-width:max-content;padding-left:16px;border-left:1px solid #646982}
+.hero-meta span {color:#cbd5e1;font-size:.875rem}
+.hero-meta strong {font-size:1.45rem;letter-spacing:-.04em;color:#ddd6fe;font-variant-numeric:tabular-nums}
+.legend {margin:21px 0 19px}
+.legend h2 {margin-bottom:9px}
+.legend-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rule {padding:11px 12px 11px 13px;border:1px solid var(--line);border-left:3px solid var(--tone);border-radius:10px;background:var(--white)}
+.rule h3 {font-size:.91rem;line-height:1.25;color:var(--tone);margin-bottom:4px}
+.rule p {font-size:.875rem;color:var(--slate);line-height:1.4}
+.cash {--tone:var(--slate)}
+.stock {--tone:var(--violet)}
+.option {--tone:var(--magenta)}
+.structure {--tone:var(--slate)}
+.legend-note,.sub,figcaption {color:var(--muted);font-size:.875rem}
+.legend-note {margin-top:8px}
+.workspace {display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:14px;align-items:stretch;scroll-margin-top:10px}
+.panel {background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.section-head {display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.sub {margin-top:4px}
+.price-number {display:flex;align-items:center;gap:3px;border:1px solid #b8a6e2;border-radius:11px;padding:6px 8px 6px 11px;color:var(--violet);background:var(--violet-light);font-weight:750}
+.price-number input {appearance:textfield;-moz-appearance:textfield;width:5.6ch;box-sizing:content-box;border:0;background:transparent;font-weight:800;font-size:1.5rem;letter-spacing:-.035em;color:var(--violet);font-variant-numeric:tabular-nums}
+.price-number input::-webkit-inner-spin-button,.price-number input::-webkit-outer-spin-button {-webkit-appearance:none;margin:0}
+input[type=range] {display:block;width:100%;height:30px;margin:0;accent-color:var(--violet);touch-action:pan-y}
+input[type=range]::-webkit-slider-runnable-track {height:6px;border-radius:99px;background:linear-gradient(90deg,var(--violet) var(--fill),#dfe3ee var(--fill))}
+input[type=range]::-webkit-slider-thumb {appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--violet);border:2px solid white;box-shadow:0 0 0 1px var(--violet);margin-top:-7px}
+input[type=range] {-webkit-appearance:none;appearance:none;background:transparent}
+input[type=range]::-moz-range-track {height:6px;border-radius:99px;background:#dfe3ee}
+input[type=range]::-moz-range-progress {height:6px;background:var(--violet);border-radius:99px}
+input[type=range]::-moz-range-thumb {width:17px;height:17px;border-radius:50%;background:var(--violet);border:2px solid white;box-shadow:0 0 0 1px var(--violet)}
+.slider-labels {display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums}
+.presets {display:flex;flex-wrap:wrap;gap:7px;margin:13px 0 0}
+.outline,.presets button {
+  background:var(--white);border:1px solid #b9c5d7;border-radius:8px;
+  color:var(--slate);font-weight:700;font-size:.86rem;padding:6px 10px;min-height:36px;
+}
+.presets button[aria-pressed=true],.outline:hover {background:var(--violet-light);color:var(--violet);border-color:#a78bfa}
+.scenario-controls,.inputs {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:13px}
+.scenario-controls label,.inputs label {display:grid;gap:4px;font-size:.875rem;color:var(--slate);font-weight:650;min-width:0}
+select,.inputs input:not([type=checkbox]) {width:100%;min-width:0;min-height:42px;border:1px solid #b9c5d7;border-radius:8px;background-color:white;padding:7px 10px;color:var(--ink);font-size:1rem}
+select {padding-right:26px}
+.price-chart {padding:9px 9px 7px;margin-top:13px;border:1px solid var(--line);border-radius:10px}
+canvas {display:block;width:100%;height:112px}
+figcaption {margin:2px 3px 0;font-size:.83rem}
+.winner {background:linear-gradient(155deg,#fff 5%,var(--violet-light));border-color:#cfc2ea;display:flex;flex-direction:column;justify-content:center}
+.winner h2 {font-size:.92rem;letter-spacing:0;color:var(--slate)}
+.winner-name {display:block;color:var(--violet);font-size:clamp(1.4rem,3vw,2.12rem);letter-spacing:-.05em;line-height:1.11;margin-top:9px;overflow-wrap:anywhere}
+.winner-nav {font-size:clamp(1.55rem,3vw,2.28rem);font-weight:800;letter-spacing:-.043em;line-height:1.12;margin-top:14px;font-variant-numeric:tabular-nums}
+.winner-pnl {font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.winner-breakdown {margin:17px 0 12px;padding:8px 0;border-block:1px solid #d8cdf1;display:grid;gap:7px}
+.winner-breakdown div {display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.86rem}
+.winner-breakdown dt,.winner-note {color:var(--slate)}
+dd {margin:0;font-weight:750;font-variant-numeric:tabular-nums}
+.winner-note {font-size:.875rem}
+.gain {color:var(--green)}
+.loss {color:var(--red)}
+.flat {color:var(--slate)}
+.ranking-panel,.detail,.assumptions {margin-top:14px}
+.ranking {width:100%;border-collapse:collapse;table-layout:auto;font-variant-numeric:tabular-nums}
+.ranking thead {background:#f1f5f9;color:var(--slate)}
+.ranking th,.ranking td {padding:9px 11px;text-align:right;white-space:nowrap;font-size:.91rem}
+.ranking th:first-child,.ranking td:first-child {text-align:left}
+.ranking th:first-child {width:53%;border-radius:8px 0 0 8px}
+.ranking th:last-child {border-radius:0 8px 8px 0}
+.ranking td {border-bottom:1px solid #e6eaf0;font-weight:650}
+.ranking tr.is-winner {background:var(--violet-light)}
+.ranking tbody tr:last-child td {border-bottom:0}
+.row-strategy {display:flex;align-items:baseline;gap:7px;text-align:left;padding:0;border:0;background:transparent;font-weight:750;min-height:26px;max-width:100%;white-space:normal;color:var(--tone)}
+.row-strategy:hover,.row-strategy[aria-pressed=true] {text-decoration:underline;text-underline-offset:3px}
+.rank-index {color:var(--muted);min-width:2ch;font-weight:550;font-size:.84rem}
+.bar {position:relative;height:4px;margin:1px 0 2px 25px;background:#e5e7ef;border-radius:3px}
+.bar::before {content:'';position:absolute;height:7px;top:-1.5px;left:50%;width:1px;background:#94a3b8}
+.bar i {position:absolute;height:4px;left:var(--left);width:var(--length);background:currentColor;border-radius:3px}
+.unit {font-size:.81em;color:var(--muted)}
+.position-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0}
+.position-grid div {background:#f1f5f9;border-radius:9px;padding:9px 10px}
+.position-grid dt {font-size:.84rem;color:var(--muted)}
+.position-grid dd {font-size:1.08rem;overflow-wrap:anywhere}
+.trades {margin-top:13px}
+summary {font-weight:750;color:var(--slate)}
+.trades ol {max-height:250px;overflow:auto;padding-left:24px;margin-bottom:0;color:var(--slate);font-size:.875rem}
+.trades li {margin-bottom:5px}
+.inputs {grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:14px}
+.inputs .check {grid-column:1/-1;display:flex;align-items:center;gap:8px}
+input[type=checkbox] {accent-color:var(--violet);width:17px;height:17px}
+.assumptions p {font-size:.91rem;margin:10px 0;color:var(--slate);max-width:80ch}
+footer {padding:15px 0 22px;font-size:.8rem;color:var(--muted)}
+@media(max-width:850px) {
+ .shell {width:calc(100% - 32px)}
+ .legend-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:660px) {
+ .shell {width:calc(100% - 24px)}
+ .hero {padding:16px 0 18px}
+ .hero-body {display:block;margin-top:12px}
+ .hero-meta {display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 9px;border-left:0;padding:0;margin-top:8px;min-width:0}
+ .hero-meta strong {font-size:1.13rem}
+ .hero-body p {margin-top:7px}
+ .workspace {grid-template-columns:1fr}
+ .panel {padding:14px}
+ .winner-name {margin-top:7px}
+ .winner-nav {margin-top:7px}
+ .winner-breakdown {margin:10px 0 7px}
+ .legend {margin:15px 0}
+ .legend-grid {gap:6px}
+ .rule {padding:8px}
+ .rule h3 {font-size:.85rem}
+ .rule p {font-size:.83rem}
+ .ranking th,.ranking td {padding:8px 5px;font-size:.84rem}
+ .ranking th:first-child {width:auto}
+ .nav-col,.unit {display:none}
+ .ranking th:nth-child(3) {border-radius:0 8px 8px 0}
+ .position-grid,.inputs {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:350px) {
+ .legend-grid {grid-template-columns:1fr}
+ .hero-meta span:last-child {width:100%}
+}
+
+.publication-note {color:var(--muted);font-size:.82rem;margin-top:9px}
+.hero [data-mih-auto-row] {margin-top:8px}
+</style>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-030",
+  "route_rationale": "An NVIDIA equity strategy comparison with listed options and hypothetical structured derivatives.",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-06T16:57:37+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "title",
+  "takeaways": [
+    "takeaway",
+    "legend-note"
+  ],
+  "source_ids": [
+    "plot-source",
+    "rank-source",
+    "occ-source"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "price-visual",
+      "kind": "chart",
+      "title_id": "simulator-title",
+      "date_id": "plot-date",
+      "units_id": "price-caption",
+      "instrument_id": "plot-instrument",
+      "source_id": "plot-source",
+      "finding_id": "path-note",
+      "how_to_read_id": "simulator-title",
+      "limitations_id": "plot-limit"
+    },
+    {
+      "id": "rank-visual",
+      "kind": "table",
+      "title_id": "rank-title",
+      "date_id": "rank-date",
+      "units_id": "rank-units",
+      "instrument_id": "rank-instrument",
+      "source_id": "rank-source",
+      "finding_id": "rank-finding",
+      "how_to_read_id": "rank-read",
+      "limitations_id": "rank-limit"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The winner and position ledger are interactive readouts from the registered strategy ranking.",
+  "editorial_review": {
+    "reviewer": "Market Intel publication review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<a class="skip" href="#simulate">Skip to the price slider</a>
+<header class="hero">
+ <div class="shell">
+  <div class="hero-top"><span class="ticker">NVDA</span><span>Strategy Lab</span></div>
+  <div class="hero-body">
+   <div><h1 id="title">NVDA Dashboard 3</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a><a id="mih-auto-tag-4" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-5" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a></div><p id="takeaway"><strong>Which strategy wins at your price?</strong> Set an ending price and compare all 13 strategies on the same path.</p></div>
+   <div class="hero-meta"><span>Starting capital</span><strong id="hero-capital">US$300,000</strong><span>Hypothetical simulation</span></div>
+  </div>
+ </div>
+</header>
+<main class="shell">
+ <section class="legend" aria-labelledby="legend-title">
+  <h2 id="legend-title">Strategy &amp; rules legend</h2>
+  <div class="legend-grid">
+   <article class="rule cash"><h3>Cash · 2% or 5%</h3><p>Earn 2% or 5% annual interest, prorated.</p></article>
+   <article class="rule stock"><h3>Buy &amp; hold</h3><p>Buy whole shares at entry and hold them.</p></article>
+   <article class="rule option"><h3>Covered calls · 110%, 115%, 120%</h3><p>Collect a four-month premium. If assigned, sell the covered shares at strike and keep the proceeds in <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a>.</p></article>
+   <article class="rule option"><h3>Put ladders · 90% or 95%</h3><p>Sell <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-term" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">puts</a> across 12 monthly expiries, each with its own cash budget. Buy shares at strike if assigned.</p></article>
+   <article class="rule structure"><h3>Accumulators · 110% or 120% KO</h3><p>Buy monthly at 90% of entry. A close at or above KO stops the ticket, with a three-month purchase minimum. Released cash rolls by default.</p></article>
+   <article class="rule structure"><h3>Decumulators · 110%, 115%, 120% sale</h3><p>Hold shares and sell monthly at strike. A close at or below 90% stops the ticket, with a one-month sale minimum.</p></article>
+  </div>
+  <p class="legend-note" id="legend-note"><strong>Strike is the trade price.</strong> KO is the knock-out trigger. Percentages use entry spot. Guarantees set minimum share quantities.</p>
+ </section>
+
+ <div class="workspace" id="simulate">
+  <section class="panel simulator" id="price-visual" data-mih-visual aria-labelledby="simulator-title">
+   <div class="section-head">
+    <div><h2 id="simulator-title">Set the ending NVDA price</h2><p class="sub" id="price-caption">USD per share</p></div>
+    <label class="price-number"><span aria-hidden="true">US$</span><input type="number" id="price" min="0" max="300" step=".01" value="180" aria-label="Ending NVDA price in US dollars"></label>
+   </div>
+   <div class="slider-block">
+    <input type="range" id="price-slider" min="0" max="300" step=".01" value="180" aria-label="Ending NVDA price slider" aria-describedby="price-caption">
+    <div class="slider-labels"><span>US$0</span><span id="entry-label">US$150 entry</span><span id="max-price">US$300</span></div>
+   </div>
+   <div class="presets" id="price-presets" aria-label="Quick ending prices"></div>
+   <div class="scenario-controls">
+    <label>Price path
+     <select id="shape">
+      <option value="steady">Steady move</option>
+      <option value="rally">Early rally</option>
+      <option value="selloff">Early sell-off</option>
+     </select>
+    </label>
+    <label>Compare at
+     <select id="horizon">
+      <option value="4">Month 4</option>
+      <option value="6">Month 6</option>
+      <option value="9">Month 9</option>
+      <option value="12" selected>Month 12</option>
+     </select>
+    </label>
+   </div>
+   <figure class="price-chart">
+    <canvas id="chart" role="img" aria-label="Simulated NVDA closing prices"></canvas>
+    <figcaption id="path-note"><strong>Steady move.</strong> Model path ends at $180 (+20% vs entry) in month 12.</figcaption>
+   </figure>
+   <p class="publication-note"><span id="plot-instrument">NVDA</span> · <span id="plot-date">6 Dec 2026 SGT model edition</span> · <span id="plot-limit">Synthetic closes</span> · <a id="plot-source" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-300k-strategy-dashboard-2026-12-06/index.html">Strategy study</a></p>
+  </section>
+
+  <section class="panel winner" aria-labelledby="winner-title" aria-live="polite" aria-atomic="true">
+   <h2 id="winner-title">Highest ending wealth</h2>
+   <strong class="winner-name" id="winner-name"></strong>
+   <div class="winner-nav" id="winner-nav"></div>
+   <div class="winner-pnl" id="winner-pnl"></div>
+   <dl class="winner-breakdown">
+    <div><dt id="runner-label">Lead over second place</dt><dd id="lead"></dd></div>
+    <div><dt>Lead over 5% cash</dt><dd id="cash-lead"></dd></div>
+   </dl>
+   <p class="winner-note" id="winner-note"></p>
+  </section>
+ </div>
+
+ <section class="panel ranking-panel" id="rank-visual" data-mih-visual aria-labelledby="rank-title">
+  <div class="section-head"><div><h2 id="rank-title">Strategy ranking</h2><p class="sub" id="rank-caption"><span id="rank-finding">Ranked by ending wealth.</span> <span id="rank-read">Select a strategy for the position breakdown.</span></p></div></div>
+  <table class="ranking" aria-describedby="rank-caption">
+   <thead><tr><th scope="col">Strategy</th><th scope="col">P&amp;L <span class="unit">· USD</span></th><th scope="col">Return</th><th class="nav-col" scope="col">Ending wealth</th></tr></thead>
+   <tbody id="ranking"></tbody>
+  </table>
+  <p class="publication-note"><span id="rank-instrument">NVDA strategies</span> · <span id="rank-units">USD and %</span> · <span id="rank-date">6 Dec 2026 SGT model edition</span> · <span id="rank-limit">Open positions use model marks</span> · <a id="rank-source" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-300k-strategy-dashboard-2026-12-06/index.html">Strategy study</a></p>
+ </section>
+
+ <section class="panel detail" aria-labelledby="detail-title" id="position">
+  <div class="section-head"><div><h2 id="detail-title">Position breakdown</h2><p class="sub" id="detail-meta"></p></div><button type="button" class="outline" id="follow-winner">Follow winner</button></div>
+  <dl class="position-grid" id="position-data"></dl>
+  <details class="trades" id="trade-details">
+   <summary id="events-summary">Trade events</summary>
+   <ol id="events"></ol>
+  </details>
+ </section>
+
+ <section class="panel assumptions">
+  <details>
+   <summary>Assumptions and adjustments</summary>
+   <div class="inputs">
+    <label>Entry spot (US$)<input id="spot" type="number" min="1" max="10000" step=".01" value="150"></label>
+    <label>Starting capital (US$)<input id="capital" type="number" min="100" max="1000000000" step="1" value="300000"></label>
+    <label>Model volatility (%)<input id="vol" type="number" min="5" max="200" step=".5" value="50"></label>
+    <label class="check"><input type="checkbox" id="roll" checked> Roll released accumulator capital</label>
+   </div>
+   <p><strong>Wealth includes outstanding commitments.</strong> Ending wealth is free cash plus reserved cash or funded principal, shares at the ending price, and the signed model value of open positions. That mark deducts funded principal already counted. Open positions after the comparison date, including rolled tickets, are marked rather than assumed to settle.</p>
+   <p><strong>Options use whole 100-share contracts.</strong> The puts open together against independent one-twelfth sleeves and expire one per month. Calls open once and expire in month 4. The model settles at expiry, with strikes touched exactly treated as unassigned. Listed <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="geo.united_states" class="mih-colour-term" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">American</a>-style options can be assigned earlier. <a id="occ-source" href="https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications">OCC equity option specifications</a></p>
+   <p><strong>Structures observe modeled daily closes.</strong> Twelve monthly fixings, 21 trading days per month. On a knock-out, modeled settlement recognizes the greater of guaranteed or accrued pro-rata shares, less shares already delivered. Accumulator rolls before month 12 reuse released budget with no additional capital. Open rolls can extend beyond the comparison date. Decumulators sell from covered holdings. Actual dealer terms determine KO, guarantees, and timing.</p>
+   <p id="limitations"><strong>All prices and premiums are hypothetical.</strong> Daily closes interpolate linearly through the selected points. The early move, when selected, occurs one quarter into the comparison window. Pricing uses 4% risk-free, Black–Scholes calls, American binomial puts and barrier-aware binomial marks for structures. Other cash earns 0%. Dividends, fees, taxes, financing and bid–ask spreads are excluded.</p>
+  </details>
+ </section>
+ <footer>Model basis · NVDA Dashboard 2 strategy rules · 6 Dec 2026 SGT<br>Publication cutoff <time id="cutoff" datetime="2026-12-06T16:57:37+08:00">2026-12-06T16:57:37+08:00</time><br>Colour &amp; Tagging Standard V1.2 Merged</footer>
+</main>
+<script>"use strict";
+const D=21, MONTHS=12, Y=D*MONTHS, EPS=1e-9;
+const specs=[
+ {id:'c2',type:'cash',name:'Cash · 2% p.a.',rate:.02},
+ {id:'c5',type:'cash',name:'Cash · 5% p.a.',rate:.05},
+ {id:'hold',type:'stock',name:'Buy & hold NVDA'},
+ ...[110,115,120].map(n=>({id:'call'+n,type:'call',n,name:'Covered call · '+n+'%'})),
+ ...[90,95].map(n=>({id:'put'+n,type:'put',n,name:'Put ladder · '+n+'%'})),
+ ...[120,110].map(n=>({id:'acc'+n,type:'acc',n,name:'Accumulator · '+n+'% KO'})),
+ ...[110,115,120].map(n=>({id:'dec'+n,type:'dec',n,name:'Decumulator · '+n+'% sale'}))
+];
+const defaults=()=>({
+ capital:300000,spot:150,iv:50,markIV:50,rate:4,cashRate:0,collRate:0,callTerm:4,lots:'listed',
+ lag:0,minTicket:0,rollEnabled:true,monitor:'daily',
+ acc120:90,acc110:90,accGM:3,accTerm:12,accKO120:120,accKO110:110,
+ dec110:110,dec115:115,dec120:120,ko110:90,ko115:90,ko120:90,
+ gm110:1,gm115:1,gm120:1,ten110:12,ten115:12,ten120:12,
+ call110:110,call115:115,call120:120,put90:90,put95:95,bids:{}
+});
+function sliderPath(start,end,months,shape){
+ const days=months*D;
+ const turn=Math.floor(days/4);
+ const factor={steady:1,rally:1.35,selloff:.65}[shape];
+ const anchors=shape==='steady'?[[0,start],[days,end]]:[[0,start],[turn,start*factor],[days,end]];
+ const path=[start];
+ for(let segment=1;segment<anchors.length;segment++){
+  const [first,from]=anchors[segment-1];
+  const [last,to]=anchors[segment];
+  for(let day=first+1;day<=last;day++){
+   path.push(day===last?to:from+(to-from)*(day-first)/(last-first));
+  }
+ }
+ return path;
+}
+function cdf(x){
+ const t=1/(1+.2316419*Math.abs(x)),pdf=.3989422804014327*Math.exp(-x*x/2);
+ const tail=pdf*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));
+ return x>=0?1-tail:tail;
+}
+const putCache=new Map();
+function americanPut(s,k,T,vol,r){
+ const key=[s,k,T,vol,r].join('|');
+ if(putCache.has(key))return putCache.get(key);
+ function tree(steps){
+  const dt=T/steps,u=Math.exp(vol*Math.sqrt(dt)),dn=1/u,ratio=u*u;
+  const prob=(Math.exp(r*dt)-dn)/(u-dn),df=Math.exp(-r*dt);
+  if(prob<0||prob>1)return Math.max(0,k-s,k*Math.exp(-r*T)-s);
+  const val=new Float64Array(steps+1);let left=s*Math.pow(dn,steps),spot=left;
+  for(let i=0;i<=steps;i++,spot*=ratio)val[i]=Math.max(k-spot,0);
+  for(let j=steps-1;j>=0;j--){
+   left*=u;spot=left;
+   for(let i=0;i<=j;i++,spot*=ratio)val[i]=Math.max(k-spot,df*((1-prob)*val[i]+prob*val[i+1]));
+  }
+  return val[0];
+ }
+ const answer=(tree(160)+tree(161))/2;
+ if(putCache.size>6000)putCache.clear();
+ putCache.set(key,answer);return answer;
+}
+function option(type,s,k,T,vol,r){
+ if(T<=0)return Math.max(0,type==='put'?k-s:s-k);
+ if(type==='put'&&vol>0)return americanPut(s,k,T,vol,r);
+ const v=vol*Math.sqrt(T),df=Math.exp(-r*T);
+ if(v<1e-10)return Math.max(0,type==='put'?k*df-s:s-k*df);
+ const d1=(Math.log(s/k)+(r+vol*vol/2)*T)/v,d2=d1-v;
+ return Math.max(0,type==='put'?k*df*cdf(-d2)-s*cdf(-d1):s*cdf(d1)-k*df*cdf(d2));
+}
+function barrier(t,s){return t.acc?s>=t.bar*(1-1e-12):s<=t.bar*(1+1e-12);}
+function observation(day,p){return p.monitor==='daily'||day%D===0;}
+function entitled(t,age,hit){
+ if(hit)return Math.min(t.q*t.term,Math.max(t.gm*t.q,Math.floor(age*t.q/D+EPS)));
+ return Math.floor(age/D)*t.q;
+}
+// One live contract only. Forward risk-neutral probabilities stop at first daily barrier touch.
+// The funded note pays shares and, on KO, refunds unused principal. A covered sale overlay is a net forward.
+function structureMark(t,s,day,p){
+ if(!t)return 0;
+ const age=day-t.start, steps=t.term*D-age;
+ if(steps<=0||t.q===0)return 0;
+ const dt=1/Y,r=p.rate/100,sigma=p.markIV/100;
+ const u=Math.exp(sigma*Math.sqrt(dt)),dn=1/u,up=(Math.exp(r*dt)-dn)/(u-dn);
+ const reserve=t.acc?(t.q*t.term-t.paid)*t.k:0;
+ let alive=new Float64Array(steps+1),next=new Float64Array(steps+1);
+ alive[0]=1;let pv=0,df=1;const discount=Math.exp(-r*dt);
+ for(let j=1;j<=steps;j++){
+  next.fill(0,0,j+1);
+  for(let i=0;i<j;i++){next[i]+=alive[i]*(1-up);next[i+1]+=alive[i]*up;}
+  const a=age+j,prev=Math.floor((a-1)/D)*t.q,scheduled=a%D===0;
+  df*=discount;let price=s*Math.pow(dn,j);
+  for(let i=0;i<=j;i++,price*=u*u){
+   const mass=next[i];if(mass===0)continue;
+   const hit=observation(day+j,p)&&barrier(t,price);
+   if(hit||scheduled){
+    const target=entitled(t,a,hit),units=target-prev;
+    let payoff=t.acc?units*price:units*(t.k-price);
+    if(hit&&t.acc)payoff+=(t.term*t.q-target)*t.k;
+    pv+=df*mass*payoff;
+   }
+   if(hit)next[i]=0;
+  }
+  [alive,next]=[next,alive];
+ }
+ return pv-reserve;
+}
+function run(spec,path,p){
+ const end=path.length-1;
+ const C=p.capital, S0=p.spot,kind=spec.type, n=spec.n;
+ let free=C,shares=0,basis=0,reserve=0,real=0,interest=0,received=0,usedPremium=0;
+ let ticket=null,pending=null,oc=[],assignments=0,rolls=0,purchased=0,delivered=0,stockProceeds=0,firstKO=null;
+ const events=[],snapshots=[],legs=[];
+ const say=(d,x)=>events.push({d,s:path[d],x});
+ const amt=x=>'$'+x.toLocaleString('en-US',{maximumFractionDigits:2});
+ const units=x=>x.toLocaleString('en-US',{maximumFractionDigits:3});
+ function buy(q,k){shares+=q;basis+=q*k;purchased+=q;}
+ function sell(q,k){
+  const cost=shares?basis*q/shares:0;real+=q*k-cost;basis-=cost;shares-=q;free+=q*k;
+  delivered+=q;stockProceeds+=q*k;
+  if(Math.abs(shares)<1e-8){shares=0;basis=0;}
+ }
+ function startAcc(d,budget,again){
+  if(budget<=0)return;
+  if(budget+EPS<p.minTicket){say(d,'Re-entry blocked by minimum ticket. Cash held. Funding gap '+amt(p.minTicket-budget)+'.');return;}
+  const term=p.accTerm,k=path[d]*p[spec.id]/100,q=Math.floor((budget+EPS)/(term*k));
+  if(!q){say(d,'Budget buys fewer than one share per monthly fixing. Cash held.');return;}
+  const locked=q*term*k;free-=locked;reserve=locked;
+  ticket={acc:true,q,term,k,gm:p.accGM,bar:path[d]*p['accKO'+n]/100,start:d,paid:0,budget};
+  if(again)rolls++;
+  say(d,(again?'Roll':'Open')+' '+amt(budget)+' budget at '+amt(path[d])+'. Buy '+units(q)+' shares/month at '+amt(k)+'; KO '+amt(ticket.bar)+'. Funded '+amt(locked)+'.');
+ }
+ function openOption(d,typ,k,T,q,key){
+  if(q<=0)return;
+  const quote=p.bids[key],has=quote!==undefined&&quote!==null&&d===0;
+  const v=has?quote:option(typ,path[d],k,T/12,p.iv/100,p.rate/100);
+  const leg={typ,k,q,exp:d+T*D,v,opened:d};oc.push(leg);received+=v*q;free+=v*q;
+  if(typ==='put'){free-=q*k;reserve+=q*k;}
+  if(d===0)legs.push({...leg,custom:has,tenor:T});
+  say(d,'Sell '+typ+' on '+units(q)+' shares at '+amt(k)+', '+T+'M; premium '+amt(q*v)+'.');
+ }
+ function callWrite(d){
+  const q=p.lots==='listed'?Math.floor((shares+EPS)/100)*100:shares;
+  openOption(d,'call',path[d]*p[spec.id]/100,p.callTerm,q,spec.id);
+ }
+ if(['stock','call','dec'].includes(kind)){
+  const q=Math.floor(C/S0+EPS);buy(q,S0);free-=q*S0;say(0,'Buy '+units(q)+' shares at '+amt(S0)+'.');
+ }
+ if(kind==='call')callWrite(0);
+ if(kind==='put'){
+  const k=S0*p[spec.id]/100;
+  const q=p.lots==='listed'?Math.floor(C/12/k/100+EPS)*100:C/12/k;
+  for(let m=1;m<=12;m++)openOption(0,'put',k,m,q,spec.id+'_'+m);
+  if(!q)say(0,'Each sleeve is smaller than one standard contract. All cash held.');
+ }
+ if(kind==='acc')startAcc(0,C,false);
+ if(kind==='dec'){
+  const term=p['ten'+n],q=Math.floor(shares/term),k=S0*p[spec.id]/100;
+  if(q>0)ticket={acc:false,q,k,term,bar:S0*p['ko'+n]/100,gm:p['gm'+n],start:0,paid:0};
+  say(0,'Cover '+units(q*term)+' shares for '+term+' months, '+units(q)+' shares/month at '+amt(k)+'.');
+ }
+ function record(d){
+  const s=path[d],m=d/D;
+  if(kind==='cash'){
+   const income=C*spec.rate*m/12;
+   snapshots.push({nav:C+income,pnl:income,free:C+income,shares:0,equity:0,reserve:0,mark:0,
+    core:C+income,real:0,unreal:0,interest:income,premium:0,realOpt:0,open:0,committedShares:0,
+    rolls:0,assigned:0,purchased:0,delivered:0,stockProceeds:0,firstKO:null,pending:null,active:null});return;
+  }
+  let mark=structureMark(ticket,s,d,p);
+  for(const o of oc)mark-=o.q*option(o.typ,s,o.k,(o.exp-d)/Y,p.markIV/100,p.rate/100);
+  const core=free+reserve+shares*s, nav=core+mark;
+  snapshots.push({nav,pnl:nav-C,free,shares,equity:shares*s,reserve,mark,core,real,unreal:shares*s-basis,
+   interest,premium:received,realOpt:usedPremium,open:oc.length,
+   committedShares:ticket?ticket.q*ticket.term-ticket.paid:0,rolls,assigned:assignments,
+   purchased,delivered,stockProceeds,firstKO,
+   pending:pending?{...pending}:null,active:ticket?{...ticket}:null});
+ }
+ if(kind==='cash'){record(end);return {snapshot:snapshots[0],events,legs,pending};}
+ for(let d=1;d<=end;d++){
+  const inc=free*Math.expm1(Math.log1p(p.cashRate/100)/Y)+(kind==='put'?reserve*Math.expm1(Math.log1p(p.collRate/100)/Y):0);free+=inc;interest+=inc;
+  if(pending&&pending.d===d&&d<Y){const b=pending.b;pending=null;startAcc(d,Math.min(b,free),true);}
+  if(ticket&&d>ticket.start){
+   const t=ticket,age=d-t.start,hit=observation(d,p)&&barrier(t,path[d]);
+   if(hit||age%D===0){
+    const total=entitled(t,age,hit),q=total-t.paid;
+    if(t.acc){reserve-=q*t.k;buy(q,t.k);}else sell(q,t.k);
+    t.paid=total;
+    if(hit&&firstKO===null)firstKO=d;
+    if(q||hit)say(d,(hit?'KO · ':'')+(t.acc?'Buy ':'Sell ')+units(q)+' shares at '+amt(t.k)+'. Cumulative on this ticket '+units(total)+'.');
+    if(hit||age===t.term*D){
+     ticket=null;
+     if(t.acc){
+      const refund=Math.max(0,reserve);free+=refund;reserve=0;
+      if(hit&&total<t.q*t.term&&p.rollEnabled&&d<Y){
+       const b=t.budget*(1-total/(t.q*t.term));say(d,'Funded principal released '+amt(refund)+'. Roll budget '+amt(b)+' including the proportional sizing residual. Prior shares retained.');
+       if(p.lag===0)startAcc(d,Math.min(b,free),true);else pending={d:d+p.lag,b:Math.min(b,free)};
+      }else if(refund>EPS)say(d,'Funded principal released '+amt(refund)+'. Cash remains in the sleeve.');
+     }
+    }
+   }
+  }
+  const expired=oc.filter(o=>o.exp===d);oc=oc.filter(o=>o.exp!==d);
+  for(const o of expired){
+   const exercised=o.typ==='put'?path[d]<o.k*(1-1e-12):path[d]>o.k*(1+1e-12);
+   usedPremium+=o.v*o.q;
+   if(o.typ==='put'){reserve-=o.q*o.k;if(exercised){buy(o.q,o.k);assignments++;}else free+=o.q*o.k;}
+   else if(exercised){sell(o.q,o.k);assignments++;}
+   say(d,o.typ+' expiry · '+(exercised?'assigned '+units(o.q)+' shares at '+amt(o.k):'expired without assignment')+'.');
+  }
+  if(Math.abs(reserve)<EPS)reserve=0;
+  if(kind==='call'&&p.callTerm===1&&d%D===0&&d<Y&&shares>=1&&expired.length)callWrite(d);
+ }
+ record(end);
+ return {snapshot:snapshots[0],events,legs,pending};
+}
+</script>
+<script>"use strict";
+const $=id=>document.getElementById(id);
+const amount=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+const precise=new Intl.NumberFormat('en-US',{maximumFractionDigits:2});
+const usd=(n,formatter=amount)=>(n<0?'−':'')+'US$'+formatter.format(Math.abs(n));
+const sign=(n,places=0)=>Number(n.toFixed(places))===0?'':n<0?'−':'+';
+const pnl=n=>sign(n)+'$'+amount.format(Math.abs(n));
+const pct=n=>sign(n,2)+precise.format(Math.abs(n))+'%';
+const incomeClass=n=>!sign(n)?'flat':n<0?'loss':'gain';
+const family={cash:'cash',stock:'stock',call:'option',put:'option',acc:'structure',dec:'structure'};
+const point=(n,start)=>'$'+precise.format(n)+' ('+pct((n/start-1)*100)+' vs entry)';
+const field=(id,fallback)=>{
+ const el=$(id);
+ const n=el.valueAsNumber;
+ return Number.isFinite(n)?Math.min(Number(el.max),Math.max(Number(el.min),n)):fallback;
+};
+const priceInput=$('price'),slider=$('price-slider');
+let price=180,focusStrategy=null,results=[],activePath=[],state=null,cash=null,scheduled=false;
+
+function syncPrice(writeNumber=true){
+ if(writeNumber)priceInput.value=price;
+ slider.value=price;
+ slider.style.setProperty('--fill',(price/Number(slider.max)*100)+'%');
+ slider.setAttribute('aria-valuetext',usd(price,precise));
+ for(const b of $('price-presets').children)b.setAttribute('aria-pressed',Number(b.dataset.price)===price);
+}
+function adjustPresets(spot){
+ const upper=Math.max(Math.ceil(spot*2),Math.ceil(price));
+ slider.max=upper;
+ priceInput.max=Math.max(upper,20000);
+ $('entry-label').textContent=usd(spot,precise)+' entry';
+ $('max-price').textContent=usd(upper,precise);
+ const existing=$('price-presets').dataset.spot;
+ if(existing===String(spot))return;
+ $('price-presets').dataset.spot=spot;
+ $('price-presets').innerHTML=[.6,.9,1,1.2,1.4].map(f=>{
+  const value=Number((spot*f).toFixed(2));
+  return '<button type="button" data-price="'+value+'" aria-pressed="false">'+usd(value,precise)+'</button>';
+ }).join('');
+}
+function drawChart(path,months,shape){
+ const canvas=$('chart'),width=canvas.clientWidth,height=canvas.clientHeight;
+ if(!width||!height)return;
+ const ratio=window.devicePixelRatio||1;
+ canvas.width=Math.round(width*ratio);canvas.height=Math.round(height*ratio);
+ const ctx=canvas.getContext('2d');
+ ctx.scale(ratio,ratio);
+ const start=path[0],end=path.at(-1),low=Math.min(...path),high=Math.max(...path);
+ const pad=Math.max((high-low)*.14,start*.025);
+ const min=Math.max(0,low-pad),max=high+pad;
+ const x=d=>51+(width-63)*d/(path.length-1);
+ const y=s=>7+(max-s)/(max-min)*(height-31);
+ ctx.font='11px system-ui';
+ ctx.strokeStyle='#dce2eb';ctx.fillStyle='#475569';ctx.lineWidth=1;
+ ctx.textBaseline='middle';ctx.textAlign='right';
+ for(const tick of [max,(min+max)/2,min]){
+  const at=y(tick);
+  ctx.beginPath();ctx.moveTo(51,at);ctx.lineTo(width-9,at);ctx.stroke();
+  ctx.fillText('$'+amount.format(tick),47,at);
+ }
+ ctx.textBaseline='alphabetic';
+ for(const [day,anchor] of [[0,'left'],[(path.length-1)/2,'center'],[path.length-1,'right']]){
+  ctx.textAlign=anchor;
+  ctx.fillText('M'+precise.format(day/D),x(day),height-3);
+ }
+ ctx.beginPath();
+ for(const [day,level] of path.entries()){
+  if(day===0)ctx.moveTo(x(day),y(level));else ctx.lineTo(x(day),y(level));
+ }
+ ctx.strokeStyle='#6d28d9';ctx.lineWidth=2.25;ctx.stroke();
+ const dots=[0,path.length-1];
+ if(shape!=='steady')dots.splice(1,0,Math.floor((path.length-1)/4));
+ for(const d of dots){
+  ctx.beginPath();ctx.arc(x(d),y(path[d]),3.5,0,2*Math.PI);ctx.fillStyle='#6d28d9';ctx.fill();
+ }
+ canvas.setAttribute('aria-label','Simulated NVDA closes from '+usd(start,precise)+' at entry to '+usd(end,precise)+' at month '+months+'. Range '+usd(low,precise)+' to '+usd(high,precise)+'.');
+}
+function describeWinner(result){
+ const {spec,snapshot}=result;
+ if(spec.type==='cash')return 'The fixed cash return led on this path.';
+ if(spec.type==='stock')return 'Holding the shares captured the full move from the entry price.';
+ if(spec.type==='call')return snapshot.assigned?'The call premium and strike sale proceeds are included. Assigned shares were sold and the proceeds stayed in cash.':'The call premium supported the result and no covered shares were sold.';
+ if(spec.type==='put')return 'Premium received and any assigned shares are included, with open puts marked at their remaining cost.';
+ if(snapshot.firstKO){
+  const rolls=snapshot.rolls;
+  return 'First knock-out on trading day '+snapshot.firstKO+'. '+(rolls?'Includes '+rolls+(rolls===1?' rollover.':' rollovers.'):'Ending wealth includes the knock-out settlement.');
+ }
+ return 'Ending wealth includes scheduled share trades and the value of any open commitments.';
+}
+function renderWinner(){
+ const first=results[0];
+ const tied=results.filter(r=>Math.abs(r.snapshot.nav-first.snapshot.nav)<.005);
+ const s=first.snapshot;
+ $('winner-title').textContent=tied.length>1?'Joint highest ending wealth':'Highest ending wealth';
+ $('winner-name').textContent=tied.length>1?tied.map(r=>r.spec.name).join(' / '):first.spec.name;
+ $('winner-nav').textContent=usd(s.nav);
+ $('winner-pnl').textContent=pnl(s.pnl)+' P&L · '+pct(100*s.pnl/state.p.capital);
+ $('winner-pnl').className='winner-pnl '+incomeClass(s.pnl);
+ $('runner-label').textContent='Lead over second place';
+ $('lead').textContent=usd(s.nav-results[1].snapshot.nav);
+ $('cash-lead').textContent=pnl(s.nav-cash.snapshot.nav);
+ $('winner-note').textContent=tied.length>1?'These strategies finish within half a cent of one another.':describeWinner(first);
+}
+function renderRanking(){
+ const most=Math.max(1,...results.map(r=>Math.abs(r.snapshot.pnl)));
+ let rank=1;
+ $('ranking').innerHTML=results.map(({spec,snapshot:s},i)=>{
+  if(i&&Math.abs(s.nav-results[i-1].snapshot.nav)>=.005)rank=i+1;
+  const width=Math.abs(s.pnl)/most*50;
+  const left=s.pnl>=0?50:50-width;
+  const tone=incomeClass(s.pnl);
+  return '<tr class="'+(rank===1?'is-winner':'')+'"><td>'+
+   '<button type="button" class="row-strategy '+family[spec.type]+'" data-id="'+spec.id+'" aria-controls="position" aria-pressed="false"><span class="rank-index" aria-label="Rank '+rank+'">'+rank+'</span><span>'+spec.name+'</span></button>'+
+   '<div class="bar '+tone+'" aria-hidden="true"><i style="--left:'+left+'%;--length:'+width+'%"></i></div></td>'+
+   '<td class="'+tone+'">'+pnl(s.pnl)+'</td><td class="'+tone+'">'+pct(100*s.pnl/state.p.capital)+'</td>'+
+   '<td class="nav-col">'+usd(s.nav)+'</td></tr>';
+ }).join('');
+}
+function renderPosition(){
+ const r=results.find(r=>r.spec.id===focusStrategy)??results[0];
+ const s=r.snapshot;
+ $('detail-meta').textContent=r.spec.name+' · Month '+state.months;
+ $('follow-winner').hidden=focusStrategy===null;
+ for(const b of $('ranking').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.id===r.spec.id);
+ const cells=[
+  ['Ending wealth',usd(s.nav)],
+  ['Free cash',usd(s.free)],
+  ['Reserved / funded',usd(s.reserve)],
+  ['Shares held',amount.format(s.shares)],
+  ['Share market value',usd(s.equity)],
+  ['Open position mark',pnl(s.mark)],
+  ['Premium received',usd(s.premium)],
+  ['First knock-out',s.firstKO?'Trading day '+s.firstKO:'—']
+ ];
+ $('position-data').innerHTML=cells.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+value+'</dd></div>').join('');
+ $('events-summary').textContent='Trade events ('+r.events.length+')';
+ $('trade-details').hidden=!r.events.length;
+ $('events').replaceChildren(...r.events.map(e=>{
+  const li=document.createElement('li');
+  li.textContent=(e.d?'Day '+e.d:'Entry')+' · '+usd(e.s,precise)+' stock · '+e.x;
+  return li;
+ }));
+}
+function update(){
+ const p=defaults(),months=Number($('horizon').value),shape=$('shape').value;
+ p.spot=field('spot',p.spot);p.capital=field('capital',p.capital);
+ p.iv=p.markIV=field('vol',p.iv);
+ p.rollEnabled=$('roll').checked;
+ state={p,months,shape};
+ adjustPresets(p.spot);
+ syncPrice(document.activeElement!==priceInput);
+ $('hero-capital').textContent=usd(p.capital);
+ const path=sliderPath(p.spot,price,months,shape);
+ activePath=path;
+ results=specs.map(spec=>({spec,...run(spec,path,p)})).sort((a,b)=>b.snapshot.nav-a.snapshot.nav);
+ cash=results.find(r=>r.spec.id==='c5');
+ drawChart(path,months,shape);
+ const turn=Math.floor((path.length-1)/4);
+ const lead=shape==='steady'?'Steady move.':'Day '+turn+' at '+usd(path[turn],precise)+'.';
+ $('path-note').innerHTML='<strong>'+lead+'</strong> Model path ends at '+point(price,p.spot)+' in month '+months+'.';
+ renderWinner();
+ renderRanking();
+ renderPosition();
+}
+function queueUpdate(){
+ if(scheduled)return;
+ scheduled=true;
+ requestAnimationFrame(()=>{scheduled=false;update();});
+}
+slider.addEventListener('input',()=>{
+ price=slider.valueAsNumber;
+ syncPrice();
+ queueUpdate();
+});
+priceInput.addEventListener('input',()=>{
+ if(Number.isFinite(priceInput.valueAsNumber)&&priceInput.validity.valid){
+  price=priceInput.valueAsNumber;
+  queueUpdate();
+ }
+});
+priceInput.addEventListener('change',()=>{
+ if(Number.isFinite(priceInput.valueAsNumber))price=Number(field('price',price).toFixed(2));
+ priceInput.value=price;
+ queueUpdate();
+});
+$('price-presets').addEventListener('click',e=>{
+ const button=e.target.closest('button[data-price]');
+ if(!button)return;
+ price=Number(button.dataset.price);
+ queueUpdate();
+});
+for(const id of ['shape','horizon','spot','capital','vol','roll']){
+ $(id).addEventListener('change',queueUpdate);
+}
+$('ranking').addEventListener('click',e=>{
+ const button=e.target.closest('button[data-id]');
+ if(!button)return;
+ focusStrategy=button.dataset.id;
+ renderPosition();
+ $('position').scrollIntoView({block:'nearest'});
+});
+$('follow-winner').addEventListener('click',()=>{
+ focusStrategy=null;
+ renderPosition();
+ $('ranking').querySelector('button[aria-pressed=true]')?.focus({preventScroll:true});
+});
+new ResizeObserver(()=>{if(state)drawChart(activePath,state.months,state.shape);}).observe($('chart'));
+update();
+</script>
+</body>
+</html>
