@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="article">
+<meta name="description" content="What the evidence says about Warren Buffett’s skill, Berkshire’s financing advantage and the tests that matter under Greg Abel.">
+<title>Was Warren Buffett just lucky? | Market Intel</title>
+<style>
+:root{color-scheme:light dark;--canvas:#FEFDFC;--card:#FFFFFF;--panel:#F5F6F6;--focus:#EDF5F7;--line:#D8E9EE;--ink:#222D31;--muted:#596468;--series:#007190;--brk:#1E40AF;--bench:#0E7490;--risk:#B91C1C}
+@media(prefers-color-scheme:dark){:root{--canvas:#0B1220;--card:#111C2C;--panel:#182436;--focus:#163142;--line:#394C5F;--ink:#F0F5F9;--muted:#BAC6D4;--series:#A1DFEE;--brk:#BFDBFE;--bench:#67E8F9;--risk:#FCA5A5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.62 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1160px;margin:auto;padding:26px clamp(16px,4vw,45px) 64px}
+a{color:var(--series);text-underline-offset:.19em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--series);outline-offset:4px}
+.skip{position:absolute;top:6px;left:12px;background:var(--card);padding:8px;transform:translateY(-180%)}
+.skip:focus{transform:none}
+.mast{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;margin-bottom:23px;border-bottom:1px solid var(--line);padding-bottom:14px;font-size:.83rem}
+.mast a{font-weight:750}.mast time{color:var(--muted)}
+.hero{background:var(--focus);border:1px solid var(--line);border-radius:26px;padding:clamp(23px,6vw,66px);margin-bottom:14px}
+.eyebrow{color:var(--series);font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.13em;margin:0 0 12px}
+.brand{display:flex;align-items:center;gap:8px}
+.brand img{width:28px;height:28px;object-fit:contain;background:#fff;border-radius:5px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em;line-height:1.09;font-weight:650}
+h1{font-size:clamp(2.5rem,7.7vw,5.5rem);max-width:13ch}
+h2{font-size:clamp(1.75rem,4vw,2.65rem);margin-bottom:14px;max-width:29ch}
+h3{font-size:1.07rem;line-height:1.28;margin-bottom:7px}
+p+p{margin-top:13px}
+.standfirst{max-width:65ch;margin-top:20px;font-size:clamp(1.04rem,1.9vw,1.25rem)}
+.source-note{margin-top:16px;color:var(--muted);font-size:.85rem}
+.sections{display:flex;flex-wrap:wrap;gap:7px;margin:19px 0 24px}
+.sections a{border:1px solid var(--line);border-radius:999px;text-decoration:none;padding:5px 12px;font-size:.8rem;font-weight:650}
+.sections a:hover{background:var(--focus)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.card,.paper{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:19px}
+.card{padding:19px 18px}
+.paper{margin-bottom:14px;padding:clamp(19px,4.1vw,40px)}
+.card h2{font-family:inherit;font-size:.86rem;letter-spacing:0;line-height:1.4;margin-bottom:6px;color:var(--muted)}
+.metric{font-size:clamp(1.95rem,4.7vw,3.15rem);line-height:1.11;letter-spacing:-.055em;font-weight:800;color:var(--brk);font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:700}
+.card details{font-size:.86rem;margin:10px 0}
+.card details p{margin-top:7px}
+.small,.date,.read{font-size:.88rem;color:var(--muted)}
+.small{margin-top:9px}
+.finding{font-size:1.055rem;max-width:76ch;margin-bottom:13px}
+.date{margin:7px 0 12px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0}
+.inset{padding:16px 18px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}
+.inset p{font-size:.95rem}
+.bar-chart{display:grid;gap:14px;margin:20px 0}
+.bar-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;font-size:.89rem;font-weight:700;margin-bottom:5px}
+.bar-meta b{font-variant-numeric:tabular-nums}
+.track{height:10px;background:var(--panel);border-radius:8px;overflow:hidden}
+.track span{display:block;width:var(--w);height:100%;background:var(--series)}
+.track .brk{background:var(--brk)}
+.track .benchmark{background:var(--bench)}
+.axis{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted)}
+.table-wrap{overflow:auto;margin:16px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.42}
+td,th{padding:10px 11px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--panel);font-size:.82rem}
+tbody tr:last-child>*{border-bottom:0}
+.numeric{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.risk{color:var(--risk);font-weight:750}
+.events{list-style:none;margin:15px 0 0;padding:0 0 0 17px;border-left:2px solid var(--line)}
+.events li{position:relative;margin:0 0 15px}
+.events li:last-child{margin:0}
+.events li::before{content:"";position:absolute;left:-23px;top:.48em;background:var(--series);border:2px solid var(--card);width:10px;height:10px;border-radius:50%}
+.events time{display:block;color:var(--series);font-size:.83rem;font-weight:750}
+.sources ol{padding-left:23px;margin-bottom:0}
+.sources li{margin-bottom:7px;overflow-wrap:anywhere}
+.conclusion{background:var(--focus)}
+.signals{display:grid;gap:10px;margin:16px 0}
+.signals .inset p{margin-top:6px}
+@media(max-width:700px){main{padding-top:15px}.grid,.columns{grid-template-columns:1fr}.grid{gap:8px}.metric{font-size:2.05rem}.paper{border-radius:15px}.hero{border-radius:18px}.mast{margin-bottom:14px}td,th{padding:8px 7px}.bar-meta{font-size:.83rem}}
+@media print{.sections,.skip{display:none}main{padding:0}.card,.inset{break-inside:avoid}a{color:inherit}.hero{padding:25px}}
+</style>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to research</a>
+<main id="main">
+<header class="mast">
+  <a href="https://notwins.github.io/market-intelligence-hub/market-understanding/#my-thoughts">Market Intel · My Blog</a>
+  <time id="cutoff" datetime="2026-12-06T14:41:00+08:00">Research cutoff · 2026-12-06T14:41:00+08:00</time>
+</header>
+<section class="hero" aria-labelledby="title">
+  <p class="eyebrow brand"><img src="berkshire-logo.webp" width="28" height="28" alt="">Berkshire Hathaway · Investment research</p>
+  <h1 id="title">Was Warren Buffett just lucky?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.berkshire_hathaway_brk" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Berkshire%20Hathaway%20%2F%20BRK%22">Berkshire Hathaway / BRK</a><a id="mih-auto-tag-2" data-mih-semantic="sector.insurance" class="mih-colour-chip" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Insurance%22">Insurance</a><a id="mih-auto-tag-3" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a><a id="mih-auto-tag-4" data-mih-semantic="asset.us_treasuries" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22US%20Treasuries%22">US Treasuries</a><a id="mih-auto-tag-5" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a></div>
+  <p id="takeaway-1" class="standfirst"><strong>Berkshire’s record has a measurable explanation.</strong> Buffett bought durable businesses at sensible prices and compounded their returns with unusually cheap, patient funding. The test under Greg Abel is whether Berkshire can preserve that funding advantage while investing at today’s scale.</p>
+  <p class="source-note">Research prompted by <a id="src-video" href="https://www.youtube.com/watch?v=7mD_ZMv9TZQ">Patrick Boyle’s 5 December 2026 video</a>. Berkshire confirmed Buffett’s death on 1 December at age 96. <a id="src-obit" href="https://www.berkshirehathaway.com/news/dec0126.pdf">Berkshire announcement</a></p>
+</section>
+<nav class="sections" aria-label="Report sections">
+  <a href="#luck">Luck and skill</a><a href="#alpha">Factor evidence</a><a href="#funding">Funding</a><a href="#track">Track record</a><a href="#abel">Berkshire today</a><a href="#watch">What to watch</a><a href="#sources">Sources</a>
+</nav>
+<div class="grid">
+  <section class="card" id="kpi-return" data-mih-card aria-labelledby="kpi-return-title">
+    <h2 id="kpi-return-title">Long-run return</h2><div class="metric">19.7%</div>
+    <p id="kpi-return-finding"><strong>S&amp;P 500 benchmark: 10.5%.</strong></p>
+    <details><summary>Basis and period</summary><p><span id="kpi-return-units">Compound annual gain in <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="ticker.berkshire_hathaway_brk" class="mih-colour-term" style="--tag-text:#1E40AF;--tag-bg:#DBEAFE;--tag-dark-text:#BFDBFE;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Berkshire%20Hathaway%20%2F%20BRK%22">Berkshire</a> per-share market value and S&amp;P 500 total return.</span> <span id="kpi-return-date">1965–2025.</span></p></details>
+    <p class="small" id="kpi-return-limit"><strong>Historical, in USD.</strong> <a id="src-kpi-return" href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf#page=24">2025 annual report</a></p>
+  </section>
+  <section class="card" id="kpi-leverage" data-mih-card aria-labelledby="kpi-leverage-title">
+    <h2 id="kpi-leverage-title">Estimated leverage</h2><div class="metric">~1.7×</div>
+    <p id="kpi-leverage-finding"><strong>Final peer-reviewed estimate.</strong></p>
+    <details><summary>How it was measured</summary><p><span id="kpi-leverage-units">Economic asset exposure excluding <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a>, divided by market equity.</span> <span id="kpi-leverage-date">Historical study published 2018.</span></p></details>
+    <p class="small" id="kpi-leverage-limit"><strong>Historical model estimate.</strong> <a id="src-kpi-leverage" href="https://rpc.cfainstitute.org/research/financial-analysts-journal/2018/faj-v74-n4-3">Financial Analysts Journal</a></p>
+  </section>
+  <section class="card" id="kpi-cash" data-mih-card aria-labelledby="kpi-cash-title">
+    <h2 id="kpi-cash-title">Liquidity in Insurance and Other</h2><div class="metric">US$352.3bn</div>
+    <p id="kpi-cash-finding"><strong>Funding capacity comes with obligations.</strong></p>
+    <details><summary>What this balance includes</summary><p><span id="kpi-cash-units">USD billions of cash, equivalents and U.S. T-bills, net of unsettled T-bill purchases.</span> <span id="kpi-cash-date">30 September 2026.</span> US$36.034bn of cash and equivalents plus US$336.735bn of short-term T-bills, less about US$20.5bn in unsettled T-bill purchases, reconciles to the reported net balance.</p></details>
+    <p class="small" id="kpi-cash-limit"><strong>Cash available for deals depends on claims and other commitments.</strong> <a id="src-kpi-cash" href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm">Q3 Form 10-Q</a></p>
+  </section>
+</div>
+<section id="luck" class="paper">
+  <p class="eyebrow">The original debate</p>
+  <h2>One exceptional winner tells you little about the method</h2>
+  <p class="finding"><strong>Michael Jensen’s coin-toss intuition is a serious statistical objection.</strong> In Buffett’s 1984 retelling, if 225 million people call fair coin tosses, you would expect about 215 people to get 20 in a row by chance: 225 million ÷ 2²⁰ ≈ 214.58. A famous winner, selected after the fact, is weak evidence on their own.</p>
+  <p><strong>Buffett asked why so many winners shared a valuation discipline.</strong> He presented managers influenced by Graham and Dodd who valued businesses against the prices quoted for them. Shared outcomes can be evidence of a shared process. The investment records can also be correlated through overlapping positions, and the complete population of investors who tried the strategy matters for judging survival bias. <a id="src-columbia" href="https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville">Buffett’s original essay, Columbia Business School</a></p>
+  <p><strong>Even Jensen’s own research found a problem with the simplest risk model.</strong> Fischer Black, Michael Jensen and Myron Scholes reported that returns on low-beta portfolios were higher than a strict CAPM predicted, while high-beta portfolios earned less than predicted. That research helps explain why paying extra for aggressive market exposure can be a poor substitute for combining resilient assets with reliable financing. <a id="src-capm" href="https://ssrn.com/abstract=908569">Black, Jensen and Scholes, 1972</a></p>
+</section>
+<section id="alpha" class="paper" data-mih-visual aria-labelledby="alpha-title">
+  <p class="eyebrow">Factor evidence</p>
+  <h2 id="alpha-title">Safety and quality explain much of Berkshire’s measured edge</h2>
+  <p class="finding" id="takeaway-2"><strong>The final regression leaves a 5.4% annualised alpha estimate for Berkshire’s stock, with weaker statistical evidence.</strong> The public stock portfolio’s remaining estimate falls to 0.3%. Both are statistically insignificant at the conventional 5% two-sided threshold in the complete model.</p>
+  <p class="date"><span id="alpha-date">October 1976–March 2017 for Berkshire stock.</span> <span id="alpha-instrument">Berkshire shareholder returns.</span> <span id="alpha-units">Annualised residual return, %.</span></p>
+  <div class="bar-chart" role="group" aria-label="Berkshire annualised alpha across four regression models">
+    <div><div class="bar-meta"><span>Market only · t = 4.01</span><b>13.4%</b></div><div class="track" aria-hidden="true"><span class="brk" style="--w:95.714%"></span></div></div>
+    <div><div class="bar-meta"><span>Plus size, value and momentum · t = 3.30</span><b>11.0%</b></div><div class="track" aria-hidden="true"><span class="brk" style="--w:78.571%"></span></div></div>
+    <div><div class="bar-meta"><span>Plus low-beta factor · t = 2.55</span><b>8.5%</b></div><div class="track" aria-hidden="true"><span class="brk" style="--w:60.714%"></span></div></div>
+    <div><div class="bar-meta"><span>Plus quality factor · t = 1.55</span><b>5.4%</b></div><div class="track" aria-hidden="true"><span class="brk" style="--w:38.571%"></span></div></div>
+    <div class="axis" aria-hidden="true"><span>0%</span><span>7%</span><span>14%</span></div>
+  </div>
+  <p class="read" id="alpha-how"><strong>Each bar adds a set of controls.</strong> The shorter bars show how much of the estimated residual the richer models absorb. The t-statistic measures how large the residual estimate is relative to its estimated sampling uncertainty.</p>
+  <div class="columns">
+    <div class="inset"><h3>Betting Against Beta (BAB)</h3><p><strong>Lower market sensitivity.</strong> The research factor combines a long position in lower-beta shares with a short position in higher-beta shares, adjusting exposures for beta. A stock can have low beta and still experience sharp company-specific losses.</p></div>
+    <div class="inset"><h3>Quality Minus Junk (QMJ)</h3><p><strong>Stronger business fundamentals.</strong> It favours characteristics such as profitability, growth and safety. Value still matters: price determines how much of a good business’s future cash flow investors have already paid for.</p></div>
+  </div>
+  <p class="small" id="alpha-limit"><strong>The regressions are retrospective and model-dependent.</strong> A statistically insignificant estimate can still be economically meaningful. The 13F study window starts in April 1980, and quarterly disclosures omit trades between filings. Estimated private-business returns are inferred as a residual. <a id="src-alpha-table" href="https://gwern.net/doc/economics/2018-frazzini.pdf#page=10">Peer-reviewed paper, Table 4</a></p>
+  <p><strong>Boyle’s approximately 1.6× comes from a different paper version.</strong> The 2013 NBER working paper reports 1.6× estimated leverage and a 0.76 Sharpe ratio. The 2018 peer-reviewed version reports 1.7× and 0.79. On the final sample, Berkshire averaged 18.6% annual excess return over T-bills against 7.5% for the broad US <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.equities_shares" class="mih-colour-term" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">equity market</a>. It had 23.5% annual volatility versus 15.3% for the market, even with a market beta of 0.69. Sharpe measures excess return per unit of total volatility. <a id="src-nber" href="https://www.nber.org/papers/w19681">2013 working paper</a> · <a id="src-final" href="https://rpc.cfainstitute.org/research/financial-analysts-journal/2018/faj-v74-n4-3">2018 journal edition</a></p>
+</section>
+<section id="funding" class="paper" data-mih-visual aria-labelledby="funding-title">
+  <p class="eyebrow">Business quality and funding</p>
+  <h2 id="funding-title">Cheap funding let Berkshire stay invested through losses</h2>
+  <p class="finding" id="takeaway-3"><strong>The ability to keep holding was as important as finding businesses worth holding.</strong> The timing of insurance premiums and claim payments created float. Underwriting profits made that funding cheap or even negative-cost in some periods. A durable corporate capital base gave Berkshire more time to wait for its investments to work.</p>
+  <p class="date"><span id="funding-instrument">Berkshire insurance operations.</span> <span id="funding-date">Historical float-cost sample, 1967–2017.</span> <span id="funding-units">Annual funding cost and percentage-point spread.</span></p>
+  <div class="columns">
+    <div class="inset"><h3>1.72% average annual float cost</h3><p><strong>2.97 percentage points below T-bills in the authors’ estimate.</strong> Negative costs occurred in 63% of years in the sample. Underwriting profit after expenses is the economic benefit, while expected claims still have to be funded.</p></div>
+    <div class="inset"><h3>1.7× economic exposure</h3><p><strong>Financing extends beyond debt.</strong> The authors estimated about 1.4× when counting only debt and insurance float. Deferred tax liabilities also let unrealised gains compound before tax payment, with funds required as liabilities come due.</p></div>
+  </div>
+  <p class="read" id="funding-how"><strong>Follow the cash timing.</strong> Premiums arrive upfront, reserves are set aside for future claims and invested funds generate a return. A catastrophe or badly priced coverage can reverse the underwriting benefit and put pressure on liquidity.</p>
+  <p class="small" id="funding-limit"><strong>The float estimate uses historical reported costs.</strong> The authors used zero for certain years with a qualitative negative-cost disclosure but no numerical value. Future costs depend on pricing, reserve accuracy and claims. <a id="src-float-study" href="https://gwern.net/doc/economics/2018-frazzini.pdf#page=8">Peer-reviewed paper, Table 3</a></p>
+  <p><strong>Munger redirected Berkshire toward businesses that could earn high returns repeatedly.</strong> The textile mill illustrated how a low purchase price can be overwhelmed when the business continually absorbs capital for weak returns. See’s Candies offered a different pattern: roughly US$4 million in annual pre-tax earnings on US$8 million of net tangible assets at acquisition, with pricing power. The investment question became how much cash a business could generate through ownership and how much it would have to reinvest to keep that cash coming. <a id="src-sees" href="https://www.berkshirehathaway.com/letters/2014ltr.pdf">Berkshire’s 50th-anniversary shareholder letter</a></p>
+  <p><strong>Crisis terms were a second advantage.</strong> In September 2008, Goldman Sachs agreed to sell Berkshire US$5 billion of perpetual preferred stock with a 10% annual dividend, a 10% redemption premium and five-year warrants to buy US$5 billion of common stock at US$115 a share. Fast funding and a credible counterparty mattered in a stressed market. The agreement documents the terms, while the value attributable to Buffett’s public endorsement remains unobservable. <a id="src-goldman" href="https://www.goldmansachs.com/pressroom/press-releases/2008/berkshire-hathaway-invest">Goldman Sachs announcement</a></p>
+  <p><strong>Berkshire negotiated income and equity upside again in 2011.</strong> Bank of America agreed to sell Berkshire US$5 billion of 6% cumulative perpetual preferred shares and issue 10-year warrants for 700 million common shares at US$7.142857 each. The preferred shares ranked ahead of common stock, and common stock upside was available through the warrants. <a id="src-bofa" href="https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-11-232422/0001193125-11-232422.pdf#page=2">Bank of America Form 8-K</a></p>
+  <p><strong>Derivative cash terms can matter more than the headline accounting mark.</strong> General Re’s inherited book contained 23,218 contracts and took about five years and more than US$400 million in losses to largely unwind. In a separate portfolio, Berkshire collected US$4.9bn upfront for long-dated equity-index puts. The year-end 2008 fair-value liability was US$10bn, giving a US$5.1bn net mark-to-market loss after allowing for premiums. The eventual cash settlement depended on index levels at expiry, with limited collateral requirements on Berkshire’s wider derivatives portfolio. Check premium, collateral, settlement and counterparty exposure before comparing two trades with a similar payoff description. <a id="src-derivatives" href="https://www.berkshirehathaway.com/letters/2008ltr.pdf#page=16">Berkshire’s 2008 letter</a></p>
+</section>
+<section id="track" class="paper" data-mih-visual aria-labelledby="track-title">
+  <p class="eyebrow">Performance across regimes</p>
+  <h2 id="track-title">A wide long-run lead coexisted with years of painful lag</h2>
+  <p class="finding" id="track-finding"><strong>The post-study full-year comparison favoured the S&amp;P 500.</strong> US$100 compounded to approximately US$254 in Berkshire versus US$292 in the index from 2018 through 2025. A strategy can have a defensible process and still trail for years.</p>
+  <p class="date"><span id="track-date">1965–2025, 2018–2025 and calendar 2022.</span> <span id="track-instrument">Berkshire per-share market value and S&amp;P 500 with dividends.</span> <span id="track-units">USD-based returns, with periods shown below.</span></p>
+  <h3>What US$100 became from 2018 to 2025</h3>
+  <div class="bar-chart" role="group" aria-label="Ending value of 100 US dollars from 2018 through 2025">
+    <div><div class="bar-meta"><span>Berkshire Hathaway</span><b>US$253.83</b></div><div class="track" aria-hidden="true"><span class="brk" style="--w:84.61%"></span></div></div>
+    <div><div class="bar-meta"><span>S&amp;P 500 including dividends</span><b>US$292.03</b></div><div class="track" aria-hidden="true"><span class="benchmark" style="--w:97.34%"></span></div></div>
+    <div class="axis" aria-hidden="true"><span>US$0</span><span>US$150</span><span>US$300</span></div>
+  </div>
+  <div class="table-wrap"><table aria-label="Berkshire performance across three measurement periods">
+    <thead><tr><th scope="col">Period</th><th scope="col" class="numeric">Berkshire</th><th scope="col" class="numeric">S&amp;P 500</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1965–2025 · CAGR</th><td class="numeric">19.7%</td><td class="numeric">10.5%</td></tr>
+      <tr><th scope="row">2018–2025 · CAGR</th><td class="numeric">~12.35%</td><td class="numeric">~14.33%</td></tr>
+      <tr><th scope="row">2022 · calendar return</th><td class="numeric">+4.0%</td><td class="numeric">−18.1%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="read" id="track-how"><strong>Multiply the annual gross returns to reconcile the shorter period.</strong> US$100 × Π(1 + annual return) gives about US$253.83 and US$292.03. CAGR is the eighth root of that ending-value multiple, minus one.</p>
+  <p class="small" id="track-limit"><strong>The shorter comparison uses the issuer’s rounded calendar-year figures.</strong> It is a descriptive comparison with a different benchmark and period from the academic regressions. <a id="src-track" href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf#page=24">Issuer performance table</a></p>
+  <p><strong>The dot-com episode showed the cost of being early.</strong> From 30 June 1998 to 29 February 2000, Berkshire lost 44% of its market value while the broad US market gained 32% in the study. Buffett’s 2017 letter records a 48.9% Berkshire peak-to-trough decline using different dates. A hypothetical US$100 equity account holding US$170 of assets with US$70 fixed debt would fall to US$66 after a 20% asset loss, a 34% equity loss before funding costs. A collateral call can force a sale before an eventual recovery. <a id="src-drawdown" href="https://www.berkshirehathaway.com/letters/2017ltr.pdf#page=10">Buffett’s drawdown and debt discussion</a></p>
+  <p><strong>Buffett’s own hedge-fund bet made the case for a low-cost default.</strong> From 2008 through 2017, his S&amp;P 500 index fund gained 125.8% cumulatively, or 8.5% annualised. The five funds of hedge funds gained 2.8% to 87.7% cumulatively, with the lowest result covering nine years before liquidation. The result applies to that chosen comparison, after expenses. For investors without the time, funding or expertise to select businesses, it shows the hurdle that complexity has to clear. <a id="src-bet" href="https://www.berkshirehathaway.com/letters/2017ltr.pdf#page=11">Official ten-year scorecard</a></p>
+</section>
+<section id="abel" class="paper" data-mih-visual aria-labelledby="abel-title">
+  <p class="eyebrow">Berkshire after Buffett</p>
+  <h2 id="abel-title">Greg Abel already controls capital allocation</h2>
+  <p class="finding" id="takeaway-4"><strong>The transition was in place before Buffett’s death.</strong> Greg Abel became president and CEO on 1 January 2026. Howard Buffett became board chair on 18 September 2026. The next shareholder letter will be Abel’s second annual letter as CEO, following the one published with the 2025 report.</p>
+  <ul class="events">
+    <li><time datetime="2026-01-01">1 January 2026</time><strong>Greg Abel takes over as president and CEO.</strong> <a id="src-ceo" href="https://www.berkshirehathaway.com/news/may0525.pdf">Appointment release</a></li>
+    <li><time datetime="2026-09-18">18 September 2026</time><strong>Howard Buffett becomes chair and Warren becomes chairman emeritus.</strong> <a id="src-chair" href="https://www.berkshirehathaway.com/news/sep1826.pdf">Chair transition release</a></li>
+    <li><time datetime="2026-12-01">1 December 2026</time><strong>Berkshire announces Warren Buffett’s death, dated in Omaha.</strong></li>
+    <li><time datetime="2027-05-01">1 May 2027</time><strong>Next annual shareholder meeting is scheduled.</strong> <a id="src-meeting" href="https://www.berkshirehathaway.com/sharehold.html">Meeting information</a></li>
+  </ul>
+  <p class="date"><span id="abel-date">Three and nine months ended 30 September 2026.</span> <span id="abel-instrument">Berkshire Hathaway and consolidated subsidiaries.</span> <span id="abel-units">US$ billions, unless indicated.</span></p>
+  <div class="table-wrap"><table aria-label="Berkshire operating earnings and cash flows">
+    <thead><tr><th scope="col">Measure and period</th><th scope="col" class="numeric">2026</th><th scope="col" class="numeric">2025</th><th scope="col" class="numeric">YoY</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Q3 GAAP revenue</th><td class="numeric">105.647</td><td class="numeric">94.972</td><td class="numeric">+11.24%</td></tr>
+      <tr><th scope="row">Q3 net earnings attributable to shareholders</th><td class="numeric">22.112</td><td class="numeric">30.796</td><td class="numeric risk">−28.20%</td></tr>
+      <tr><th scope="row">Q3 operating earnings</th><td class="numeric">12.705</td><td class="numeric">13.485</td><td class="numeric risk">−5.78%</td></tr>
+      <tr><th scope="row">Q3 insurance underwriting earnings</th><td class="numeric">1.352</td><td class="numeric">2.369</td><td class="numeric risk">−42.93%</td></tr>
+      <tr><th scope="row">Q3 insurance investment income</th><td class="numeric">2.734</td><td class="numeric">3.181</td><td class="numeric risk">−14.05%</td></tr>
+      <tr><th scope="row">9M operating earnings</th><td class="numeric">37.034</td><td class="numeric">34.286</td><td class="numeric">+8.01%</td></tr>
+      <tr><th scope="row">9M operating cash flow</th><td class="numeric">33.914</td><td class="numeric">34.777</td><td class="numeric risk">−2.48%</td></tr>
+      <tr><th scope="row">9M capex and lease equipment purchases</th><td class="numeric">16.137</td><td class="numeric">14.725</td><td class="numeric">+9.59%</td></tr>
+      <tr><th scope="row">9M operating cash flow less those purchases</th><td class="numeric">17.777</td><td class="numeric">20.052</td><td class="numeric risk">−11.35%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="read" id="abel-how"><strong>Read earnings and cash side by side.</strong> Q3 after-tax investment gains attributable to Berkshire shareholders fell from US$17.311bn to US$9.407bn and explain most of the GAAP earnings decline. Over nine months operating earnings rose while operating cash flow less equipment spending fell. Separate working-capital timing, insurance payments and growth investment before treating the gap as structural.</p>
+  <p class="small" id="abel-limit"><strong>Operating earnings follow Berkshire’s company-defined after-tax presentation.</strong> The simple cash calculation includes growth capex and excludes acquisitions, so it does not measure sustainable owner earnings. <a id="src-earnings" href="https://www.berkshirehathaway.com/news/nov0726.pdf">Earnings release</a> · <a id="src-10q" href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm">Cash-flow statement and notes</a></p>
+  <p><strong>Abel has already deployed meaningful sums.</strong> Berkshire acquired OxyChem for about US$9.4bn in January and Taylor Morrison for about US$6.8bn in cash consideration in July, with Taylor Morrison’s announced enterprise value approximately US$8.5bn. Berkshire acquired US$14.4bn of its own stock through September on the reporting basis, including trades settled in October. Its policy requires a conservative discount to intrinsic value and at least US$30bn of eligible consolidated liquidity after repurchases. <a id="src-taylor" href="https://www.berkshirehathaway.com/news/jul2426.pdf">Taylor Morrison closing</a> · <a id="src-abel-letter" href="https://www.berkshirehathaway.com/letters/2025ltr.pdf">Abel’s 2025 letter</a></p>
+</section>
+<section id="watch" class="paper">
+  <p class="eyebrow">Forward risk dashboard</p>
+  <h2>Six tests for the next earnings and annual letter</h2>
+  <div class="signals">
+    <div class="inset"><h3>Insurance float quality</h3><p><strong>US$178.5bn of float carried a negative average cost over nine months, even as GEICO’s quarterly underwriting margin narrowed.</strong> GEICO’s combined ratio rose to 91.4% from 84.3%, meaning US$91.40 of underwriting costs for every US$100 of earned premiums. Watch pricing, prior-year reserve development and catastrophe losses together. If float grows while underlying underwriting weakens, reduce the value you assign to cheap funding.</p></div>
+    <div class="inset"><h3>Short-term rates and the cash balance</h3><p><strong>Lower short-term rates already reduced insurance investment income.</strong> Each 100 bp fall on a hypothetical constant US$100bn of rate-sensitive assets would reduce annual pre-tax carry by about US$1bn after full repricing. Watch the mix of T-bills and cash and the maturities before applying this sensitivity. The entire US$352.3bn balance cannot be assumed to reprice at once.</p></div>
+    <div class="inset"><h3>Scale, incentives and deal discipline</h3><p><strong>A large deal must move per-share value after allowing for capital required.</strong> Track OxyChem cash conversion and Taylor Morrison inventory, incentives and write-downs. Compare stabilised cash returns with the purchase price and alternative uses for the same capital. When economics deteriorate, compare fresh commitments with retaining bills or buying back undervalued shares.</p></div>
+    <div class="inset"><h3>Utility obligations and cash conversion</h3><p><strong>PacifiCorp’s wildfire exposure can compete for capital.</strong> Berkshire estimated US$566m of unpaid wildfire liabilities at 30 September and had paid about US$2.3bn to date. PacifiCorp reports that it had received all expected insurance recoveries by March 2025. Watch claim development, the ability to recover eligible costs through regulated tariffs and utility funding needs. Reassess distributable cash if obligations increase.</p></div>
+    <div class="inset"><h3>Concentration, ownership and governance</h3><p><strong>Five names accounted for 65% of the US$335.515bn equity securities portfolio at quarter end.</strong> The disclosed group was Alphabet, American Express, Apple, Bank of America and Coca-Cola. The denominator excludes equity-method investments. Follow position changes, share counts, voting disclosures and the family’s distribution filings before interpreting Berkshire’s exposure or potential share supply.</p></div>
+    <div class="inset"><h3>Entry price and capital allocation</h3><p><strong>Past compounding cannot determine today’s fair value.</strong> Appraise marketable holdings after plausible tax, estimate normalised cash flows of the operating businesses, then allow for holding-company debt, other obligations and required liquidity without double-counting insurance assets or float. If the thesis requires historical return rates or unusually high bill yields to justify the entry, its margin of safety is thin.</p></div>
+  </div>
+  <p class="small"><strong>The balance-sheet and concentration figures are measured at quarter end.</strong> These are monitoring tests. <a id="src-notes" href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm">10-Q, Notes 4 and 23 and MD&amp;A</a> · <a id="src-holdings" href="https://www.berkshirehathaway.com/news/nov1626.pdf">Buffett’s November share and philanthropic disclosure</a></p>
+</section>
+<section class="paper conclusion">
+  <p class="eyebrow">Investor takeaway</p>
+  <h2>Evaluate the business and the funding together</h2>
+  <p id="takeaway-5" class="finding"><strong>Focus on business cash flow, entry price and whether you can hold through a drawdown.</strong> A Singapore investor measuring performance in SGD also bears USD/SGD risk: the SGD gross return is the product of the USD investment gross return and the FX factor (ending SGD per USD ÷ starting SGD per USD). Keep the near-term SGD spending reserve separate before deciding how much long-term USD equity exposure you can carry.</p>
+  <p><strong>Berkshire’s next proof point is cash creation per share through a full cycle.</strong> Watch underwriting economics, cash conversion and how Abel prices acquisitions and buybacks. If operating cash generation and funding quality hold up while capital is put to work at attractive returns, Berkshire’s advantage can endure beyond the founder.</p>
+</section>
+<section class="paper sources" id="sources">
+  <h2>Primary sources and video guide</h2>
+  <ol>
+    <li><a href="https://youtu.be/7mD_ZMv9TZQ?t=38">Boyle, 0:38</a> · The coin-toss debate. <a href="https://youtu.be/7mD_ZMv9TZQ?t=585">9:45</a> · AQR’s study. <a href="https://youtu.be/7mD_ZMv9TZQ?t=861">14:21</a> · Leverage and financing.</li>
+    <li><a href="https://youtu.be/7mD_ZMv9TZQ?t=1014">Boyle, 16:54</a> · Dot-com drawdown. <a href="https://youtu.be/7mD_ZMv9TZQ?t=1308">21:48</a> · Goldman Sachs. <a href="https://youtu.be/7mD_ZMv9TZQ?t=1423">23:43</a> · Derivatives and contract terms.</li>
+    <li><a href="https://www.nber.org/papers/w19681">NBER working paper (2013)</a> · <a href="https://rpc.cfainstitute.org/research/financial-analysts-journal/2018/faj-v74-n4-3">Final CFA Institute journal article (2018)</a> · <a href="https://gwern.net/doc/economics/2018-frazzini.pdf">Full open-access journal reprint</a>.</li>
+    <li><a href="https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville">Buffett’s 1984 Columbia essay</a> · <a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf">2014 shareholder letter</a> · <a href="https://www.berkshirehathaway.com/letters/2017ltr.pdf">2017 shareholder letter</a>.</li>
+    <li><a href="https://www.berkshirehathaway.com/2025ar/2025ar.pdf">Berkshire 2025 annual report</a> · <a href="https://www.berkshirehathaway.com/news/nov0726.pdf">Q3 2026 results release</a> · <a href="https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm">Q3 2026 Form 10-Q</a>.</li>
+    <li><a href="https://www.berkshirehathaway.com/news/dec0126.pdf">1 December announcement and Greg Abel’s tribute</a> · <a href="https://www.berkshirehathaway.com/news/sep1826.pdf">Chair handover</a>.</li>
+  </ol>
+</section>
+<footer class="paper" id="limitations">
+  <h2>Scope and limitations</h2>
+  <p><strong>The report draws on YouTube’s transcript and checks material claims against filings and original research.</strong> Automatic captions can contain errors. Historical returns are in US dollars. Academic estimates depend on the sample and model, and the borrowing illustration is hypothetical. The report provides general research for education.</p>
+</footer>
+</main>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "04",
+  "route": "route-001",
+  "route_rationale": "Berkshire Hathaway equity performance and US equity benchmark, with canonical issuer semantic colours.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFC",
+    "card": "#FFFFFF",
+    "panel": "#F5F6F6",
+    "focusPanel": "#EDF5F7",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#596468",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-06T14:41:00+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "title",
+  "takeaways": [
+    "takeaway-1",
+    "takeaway-2",
+    "takeaway-3",
+    "takeaway-4",
+    "takeaway-5"
+  ],
+  "source_ids": [
+    "src-video",
+    "src-obit",
+    "src-kpi-return",
+    "src-kpi-leverage",
+    "src-kpi-cash",
+    "src-columbia",
+    "src-capm",
+    "src-alpha-table",
+    "src-nber",
+    "src-final",
+    "src-float-study",
+    "src-sees",
+    "src-goldman",
+    "src-bofa",
+    "src-derivatives",
+    "src-track",
+    "src-drawdown",
+    "src-bet",
+    "src-ceo",
+    "src-chair",
+    "src-meeting",
+    "src-earnings",
+    "src-10q",
+    "src-taylor",
+    "src-abel-letter",
+    "src-notes",
+    "src-holdings"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "ticker.berkshire_hathaway_brk",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "sector.insurance",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.us_treasuries",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "ticker.berkshire_hathaway_brk",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1E40AF",
+      "dark": "#BFDBFE",
+      "lightChip": "#DBEAFE",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "alpha",
+      "title_id": "alpha-title",
+      "date_id": "alpha-date",
+      "units_id": "alpha-units",
+      "source_id": "src-alpha-table",
+      "finding_id": "takeaway-2",
+      "limitations_id": "alpha-limit",
+      "kind": "chart",
+      "instrument_id": "alpha-instrument",
+      "how_to_read_id": "alpha-how"
+    },
+    {
+      "id": "funding",
+      "title_id": "funding-title",
+      "date_id": "funding-date",
+      "units_id": "funding-units",
+      "source_id": "src-float-study",
+      "finding_id": "takeaway-3",
+      "limitations_id": "funding-limit",
+      "kind": "diagram",
+      "instrument_id": "funding-instrument",
+      "how_to_read_id": "funding-how"
+    },
+    {
+      "id": "track",
+      "title_id": "track-title",
+      "date_id": "track-date",
+      "units_id": "track-units",
+      "source_id": "src-track",
+      "finding_id": "track-finding",
+      "limitations_id": "track-limit",
+      "kind": "chart",
+      "instrument_id": "track-instrument",
+      "how_to_read_id": "track-how"
+    },
+    {
+      "id": "abel",
+      "title_id": "abel-title",
+      "date_id": "abel-date",
+      "units_id": "abel-units",
+      "source_id": "src-earnings",
+      "finding_id": "takeaway-4",
+      "limitations_id": "abel-limit",
+      "kind": "table",
+      "instrument_id": "abel-instrument",
+      "how_to_read_id": "abel-how"
+    }
+  ],
+  "cards": [
+    {
+      "id": "kpi-return",
+      "title_id": "kpi-return-title",
+      "date_id": "kpi-return-date",
+      "units_id": "kpi-return-units",
+      "source_id": "src-kpi-return",
+      "finding_id": "kpi-return-finding",
+      "limitations_id": "kpi-return-limit"
+    },
+    {
+      "id": "kpi-leverage",
+      "title_id": "kpi-leverage-title",
+      "date_id": "kpi-leverage-date",
+      "units_id": "kpi-leverage-units",
+      "source_id": "src-kpi-leverage",
+      "finding_id": "kpi-leverage-finding",
+      "limitations_id": "kpi-leverage-limit"
+    },
+    {
+      "id": "kpi-cash",
+      "title_id": "kpi-cash-title",
+      "date_id": "kpi-cash-date",
+      "units_id": "kpi-cash-units",
+      "source_id": "src-kpi-cash",
+      "finding_id": "kpi-cash-finding",
+      "limitations_id": "kpi-cash-limit"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Market Intel research editor (ChatGPT)",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body>
+</html>
