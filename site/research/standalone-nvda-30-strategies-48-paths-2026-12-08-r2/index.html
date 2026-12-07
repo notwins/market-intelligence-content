@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Full NVDA strategy simulation PDF. Compare 30 strategies across 48 hypothetical price paths over 12 months, with a strategy code key.">
+<title>NVDA 30 Strategies 48 Paths · Strategy Codes | Market Intel</title>
+<style>
+:root {
+  color-scheme: light;
+  --canvas: #F9FAFC;
+  --card: #FFFFFF;
+  --panel: #F0F9F8;
+  --focus-panel: #FAF5F0;
+  --border: #DCE2ED;
+  --ink: #122B57;
+  --secondary-ink: #456078;
+  --accent: #1C4286;
+  font-family: system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.5; }
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+main { width: min(100% - 2rem, 72rem); margin: clamp(1rem, 4vw, 3rem) auto; }
+header, section { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: clamp(1rem, 3vw, 2.25rem); }
+header { border-top: .25rem solid var(--accent); }
+h1 { font-size: clamp(1.9rem, 5vw, 3.2rem); line-height: 1.06; letter-spacing: -.04em; margin: .5rem 0 .8rem; }
+h2 { font-size: 1.2rem; line-height: 1.2; margin: 0 0 .7rem; }
+p { margin: .65rem 0; }
+.kicker, .stamp, .note { color: var(--secondary-ink); }
+.kicker { font-size: .83rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.stamp { font-size: .94rem; }
+.stamp time { display: inline-block; }
+.action { display: inline-flex; align-items: center; min-height: 44px; padding: .55rem 1rem; margin-top: .5rem; border-radius: .5rem; background: var(--accent); color: var(--card); font-weight: 750; text-decoration: none; }
+.action:hover { text-decoration: underline; }
+.context { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 1rem 0; }
+.context section:first-child { background: var(--panel); }
+dl { margin: 0; }
+dl div { display: grid; grid-template-columns: 1fr minmax(7rem, 1fr); gap: .6rem; align-items: baseline; padding: .4rem 0; border-bottom: 1px solid var(--border); }
+dl div:last-child { border-bottom: 0; }
+dt, li { color: var(--secondary-ink); }
+dd { margin: 0; font-weight: 700; }
+ul { margin: 0; padding-left: 1.2rem; }
+li + li { margin-top: .46rem; }
+.frame { display: block; width: 100%; height: max(36rem, 75vh); border: 1px solid var(--border); border-radius: .5rem; background: var(--canvas); margin-top: 1rem; }
+.references { margin: .9rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+@media (max-width: 46rem) {
+  .context { grid-template-columns: 1fr; }
+  .frame { display: none; }
+}
+</style>
+<style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body>
+<main>
+<header>
+  <p class="kicker">Market Intel · Strategy simulation</p>
+  <h1 id="report-title">NVDA 30 Strategies 48 Paths</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="asset.options_derivatives" class="mih-colour-chip" style="--tag-text:#86198F;--tag-bg:#FDF4FF;--tag-dark-text:#F0ABFC;--tag-dark-bg:#4A044E" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Options%20%2F%20derivatives%22">Options / derivatives</a><a id="mih-auto-tag-3" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a></div>
+  <p id="report-cutoff" class="stamp">PDF revised <time datetime="2026-12-08T01:05:50+08:00">2026-12-08T01:05:50+08:00</time> Singapore time. Simulation dated 7 December 2026.</p>
+  <p id="report-takeaway"><strong>A plain 110% covered call scored lowest across all 48 paths.</strong> It earned 496 rank points. Across the 40 primary paths, the 110% covered call with rebuy at or below US$150 led with 382 points.</p>
+  <p><strong>Strategy codes now include the strategy abbreviation.</strong> For example, <code>S07-CC-110</code> is a plain covered call at a 110% strike. <code>S10-CC-110-Roll</code> adds a rebuy rule at or below US$150, and <code>S13-CC-110-Fast</code> uses a rebuy level below US$180.</p>
+  <a class="action" href="NVDA-30-Strategies-48-Paths-0105-SGT-2026-12-08.pdf">Open full PDF · 68 pages</a>
+</header>
+<div class="context">
+  <section aria-labelledby="parameters">
+    <h2 id="parameters">Simulation inputs</h2>
+    <dl>
+      <div><dt>NVDA entry spot</dt><dd>US$150</dd></div>
+      <div><dt>Starting capital</dt><dd>US$300,000</dd></div>
+      <div><dt>Horizon</dt><dd>12 months</dd></div>
+      <div><dt>Path volatility</dt><dd>50% annualised</dd></div>
+      <div><dt>Implied volatility</dt><dd>50% entry / 40% rollover</dd></div>
+      <div><dt>Available cash interest</dt><dd>4% p.a.</dd></div>
+    </dl>
+  </section>
+  <section aria-labelledby="report-guide">
+    <h2 id="report-guide">Where to look in the PDF</h2>
+    <ul>
+      <li><strong>Page 2</strong> · Overall ranks and ending-price subtotals.</li>
+      <li><strong>Page 3</strong> · Full key for all 30 strategy codes.</li>
+      <li><strong>Pages 65–67</strong> · Path-by-path ranks in two-group views.</li>
+      <li><strong>Page 68</strong> · All 48 paths in one heatmap. Outlined scores mark the top six in each group. Lowest score wins.</li>
+    </ul>
+    <p id="report-limits" class="note">Results are hypothetical and depend on the simulated paths. The 48-path total includes eight US$250 rally-control paths.</p>
+  </section>
+</div>
+<section aria-labelledby="full-report-heading">
+  <h2 id="full-report-heading">Full simulation report</h2>
+  <div class="references">
+    <a id="source-pdf" href="https://notwins.github.io/market-intelligence-content/research/standalone-nvda-30-strategies-48-paths-2026-12-08-r2/NVDA-30-Strategies-48-Paths-0105-SGT-2026-12-08.pdf" download>Download the report PDF</a>
+    <a id="source-dashboard" href="https://notwins.github.io/market-intelligence-hub/tools/nvda-options.html">Open the NVDA Options Dashboard</a>
+  </div>
+  <iframe class="frame" src="NVDA-30-Strategies-48-Paths-0105-SGT-2026-12-08.pdf" title="Full NVDA 30 Strategies 48 Paths simulation PDF" loading="lazy"></iframe>
+</section>
+</main>
+<script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "The simulation compares single-stock strategies for NVIDIA, a semiconductor company.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-12-08T01:05:50+08:00",
+  "cutoff_id": "report-cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "report-takeaway"
+  ],
+  "source_ids": [
+    "source-pdf",
+    "source-dashboard"
+  ],
+  "limitations_id": "report-limits",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.options_derivatives",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#86198F",
+      "dark": "#F0ABFC",
+      "lightChip": "#FDF4FF",
+      "darkChip": "#4A044E"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    }
+  ],
+  "visuals": [],
+  "cards": [],
+  "no_visuals_reason": "The complete PDF contains the simulation tables and heatmaps. The HTML provides access to the original report.",
+  "no_cards_reason": "The HTML gives the report parameters and page guide as ordinary lists.",
+  "editorial_review": {
+    "reviewer": "Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body>
+</html>
