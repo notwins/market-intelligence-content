@@ -4,6 +4,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from research_feed import ROOT,read,canonical,require,compile_feed,digest
 from import_hourly_news import validate,merge,empty_feed
+from project_daily_desk import project as project_daily_desk,validate_published_feed as validate_daily_desk_feed
 from public_data_projection import private_url
 from verify_research_destinations import verify_staged
 from archive_navigation import (
@@ -36,9 +37,19 @@ def preserve(repo,before,after):
         b=json.loads(subprocess.check_output(['git','show',after+':'+path],cwd=repo))
         rows={x['id']:x for x in b['editions']}
         require(all(rows.get(x['id'])==x for x in a['editions']),'Hourly history removed or changed')
+    daily_path = 'site/data/daily-desk.json'
+    if old.get(daily_path) != new.get(daily_path):
+        require(daily_path in new, 'Daily Desk feed removed')
+        previous = {'editions': []}
+        if daily_path in old:
+            previous = json.loads(subprocess.check_output(['git', 'show', before + ':' + daily_path], cwd=repo))
+        candidate = json.loads(subprocess.check_output(['git', 'show', after + ':' + daily_path], cwd=repo))
+        require(project_daily_desk(candidate, previous) == candidate,
+                'Daily Desk feed must match the validated projection and retain the prior edition')
 
 def validate_site(site):
     site=Path(site);feed=compile_feed(site)
+    validate_daily_desk_feed(read(site/'data/daily-desk.json'))
     read_ups.collect(site)
     bond_intel.validate_site(site)
     registered={r['id'] for r in feed['records']}

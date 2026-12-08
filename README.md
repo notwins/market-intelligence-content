@@ -11,12 +11,31 @@ Channels: earnings, credit, policy, or standalone with --slug. Optional matching
 Run submit_research.py against THIS repository on latest main. Add only site/research/<dated-id>/* and site/data/research-records/<dated-id>.json. The immutable full report is never replaced by an extract. Same edition retries are no-ops; corrections use an explicit revision.
 Run research_feed.py, the tests, and content_release.py with a NEW staging path outside the repository before a guarded non-force write. Wait for content.yml and verify the report, feed, link and runtime search in the Hub.
 
+## Daily dashboards and the Daily Desk
+
+For daily public earnings, bond and credit, and central-bank and policy reports, use the complete reviewed HTML dashboard as the full-report artifact under its existing channel. The home card can summarize the edition. The full report retains the headline metrics, charts, dated supporting tables, analysis, exact Singapore cutoff, public sources and coverage limits. Keep matching Markdown for fallback. Missing figures stay visibly unavailable. The publisher retains the last accepted edition if a candidate is incomplete or fails review.
+
+The Daily Desk modal reads `site/data/daily-desk.json`. Start with a private input file with the four topic reports (`news`, `bonds`, `earnings` and `economy`) and an ISO Singapore cutoff for the edition. Add a `dashboard` object to every new or revised topic:
+
+| Field | Contents |
+| --- | --- |
+| `metrics` | Array of `{label, value, as_of, source_url}` cards. Keep display units with the supplied value. |
+| `charts` | Array of `{title, units, as_of, source_url, points, note}`. Each point has a `label` and a finite numeric `value`. The points are the dated, inspectable supporting values. Use `note` to explain the measure, basis or coverage. |
+| `no_visuals_reason` | Required visible explanation if the `charts` array is empty. Use empty metric and chart arrays when no verified numerical observations are available. |
+
+Supply only values supported by the reviewed source for the report. Each visual links to a public HTTPS URL already present in that topic's `sources`. The `as_of` field records the date or timestamp of the underlying observations. Use `YYYY-MM-DD` for a known date without an exact time, or an ISO timestamp with timezone when the time is known. The observation cannot be later than the edition cutoff. Keep estimates and analyst interpretation labelled.
+
+Run `python3 scripts/project_daily_desk.py <private-completed-editions.json>` to project the accepted topic reports. The release and staging checks apply the same contract to direct feed edits and manual builds. The two-edition feed retains the preceding published edition. The two legacy prose editions can replay when their canonical record hashes match the published entries. The full reports and their dated public destinations follow the existing immutable publication rules above.
+
+After release, verify the live Daily Desk modal and the complete HTML report on desktop and a narrow mobile viewport. Check that the metric cards, eligible charts, dated supporting values, coverage and source links are visible and readable. Confirm that the published date and cutoff match the accepted edition before recording success.
+
 ## Reuters
 Use import_hourly_news.py with reviewed public-only input outside the repository. The frozen baseline preserves existing public history and version identities. Existing hourly archives and all older full reports remain at their ORIGINAL Hub URLs; no old research files are moved here. Do not rearchive baseline editions. New editions require hashed source identity and no private conversation URL.
 
 ## Owned paths and rollback
 Research: site/research/<dated-id>/* plus site/data/research-records/<dated-id>.json.
 News: site/data/hourly-news.json plus new site/data/hourly-archive/*.json.
+Daily Desk: site/data/daily-desk.json, projected from completed reviewed editions.
 Build code, pinned public standards and fallback card renderer are content-infrastructure changes, separate from ordinary publication commits.
 Correct failed code by restoring explicit code paths on current main. Never roll content back to an earlier whole-site snapshot. A failed build leaves the last successful Pages artifact live. Append-only guards reject deletion or alteration of published research and prior news versions.
 UI changes use the Hub repository and its deployment only. A UI release must retain the content-source reader contract; it must never overwrite, rebuild or roll back this content site.
