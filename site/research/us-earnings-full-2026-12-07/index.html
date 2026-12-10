@@ -1,0 +1,402 @@
+<!doctype html><html lang="en-SG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>US Earnings Command Centre · 7 Dec 2026</title><style>*{box-sizing:border-box} :root{color-scheme:light;--bg:#FEFDFC;--card:#FFFFFF;--panel:#F5F6F6;--focus:#EDF5F7;--border:#D8E9EE;--ink:#222D31;--mut:#596468;--chart:#007190;--neg:#B91C1C;--pos:#166534} [data-theme=dark]{color-scheme:dark;--bg:#141c20;--card:#1e292e;--panel:#25343b;--focus:#213d46;--border:#465e69;--ink:#edf4f5;--mut:#bdcbd0;--chart:#73c8dc;--neg:#fca5a5;--pos:#86efac} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.58 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1160px;padding:24px clamp(16px,3vw,36px);margin:auto}header{border-top:5px solid var(--chart);padding:22px 0 8px}h1{font-size:clamp(33px,5.5vw,66px);line-height:1.06;letter-spacing:-.045em;margin:13px 0}h1 em{font:italic 0.72em Georgia,serif;color:var(--chart)}h2{font-size:clamp(24px,3vw,34px);line-height:1.2;margin:30px 0 15px}h3{font-size:21px;line-height:1.25;margin:0 0 12px}p{margin:9px 0}a{color:var(--chart);overflow-wrap:anywhere}button,summary{cursor:pointer;font:inherit}button{border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink);padding:7px 12px}nav{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}nav a{border:1px solid var(--border);padding:5px 9px;border-radius:6px;text-decoration:none;font-size:13px}.eyebrow,.small{font-size:13px;color:var(--mut)}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-weight:700}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:20px;background:var(--card);border:1px solid var(--border);border-radius:15px;min-width:0;box-shadow:0 2px 8px #18282208}.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:13px 0}.kpi{padding:12px;background:var(--focus);border-radius:9px;overflow-wrap:anywhere}.kpi strong{display:block;font-size:clamp(21px,2.3vw,28px);line-height:1.15;margin:6px 0}.hero{background:var(--focus);padding:18px;border-radius:15px}.hero .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--border);overflow-wrap:anywhere;vertical-align:top}th{background:var(--panel)}figure{margin:16px 0;padding:12px;background:var(--panel);border-radius:10px}figcaption{font-weight:650;font-size:14px;margin-bottom:8px}svg{width:100%;height:auto;display:block}.lab,.value{font-size:12px;fill:var(--ink)}.value{font-weight:700}.series{fill:var(--chart)}.negative{fill:var(--neg)}.axis,.arrow{stroke:var(--mut);stroke-width:1;fill:none}.node{fill:var(--focus);stroke:var(--chart)}details{font-size:13px}footer{border-top:1px solid var(--border);margin-top:24px}.source{font-size:13px;overflow-wrap:anywhere}.source a{display:block}.wide{grid-column:1/-1}@media(max-width:760px){.grid{grid-template-columns:1fr}.hero .kpis{grid-template-columns:1fr 1fr}.card{padding:15px}}@media print{html{color-scheme:light!important}body{color:#111;background:white}main{max-width:none}button,nav{display:none}.card,figure{break-inside:avoid;box-shadow:none}a{color:#111}details{display:block} .grid{display:block}.card{margin-bottom:10px}}
+:focus-visible{outline:3px solid var(--chart);outline-offset:3px} .pos{fill:var(--chart)} .num{font-weight:700;font-size:13px;fill:var(--ink)} .source{padding:9px 0;border-bottom:1px solid var(--border)} .lead{font-weight:700}.grid>.card:only-child{grid-column:1/-1}.hero .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:760px){.hero .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}} .tag{display:inline-block;color:var(--mut);font-size:12px;letter-spacing:.04em} @media print{ :root,[data-theme=dark]{--bg:#fff;--card:#fff;--panel:#f5f5f5;--focus:#eee;--ink:#111;--mut:#333;--border:#aaa;--chart:#555;--neg:#111} .hero{break-inside:avoid} }</style><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "04",
+  "route": "route-001",
+  "route_rationale": "An earnings and markets dashboard retaining its original Muted Retro design.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFC",
+    "card": "#FFFFFF",
+    "panel": "#F5F6F6",
+    "focusPanel": "#EDF5F7",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#596468",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-07T08:00:19+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "main-takeaway"
+  ],
+  "source_ids": [
+    "ledger-src-market",
+    "ledger-src-filing",
+    "ledger-src-exchange",
+    "ledger-src-export",
+    "ledger-src-congress",
+    "ledger-src-nsa",
+    "ledger-src-tsm",
+    "ledger-src-consumer",
+    "ledger-src-credit",
+    "ledger-src-djt",
+    "ledger-src-btc",
+    "ledger-src-jobs",
+    "ledger-src-week",
+    "c01-source",
+    "c02-source",
+    "c03-source",
+    "c04-source",
+    "c05-source",
+    "c06-source",
+    "c07-source",
+    "c08-source",
+    "c09-source",
+    "c10-source",
+    "c11-source",
+    "c12-source",
+    "c13-source",
+    "c14-source",
+    "c15-source",
+    "c16-source",
+    "c01-chart-source",
+    "c02-chart-source",
+    "c03-chart-source",
+    "c05-diagram-source",
+    "c07-chart-source",
+    "c08-chart-source",
+    "c10-chart-source",
+    "c13-chart-source"
+  ],
+  "limitations_id": "report-limitations",
+  "semantic_tags": [
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.taiwan",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#9D174D",
+      "dark": "#FDA4AF",
+      "lightChip": "#FFF1F2",
+      "darkChip": "#4C0519"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "macro.corporate_earnings_metrics",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0369A1",
+      "dark": "#7DD3FC",
+      "lightChip": "#F0F9FF",
+      "darkChip": "#082F49"
+    },
+    {
+      "id": "geo.taiwan",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#9D174D",
+      "dark": "#FDA4AF",
+      "lightChip": "#FFF1F2",
+      "darkChip": "#4C0519"
+    },
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "c01-chart",
+      "kind": "chart",
+      "title_id": "c01-chart-title",
+      "date_id": "c01-chart-basis",
+      "units_id": "c01-chart-basis",
+      "instrument_id": "c01-chart-title",
+      "how_to_read_id": "c01-chart-finding",
+      "source_id": "c01-chart-source",
+      "finding_id": "c01-chart-finding",
+      "limitations_id": "c01-chart-limitations"
+    },
+    {
+      "id": "c02-chart",
+      "kind": "chart",
+      "title_id": "c02-chart-title",
+      "date_id": "c02-chart-basis",
+      "units_id": "c02-chart-basis",
+      "instrument_id": "c02-chart-title",
+      "how_to_read_id": "c02-chart-finding",
+      "source_id": "c02-chart-source",
+      "finding_id": "c02-chart-finding",
+      "limitations_id": "c02-chart-limitations"
+    },
+    {
+      "id": "c03-chart",
+      "kind": "chart",
+      "title_id": "c03-chart-title",
+      "date_id": "c03-chart-basis",
+      "units_id": "c03-chart-basis",
+      "instrument_id": "c03-chart-title",
+      "how_to_read_id": "c03-chart-finding",
+      "source_id": "c03-chart-source",
+      "finding_id": "c03-chart-finding",
+      "limitations_id": "c03-chart-limitations"
+    },
+    {
+      "id": "c05-diagram",
+      "kind": "diagram",
+      "title_id": "c05-diagram-title",
+      "date_id": "c05-diagram-basis",
+      "units_id": "c05-diagram-basis",
+      "instrument_id": "c05-diagram-title",
+      "how_to_read_id": "c05-diagram-finding",
+      "source_id": "c05-diagram-source",
+      "finding_id": "c05-diagram-finding",
+      "limitations_id": "c05-diagram-limitations"
+    },
+    {
+      "id": "c07-chart",
+      "kind": "chart",
+      "title_id": "c07-chart-title",
+      "date_id": "c07-chart-basis",
+      "units_id": "c07-chart-basis",
+      "instrument_id": "c07-chart-title",
+      "how_to_read_id": "c07-chart-finding",
+      "source_id": "c07-chart-source",
+      "finding_id": "c07-chart-finding",
+      "limitations_id": "c07-chart-limitations"
+    },
+    {
+      "id": "c08-chart",
+      "kind": "chart",
+      "title_id": "c08-chart-title",
+      "date_id": "c08-chart-basis",
+      "units_id": "c08-chart-basis",
+      "instrument_id": "c08-chart-title",
+      "how_to_read_id": "c08-chart-finding",
+      "source_id": "c08-chart-source",
+      "finding_id": "c08-chart-finding",
+      "limitations_id": "c08-chart-limitations"
+    },
+    {
+      "id": "c10-chart",
+      "kind": "chart",
+      "title_id": "c10-chart-title",
+      "date_id": "c10-chart-basis",
+      "units_id": "c10-chart-basis",
+      "instrument_id": "c10-chart-title",
+      "how_to_read_id": "c10-chart-finding",
+      "source_id": "c10-chart-source",
+      "finding_id": "c10-chart-finding",
+      "limitations_id": "c10-chart-limitations"
+    },
+    {
+      "id": "c13-chart",
+      "kind": "chart",
+      "title_id": "c13-chart-title",
+      "date_id": "c13-chart-basis",
+      "units_id": "c13-chart-basis",
+      "instrument_id": "c13-chart-title",
+      "how_to_read_id": "c13-chart-finding",
+      "source_id": "c13-chart-source",
+      "finding_id": "c13-chart-finding",
+      "limitations_id": "c13-chart-limitations"
+    }
+  ],
+  "cards": [
+    {
+      "id": "c01",
+      "title_id": "c01-title",
+      "date_id": "c01-basis",
+      "units_id": "c01-basis",
+      "source_id": "c01-source",
+      "finding_id": "c01-finding",
+      "limitations_id": "c01-limitations"
+    },
+    {
+      "id": "c02",
+      "title_id": "c02-title",
+      "date_id": "c02-basis",
+      "units_id": "c02-basis",
+      "source_id": "c02-source",
+      "finding_id": "c02-finding",
+      "limitations_id": "c02-limitations"
+    },
+    {
+      "id": "c03",
+      "title_id": "c03-title",
+      "date_id": "c03-basis",
+      "units_id": "c03-basis",
+      "source_id": "c03-source",
+      "finding_id": "c03-finding",
+      "limitations_id": "c03-limitations"
+    },
+    {
+      "id": "c04",
+      "title_id": "c04-title",
+      "date_id": "c04-basis",
+      "units_id": "c04-basis",
+      "source_id": "c04-source",
+      "finding_id": "c04-finding",
+      "limitations_id": "c04-limitations"
+    },
+    {
+      "id": "c05",
+      "title_id": "c05-title",
+      "date_id": "c05-basis",
+      "units_id": "c05-basis",
+      "source_id": "c05-source",
+      "finding_id": "c05-finding",
+      "limitations_id": "c05-limitations"
+    },
+    {
+      "id": "c06",
+      "title_id": "c06-title",
+      "date_id": "c06-basis",
+      "units_id": "c06-basis",
+      "source_id": "c06-source",
+      "finding_id": "c06-finding",
+      "limitations_id": "c06-limitations"
+    },
+    {
+      "id": "c07",
+      "title_id": "c07-title",
+      "date_id": "c07-basis",
+      "units_id": "c07-basis",
+      "source_id": "c07-source",
+      "finding_id": "c07-finding",
+      "limitations_id": "c07-limitations"
+    },
+    {
+      "id": "c08",
+      "title_id": "c08-title",
+      "date_id": "c08-basis",
+      "units_id": "c08-basis",
+      "source_id": "c08-source",
+      "finding_id": "c08-finding",
+      "limitations_id": "c08-limitations"
+    },
+    {
+      "id": "c09",
+      "title_id": "c09-title",
+      "date_id": "c09-basis",
+      "units_id": "c09-basis",
+      "source_id": "c09-source",
+      "finding_id": "c09-finding",
+      "limitations_id": "c09-limitations"
+    },
+    {
+      "id": "c10",
+      "title_id": "c10-title",
+      "date_id": "c10-basis",
+      "units_id": "c10-basis",
+      "source_id": "c10-source",
+      "finding_id": "c10-finding",
+      "limitations_id": "c10-limitations"
+    },
+    {
+      "id": "c11",
+      "title_id": "c11-title",
+      "date_id": "c11-basis",
+      "units_id": "c11-basis",
+      "source_id": "c11-source",
+      "finding_id": "c11-finding",
+      "limitations_id": "c11-limitations"
+    },
+    {
+      "id": "c12",
+      "title_id": "c12-title",
+      "date_id": "c12-basis",
+      "units_id": "c12-basis",
+      "source_id": "c12-source",
+      "finding_id": "c12-finding",
+      "limitations_id": "c12-limitations"
+    },
+    {
+      "id": "c13",
+      "title_id": "c13-title",
+      "date_id": "c13-basis",
+      "units_id": "c13-basis",
+      "source_id": "c13-source",
+      "finding_id": "c13-finding",
+      "limitations_id": "c13-limitations"
+    },
+    {
+      "id": "c14",
+      "title_id": "c14-title",
+      "date_id": "c14-basis",
+      "units_id": "c14-basis",
+      "source_id": "c14-source",
+      "finding_id": "c14-finding",
+      "limitations_id": "c14-limitations"
+    },
+    {
+      "id": "c15",
+      "title_id": "c15-title",
+      "date_id": "c15-basis",
+      "units_id": "c15-basis",
+      "source_id": "c15-source",
+      "finding_id": "c15-finding",
+      "limitations_id": "c15-limitations"
+    },
+    {
+      "id": "c16",
+      "title_id": "c16-title",
+      "date_id": "c16-basis",
+      "units_id": "c16-basis",
+      "source_id": "c16-source",
+      "finding_id": "c16-finding",
+      "limitations_id": "c16-limitations"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex editorial and accessibility review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body><main><header><div class="eyebrow">MARKET INTELLIGENCE / REUTERS ONLY / MONDAY</div><button id="theme" aria-pressed="false">Dark mode</button><h1 id="report-title">US Earnings Command Centre<br><em>Export controls, liquidity & longer trading</em></h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a><a id="mih-auto-tag-2" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-3" data-mih-semantic="geo.taiwan" class="mih-colour-chip" style="--tag-text:#9D174D;--tag-bg:#FFF1F2;--tag-dark-text:#FDA4AF;--tag-dark-bg:#4C0519" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Taiwan%22">Taiwan</a><a id="mih-auto-tag-4" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-5" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-chip" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">Corporate earnings metrics</a></div><p>US Earnings Top Movers & Upcoming</p><p id="cutoff">7 December 2026, 08:00:19 SGT (UTC+08:00) · <time datetime="2026-12-07T08:00:19+08:00">2026-12-07T08:00:19+08:00</time></p><p class="small">Previous 48 hours · Forward to 9 Dec 08:00:19 SGT · Selective coverage</p></header><div class="hero"><h3>New: Taiwan cooperation, NSA proposals and longer trading</h3><div class="kpis"><div class="kpi"><div class="small">Scheduled daily US trading</div><strong>23 hours</strong><div class="small">7 Dec 10:00 SGT start · <a href="#src-exchange">Reuters</a></div></div><div class="kpi"><div class="small">NVDA Friday close</div><strong>−7.8%</strong><div class="small">Historical · 4 Dec · <a href="#src-market">Reuters</a></div></div><div class="kpi"><div class="small">TSMC stated investment</div><strong>$265bn</strong><div class="small">Not incremental · <a href="#src-tsm">Reuters</a></div></div><div class="kpi"><div class="small">Zankore facility (up to)</div><strong>$3.1bn</strong><div class="small">Reported undrawn · 4 Dec · <a href="#src-credit">Reuters</a></div></div></div><p id="main-takeaway"><strong>Monday’s first test is execution quality and regulatory clarity.</strong> No fresh quarterly comparison verified; Friday returns remain historical.</p></div><nav aria-label="Sections"><a href="#s1">01 · Earnings tone</a><a href="#s2">02 · Mega-cap movers</a><a href="#s3">03 · AI / semiconductors / technology</a><a href="#s4">04 · Consumer / industrials</a><a href="#s5">05 · Financials / credit</a><a href="#s6">06 · Healthcare / energy</a><a href="#s7">07 · Guidance watchlist</a><a href="#s8">08 · Earnings-to-macro</a><a href="#s9">09 · Three client talking points</a></nav><section id="s1"><h2>01 · Earnings tone</h2><div class="grid"><article id="c01" class="card" data-mih-card="true"><h3 id="c01-title">Friday remains the reference session</h3><p class="lead" id="c01-finding">No fresh quarterly earnings pair was verified.</p><p id="c01-limitations">The rolling window is 5 Dec 08:00:19 to 7 Dec 08:00:19 SGT. The latest regular session predates it. SentinelOne reported a <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="macro.corporate_earnings_metrics" class="mih-colour-term" style="--tag-text:#0369A1;--tag-bg:#F0F9FF;--tag-dark-text:#7DD3FC;--tag-dark-bg:#082F49" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Corporate%20earnings%20metrics%22">revenue</a> beat and raised annual revenue guidance; exact EPS and revenue comparisons and the release timestamp were not established from Reuters. Not a fresh weekend result.</p><div class="scroll"><table id="c01-table"><thead><tr><th scope="col">Company / period</th><th scope="col">EPS actual / consensus</th><th scope="col">Revenue actual / consensus</th><th scope="col">Guidance</th></tr></thead><tbody><tr><td>S / Q3</td><td>Unverified / unverified</td><td>Beat; amounts unverified</td><td>Raised</td></tr></tbody></table></div><div class="scroll"><table id="c01-extra"><thead><tr><th scope="col">Index</th><th scope="col">Close (points)</th></tr></thead><tbody><tr><td>Dow</td><td>50,760.79</td></tr><tr><td>S&amp;P 500</td><td>7,297.07</td></tr><tr><td>Nasdaq</td><td>24,186.78</td></tr></tbody></table></div><figure id="c01-chart" data-mih-visual="true"><figcaption id="c01-chart-title">4 December US regular session · price change (%)</figcaption><svg viewBox="0 0 390 146" role="img" aria-label="4 December US regular session · price change (%)"><line x1="227" x2="227" y1="2" y2="142" class="axis"/><text x="3" y="22" class="lab">Dow</text><rect x="194.51054852320675" y="8" width="32.48945147679325" height="19" rx="3" class="negative"/><text x="227" y="43" class="num" text-anchor="middle">-0.77 %</text><text x="3" y="68" class="lab">S&amp;P 500</text><rect x="164.9746835443038" y="54" width="62.0253164556962" height="19" rx="3" class="negative"/><text x="227" y="89" class="num" text-anchor="middle">-1.47 %</text><text x="3" y="114" class="lab">Nasdaq</text><rect x="127.0" y="100" width="100.0" height="19" rx="3" class="negative"/><text x="227" y="135" class="num" text-anchor="middle">-2.37 %</text></svg><p class="small" id="c01-chart-limitations">Previous regular close; no dividends.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c01-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">%</th></tr></thead><tbody><tr><td>Dow</td><td>-0.77</td></tr><tr><td>S&amp;P 500</td><td>-1.47</td></tr><tr><td>Nasdaq</td><td>-2.37</td></tr></tbody></table></div></details><p class="small" id="c01-chart-finding">All three indexes declined. Each bar is measured from zero.</p><p class="small" id="c01-chart-basis">4 Dec 2026 US close · price changes in % · <a id="c01-chart-source" href="https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-market">4 Dec US · regular session</a></p><p class="small" id="c01-basis">4 Dec 2026 US session · index points and reported earnings scope · <a id="c01-source" href="https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/">Reuters source</a></p></article></div></section><section id="s2"><h2>02 · Mega-cap movers</h2><div class="grid"><article id="c02" class="card" data-mih-card="true"><h3 id="c02-title">AI suppliers versus cybersecurity</h3><p class="lead" id="c02-finding">Friday showed pronounced divergence.</p><p id="c02-limitations">Selected listed shares, not an exhaustive ranking. Oracle and data-centre stocks faced renewed customer-demand worries. No Monday equity return verified at cutoff.</p><figure id="c02-chart" data-mih-visual="true"><figcaption id="c02-chart-title">4 Dec regular session · price change (%)</figcaption><svg viewBox="0 0 390 146" role="img" aria-label="4 Dec regular session · price change (%)"><line x1="227" x2="227" y1="2" y2="142" class="axis"/><text x="3" y="22" class="lab">S</text><rect x="227" y="8" width="100.0" height="19" rx="3" class="series"/><text x="227" y="43" class="num" text-anchor="middle">+20 %</text><text x="3" y="68" class="lab">NVDA</text><rect x="188.0" y="54" width="39.0" height="19" rx="3" class="negative"/><text x="227" y="89" class="num" text-anchor="middle">-7.8 %</text><text x="3" y="114" class="lab">ORCL</text><rect x="179.5" y="100" width="47.5" height="19" rx="3" class="negative"/><text x="227" y="135" class="num" text-anchor="middle">-9.5 %</text></svg><p class="small" id="c02-chart-limitations">Prior regular close; no dividends.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c02-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">%</th></tr></thead><tbody><tr><td>S</td><td>20</td></tr><tr><td>NVDA</td><td>-7.8</td></tr><tr><td>ORCL</td><td>-9.5</td></tr></tbody></table></div></details><p class="small" id="c02-chart-finding">SentinelOne rose while Nvidia and Oracle fell. Compare the labelled returns against zero.</p><p class="small" id="c02-chart-basis">4 Dec 2026 US close · share price changes in % · <a id="c02-chart-source" href="https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-market">4 Dec US · regular session</a> · <a href="#src-filing">4 Dec US · Nvidia filing</a></p><p class="small" id="c02-basis">4 Dec 2026 US session · regular-session share price changes in % · <a id="c02-source" href="https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/">Reuters source</a></p></article><article id="c03" class="card" data-mih-card="true"><h3 id="c03-title">A new trading session for Asia</h3><p class="lead" id="c03-finding">Participating US exchanges are scheduled to offer 23-hour trading sessions, five days a week.</p><p id="c03-limitations">Reuters reports the first expanded session is due at 10:00 SGT Monday. Thin initial volumes may make early prices less representative; watch spreads and regular-session confirmation. ICE, Nasdaq and Cboe have exposure to the shift. No actual opening volume or revenue impact is verified.</p><figure id="c03-chart" data-mih-visual="true"><figcaption id="c03-chart-title">Scheduled daily trading hours · previous versus new</figcaption><svg viewBox="0 0 390 100" role="img" aria-label="Scheduled daily trading hours · previous versus new"><line x1="157" x2="157" y1="2" y2="96" class="axis"/><text x="3" y="22" class="lab">Previous</text><rect x="157" y="8" width="121.73913043478261" height="19" rx="3" class="series"/><text x="157" y="43" class="num" text-anchor="middle">16 h</text><text x="3" y="68" class="lab">New</text><rect x="157" y="54" width="175.0" height="19" rx="3" class="series"/><text x="157" y="89" class="num" text-anchor="middle">23 h</text></svg><p class="small" id="c03-chart-limitations">Scheduled hours, not actual volume or revenue.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c03-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">h</th></tr></thead><tbody><tr><td>Previous</td><td>16</td></tr><tr><td>New</td><td>23</td></tr></tbody></table></div></details><p class="small" id="c03-chart-finding">Compare the prior 16-hour window with the participating venues’ scheduled 23 hours.</p><p class="small" id="c03-chart-basis">7 Dec 2026 SGT planned start · hours per trading day · <a id="c03-chart-source" href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/">Reuters source</a></p></figure><p class="small"><a href="#src-exchange">6 Dec 23:48 UTC / 7 Dec 07:48 SGT · trading expansion</a></p><p class="small" id="c03-basis">7 Dec 2026 SGT scheduled start · trading hours · <a id="c03-source" href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/">Reuters source</a></p></article></div></section><section id="s3"><h2>03 · AI / semiconductors / technology</h2><div class="grid"><article id="c04" class="card" data-mih-card="true"><h3 id="c04-title">Nvidia: export scrutiny crosses borders</h3><p class="lead" id="c04-finding"><a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="geo.taiwan" class="mih-colour-term" style="--tag-text:#9D174D;--tag-bg:#FFF1F2;--tag-dark-text:#FDA4AF;--tag-dark-bg:#4C0519" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Taiwan%22">Taiwan</a> says it is cooperating with US authorities.</p><p id="c04-limitations">Several matters have reached judicial investigation, with details undisclosed. Taiwan is studying broader export controls. Separately, US lawmakers seek more oversight of Nvidia and the Commerce Department. The US attorney general said investigators had no evidence of wrongdoing at that point. A 17 Dec US hearing for Commerce Secretary Lutnick is outside the 48-hour window.</p><div class="scroll"><table id="c04-table"><thead><tr><th scope="col">Development</th><th scope="col">Status</th></tr></thead><tbody><tr><td>Taiwan cooperation</td><td>Ministry statement</td></tr><tr><td>US export legislation</td><td>Proposal, not enacted</td></tr><tr><td>Nvidia wrongdoing</td><td>Not established</td></tr></tbody></table></div><p class="small"><a href="#src-export">6 Dec 23:25 UTC / 7 Dec 07:25 SGT · Taiwan cooperation</a> · <a href="#src-congress">6 Dec 22:26 UTC / 7 Dec 06:26 SGT · Congressional scrutiny</a></p><p class="small" id="c04-basis">7 Dec 2026 SGT source update · qualitative regulatory status · <a id="c04-source" href="https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/">Reuters source</a></p></article><article id="c05" class="card" data-mih-card="true"><h3 id="c05-title">Nvidia: filing is the financial checkpoint</h3><p class="lead" id="c05-finding">The quarterly disclosure delay remains unresolved in reviewed coverage.</p><p id="c05-limitations">Nvidia identified internal-control weaknesses and said historical reported results were not misstated by those weaknesses. It is reviewing some Taiwan shipments and intends to file during its five-day extension. Reuters reported a 3.5% decline in extended trading on 4 Dec. The move refers to Friday’s post-close session. No restatement established.</p><figure id="c05-diagram" data-mih-visual="true"><figcaption id="c05-diagram-title">Conditional monitoring framework (analysis)</figcaption><svg viewBox="0 0 340 240" role="img" aria-label="Conditional financial risk chain"><rect x="9" y="4" width="322" height="39" rx="7" class="node"/><text x="170" y="28" text-anchor="middle" class="lab">Control disclosures</text><path class="arrow" d="M170 43v18m-5 -5 5 5 5 -5"/><rect x="9" y="64" width="322" height="39" rx="7" class="node"/><text x="170" y="88" text-anchor="middle" class="lab">Shipment accounting</text><path class="arrow" d="M170 103v18m-5 -5 5 5 5 -5"/><rect x="9" y="124" width="322" height="39" rx="7" class="node"/><text x="170" y="148" text-anchor="middle" class="lab">Receivables / collections</text><path class="arrow" d="M170 163v18m-5 -5 5 5 5 -5"/><rect x="9" y="184" width="322" height="39" rx="7" class="node"/><text x="170" y="208" text-anchor="middle" class="lab">Operating cash flow</text></svg><p class="small" id="c05-diagram-limitations">Control disclosures → Shipment accounting → Receivables / collections → Operating cash flow</p><p class="small" id="c05-diagram-finding">Follow the arrows from control disclosures to operating cash flow as an analytical sequence.</p><p class="small" id="c05-diagram-basis">7 Dec 2026 SGT analysis of the 4 Dec filing coverage · qualitative · <a id="c05-diagram-source" href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-filing">4 Dec US · Nvidia filing</a></p><p class="small" id="c05-basis">4 Dec 2026 US filing coverage · extended-session share price movement in % · <a id="c05-source" href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/">Reuters source</a></p></article><article id="c06" class="card" data-mih-card="true"><h3 id="c06-title">Alphabet: proposed research restrictions</h3><p class="lead" id="c06-finding">Reuters sources say the NSA is considering controls on AI cryptography research.</p><p id="c06-limitations">Google and other AI labs reportedly paused sensitive research. The scope, legal form and enforcement remain uncertain; no final rule or earnings effect is established. Watch compliance spending, security product bookings and whether paused research resumes.</p><p class="small"><a href="#src-nsa">6 Dec US · NSA proposal, source-based reporting</a></p><p class="small" id="c06-basis">6 Dec 2026 US report · qualitative policy proposal · <a id="c06-source" href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Reuters source</a></p></article><article id="c07" class="card" data-mih-card="true"><h3 id="c07-title">TSMC: do not double count investment</h3><p class="lead" id="c07-finding">The company clarified that Arizona investment remains $265bn.</p><p id="c07-limitations">The $100bn was already included; the White House maintains $365bn. These are competing descriptions, not additive commitments. Monitor actual capital expenditure.</p><figure id="c07-chart" data-mih-visual="true"><figcaption id="c07-chart-title">Arizona investment statements · USD bn</figcaption><svg viewBox="0 0 390 100" role="img" aria-label="Arizona investment statements · USD bn"><line x1="157" x2="157" y1="2" y2="96" class="axis"/><text x="3" y="22" class="lab">TSMC</text><rect x="157" y="8" width="127.05479452054794" height="19" rx="3" class="series"/><text x="157" y="43" class="num" text-anchor="middle">265 bn</text><text x="3" y="68" class="lab">White House</text><rect x="157" y="54" width="175.0" height="19" rx="3" class="series"/><text x="157" y="89" class="num" text-anchor="middle">365 bn</text></svg><p class="small" id="c07-chart-limitations">5 Dec report; issuer vs government statement, not realised capex.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c07-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">bn</th></tr></thead><tbody><tr><td>TSMC</td><td>265</td></tr><tr><td>White House</td><td>365</td></tr></tbody></table></div></details><p class="small" id="c07-chart-finding">Compare the company’s $265bn description with the White House’s $365bn description.</p><p class="small" id="c07-chart-basis">5 Dec 2026 SGT source report · USD billions · <a id="c07-chart-source" href="https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/">Reuters source</a></p></figure><p class="small"><a href="#src-tsm">5 Dec · TSMC clarification</a></p><p class="small" id="c07-basis">5 Dec 2026 SGT source report · USD billions · <a id="c07-source" href="https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/">Reuters source</a></p></article></div></section><section id="s4"><h2>04 · Consumer / industrials</h2><div class="grid"><article id="c08" class="card" data-mih-card="true"><h3 id="c08-title">Consumer confidence improves, affordability still matters</h3><p class="lead" id="c08-finding">The preliminary December sentiment index beat expectations.</p><p id="c08-limitations">Friday background: survey sentiment is not retailer revenue. Monitor unit volumes and gross margins, not just nominal sales. No new eligible retailer or industrial EPS/revenue pair was verified.</p><figure id="c08-chart" data-mih-visual="true"><figcaption id="c08-chart-title">Consumer sentiment · index points</figcaption><svg viewBox="0 0 390 146" role="img" aria-label="Consumer sentiment · index points"><line x1="157" x2="157" y1="2" y2="142" class="axis"/><text x="3" y="22" class="lab">Nov final</text><rect x="157" y="8" width="161.80430879712748" height="19" rx="3" class="series"/><text x="157" y="43" class="num" text-anchor="middle">51.5 pts</text><text x="3" y="68" class="lab">Dec poll</text><rect x="157" y="54" width="166.51705565529622" height="19" rx="3" class="series"/><text x="157" y="89" class="num" text-anchor="middle">53 pts</text><text x="3" y="114" class="lab">Dec preliminary</text><rect x="157" y="100" width="175.0" height="19" rx="3" class="series"/><text x="157" y="135" class="num" text-anchor="middle">55.7 pts</text></svg><p class="small" id="c08-chart-limitations">4 Dec release, University of Michigan survey / Reuters poll.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c08-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">pts</th></tr></thead><tbody><tr><td>Nov final</td><td>51.5</td></tr><tr><td>Dec poll</td><td>53.0</td></tr><tr><td>Dec preliminary</td><td>55.7</td></tr></tbody></table></div></details><p class="small" id="c08-chart-finding">The December preliminary reading exceeded the Reuters poll and the November final figure.</p><p class="small" id="c08-chart-basis">4 Dec 2026 US release · sentiment index points · <a id="c08-chart-source" href="https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-consumer">4 Dec US · sentiment survey</a></p><p class="small" id="c08-basis">4 Dec 2026 US release · survey index points · <a id="c08-source" href="https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/">Reuters source</a></p></article></div></section><section id="s5"><h2>05 · Financials / credit</h2><div class="grid"><article id="c09" class="card" data-mih-card="true"><h3 id="c09-title">AI financing: approved credit is not cash</h3><p class="lead" id="c09-finding">The up-to-$3.1bn Zankore facility was reportedly undrawn.</p><p id="c09-limitations">4 Dec background: Reuters sources describe stalled syndication amid licensing questions from lenders including Citi. That does not establish default or loss. Watch licence approvals, loan drawdowns and customer deposits.</p><p class="small"><a href="#src-credit">4 Dec US · Reuters syndicated by Investing.com</a></p><p class="small" id="c09-basis">4 Dec 2026 US report · USD billions and reported drawdown status · <a id="c09-source" href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493">Reuters source</a></p></article><article id="c10" class="card" data-mih-card="true"><h3 id="c10-title">Crypto collateral: monitor liquidity</h3><p class="lead" id="c10-finding">Bitcoin was $41,399.77, down around 13.8%, on Saturday at 21:05 SGT.</p><p id="c10-limitations">Friday background: Trump Media reportedly paid $25m to meet a margin call. Its $450m bitcoin-backed facility includes a Coinbase affiliate contribution of $250m and a Blockchain.com affiliate contribution of $200m. No further call or realised loss verified. Bitcoin is collateral context, not a listed equity return.</p><figure id="c10-chart" data-mih-visual="true"><figcaption id="c10-chart-title">DJT facility contributions · USD m</figcaption><svg viewBox="0 0 390 100" role="img" aria-label="DJT facility contributions · USD m"><line x1="157" x2="157" y1="2" y2="96" class="axis"/><text x="3" y="22" class="lab">Coinbase affiliate</text><rect x="157" y="8" width="175.0" height="19" rx="3" class="series"/><text x="157" y="43" class="num" text-anchor="middle">250 m</text><text x="3" y="68" class="lab">Blockchain.com affiliate</text><rect x="157" y="54" width="140.0" height="19" rx="3" class="series"/><text x="157" y="89" class="num" text-anchor="middle">200 m</text></svg><p class="small" id="c10-chart-limitations">Facility amounts, not losses; 4 Dec Reuters report.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c10-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">m</th></tr></thead><tbody><tr><td>Coinbase affiliate</td><td>250</td></tr><tr><td>Blockchain.com affiliate</td><td>200</td></tr></tbody></table></div></details><p class="small" id="c10-chart-finding">Compare the two contributions to the $450m facility. They measure funding rather than losses.</p><p class="small" id="c10-chart-basis">4 Dec 2026 US report · USD millions · <a id="c10-chart-source" href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-btc">5 Dec 21:05 SGT observation · Reuters syndicated by Euronext</a> · <a href="#src-djt">4 Dec US, updated 5 Dec · margin call</a></p><p class="small" id="c10-basis">5 Dec 2026 SGT Bitcoin observation · USD per bitcoin and % change · <a id="c10-source" href="https://live.euronext.com/en/financial-news/bitcoin-down-138-41399">Reuters source</a></p></article></div></section><section id="s6"><h2>06 · Healthcare / energy</h2><div class="grid"><article id="c11" class="card" data-mih-card="true"><h3 id="c11-title">Healthcare / energy: no new earnings comparison</h3><p class="lead" id="c11-finding">Coverage gap, not a neutral sector call.</p><p id="c11-limitations">No fresh eligible Reuters company-level EPS/revenue comparison or verified Monday oil settlement was located. Monitor healthcare approval timelines and energy realised pricing, hedges and operating costs. No numerical claim is made.</p><p class="small"><a href="#src-week">4 Dec US · week ahead</a></p><p class="small" id="c11-basis">7 Dec 2026 SGT cutoff · qualitative coverage · <a id="c11-source" href="https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/">Reuters source</a></p></article></div></section><section id="s7"><h2>07 · Guidance watchlist</h2><div class="grid"><article id="c12" class="card" data-mih-card="true"><h3 id="c12-title">Next 48 hours · through 9 Dec 08:00:19 SGT</h3><p class="lead" id="c12-finding">First expanded trading session is the immediate timed catalyst.</p><p id="c12-limitations">No exact Reuters-confirmed quarterly earnings appointment within this window was located. Non-Reuters calendars were excluded. <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia</a> filing is an unscheduled watch; Broadcom is outside the strict window.</p><div class="scroll"><table id="c12-table"><thead><tr><th scope="col">SGT / US date</th><th scope="col">Event</th><th scope="col">Status</th></tr></thead><tbody><tr><td>7 Dec 10:00 SGT</td><td>Expanded exchange session</td><td>Scheduled per Reuters</td></tr><tr><td>Through 9 Dec 08:00:19 SGT</td><td>Nvidia filing / export disclosures</td><td>No exact appointment</td></tr><tr><td>9 Dec US</td><td>Broadcom results / Fed decision</td><td>Beyond window; exact times unverified</td></tr><tr><td>10 Dec US</td><td>US CPI / Nvidia House hearing</td><td>Beyond window</td></tr><tr><td>17 Dec US</td><td>Lutnick hearing</td><td>Beyond window</td></tr></tbody></table></div><p class="small"><a href="#src-exchange">6 Dec 23:48 UTC / 7 Dec 07:48 SGT · trading expansion</a> · <a href="#src-filing">4 Dec US · Nvidia filing</a> · <a href="#src-week">4 Dec US · week ahead</a> · <a href="#src-congress">6 Dec 22:26 UTC / 7 Dec 06:26 SGT · Congressional scrutiny</a></p><p class="small" id="c12-basis">7–9 Dec 2026 SGT watch window · public event dates and times · <a id="c12-source" href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/">Reuters source</a></p></article></div></section><section id="s8"><h2>08 · Earnings-to-macro</h2><div class="grid"><article id="c13" class="card" data-mih-card="true"><h3 id="c13-title">Employment downside changes the rate-path debate</h3><p class="lead" id="c13-finding">November payrolls missed the Reuters poll by 96,000 jobs.</p><p id="c13-limitations">Friday background: −6,000 minus +90,000 = −96,000. Reuters reports markets expected a quarter-point Fed hike on 9 Dec, but fewer subsequent increases. Higher borrowing costs and weaker demand can both hurt earnings. No fresh exact yield or FX quote verified.</p><figure id="c13-chart" data-mih-visual="true"><figcaption id="c13-chart-title">November payroll change · jobs</figcaption><svg viewBox="0 0 390 100" role="img" aria-label="November payroll change · jobs"><line x1="227" x2="227" y1="2" y2="96" class="axis"/><text x="3" y="22" class="lab">Actual</text><rect x="220.33333333333334" y="8" width="6.666666666666667" height="19" rx="3" class="negative"/><text x="227" y="43" class="num" text-anchor="middle">-6000 jobs</text><text x="3" y="68" class="lab">Reuters poll</text><rect x="227" y="54" width="100.0" height="19" rx="3" class="series"/><text x="227" y="89" class="num" text-anchor="middle">+90000 jobs</text></svg><p class="small" id="c13-chart-limitations">4 Dec release; actual versus forecast.</p><details><summary>Exact chart data</summary><div class="scroll"><table id="c13-chart-data"><thead><tr><th scope="col">Measure</th><th scope="col">jobs</th></tr></thead><tbody><tr><td>Actual</td><td>-6000</td></tr><tr><td>Reuters poll</td><td>90000</td></tr></tbody></table></div></details><p class="small" id="c13-chart-finding">The actual change was negative, while the Reuters poll expected growth.</p><p class="small" id="c13-chart-basis">4 Dec 2026 US release · number of nonfarm jobs · <a id="c13-chart-source" href="https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/">Reuters source</a></p></figure><p class="small"><a href="#src-jobs">4 Dec US · November employment</a> · <a href="#src-week">4 Dec US · week ahead</a></p><p class="small" id="c13-basis">4 Dec 2026 US release · nonfarm payroll change in jobs · <a id="c13-source" href="https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/">Reuters source</a></p></article></div></section><section id="s9"><h2>09 · Three client talking points</h2><div class="grid"><article id="c14" class="card" data-mih-card="true"><h3 id="c14-title">01 · Execution quality</h3><p class="lead" id="c14-finding">Longer trading hours do not guarantee deep liquidity.</p><p id="c14-limitations">Check spreads, actual volume and regular-session follow-through before interpreting early Asian prices.</p><p class="small"><a href="#src-exchange">6 Dec 23:48 UTC / 7 Dec 07:48 SGT · trading expansion</a></p><p class="small" id="c14-basis">7 Dec 2026 SGT analysis · qualitative execution conditions · <a id="c14-source" href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/">Reuters source</a></p></article><article id="c15" class="card" data-mih-card="true"><h3 id="c15-title">02 · Earnings quality</h3><p class="lead" id="c15-finding">Follow the cash and regulatory disclosures.</p><p id="c15-limitations">Watch Nvidia filing, revenue recognition, receivables and customer funding; avoid assuming an accounting loss before evidence.</p><p class="small"><a href="#src-filing">4 Dec US · Nvidia filing</a> · <a href="#src-export">6 Dec 23:25 UTC / 7 Dec 07:25 SGT · Taiwan cooperation</a> · <a href="#src-credit">4 Dec US · Reuters syndicated by Investing.com</a></p><p class="small" id="c15-basis">7 Dec 2026 SGT analysis · qualitative earnings-quality checks · <a id="c15-source" href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/">Reuters source</a></p></article><article id="c16" class="card" data-mih-card="true"><h3 id="c16-title">03 · Financing risk</h3><p class="lead" id="c16-finding">Separate collateral risk from borrower solvency.</p><p id="c16-limitations">Check loan terms, available cash, refinancing and duration separately. A margin call is a liquidity demand, not necessarily a credit loss.</p><p class="small"><a href="#src-djt">4 Dec US, updated 5 Dec · margin call</a> · <a href="#src-jobs">4 Dec US · November employment</a></p><p class="small" id="c16-basis">7 Dec 2026 SGT analysis · qualitative financing-risk checks · <a id="c16-source" href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/">Reuters source</a></p></article></div></section><footer><h2>Methods, coverage and source ledger</h2><p id="report-limitations"><strong>Reuters-only evidence.</strong> Market returns are historical regular-session returns unless stated. News dates and exact observations are separated; no fresh quotes or missing estimates were inferred. Syndicated Reuters is identified. No licensed photography reproduced. Archived edition with the original dated market observations. The Muted Retro design and V1.2 Merged semantic colours were checked for this release. Unmapped entities retain neutral styling.</p><div class="source" id="src-market"><strong>4 Dec US · regular session</strong><a href="https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/" id="ledger-src-market">https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/</a></div><div class="source" id="src-filing"><strong>4 Dec US · Nvidia filing</strong><a href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/" id="ledger-src-filing">https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/</a></div><div class="source" id="src-exchange"><strong>6 Dec 23:48 UTC / 7 Dec 07:48 SGT · trading expansion</strong><a href="https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/" id="ledger-src-exchange">https://www.reuters.com/business/us-stocks-step-toward-era-endless-trade-2026-12-06/</a></div><div class="source" id="src-export"><strong>6 Dec 23:25 UTC / 7 Dec 07:25 SGT · Taiwan cooperation</strong><a href="https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/" id="ledger-src-export">https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/</a></div><div class="source" id="src-congress"><strong>6 Dec 22:26 UTC / 7 Dec 06:26 SGT · Congressional scrutiny</strong><a href="https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/" id="ledger-src-congress">https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/</a></div><div class="source" id="src-nsa"><strong>6 Dec US · NSA proposal, source-based reporting</strong><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" id="ledger-src-nsa">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</a></div><div class="source" id="src-tsm"><strong>5 Dec · TSMC clarification</strong><a href="https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/" id="ledger-src-tsm">https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/</a></div><div class="source" id="src-consumer"><strong>4 Dec US · sentiment survey</strong><a href="https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/" id="ledger-src-consumer">https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/</a></div><div class="source" id="src-credit"><strong>4 Dec US · Reuters syndicated by Investing.com</strong><a href="https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493" id="ledger-src-credit">https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-5066493</a></div><div class="source" id="src-djt"><strong>4 Dec US, updated 5 Dec · margin call</strong><a href="https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/" id="ledger-src-djt">https://www.reuters.com/world/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-2026-12-04/</a></div><div class="source" id="src-btc"><strong>5 Dec 21:05 SGT observation · Reuters syndicated by Euronext</strong><a href="https://live.euronext.com/en/financial-news/bitcoin-down-138-41399" id="ledger-src-btc">https://live.euronext.com/en/financial-news/bitcoin-down-138-41399</a></div><div class="source" id="src-jobs"><strong>4 Dec US · November employment</strong><a href="https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/" id="ledger-src-jobs">https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/</a></div><div class="source" id="src-week"><strong>4 Dec US · week ahead</strong><a href="https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/" id="ledger-src-week">https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/</a></div></footer></main><script>const b=document.getElementById("theme");b.onclick=()=>{const d=document.documentElement;const on=d.dataset.theme!=="dark";d.dataset.theme=on?"dark":"light";b.setAttribute("aria-pressed",String(on));b.textContent=on?"Light mode":"Dark mode"};</script></body></html>
