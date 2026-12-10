@@ -13,6 +13,8 @@ from archive_navigation import (
 )
 import bond_intel
 import read_ups
+import original_reports
+import top30_originals
 
 BASE='https://notwins.github.io/market-intelligence-content/'
 HUB='https://notwins.github.io/market-intelligence-hub/'
@@ -29,8 +31,20 @@ def preserve(repo,before,after):
     for p in {'scripts/publication_colour_v2.py','site/publication-colour-v2.css','site/data/publication-colour-catalogue-v2.json','site/data/publication-colour-policy-v2.json'}:
         if p in old:require(new.get(p)==old[p],'Published v2 renderer/standard is frozen; introduce a new version: '+p)
     for p,h in old.items():
-        if p.startswith(('baseline/','site/research/','site/data/research-records/','site/data/read-up-records/','site/data/hourly-archive/')) or p=='site/data/research-register.json':
+        if p.startswith(('baseline/','site/research/','site/original-reports/','site/top30-earnings-quality/articles/','site/data/research-records/','site/data/read-up-records/','site/data/hourly-archive/')) or p=='site/data/research-register.json':
             require(new.get(p)==h,'Immutable publication changed: '+p)
+    original_manifest='site/'+original_reports.MANIFEST
+    if original_manifest in old:
+        require(original_manifest in new,'Original report manifest removed')
+        original_reports.preserve_manifest(
+            json.loads(subprocess.check_output(['git','show',before+':'+original_manifest],cwd=repo)),
+            json.loads(subprocess.check_output(['git','show',after+':'+original_manifest],cwd=repo)))
+    top30_manifest='site/'+top30_originals.MANIFEST
+    if top30_manifest in old:
+        require(top30_manifest in new,'Top 30 article manifest removed')
+        top30_originals.preserve_manifest(
+            json.loads(subprocess.check_output(['git','show',before+':'+top30_manifest],cwd=repo)),
+            json.loads(subprocess.check_output(['git','show',after+':'+top30_manifest],cwd=repo)))
     path='site/data/hourly-news.json'
     if path in old:
         a=json.loads(subprocess.check_output(['git','show',before+':'+path],cwd=repo))
@@ -49,6 +63,8 @@ def preserve(repo,before,after):
 
 def validate_site(site):
     site=Path(site);feed=compile_feed(site)
+    original_reports.validate_site(site)
+    top30_originals.validate_site(site)
     validate_daily_desk_feed(read(site/'data/daily-desk.json'))
     read_ups.collect(site)
     bond_intel.validate_site(site)
@@ -90,9 +106,27 @@ def search(feed,news,site):
     rows=[]
     def add(key,kind,title,text,href,date,tags,reading=None):
         rows.append(dict(id='content-'+key,kind=kind,title=title,text=text,href=href,date=date,source=None,status='Verified dated public content',tags=tags,location={'label':'Research Explained' if kind=='Research edition' else 'V4 → Hourly news','href':href,'exact':kind=='Research edition'},source_access='public',reading=reading or []))
+    originals=original_reports.validate_site(site)['records']
+    original_daily={r['date'] for r in originals if r['channel']=='earnings' and r['edition_type']=='daily'}
     for r in feed['records']:
+        if re.fullmatch(r'us-earnings-full-\d{4}-\d{2}-\d{2}(?:-r[1-9][0-9]*)?',r['id']) and r['cutoff_sgt'][:10] in original_daily:
+            continue
         parser=Text();parser.feed((site/r['full_report_url']).read_text(encoding='utf-8'))
         add(r['id'],'Research edition',r['title'],r['summary']+' '+' '.join(parser.parts),BASE+r['full_report_url'],r['cutoff_sgt'],[feed['tags'][t]['label'] for t in r['tags']])
+    for r in originals:
+        parser=Text();parser.feed((site/r['full_report_url']).read_text(encoding='utf-8'))
+        add(r['id'],'Original research edition',r['title'],' '.join(parser.parts),BASE+r['full_report_url'],r['cutoff_sgt'] or r['date'],['US earnings',r['edition_type'].title(),'Original HTML'])
+        rows[-1]['status']='Original dated HTML; historical facts and design preserved'
+        rows[-1]['location']['label']='US Earnings Command Centre'
+        rows[-1]['location']['exact']=True
+    for article in top30_originals.validate_site(site)['articles']:
+        relative=top30_originals.PREFIX+article['path']
+        parser=Text();parser.feed((site/relative).read_text(encoding='utf-8'))
+        add('top30-'+article['id'],'Earnings quality article',article['title'],' '.join(parser.parts),
+            BASE+relative,article['date']+'T'+article['time']+'+08:00',['Top 30','Earnings quality','Original HTML'])
+        rows[-1]['status']='Original dated HTML; historical facts and design preserved'
+        rows[-1]['location']['label']='Top 30 earnings quality archive'
+        rows[-1]['location']['exact']=True
     # Search history includes earlier versions; runtime merges it with the legacy catalogue.
     for e in news['editions']:
         for s in e['stories']:
@@ -120,7 +154,11 @@ def build(output,repo=ROOT):
     revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip()
     (output/'data/delivery.json').write_bytes(canonical({'schema_version':1,'source_revision':revision,'research_revision':feed['revision'],'hourly_cutoff':news['editions'][0]['cutoff'] if news['editions'] else None}))
     subprocess.run(['node',str(repo/'scripts/render_content_index.cjs'),str(output)],check=True)
-    pages = sorted(output.rglob('*.html'))
+    originals=original_reports.validate_site(output)
+    original_paths={output/r['full_report_url'] for r in originals['records']}
+    top30=top30_originals.validate_site(output)
+    original_paths.update(output/top30_originals.PREFIX/a['path'] for a in top30['articles'])
+    pages = sorted(p for p in output.rglob('*.html') if p not in original_paths)
     nvda_original = output/'research'/NVDA_TECHNICAL_EDITION/'index.html'
     nvda_layman_available = (output/'research'/NVDA_LAYMAN_EDITION/'index.html').is_file()
     usd_original = output/'research'/USD_STORIES_EDITION/'index.html'
@@ -140,7 +178,8 @@ def build(output,repo=ROOT):
         require(restore(page.read_bytes()) == original, 'Archive navigation changed content: '+str(page.relative_to(output)))
     verify_staged(output, source_site=site, archive_navigation=True)
     return {'result':'passed','reports':len(feed['records']),'hourly_editions':len(news['editions']),
-            'source_revision':revision,'archive_navigation_pages':len(pages)}
+            'source_revision':revision,'archive_navigation_pages':len(pages),'original_reports':len(originals['records']),
+            'top30_articles':len(top30['articles'])}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--before');p.add_argument('--head');a=p.parse_args()

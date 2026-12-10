@@ -32,6 +32,48 @@ After release, verify the live Daily Desk modal and the complete HTML report on 
 ## Reuters
 Use import_hourly_news.py with reviewed public-only input outside the repository. The frozen baseline preserves existing public history and version identities. Existing hourly archives and all older full reports remain at their ORIGINAL Hub URLs; no old research files are moved here. Do not rearchive baseline editions. New editions require hashed source identity and no private conversation URL.
 
+## Original prepared HTML archive
+
+The user-authorized original-document lane preserves already prepared HTML exactly,
+including historical daily, weekly and compilation editions. It is distinct from
+authoring a new V3 report: it does not reformat the article, add colour enrichment,
+inject navigation, or claim that historical facts were researched again.
+
+Use `scripts/original_reports.py --private-input <reviewed-private-input.json>`.
+Each private input document contains its exact source file, the public record and
+a hash-bound review of source identity, completeness, public boundaries, rights,
+source links, self-contained assets and executable controls. Keep source-file IDs,
+locations, reviewer identity and review notes outside Git. The public record stores
+only the review hash and verification time alongside the original's date, title,
+exact byte count, SHA-256 and destination. Unknown cutoffs remain null; known times
+retain their supplied precision.
+
+Owned paths are `site/original-reports/<original-id>/index.html` and
+`site/data/original-reports.json`. The importer and release gate reject private
+links, remote active assets, unmanifested dependencies, unsafe executable behavior,
+invalid dates, changed bytes and unregistered files. The release checks verify these
+files byte for byte, including after serving. Original archive records and files
+are append-only; another prepared correction uses a new explicit revision.
+
+The Hub archive prefers an original for the matching channel, date and edition
+type. Daily and weekly editions on the same date remain separate. Earlier V3 URLs
+and records continue to resolve unchanged. Search prefers the original daily
+article where both versions exist. This is a controlled change to the displayed
+archive destination, not a rewrite of immutable historical research files.
+
+Run the normal complete content release suite before publication. Additionally
+check the actual article popup, its controls, direct link and narrow mobile layout.
+Do not describe a prompt update, repository commit, or successful build as a live
+publication until the deployed manifest and exact HTML bytes have been verified.
+
+The same independent-content ownership applies to the existing Top 30 earnings
+quality articles: their original catalogue and exact HTML are stored under
+`site/top30-earnings-quality/`. `scripts/top30_originals.py` validates their original
+dated minute identities, titles, source counts, hashes, public boundaries and full
+file inventory. The release retains all existing articles, skips navigation
+injection, and verifies the catalogue and served HTML byte for byte. The Hub owns
+only the calendar/list interface and reads these fixed content-site destinations.
+
 ## Owned paths and rollback
 Research: site/research/<dated-id>/* plus site/data/research-records/<dated-id>.json.
 News: site/data/hourly-news.json plus new site/data/hourly-archive/*.json.

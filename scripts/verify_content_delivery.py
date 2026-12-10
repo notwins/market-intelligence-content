@@ -5,12 +5,18 @@ from research_feed import ROOT,compile_feed,read
 from content_release import search
 from archive_navigation import decorate
 import read_ups
+import original_reports
+import top30_originals
 
 def verify(base,attempts=12):
     expected=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     feed=compile_feed(ROOT/'site');news=read(ROOT/'site/data/hourly-news.json')
     targets={'data/research-feed.json':feed,'data/hourly-news.json':news,'data/site-search.json':search(feed,news,ROOT/'site')}
     targets['data/reuters-read-ups.json']=read_ups.collect(ROOT/'site')
+    if (ROOT/'site'/original_reports.MANIFEST).exists():
+        targets[original_reports.MANIFEST]=original_reports.validate_site(ROOT/'site')
+    if (ROOT/'site'/top30_originals.MANIFEST).exists():
+        targets[top30_originals.MANIFEST]=top30_originals.validate_site(ROOT/'site')
     last=None
     for attempt in range(attempts):
         try:

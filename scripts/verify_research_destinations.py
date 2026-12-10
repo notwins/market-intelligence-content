@@ -5,6 +5,8 @@ from urllib.parse import urlsplit
 from urllib.request import urlopen
 from research_feed import ROOT,collect,require,digest
 from archive_navigation import restore
+import original_reports
+import top30_originals
 
 def verify(site,base_url,archive_navigation=False):
     u=urlsplit(base_url)
@@ -24,6 +26,24 @@ def verify(site,base_url,archive_navigation=False):
                 if name.endswith('.html'):require(response.headers.get_content_type()=='text/html','HTML destination is not HTML')
                 if name.endswith('.pdf'):require(response.headers.get_content_type()=='application/pdf','PDF destination is not PDF')
             checks.append(relative)
+    for record in original_reports.validate_site(site)['records']:
+        relative=record['full_report_url'];url=base_url.rstrip('/')+'/'+relative
+        with urlopen(url,timeout=25) as response:
+            require(response.status==200 and response.url==url,'Original destination redirected or unavailable')
+            body=response.read()
+            require(len(body)==record['bytes'] and digest(body)==record['full_report_sha256'],
+                    'Served original HTML differs from the exact accepted bytes: '+relative)
+            require(response.headers.get_content_type()=='text/html','Original destination is not HTML')
+        checks.append(relative)
+    for article in top30_originals.validate_site(site)['articles']:
+        relative=top30_originals.PREFIX+article['path'];url=base_url.rstrip('/')+'/'+relative
+        with urlopen(url,timeout=25) as response:
+            require(response.status==200 and response.url==url,'Top 30 destination redirected or unavailable')
+            body=response.read()
+            require(len(body)==article['bytes'] and digest(body)==article['sha256'],
+                    'Served Top 30 HTML differs from the exact accepted bytes: '+relative)
+            require(response.headers.get_content_type()=='text/html','Top 30 destination is not HTML')
+        checks.append(relative)
     return {'result':'passed','base_url':base_url,'verified_files':checks}
 
 def verify_staged(site, *, source_site=None, archive_navigation=False):
