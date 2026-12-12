@@ -2,23 +2,334 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-11",
-      "cutoff": "2026-12-11T09:32:14.072+08:00",
+      "date": "2026-12-12",
+      "cutoff": "2026-12-12T17:09:13.364+08:00",
       "reports": {
         "news": {
-          "summary": "US equities sold off across the market. The S&P 500 fell 2.9% to 7,046.57 and nearly 95% of its constituents declined. Tokyo’s Nikkei 225 was also lower in early Friday trading.",
-          "coverage": "US values are December 10 New York cash closes. Tokyo is an intraday observation from a completed five-minute bar before the 09:32 SGT cutoff.",
+          "summary": "The Nasdaq gained 1.09% at Friday’s New York close. The S&P 500 recovered 19.60 points after losing 211.50 on Thursday, while the Dow fell again.",
+          "coverage": "Regular-session index closes are dated December 11 in New York. Daily changes use the previous regular close. Weekly returns cover a different interval.",
+          "happened": [
+            "The S&P 500 closed at 7,066.17, the Nasdaq Composite at 23,587.96 and the Dow at 48,993.88. The regular US session ended at 05:00 Saturday in Singapore.",
+            "Reuters reported a 4.2% gain for the Philadelphia semiconductor index after a 4.7% fall the previous session. Five of the eleven S&P 500 sectors still finished lower."
+          ],
+          "key_points": [
+            "The Nasdaq gained 253.62 points and the Dow lost 154.71. Friday’s rebound left the S&P 500 down about 3.2% for the week.",
+            "The three closing moves show where the recovery was concentrated. The Dow’s decline and the uneven sector performance temper the signal from the Nasdaq."
+          ],
+          "watch": [
+            "At the next US close, compare semiconductor performance with the number of S&P sectors advancing. Broader participation would distinguish a wider recovery from another technology-led session."
+          ],
+          "sources": [
+            {
+              "title": "Associated Press · Friday index closes and weekly changes",
+              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+            },
+            {
+              "title": "Reuters via StreetInsider · December 11 US closing market report",
+              "url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html"
+            },
+            {
+              "title": "Yahoo Finance · S&P 500 dated closing observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796601600&period2=1797033600&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Nasdaq Composite dated closing observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1796601600&period2=1797033600&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Dow dated closing observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796601600&period2=1797033600&interval=1d"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "S&P 500 close",
+                "value": "7,066.17 points",
+                "as_of": "2026-12-11",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796601600&period2=1797033600&interval=1d"
+              },
+              {
+                "label": "Nasdaq Composite change",
+                "value": "+1.09%",
+                "as_of": "2026-12-11",
+                "source_url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Friday US index moves",
+                "units": "% change from prior close",
+                "as_of": "2026-12-11",
+                "source_url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html",
+                "points": [
+                  {
+                    "label": "Dow",
+                    "value": -0.31
+                  },
+                  {
+                    "label": "S&P 500",
+                    "value": 0.28
+                  },
+                  {
+                    "label": "Nasdaq",
+                    "value": 1.09
+                  }
+                ],
+                "note": "Friday versus Thursday regular-session closes. Each bar shows the return on its own index."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "The US 10-year Treasury par yield fell five basis points to 4.88% on Friday. All four benchmark maturities shown here moved lower.",
+          "coverage": "The curve uses US Treasury indicative par yields. The December 11 corporate spread observation was unavailable at the cutoff. The two spread series shown are the preceding observations.",
+          "happened": [
+            "Treasury’s December 11 curve put the two-year at 4.74%, the five-year at 4.73%, the ten-year at 4.88% and the thirty-year at 5.26%.",
+            "Against December 10, the two- and thirty-year yields each fell four basis points. The five- and ten-year yields each fell five."
+          ],
+          "key_points": [
+            "The ten-year yield exceeded the two-year yield by 14 basis points, down from 15 the day before.",
+            "The latest verified ICE BofA spreads were still dated December 10: 376 basis points for US high yield and 97 for investment grade. Those observations preceded Friday’s Treasury move."
+          ],
+          "watch": [
+            "Check the next dated corporate spread release for whether credit risk premiums widened or narrowed alongside Friday’s Treasury rally."
+          ],
+          "sources": [
+            {
+              "title": "US Treasury · December 2026 daily par yield curves",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "ICE BofA via FRED · US high-yield option-adjusted spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US corporate option-adjusted spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "10-year par yield",
+                "value": "4.88%",
+                "as_of": "2026-12-11",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "10-year less 2-year",
+                "value": "14 bp",
+                "as_of": "2026-12-11",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "US high-yield spread",
+                "value": "376 bp",
+                "as_of": "2026-12-10",
+                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+              }
+            ],
+            "charts": [
+              {
+                "title": "US Treasury par curve",
+                "units": "yield (%)",
+                "as_of": "2026-12-11",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "2 years",
+                    "value": 4.74
+                  },
+                  {
+                    "label": "5 years",
+                    "value": 4.73
+                  },
+                  {
+                    "label": "10 years",
+                    "value": 4.88
+                  },
+                  {
+                    "label": "30 years",
+                    "value": 5.26
+                  }
+                ],
+                "note": "US December 11 observations. Distances between tenor labels are categorical."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "RH closed 22.61% lower in its first full US session after reporting. Two post-close filings followed: AMREP reported higher quarterly earnings, and Parks! America disclosed a decline in quarterly revenue.",
+          "coverage": "The RH figures are unadjusted US closing prices. The price move is subsequent trading in an earlier result. AMREP and Parks! America are new filings received within this edition’s Singapore window.",
+          "happened": [
+            "RH finished Friday at US$64.46, down from US$83.29 on Thursday. Its corrected fiscal-year adjusted EBITDA margin guidance had already been released during the December 11 Singapore edition.",
+            "The SEC accepted AMREP’s 10-Q at 05:30 SGT. Fiscal second-quarter revenue rose to US$10.483 million from US$9.398 million. Net income rose to US$1.366 million from US$1.200 million.",
+            "The SEC accepted Parks! America’s earnings filing at 05:10 SGT. Sales for the quarter ended September 27 fell to US$2.72 million from US$3.22 million a year earlier."
+          ],
+          "key_points": [
+            "AMREP’s diluted EPS rose to US$0.25 from US$0.22 for the quarter ended October 31. On a six-month basis, diluted EPS fell to US$0.30 from US$1.09.",
+            "Parks! America’s full-year revenue reached US$10.61 million versus US$10.47 million a year earlier. The fourth-quarter decline alone gives an incomplete picture of the year."
+          ],
+          "watch": [
+            "Compare AMREP’s subsequent land and home sales with both the quarter and the six-month period. For RH, compare its next reported margin with the corrected guidance range."
+          ],
+          "sources": [
+            {
+              "title": "Yahoo Finance · RH daily closing prices",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/RH?period1=1796601600&period2=1797033600&interval=1d"
+            },
+            {
+              "title": "RH · SEC amendment to fiscal 2026 margin outlook",
+              "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-20261210x8ka.htm"
+            },
+            {
+              "title": "AMREP · fiscal second-quarter Form 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm"
+            },
+            {
+              "title": "AMREP · fiscal second-quarter results furnished to the SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm"
+            },
+            {
+              "title": "SEC · AMREP filing acceptance times",
+              "url": "https://data.sec.gov/submissions/CIK0000006207.json"
+            },
+            {
+              "title": "Parks! America · fiscal 2026 results furnished to the SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm"
+            },
+            {
+              "title": "SEC · Parks! America filing acceptance times",
+              "url": "https://data.sec.gov/submissions/CIK0001297937.json"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "RH share price",
+                "value": "US$64.46",
+                "as_of": "2026-12-11",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RH?period1=1796601600&period2=1797033600&interval=1d"
+              },
+              {
+                "label": "AMREP quarterly diluted EPS",
+                "value": "US$0.25",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm"
+              },
+              {
+                "label": "Parks! America quarterly revenue",
+                "value": "US$2.72 million",
+                "as_of": "2026-09-27",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "AMREP quarterly revenue",
+                "units": "US$ million",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
+                "points": [
+                  {
+                    "label": "FY26 Q2",
+                    "value": 9.398
+                  },
+                  {
+                    "label": "FY27 Q2",
+                    "value": 10.483
+                  }
+                ],
+                "note": "Comparable quarters ended October 31, 2025 and October 31, 2026. Figures are in millions of US dollars."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "The US Senate voted 82–14 to approve the House funding measure. It would fund most agencies through March 19, 2027, with full-year appropriations for military construction, Veterans Affairs and the legislative branch.",
+          "coverage": "Coverage confirms congressional passage. A presidential signature or public-law number had not been verified in the records checked by 17:09 SGT.",
+          "happened": [
+            "The Senate agreed to the House amendment to H.R. 1520 at 20:41 Washington time on December 11, or 09:41 on December 12 in Singapore.",
+            "The Senate’s legislative tracker identifies two full-year appropriations areas. AP reported that the measure was sent to the president for signature."
+          ],
+          "key_points": [
+            "March 19 is the proposed deadline for agencies covered by the temporary funding provision. The full-year appropriations have a different horizon.",
+            "The recorded 82–14 tally was the vote on concurrence. Earlier procedural votes had different totals."
+          ],
+          "watch": [
+            "Check the presidential signing record and enacted text before treating March 19 as a statutory funding deadline."
+          ],
+          "sources": [
+            {
+              "title": "US Senate · roll-call vote 305 on H.R. 1520",
+              "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+            },
+            {
+              "title": "US Senate · FY2027 funding measure and covered appropriations",
+              "url": "https://www.senate.gov/legislative/active_leg_page.htm?sfnsn=mo"
+            },
+            {
+              "title": "Associated Press · funding measure sent for presidential signature",
+              "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Senators voting yea",
+                "value": "82",
+                "as_of": "2026-12-12T09:41:00+08:00",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+              },
+              {
+                "label": "Senators voting nay",
+                "value": "14",
+                "as_of": "2026-12-12T09:41:00+08:00",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Senate vote on concurrence",
+                "units": "senators",
+                "as_of": "2026-12-12T09:41:00+08:00",
+                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
+                "points": [
+                  {
+                    "label": "Yea",
+                    "value": 82
+                  },
+                  {
+                    "label": "Nay",
+                    "value": 14
+                  }
+                ],
+                "note": "Votes cast on the House amendment. The tally excludes senators who did not vote."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "cutoff": "2026-12-11T23:59:59.999999+08:00",
+      "reports": {
+        "news": {
+          "summary": "The S&P 500 fell 2.9% at the US close early in the Singapore day. Tokyo’s Nikkei 225 then finished Friday at 57,564.61, down 3.76% from 59,814.04.",
+          "coverage": "Full-day update of the 09:32 SGT edition. Tokyo now uses its closing observation. The next US cash close belongs to December 12 Singapore time.",
           "happened": [
             "At the 05:00 SGT cash close, the Dow had lost 1,586.58 points to 49,148.59. The Nasdaq Composite had lost 729.04 points to 23,334.34.",
             "The S&P 500 gave up 211.50 points in one session. That followed a gain of less than one point in the preceding session.",
-            "The Nikkei 225’s 09:15–09:20 SGT five-minute bar ended near 57,904. It had traded near 59,830 in the final five-minute bar of the previous Tokyo session."
+            "Tokyo’s Nikkei 225 closed at 57,564.61, down 2,249.43 points. It finished below the early-session level near 57,904 cited in the morning update."
           ],
           "key_points": [
             "The decline extended well beyond technology. AP’s closing tally put almost nineteen out of every twenty S&P 500 stocks lower.",
-            "Thursday’s US CPI release was already public before midnight Singapore time. Its figures are covered in the December 10 edition."
+            "The S&P loss belongs to Thursday’s New York close. Tokyo’s loss belongs to Friday’s local close. Both fell inside the December 11 Singapore calendar day."
           ],
           "watch": [
-            "At the Tokyo close, compare the index with the early-session reading. In the next US session, watch whether breadth improves alongside the headline indexes."
+            "Compare breadth in the next completed US session with Thursday’s broad selloff."
           ],
           "sources": [
             {
@@ -40,6 +351,10 @@
             {
               "title": "Yahoo Finance · Nikkei 225 five-minute observations",
               "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796860800&period2=1796952600&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Nikkei 225 dated closing observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796601600&period2=1797033600&interval=1d"
             }
           ],
           "dashboard": {
@@ -55,6 +370,12 @@
                 "value": "1,586.58 points",
                 "as_of": "2026-12-10",
                 "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796601600&period2=1796947200&interval=1d"
+              },
+              {
+                "label": "Nikkei 225 close",
+                "value": "57,564.61 points",
+                "as_of": "2026-12-11",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796601600&period2=1797033600&interval=1d"
               }
             ],
             "charts": [
@@ -83,18 +404,18 @@
           }
         },
         "bonds": {
-          "summary": "A US$22 billion reopening of the 30-year Treasury bond cleared at 5.300% with a 2.57 bid-to-cover ratio. The benchmark 10-year yield finished at 4.93%, up one basis point.",
-          "coverage": "The auction high yield, daily Treasury benchmark yields and option-adjusted credit spreads measure different things. A December 10 corporate spread observation was unavailable in the checked extracts.",
+          "summary": "A US$22 billion reopening of the 30-year Treasury bond cleared at 5.300% with a 2.57 bid-to-cover ratio. The benchmark 10-year yield finished at 4.93%, up one basis point. December 10 US high-yield spreads widened eleven basis points to 376.",
+          "coverage": "Full-day update of the 09:32 SGT edition. FRED published the December 10 spread observations at 22:05 and 22:09 SGT on December 11. Treasury par yields and corporate option-adjusted spreads measure different risks.",
           "happened": [
             "Competitive bidding for the November 2056 bond closed at 02:00 SGT. Its 29-year, 11-month remaining term identifies this as a reopening.",
             "The December 10 US par curve showed 4.78% at both two and five years, 4.93% at ten years and 5.30% at thirty years."
           ],
           "key_points": [
             "The gap between ten- and two-year yields widened one basis point to 15 basis points. The thirty-year benchmark slipped one basis point.",
-            "The latest verified ICE BofA spreads were dated December 9. US high yield widened from 360 to 365 basis points, while investment grade held at 95."
+            "FRED’s evening Singapore update showed the US high-yield option-adjusted spread widening from 365 to 376 basis points. The investment-grade spread widened from 95 to 97 basis points."
           ],
           "watch": [
-            "Compare the next dated corporate spread observations with these December 9 levels before drawing conclusions about credit’s response to the equity selloff."
+            "Compare the next Treasury close and the next dated ICE credit observation separately. They follow different publication schedules."
           ],
           "sources": [
             {
@@ -116,6 +437,14 @@
             {
               "title": "ICE BofA via FRED · US corporate option-adjusted spread",
               "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2026-12-01&coed=2026-12-10"
+            },
+            {
+              "title": "ICE BofA via FRED · high-yield spread update",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · investment-grade spread update",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
             }
           ],
           "dashboard": {
@@ -134,9 +463,9 @@
               },
               {
                 "label": "US high-yield spread",
-                "value": "365 bp",
-                "as_of": "2026-12-09",
-                "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-12-01&coed=2026-12-10"
+                "value": "376 bp",
+                "as_of": "2026-12-10",
+                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
               }
             ],
             "charts": [
@@ -170,14 +499,16 @@
         },
         "earnings": {
           "summary": "Costco’s quarterly net sales rose 12.7% and diluted earnings reached US$5.66 per share. RH grew revenue 2.9% but recorded a US$8 million net loss.",
-          "coverage": "Figures come from issuer releases filed after the December 10 US close. RH’s adjusted EBITDA and management’s forward guidance are separately identified.",
+          "coverage": "Full-day update of the 09:32 SGT edition. The evening amendment corrects management’s annual guidance. The quarterly figures in the morning filings still stand.",
           "happened": [
             "Costco filed at 05:20 SGT. For the twelve weeks ended November 22, net sales were US$74.36 billion and net income was US$2.514 billion, versus US$65.98 billion and US$2.001 billion a year earlier.",
-            "RH filed its shareholder letter at 05:21 SGT. Fiscal third-quarter revenue was US$909 million. Adjusted EBITDA was US$115 million and its adjusted EBITDA margin was 12.7%."
+            "RH filed its shareholder letter at 05:21 SGT. Fiscal third-quarter revenue was US$909 million. Adjusted EBITDA was US$115 million and its adjusted EBITDA margin was 12.7%.",
+            "RH amended its guidance at 19:04 SGT. The fiscal 2026 adjusted EBITDA margin range is 12.7%–13.0%. The earlier upper bound of 13.2% was a calculation error."
           ],
           "key_points": [
             "Costco’s comparable sales rose 11.0% as reported and 7.7% excluding gasoline prices and foreign exchange. Tax benefits and tariff refunds also helped reported EPS.",
-            "RH’s revenue growth fell short of its prior 5.5% guidance midpoint. Management now expects 2.7%–3.2% revenue growth for fiscal 2026."
+            "RH’s revenue growth fell short of its prior 5.5% guidance midpoint. Management now expects 2.7%–3.2% revenue growth for fiscal 2026.",
+            "RH said the correction left its fourth-quarter outlook and the other parts of its fiscal-year outlook intact."
           ],
           "watch": [
             "Compare Costco’s next underlying comparable-sales figure with 7.7%. For RH, track reported profit alongside the adjusted margin as the company updates its outlook."
@@ -198,6 +529,10 @@
             {
               "title": "SEC · RH acceptance dates",
               "url": "https://data.sec.gov/submissions/CIK0001528849.json"
+            },
+            {
+              "title": "RH · SEC correction to the fiscal 2026 margin outlook",
+              "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-20261210x8ka.htm"
             }
           ],
           "dashboard": {
@@ -237,18 +572,21 @@
           }
         },
         "economy": {
-          "summary": "US federal outlays exceeded receipts by US$182.58 billion in November. Separately, the Fed’s weekly balance sheet showed US$6.743 trillion in total assets as of December 9.",
-          "coverage": "The Treasury figures are monthly federal cash flows through November 30. The Fed release measures balance-sheet stocks through December 9. Both releases entered this Singapore morning’s window.",
+          "summary": "US federal outlays exceeded receipts by US$182.58 billion in November. Separately, the Fed’s weekly balance sheet showed US$6.743 trillion in total assets as of December 9. The UK’s initial October estimate showed flat monthly GDP and 0.6% growth in the three months to October.",
+          "coverage": "Full-day update of the 09:32 SGT edition. US figures refer to November federal cash flows and December 9 Fed assets. UK figures are the initial December 11 GDP vintage. ONS flagged construction revisions for the subsequent national accounts release.",
           "happened": [
             "The Treasury’s November statement, scheduled for 03:00 SGT, recorded US$357.10 billion of receipts and US$539.68 billion of outlays. November’s deficit a year earlier was US$173.28 billion.",
-            "The Federal Reserve’s Thursday H.4.1 release put total assets at US$6,743.107 billion on Wednesday, up US$5.334 billion over the week. Reserve balances averaged US$2,992.295 billion in the week ended December 9."
+            "The Federal Reserve’s Thursday H.4.1 release put total assets at US$6,743.107 billion on Wednesday, up US$5.334 billion over the week. Reserve balances averaged US$2,992.295 billion in the week ended December 9.",
+            "At 15:00 SGT the UK Office for National Statistics reported no monthly GDP growth in October, after 0.2% growth in September. Output rose 0.6% in the three months to October versus the prior three months."
           ],
           "key_points": [
             "The October–November federal deficit was US$586.64 billion, compared with US$457.61 billion in the corresponding prior fiscal-year period.",
-            "The Fed’s Wednesday reserve balance was US$3,042.910 billion. A point-in-time balance can differ substantially from the weekly average."
+            "The Fed’s Wednesday reserve balance was US$3,042.910 billion. A point-in-time balance can differ substantially from the weekly average.",
+            "UK services output slipped 0.1% in October. Production grew 0.3% and construction grew 0.7% on the monthly GDP basis used in this release."
           ],
           "watch": [
-            "Use the December Treasury statement to see whether the fiscal-year gap continues to widen. Compare weekly averages on the same basis when tracking bank reserves."
+            "Use the December Treasury statement to see whether the fiscal-year gap continues to widen. Compare weekly averages on the same basis when tracking bank reserves.",
+            "Check the December 22 UK quarterly national accounts for the effect of the construction revisions."
           ],
           "sources": [
             {
@@ -266,6 +604,14 @@
             {
               "title": "Federal Reserve · publication schedule for H.4.1",
               "url": "https://www.federalreserve.gov/releases/h41/"
+            },
+            {
+              "title": "Office for National Statistics · initial October 2026 UK GDP estimate",
+              "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+            },
+            {
+              "title": "Office for National Statistics · December 11 GDP release time",
+              "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026"
             }
           ],
           "dashboard": {
@@ -308,288 +654,6 @@
                   }
                 ],
                 "note": "Matched calendar months in consecutive fiscal years. The excess of outlays over receipts is the monthly deficit."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "cutoff": "2026-12-10T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "The Fed raised its target range by a quarter point to 4.00%–4.25%. US shares ended the session close to where they began: the S&P 500 gained less than one point.",
-          "coverage": "Reconstructed from dated original releases and market observations for December 10 Singapore time. US index levels are December 9 New York closes. The following US close belongs to December 11 in Singapore.",
-          "happened": [
-            "At 03:00 SGT the Fed announced a 12–0 decision. It pointed to elevated inflation, robust capital investment and an unemployment rate that had changed little.",
-            "At the 05:00 SGT New York close, the S&P 500 stood at 7,258.07, up 0.99 point. The Dow slipped 3.63 points and the Nasdaq Composite gained 37.28."
-          ],
-          "key_points": [
-            "A nearly flat index close masks differences across markets. The small-cap Russell 2000 gained 0.7% over the same session.",
-            "The Fed committed to its 2% inflation goal. Its statement gave no date for a further increase."
-          ],
-          "watch": [
-            "Compare the next US cash close with 7,258.07 to see whether the initial equity response persists."
-          ],
-          "sources": [
-            {
-              "title": "Federal Reserve · December 9 FOMC statement, 14:00 EST",
-              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-            },
-            {
-              "title": "S&P Dow Jones Indices via FRED · dated S&P 500 closes",
-              "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-12-01&coed=2026-12-10"
-            },
-            {
-              "title": "Associated Press · December 9 US index closing report",
-              "url": "https://apnews.com/article/462bbf048c25bf89daa57e629a7ef3ca"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "New Fed target",
-                "value": "4.00%–4.25%",
-                "as_of": "2026-12-09",
-                "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-              },
-              {
-                "label": "S&P 500 cash close",
-                "value": "7,258.07 points",
-                "as_of": "2026-12-09",
-                "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-12-01&coed=2026-12-10"
-              }
-            ],
-            "charts": [
-              {
-                "title": "S&P 500 around the Fed decision",
-                "units": "index points",
-                "as_of": "2026-12-09",
-                "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2026-12-01&coed=2026-12-10",
-                "points": [
-                  {
-                    "label": "Dec 7",
-                    "value": 7222.54
-                  },
-                  {
-                    "label": "Dec 8",
-                    "value": 7257.08
-                  },
-                  {
-                    "label": "Dec 9",
-                    "value": 7258.07
-                  }
-                ],
-                "note": "Each point is a US session close. The December 9 close followed the rate announcement by two hours."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "The US 10-year Treasury yield ended at 4.92%, nine basis points below the prior session, despite the Fed rate increase. Switzerland kept its policy rate at 0%.",
-          "coverage": "Reconstructed from dated original releases and market observations for December 10 Singapore time. Treasury values are daily par-curve estimates, not trade prices. No same-window corporate-spread change is asserted.",
-          "happened": [
-            "US Treasury par yields for December 9 were 4.78% at two years, 4.78% at five years, 4.92% at ten years and 5.31% at thirty years.",
-            "On December 10 the Swiss National Bank kept its policy rate at 0%. Swiss inflation had risen from 0.8% in August to 1.4% in November."
-          ],
-          "key_points": [
-            "US ten-year yields fell more than two-year yields, which dropped five basis points. The 10-year minus 2-year gap narrowed from 18 to 14 basis points.",
-            "The SNB acknowledged broader price increases while judging that medium-term inflation pressure had risen only slightly. It retained the option to operate in foreign exchange."
-          ],
-          "watch": [
-            "Watch the two-to-ten-year spread alongside the next policy signals. A change in the overnight target need not produce the same move in longer yields."
-          ],
-          "sources": [
-            {
-              "title": "US Treasury · December daily Treasury par yield curve",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "Swiss National Bank · December 10 monetary policy assessment",
-              "url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases-restricted/pre_20261210/publications0_en/pre_20261210.en.pdf"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US 10-year yield",
-                "value": "4.92%",
-                "as_of": "2026-12-09",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "SNB policy rate",
-                "value": "0.00%",
-                "as_of": "2026-12-10",
-                "source_url": "https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/press-releases-restricted/pre_20261210/publications0_en/pre_20261210.en.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US Treasury curve on December 9",
-                "units": "% per annum",
-                "as_of": "2026-12-09",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2 years",
-                    "value": 4.78
-                  },
-                  {
-                    "label": "5 years",
-                    "value": 4.78
-                  },
-                  {
-                    "label": "10 years",
-                    "value": 4.92
-                  },
-                  {
-                    "label": "30 years",
-                    "value": 5.31
-                  }
-                ],
-                "note": "Constant-maturity par yields share the same US observation date."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "Broadcom nearly doubled quarterly revenue as AI semiconductor sales reached US$22.3 billion. Ciena reported 33% revenue growth and raised its fiscal 2027 sales outlook.",
-          "coverage": "Reconstructed from dated original releases and market observations for December 10 Singapore time. These are two issuer releases with different fiscal calendars. All revenue figures are in US dollars.",
-          "happened": [
-            "Broadcom reported fiscal fourth-quarter revenue of US$35.442 billion and GAAP diluted earnings of US$3.22 per share. The SEC accepted its filing at 05:17 SGT.",
-            "Ciena reported US$1.80 billion of fiscal fourth-quarter revenue and US$1.47 in GAAP diluted earnings per share. Its filing reached the SEC at 20:13 SGT."
-          ],
-          "key_points": [
-            "Broadcom’s AI semiconductor sales rose 245% year on year. Its US$38.7 billion revenue figure is guidance for the next quarter.",
-            "Ciena’s two largest disclosed customers together accounted for approximately 42% of quarterly revenue, making their order timing significant."
-          ],
-          "watch": [
-            "Compare Ciena’s next quarterly sales with its US$1.85 billion midpoint and US$50 million range on either side."
-          ],
-          "sources": [
-            {
-              "title": "Broadcom · fiscal Q4 2026 earnings release filed with the SEC",
-              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
-            },
-            {
-              "title": "Ciena · fiscal Q4 and full-year 2026 release",
-              "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/"
-            },
-            {
-              "title": "SEC · Broadcom filing acceptance dates",
-              "url": "https://data.sec.gov/submissions/CIK0001730168.json"
-            },
-            {
-              "title": "SEC · Ciena filing acceptance dates",
-              "url": "https://data.sec.gov/submissions/CIK0000936395.json"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Broadcom quarterly revenue",
-                "value": "US$35.44 billion",
-                "as_of": "2026-11-01",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
-              },
-              {
-                "label": "Broadcom diluted EPS, GAAP",
-                "value": "US$3.22",
-                "as_of": "2026-11-01",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Broadcom fiscal fourth-quarter revenue",
-                "units": "US$ billions",
-                "as_of": "2026-11-01",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-                "points": [
-                  {
-                    "label": "FY2025 Q4",
-                    "value": 18.015
-                  },
-                  {
-                    "label": "FY2026 Q4",
-                    "value": 35.442
-                  }
-                ],
-                "note": "Comparable reported quarters. The chart excludes the next-quarter forecast."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "US consumer prices fell 0.1% in November as gasoline became cheaper, but core prices rose 0.2%. In Japan, producer prices rose 0.6% on the month.",
-          "coverage": "Reconstructed from dated original releases and market observations for December 10 Singapore time. US monthly CPI figures are seasonally adjusted. Twelve-month figures are unadjusted. The Japanese figures are the preliminary November vintage.",
-          "happened": [
-            "At 21:30 SGT the US Bureau of Labor Statistics released November CPI. Gasoline fell 8.6%, food rose 0.5% and shelter rose 0.4% on the month.",
-            "The Bank of Japan’s preliminary release at 07:50 SGT put monthly export-price growth at 0.1% and import-price growth at 2.1%, both measured in contract currencies."
-          ],
-          "key_points": [
-            "The US monthly decline left headline inflation at 3.7% over twelve months. Inflation excluding food and energy was 2.9% over the same period.",
-            "Japan’s figures measure prices at the producer and trade stages. Currency basis matters when comparing its export and import indexes."
-          ],
-          "watch": [
-            "Track whether lower energy costs continue to offset rising food and shelter prices in the next US release."
-          ],
-          "sources": [
-            {
-              "title": "BLS · November CPI release and Table A",
-              "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
-            },
-            {
-              "title": "Bank of Japan · preliminary November corporate goods prices",
-              "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US headline CPI, year on year",
-                "value": "+3.7%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
-              },
-              {
-                "label": "US core CPI, year on year",
-                "value": "+2.9%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US November price changes by measure",
-                "units": "% month on month",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
-                "points": [
-                  {
-                    "label": "All items",
-                    "value": -0.1
-                  },
-                  {
-                    "label": "Excluding food & energy",
-                    "value": 0.2
-                  },
-                  {
-                    "label": "Food",
-                    "value": 0.5
-                  },
-                  {
-                    "label": "Shelter",
-                    "value": 0.4
-                  },
-                  {
-                    "label": "Gasoline",
-                    "value": -8.6
-                  }
-                ],
-                "note": "Seasonally adjusted monthly changes. The selected components have different weights and do not add up to headline CPI."
               }
             ]
           }
