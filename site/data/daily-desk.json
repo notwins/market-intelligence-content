@@ -2,19 +2,326 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-13",
-      "cutoff": "2026-12-13T14:19:19.881+08:00",
+      "date": "2026-12-14",
+      "cutoff": "2026-12-14T10:18:33.922+08:00",
       "reports": {
         "news": {
-          "summary": "Xi Jinping left Beijing for the Miami G20 summit. Trade talks are the focus for companies exposed to both the US and China, with the existing tariff truce approaching its January deadline.",
-          "coverage": "Sunday through 14:19 SGT. The departure is confirmed. The dinner is scheduled. The bitcoin chart stops at the last completed hour and excludes trading after 14:00.",
+          "summary": "Tokyo and Seoul rebounded on Monday morning. By 10:15 SGT the Nikkei 225 had gained 1.94% and the KOSPI 1.44% from Friday’s closes. In Miami, Xi Jinping arrived for the G20 summit.",
+          "coverage": "Singapore midnight to 10:18 SGT. The two prices use the last complete five-minute interval, ending 10:15. A closing figure for Monday was still ahead.",
+          "happened": [
+            "The Nikkei 225 reached 58,678.55 from a Friday close of 57,564.61. The KOSPI reached 5,137.22 from 5,064.32.",
+            "China’s government news service confirmed Xi’s arrival at 00:25 SGT. It described the visit as attendance at the G20 summit."
+          ],
+          "key_points": [
+            "Both indices were recovering part of Friday’s declines. The quoted changes use each market’s own closing benchmark.",
+            "The arrival confirms that the summit visit is under way. The published arrival notice contains no new tariff terms."
+          ],
+          "watch": [
+            "Check whether both markets hold their morning gains at their local closes. At the G20, look for published trade terms and effective dates."
+          ],
+          "sources": [
+            {
+              "title": "Nikkei 225 via Yahoo Finance · five-minute index observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796918400&period2=1797214500&interval=5m"
+            },
+            {
+              "title": "KOSPI via Yahoo Finance · five-minute index observations",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796918400&period2=1797214500&interval=5m"
+            },
+            {
+              "title": "Nikkei 225 via Yahoo Finance · daily observations for Friday’s close",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796659200&period2=1797214500&interval=1d"
+            },
+            {
+              "title": "KOSPI via Yahoo Finance · daily observations for Friday’s close",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796659200&period2=1797214500&interval=1d"
+            },
+            {
+              "title": "Xinhua via China’s State Council · Xi arrives in Miami, December 14",
+              "url": "https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html"
+            },
+            {
+              "title": "Reuters via Metrobank · Asian stock markets, December 14",
+              "url": "https://wealthinsights.metrobank.com.ph/news/global-markets-asia-stocks-bounce-eyes-on-central-banks-and-nvidia"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Nikkei 225 at 10:15 SGT",
+                "value": "58,678.55",
+                "as_of": "2026-12-14T10:15:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796918400&period2=1797214500&interval=5m"
+              },
+              {
+                "label": "KOSPI at 10:15 SGT",
+                "value": "5,137.22",
+                "as_of": "2026-12-14T10:15:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796918400&period2=1797214500&interval=5m"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Tokyo held above 58,000 through the morning checkpoints",
+                "units": "index points",
+                "as_of": "2026-12-14T10:15:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796918400&period2=1797214500&interval=5m",
+                "points": [
+                  {
+                    "label": "08:05",
+                    "value": 58449.22
+                  },
+                  {
+                    "label": "08:30",
+                    "value": 58737.64
+                  },
+                  {
+                    "label": "09:00",
+                    "value": 58742.06
+                  },
+                  {
+                    "label": "09:30",
+                    "value": 58960.33
+                  },
+                  {
+                    "label": "10:00",
+                    "value": 58591.27
+                  },
+                  {
+                    "label": "10:15",
+                    "value": 58678.55
+                  }
+                ],
+                "note": "Each point is the closing index level of a completed five-minute interval. Labels are in Singapore time."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "Japanese firms reported rising loan rates more widely in December, even as their assessment of banks’ willingness to lend held steady. The latest verified US 10-year Treasury par yield was Friday’s 4.88%.",
+          "coverage": "The Tankan measures the share of Japanese firms choosing each answer. Its point changes do not measure the size of a loan-rate increase. US curve and spread dates precede Monday’s Singapore session.",
+          "happened": [
+            "The Bank of Japan’s balance of firms reporting loan-rate increases over decreases rose from +68 points in September to +70 in December.",
+            "The balance describing lenders as accommodating rather than restrictive stayed at +13 points across all firms."
+          ],
+          "key_points": [
+            "Borrowing cost and access to credit can move differently. More firms reported higher rates even though the overall balance on lenders’ willingness to extend credit stayed level.",
+            "The latest US corporate spreads available at cutoff were 376 basis points for high yield and 97 for investment grade. Both observations are dated December 10."
+          ],
+          "watch": [
+            "The US Treasury’s US$95 billion 91-day bill auction closes to competitive bids at 00:30 SGT on December 15. Check its clearing rate alongside the next dated US curve and credit spreads."
+          ],
+          "sources": [
+            {
+              "title": "Bank of Japan · December Tankan, released December 14 at 08:50 JST",
+              "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+            },
+            {
+              "title": "US Treasury · December 2026 daily par yield curve",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "ICE BofA via FRED · US high-yield option-adjusted spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US corporate option-adjusted spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "US Treasury · December 14 auction of 91-day bills",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261210_2.pdf"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Loan-rate rise minus fall",
+                "value": "+70 points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+              },
+              {
+                "label": "Accommodating minus restrictive lenders",
+                "value": "+13 points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+              },
+              {
+                "label": "US 10-year par yield",
+                "value": "4.88%",
+                "as_of": "2026-12-11",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Small firms most often reported higher loan rates",
+                "units": "diffusion index points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+                "points": [
+                  {
+                    "label": "Large firms",
+                    "value": 66
+                  },
+                  {
+                    "label": "Medium firms",
+                    "value": 69
+                  },
+                  {
+                    "label": "Small firms",
+                    "value": 72
+                  }
+                ],
+                "note": "December observations for all industries. Each value is the share reporting a rise less the share reporting a fall, in percentage points."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "Woolworths estimated that disruption cut group sales by about A$180 million from December 8 through 13. Australian Food accounted for about A$140 million. Management expects further pressure on sales and earnings while systems recover.",
+          "coverage": "The Woolworths trading update was announced on December 14 and covers sales through December 13. All Woolworths amounts are Australian dollars. Oracle’s item is a scheduled event.",
+          "happened": [
+            "Woolworths disclosed the first sales estimate in its Monday ASX update. Physical stores and distribution centres remained open, while online shopping remained closed.",
+            "The group had begun restoring systems in stages. It gave no timetable for full service or estimate of the profit impact."
+          ],
+          "key_points": [
+            "Australian Food accounted for roughly 78% of the estimated sales impact. Both inputs are rounded.",
+            "Inventory availability and the duration of the online closure matter for margins as well as sales. Woolworths had notified its insurers. It disclosed no recovery amount."
+          ],
+          "watch": [
+            "Watch for an online reopening date, a quantified earnings impact and any disclosed insurance recovery. Elsewhere on the calendar, Oracle’s fiscal second-quarter call is scheduled for 06:00 SGT on December 15."
+          ],
+          "sources": [
+            {
+              "title": "Woolworths Group via ASX · December 14 trading update",
+              "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+            },
+            {
+              "title": "Oracle · fiscal Q2 2027 reporting schedule",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Estimated group sales lost",
+                "value": "A$180 Mil",
+                "as_of": "2026-12-13",
+                "source_url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+              },
+              {
+                "label": "Australian Food share of loss",
+                "value": "≈78%",
+                "as_of": "2026-12-13",
+                "source_url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Australian Food accounted for most of the estimated sales loss",
+                "units": "A$ million",
+                "as_of": "2026-12-13",
+                "source_url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+                "points": [
+                  {
+                    "label": "Australian Food",
+                    "value": 140
+                  },
+                  {
+                    "label": "Rest of group, implied",
+                    "value": 40
+                  }
+                ],
+                "note": "The rest of the group is the rounded A$180m group estimate less A$140m for Australian Food. These are sales estimates for December 8–13."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "Japanese business sentiment improved in the December Tankan. Among large manufacturers, the balance of firms describing conditions as favourable rose to +27 from +24. Large nonmanufacturers reported +36, up from +35.",
+          "coverage": "December 2026 release, published at 07:50 SGT. The September and December figures are observed survey balances. Forward readings are respondents’ forecasts.",
+          "happened": [
+            "The Bank of Japan collected responses from November 10 through December 11. The December survey covered 9,067 enterprises and the response rate on business conditions was 99.4%.",
+            "Large manufacturers forecast a balance of +23 for the next reading. Large nonmanufacturers forecast +31. Both are below their December assessments."
+          ],
+          "key_points": [
+            "A balance of +27 means favourable responses exceeded unfavourable responses by 27 percentage points. It measures breadth of sentiment across firms.",
+            "Smaller manufacturers also improved, to +18 from +14. They remained less upbeat than large manufacturers."
+          ],
+          "watch": [
+            "At the next survey, compare the actual large-manufacturer reading with the +23 forecast. Watch whether the improvement among smaller manufacturers persists."
+          ],
+          "sources": [
+            {
+              "title": "Bank of Japan · December Tankan, released December 14 at 08:50 JST",
+              "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Large manufacturers",
+                "value": "+27 points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+              },
+              {
+                "label": "Large nonmanufacturers",
+                "value": "+36 points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+              },
+              {
+                "label": "Small manufacturers",
+                "value": "+18 points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Large manufacturers improved in December but expect softer conditions",
+                "units": "diffusion index points",
+                "as_of": "2026-12-14T07:50:00+08:00",
+                "source_url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+                "points": [
+                  {
+                    "label": "September actual",
+                    "value": 24
+                  },
+                  {
+                    "label": "December actual",
+                    "value": 27
+                  },
+                  {
+                    "label": "Next reading, forecast",
+                    "value": 23
+                  }
+                ],
+                "note": "The final point is the outlook reported by December respondents. All three values are favourable less unfavourable responses."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "cutoff": "2026-12-13T23:59:59.999999+08:00",
+      "reports": {
+        "news": {
+          "summary": "Saudi shares finished Sunday down 0.35% while US equity markets were closed. Xi Jinping left Beijing for the Miami G20 summit ahead of talks on the US–China trade relationship.",
+          "coverage": "Full Singapore Sunday. Saudi figures are the December 13 cash close. Bitcoin uses all 24 hourly candles. The diplomatic item covers Xi’s departure as reported that day.",
           "happened": [
             "Xinhua reported Xi’s departure at 10:31 SGT. The White House told AP that Trump and Xi were expected to dine together on Tuesday in Miami.",
-            "Bitcoin traded while US cash equities were closed. The last completed hourly candle on Coinbase ended at 14:00 SGT at US$48,416.11."
+            "Saudi Arabia’s main share index fell 35.37 points to 10,110.56. The Saudi Press Agency reported SAR1.6 billion of turnover.",
+            "Bitcoin ended the Singapore day at US$47,828.94 on Coinbase, down 0.53% from its first trade after midnight."
           ],
           "key_points": [
             "The US–China trade truce runs to January 10. A meeting gives the two governments an opportunity to discuss an extension. Neither side had published new tariff terms in the sources checked.",
-            "BTC-USD rose 0.69% from its US$48,084.70 opening trade in the midnight Singapore candle. This is a move on one exchange, independent of Friday’s US stock close."
+            "The equity figure covers the Riyadh trading session. The bitcoin return compares the opening and closing trades of one Singapore calendar day on Coinbase."
           ],
           "watch": [
             "Look for a joint statement specifying the length and scope of any tariff extension. For companies shipping between the two markets, the product list and effective date matter as much as the headline rate."
@@ -29,31 +336,41 @@
               "url": "https://apnews.com/article/c69daa5a7724b84904df5d577ee09a58"
             },
             {
-              "title": "Coinbase Exchange · BTC-USD hourly candles, Singapore Sunday",
-              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T06:00:00Z&granularity=3600"
+              "title": "Saudi Press Agency · Riyadh closing index and traded value, December 13",
+              "url": "https://www.spa.gov.sa/en/N2750411"
+            },
+            {
+              "title": "Coinbase Exchange · BTC-USD hourly trades for the Singapore day, December 13",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T16:00:00Z&granularity=3600"
             }
           ],
           "dashboard": {
             "metrics": [
               {
-                "label": "BTC-USD at 14:00 SGT",
-                "value": "US$48,416.11",
-                "as_of": "2026-12-13T14:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T06:00:00Z&granularity=3600"
+                "label": "Saudi main index at close",
+                "value": "10,110.56",
+                "as_of": "2026-12-13",
+                "source_url": "https://www.spa.gov.sa/en/N2750411"
               },
               {
-                "label": "Since the Singapore midnight open",
-                "value": "+0.69%",
-                "as_of": "2026-12-13T14:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T06:00:00Z&granularity=3600"
+                "label": "Bitcoin at Singapore day-end",
+                "value": "US$47,828.94",
+                "as_of": "2026-12-13",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T16:00:00Z&granularity=3600"
+              },
+              {
+                "label": "Bitcoin change since midnight",
+                "value": "−0.53%",
+                "as_of": "2026-12-13",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T16:00:00Z&granularity=3600"
               }
             ],
             "charts": [
               {
-                "title": "Bitcoin rose US$331 from midnight to 14:00 SGT",
+                "title": "Bitcoin ended US$256 below its midnight open",
                 "units": "US$ per BTC",
-                "as_of": "2026-12-13T14:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T06:00:00Z&granularity=3600",
+                "as_of": "2026-12-13",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-12T16:00:00Z&end=2026-12-13T16:00:00Z&granularity=3600",
                 "points": [
                   {
                     "label": "00:00 open",
@@ -72,11 +389,19 @@
                     "value": 47941.57
                   },
                   {
-                    "label": "14:00",
-                    "value": 48416.11
+                    "label": "16:00",
+                    "value": 48628.05
+                  },
+                  {
+                    "label": "20:00",
+                    "value": 47658.97
+                  },
+                  {
+                    "label": "Day-end",
+                    "value": 47828.94
                   }
                 ],
-                "note": "Singapore time. The first point is the midnight hourly open. Later points are closing trades from completed hours on Coinbase."
+                "note": "Singapore time. Intermediate points use the last trade in the preceding hour. Day-end uses the final trade in the 23:00–00:00 candle."
               }
             ]
           }
@@ -165,7 +490,7 @@
         },
         "earnings": {
           "summary": "Oracle and Micron are the next two technology results on this watchlist. Oracle’s call is Tuesday morning in Singapore. Micron’s follows on Friday morning. No new results from either issuer were verified in Sunday’s window.",
-          "coverage": "Calendar and prior-quarter comparison as of Sunday 14:19 SGT. The companies announced the calls earlier. The dates and financial baselines refer to two different issuers and fiscal periods.",
+          "coverage": "Sunday calendar check for Oracle and Micron. The issuer notices and SEC filing histories showed no new quarterly result from either by day-end. Financial baselines are from their earlier releases.",
           "happened": [
             "Oracle scheduled its fiscal second-quarter release for after the US close on December 14. The call is at 06:00 SGT on December 15.",
             "Micron scheduled its fiscal first-quarter call for 05:30 SGT on December 18, equivalent to 14:30 Mountain time on December 17."
@@ -193,6 +518,14 @@
             {
               "title": "Micron via SEC · fiscal Q4 results and initial Q1 guidance, September 30",
               "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+            },
+            {
+              "title": "SEC · Oracle filing history",
+              "url": "https://data.sec.gov/submissions/CIK0001341439.json"
+            },
+            {
+              "title": "SEC · Micron filing history",
+              "url": "https://data.sec.gov/submissions/CIK0000723125.json"
             }
           ],
           "dashboard": {
@@ -280,330 +613,6 @@
             ],
             "charts": [],
             "no_visuals_reason": "The funding deadline and the trade target measure different things. The source statements supply no comparable series for this window."
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "cutoff": "2026-12-12T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "The Nasdaq gained 1.09% at Friday’s New York close. The S&P 500 recovered 19.60 points after losing 211.50 on Thursday, while the Dow fell again.",
-          "coverage": "Full-day update through 23:59 SGT. Regular-session index closes are dated December 11 in New York. Daily changes use the previous regular close. Weekly returns cover a different interval.",
-          "happened": [
-            "The S&P 500 closed at 7,066.17, the Nasdaq Composite at 23,587.96 and the Dow at 48,993.88. The regular US session ended at 05:00 Saturday in Singapore.",
-            "Reuters reported a 4.2% gain for the Philadelphia semiconductor index after a 4.7% fall the previous session. Five of the eleven S&P 500 sectors still finished lower.",
-            "Nasdaq announced five additions to the Nasdaq-100, among them Anthropic and General Motors. The changes take effect before the US market opens on December 21."
-          ],
-          "key_points": [
-            "The Nasdaq gained 253.62 points and the Dow lost 154.71. Friday’s rebound left the S&P 500 down about 3.2% for the week.",
-            "The three closing moves show where the recovery was concentrated. The Dow’s decline and the uneven sector performance temper the signal from the Nasdaq.",
-            "The Nasdaq-100 membership announcement came at 09:00 SGT, after the US equity close. It applies to a different index from the Nasdaq Composite quoted above."
-          ],
-          "watch": [
-            "At the next US close, compare semiconductor performance with the number of S&P sectors advancing. Broader participation would distinguish a wider recovery from another technology-led session."
-          ],
-          "sources": [
-            {
-              "title": "Associated Press · Friday index closes and weekly changes",
-              "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
-            },
-            {
-              "title": "Reuters via StreetInsider · December 11 US closing market report",
-              "url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html"
-            },
-            {
-              "title": "Yahoo Finance · S&P 500 dated closing observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796601600&period2=1797033600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Nasdaq Composite dated closing observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1796601600&period2=1797033600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Dow dated closing observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796601600&period2=1797033600&interval=1d"
-            },
-            {
-              "title": "Nasdaq via GlobeNewswire · annual Nasdaq-100 review, December 11 at 20:00 ET",
-              "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/0/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "S&P 500 close",
-                "value": "7,066.17 points",
-                "as_of": "2026-12-11",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796601600&period2=1797033600&interval=1d"
-              },
-              {
-                "label": "Nasdaq Composite change",
-                "value": "+1.09%",
-                "as_of": "2026-12-11",
-                "source_url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Friday US index moves",
-                "units": "% change from prior close",
-                "as_of": "2026-12-11",
-                "source_url": "https://new.streetinsider.com/General%2BNews/Wall%2BSt%2Bbounces%2Bback%2Bas%2Boil%2Bslump%2Bpowers%2BAI%2Brecovery/27464415.html",
-                "points": [
-                  {
-                    "label": "Dow",
-                    "value": -0.31
-                  },
-                  {
-                    "label": "S&P 500",
-                    "value": 0.28
-                  },
-                  {
-                    "label": "Nasdaq",
-                    "value": 1.09
-                  }
-                ],
-                "note": "Friday versus Thursday regular-session closes. Each bar shows the return on its own index."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "The US 10-year Treasury par yield fell five basis points to 4.88% on Friday. All four benchmark maturities shown here moved lower.",
-          "coverage": "Full-day update through 23:59 SGT. The curve uses US Treasury indicative par yields. The December 11 corporate spread observation was unavailable at the cutoff. The two spread series shown are the preceding observations.",
-          "happened": [
-            "Treasury’s December 11 curve put the two-year at 4.74%, the five-year at 4.73%, the ten-year at 4.88% and the thirty-year at 5.26%.",
-            "Against December 10, the two- and thirty-year yields each fell four basis points. The five- and ten-year yields each fell five."
-          ],
-          "key_points": [
-            "The ten-year yield exceeded the two-year yield by 14 basis points, down from 15 the day before.",
-            "The latest verified ICE BofA spreads were still dated December 10: 376 basis points for US high yield and 97 for investment grade. Those observations preceded Friday’s Treasury move."
-          ],
-          "watch": [
-            "Check the next dated corporate spread release for whether credit risk premiums widened or narrowed alongside Friday’s Treasury rally."
-          ],
-          "sources": [
-            {
-              "title": "US Treasury · December 2026 daily par yield curves",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "ICE BofA via FRED · US high-yield option-adjusted spread",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US corporate option-adjusted spread",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "10-year par yield",
-                "value": "4.88%",
-                "as_of": "2026-12-11",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "10-year less 2-year",
-                "value": "14 bp",
-                "as_of": "2026-12-11",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "US high-yield spread",
-                "value": "376 bp",
-                "as_of": "2026-12-10",
-                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US Treasury par curve",
-                "units": "yield (%)",
-                "as_of": "2026-12-11",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2 years",
-                    "value": 4.74
-                  },
-                  {
-                    "label": "5 years",
-                    "value": 4.73
-                  },
-                  {
-                    "label": "10 years",
-                    "value": 4.88
-                  },
-                  {
-                    "label": "30 years",
-                    "value": 5.26
-                  }
-                ],
-                "note": "US December 11 observations. Distances between tenor labels are categorical."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "RH closed 22.61% lower in its first full US session after reporting. Two post-close filings followed: AMREP reported higher quarterly earnings, and Parks! America disclosed a decline in quarterly revenue.",
-          "coverage": "Full-day update through 23:59 SGT. The RH figures are unadjusted US closing prices. The price move is subsequent trading in an earlier result. AMREP and Parks! America are new filings received within this edition’s Singapore window.",
-          "happened": [
-            "RH finished Friday at US$64.46, down from US$83.29 on Thursday. Its corrected fiscal-year adjusted EBITDA margin guidance had already been released during the December 11 Singapore edition.",
-            "The SEC accepted AMREP’s 10-Q at 05:30 SGT. Fiscal second-quarter revenue rose to US$10.483 million from US$9.398 million. Net income rose to US$1.366 million from US$1.200 million.",
-            "The SEC accepted Parks! America’s earnings filing at 05:10 SGT. Sales for the quarter ended September 27 fell to US$2.72 million from US$3.22 million a year earlier."
-          ],
-          "key_points": [
-            "AMREP’s diluted EPS rose to US$0.25 from US$0.22 for the quarter ended October 31. On a six-month basis, diluted EPS fell to US$0.30 from US$1.09.",
-            "Parks! America’s full-year revenue reached US$10.61 million versus US$10.47 million a year earlier. The fourth-quarter decline alone gives an incomplete picture of the year."
-          ],
-          "watch": [
-            "Compare AMREP’s subsequent land and home sales with both the quarter and the six-month period. For RH, compare its next reported margin with the corrected guidance range."
-          ],
-          "sources": [
-            {
-              "title": "Yahoo Finance · RH daily closing prices",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/RH?period1=1796601600&period2=1797033600&interval=1d"
-            },
-            {
-              "title": "RH · SEC amendment to fiscal 2026 margin outlook",
-              "url": "https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/rh-20261210x8ka.htm"
-            },
-            {
-              "title": "AMREP · fiscal second-quarter Form 10-Q",
-              "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136570/axr-20261031x10q.htm"
-            },
-            {
-              "title": "AMREP · fiscal second-quarter results furnished to the SEC",
-              "url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm"
-            },
-            {
-              "title": "SEC · AMREP filing acceptance times",
-              "url": "https://data.sec.gov/submissions/CIK0000006207.json"
-            },
-            {
-              "title": "Parks! America · fiscal 2026 results furnished to the SEC",
-              "url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm"
-            },
-            {
-              "title": "SEC · Parks! America filing acceptance times",
-              "url": "https://data.sec.gov/submissions/CIK0001297937.json"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "RH share price",
-                "value": "US$64.46",
-                "as_of": "2026-12-11",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RH?period1=1796601600&period2=1797033600&interval=1d"
-              },
-              {
-                "label": "AMREP quarterly diluted EPS",
-                "value": "US$0.25",
-                "as_of": "2026-10-31",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm"
-              },
-              {
-                "label": "Parks! America quarterly revenue",
-                "value": "US$2.72 million",
-                "as_of": "2026-09-27",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1297937/000149315226056399/ex99-1.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "AMREP quarterly revenue",
-                "units": "US$ million",
-                "as_of": "2026-10-31",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
-                "points": [
-                  {
-                    "label": "FY26 Q2",
-                    "value": 9.398
-                  },
-                  {
-                    "label": "FY27 Q2",
-                    "value": 10.483
-                  }
-                ],
-                "note": "Comparable quarters ended October 31, 2025 and October 31, 2026. Figures are in millions of US dollars."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "The US Senate voted 82–14 to approve the House funding measure. It would fund most agencies through March 19, 2027, with full-year appropriations for military construction, Veterans Affairs and the legislative branch.",
-          "coverage": "Full-day update through 23:59 SGT. US congressional passage and the planned US–Vietnam signing were reported within this window. Presidential confirmation of enactment was still outstanding at this cutoff.",
-          "happened": [
-            "The Senate agreed to the House amendment to H.R. 1520 at 20:41 Washington time on December 11, or 09:41 on December 12 in Singapore.",
-            "The Senate’s legislative tracker identifies two full-year appropriations areas. AP reported that the measure was sent to the president for signature.",
-            "At 23:59 SGT, Reuters first reported that the White House expected a US–Vietnam trade agreement to be signed at the upcoming G20 summit."
-          ],
-          "key_points": [
-            "March 19 is the proposed deadline for agencies covered by the temporary funding provision. The full-year appropriations have a different horizon.",
-            "The recorded 82–14 tally was the vote on concurrence. Earlier procedural votes had different totals.",
-            "The Vietnam announcement concerned a planned signing. The report at the end of the Singapore day did not establish that new tariff rates had taken effect."
-          ],
-          "watch": [
-            "Check the presidential signing record and enacted text before treating March 19 as a statutory funding deadline.",
-            "Look for the signed US–Vietnam text and its effective dates."
-          ],
-          "sources": [
-            {
-              "title": "US Senate · roll-call vote 305 on H.R. 1520",
-              "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
-            },
-            {
-              "title": "US Senate · FY2027 funding measure and covered appropriations",
-              "url": "https://www.senate.gov/legislative/active_leg_page.htm?sfnsn=mo"
-            },
-            {
-              "title": "Associated Press · funding measure sent for presidential signature",
-              "url": "https://apnews.com/article/f9c60caef79b0dda325e992fea08aa74"
-            },
-            {
-              "title": "Reuters via MarketScreener · first report on the planned US–Vietnam signing, December 12 at 10:59 EST",
-              "url": "https://www.marketscreener.com/news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-ce7850d9db81f120"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Senators voting yea",
-                "value": "82",
-                "as_of": "2026-12-12T09:41:00+08:00",
-                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
-              },
-              {
-                "label": "Senators voting nay",
-                "value": "14",
-                "as_of": "2026-12-12T09:41:00+08:00",
-                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Senate vote on concurrence",
-                "units": "senators",
-                "as_of": "2026-12-12T09:41:00+08:00",
-                "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.htm",
-                "points": [
-                  {
-                    "label": "Yea",
-                    "value": 82
-                  },
-                  {
-                    "label": "Nay",
-                    "value": 14
-                  }
-                ],
-                "note": "Votes cast on the House amendment. The tally excludes senators who did not vote."
-              }
-            ]
           }
         }
       }
