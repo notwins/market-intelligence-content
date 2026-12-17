@@ -2,23 +2,358 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-16",
-      "cutoff": "2026-12-16T09:33:02.280+08:00",
+      "date": "2026-12-17",
+      "cutoff": "2026-12-17T09:32:38.779+08:00",
       "reports": {
         "news": {
-          "summary": "The S&P 500 fell 1.30% to 6,893.46, its second consecutive decline. Tokyo and Seoul were trading below Tuesday’s closes by 09:25 SGT.",
-          "coverage": "The US Tuesday close occurred at 05:00 SGT Wednesday. Asian quotes use the completed five-minute intervals ending at 09:25 SGT. Later observations are excluded.",
+          "summary": "US technology shares rebounded. The Nasdaq Composite gained 1.48%, and the S&P 500 rose 1.17% to 6,974.08, following two sessions of losses. Tokyo and Seoul were also higher early Thursday.",
+          "coverage": "US figures are final December 16 New York closes, available at 05:00 SGT Thursday. The Tokyo and Seoul comparison uses completed five-minute intervals ending 09:15 SGT.",
+          "happened": [
+            "The Nasdaq closed at 23,448.50. The Dow rose 202.91 points to 47,916.42. Reuters reported that technology shares led the US advance.",
+            "The Nikkei 225 reached 59,007.22 at 09:15 SGT, up 1.68% from Wednesday’s close. The KOSPI reached 5,121.36, up 1.62%."
+          ],
+          "key_points": [
+            "The S&P 500 recovered 80.62 points of Tuesday’s 91.12-point decline. The rebound still left it below Monday’s close of 6,984.58.",
+            "US technology earnings remain a near-term focus. Micron’s next fiscal first-quarter call is scheduled for Friday morning in Singapore."
+          ],
+          "watch": [
+            "Compare the final Tokyo and Seoul closes with these morning levels. Micron’s call starts at 05:30 SGT on December 18."
+          ],
+          "sources": [
+            {
+              "title": "S&P 500 · daily closing index levels",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797177600&period2=1797463800&interval=1d"
+            },
+            {
+              "title": "Nasdaq Composite · daily closing index levels",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797177600&period2=1797463800&interval=1d"
+            },
+            {
+              "title": "Dow Jones Industrial Average · daily closing index levels",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797177600&period2=1797463800&interval=1d"
+            },
+            {
+              "title": "Nikkei 225 · December 17 five-minute levels",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797465300&period2=1797471120&interval=5m"
+            },
+            {
+              "title": "KOSPI · December 17 five-minute levels",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797465300&period2=1797471120&interval=5m"
+            },
+            {
+              "title": "Nikkei Indexes · December 16 close",
+              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
+            },
+            {
+              "title": "KOSPI via Naver Finance · December 16 close",
+              "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
+            },
+            {
+              "title": "Reuters via MarketScreener · US stocks and yields rise, December 16",
+              "url": "https://uk.marketscreener.com/news/us-stocks-jump-with-tech-us-yields-dollar-also-rise-ce7850dcdc8ef523"
+            },
+            {
+              "title": "Micron · fiscal first-quarter earnings call schedule",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "S&P 500 close",
+                "value": "6,974.08",
+                "as_of": "2026-12-17T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797177600&period2=1797463800&interval=1d"
+              },
+              {
+                "label": "Nikkei 225 at 09:15 SGT",
+                "value": "59,007.22",
+                "as_of": "2026-12-17T09:15:00+08:00",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797465300&period2=1797471120&interval=5m"
+              },
+              {
+                "label": "KOSPI at 09:15 SGT",
+                "value": "5,121.36",
+                "as_of": "2026-12-17T09:15:00+08:00",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797465300&period2=1797471120&interval=5m"
+              }
+            ],
+            "charts": [
+              {
+                "title": "The S&P 500 recovered most of Tuesday’s decline",
+                "units": "index points",
+                "as_of": "2026-12-17T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797177600&period2=1797463800&interval=1d",
+                "points": [
+                  {
+                    "label": "14 Dec",
+                    "value": 6984.58
+                  },
+                  {
+                    "label": "15 Dec",
+                    "value": 6893.46
+                  },
+                  {
+                    "label": "16 Dec",
+                    "value": 6974.08
+                  }
+                ],
+                "note": "Regular-session closes. Labels show New York trading dates."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "The US 10-year Treasury par yield rose six basis points to 4.90%. The 30-year also rose six basis points, reaching 5.30%. The latest corporate spread observations cover the previous US trading day.",
+          "coverage": "December 16 US Treasury session. Bidding on the 17-week bill closed at 00:30 SGT Thursday. The auction result distinguishes the discount rate from the investment rate.",
+          "happened": [
+            "The US two-year yield rose four basis points to 4.71% on December 16. The five-year rose seven basis points to 4.73%.",
+            "The Treasury’s US$75 billion 17-week bill auction drew bids of 3.14 times the amount awarded. The high discount rate was 4.365%, equivalent to a 4.490% investment rate."
+          ],
+          "key_points": [
+            "The gap between the 10-year and two-year yields increased from 17 to 19 basis points. That means longer borrowing costs rose slightly more than short-term ones.",
+            "The latest high-yield spread was 391 basis points and the investment-grade spread was 103. Both are December 15 observations. The December 16 credit move was still unverified at cutoff."
+          ],
+          "watch": [
+            "Compare the next dated corporate spreads with the December 16 Treasury curve to see whether credit risk added to the rise in government yields."
+          ],
+          "sources": [
+            {
+              "title": "US Treasury · December daily par yield curves",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "US Treasury · December 16 results, 17-week bill",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+            },
+            {
+              "title": "US Treasury · 17-week bill auction terms",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261215_1.pdf"
+            },
+            {
+              "title": "ICE BofA via FRED · US high-yield spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US corporate spread",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "US 10-year par yield",
+                "value": "4.90%",
+                "as_of": "2026-12-16",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "US 30-year par yield",
+                "value": "5.30%",
+                "as_of": "2026-12-16",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "17-week bill investment rate",
+                "value": "4.490%",
+                "as_of": "2026-12-16",
+                "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261216_1.pdf"
+              }
+            ],
+            "charts": [
+              {
+                "title": "The 30-year Treasury yielded 59 bp more than the two-year",
+                "units": "% par yield",
+                "as_of": "2026-12-16",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "2 years",
+                    "value": 4.71
+                  },
+                  {
+                    "label": "5 years",
+                    "value": 4.73
+                  },
+                  {
+                    "label": "10 years",
+                    "value": 4.9
+                  },
+                  {
+                    "label": "30 years",
+                    "value": 5.3
+                  }
+                ],
+                "note": "All maturities are from the same December 16 Treasury curve."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "Lennar’s fiscal fourth-quarter net earnings fell to US$14 million from US$490 million a year earlier. New orders fell 20%, and the company earned less gross profit on each dollar of home sales.",
+          "coverage": "Lennar’s fiscal quarter ended November 30. The SEC accepted its earnings filing at 05:34 SGT on December 17. Outlook figures are management estimates.",
+          "happened": [
+            "Lennar delivered 19,448 homes, down 16% year on year, and booked 15,954 new orders. The average selling price of homes delivered was US$378,000.",
+            "Reported gross margin on home sales fell to 12.2% from 17.0%. Excluding US$163 million of inventory impairments, the quarter’s margin was 14.4%."
+          ],
+          "key_points": [
+            "Reported diluted earnings were US$0.06 per share versus US$1.93 a year earlier. Lennar put earnings at US$0.79 per share after excluding inventory impairments and investment valuation losses.",
+            "Management expects roughly 15,500 deliveries and an 11% gross margin in the next quarter. It is planning for about 70,000 deliveries in fiscal 2027."
+          ],
+          "watch": [
+            "Compare actual orders, deliveries and gross margin with the first-quarter outlook. Further impairments would affect reported margins and earnings."
+          ],
+          "sources": [
+            {
+              "title": "Lennar via SEC · fiscal fourth-quarter earnings exhibit",
+              "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+            },
+            {
+              "title": "Lennar · fourth-quarter and fiscal 2026 results",
+              "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
+            },
+            {
+              "title": "SEC · Lennar filing acceptance times",
+              "url": "https://data.sec.gov/submissions/CIK0000920760.json"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Reported net earnings",
+                "value": "US$14 Mil",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+              },
+              {
+                "label": "New home orders",
+                "value": "15,954",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+              },
+              {
+                "label": "Reported home sales gross margin",
+                "value": "12.2%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Lennar’s home sales gross margin fell 4.8 percentage points",
+                "units": "% of home sales",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+                "points": [
+                  {
+                    "label": "FY25 Q4",
+                    "value": 17.0
+                  },
+                  {
+                    "label": "FY26 Q4",
+                    "value": 12.2
+                  }
+                ],
+                "note": "Both bars use reported gross margins, including applicable inventory impairments."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "Singapore’s non-oil domestic exports grew 28.3% year on year in November, down from 79.8% in October. Electronics exports more than doubled while non-electronics exports fell. New Zealand separately reported 0.3% quarterly GDP growth.",
+          "coverage": "Singapore figures are November year-on-year changes and were reported locally by 08:30 SGT. New Zealand figures are seasonally adjusted real quarterly changes, released at 05:45 SGT.",
+          "happened": [
+            "Singapore’s domestic electronics exports rose 149.2% year on year. Non-electronics exports fell 10.2%, with weaker shipments of pharmaceuticals and ship structures.",
+            "Enterprise Singapore recorded 50.3% growth in total merchandise trade. Total trade includes imports and re-exports, giving it broader coverage than domestic exports.",
+            "New Zealand’s real GDP rose 0.3% in the September quarter after a flat June quarter. GDP per person rose 0.1%."
+          ],
+          "key_points": [
+            "The drop from 79.8% to 28.3% describes slower annual growth. November exports remained above their year-earlier level.",
+            "New Zealand’s service industries grew 0.6% over the quarter, while goods-producing industries contracted 0.5%."
+          ],
+          "watch": [
+            "Watch whether Singapore’s electronics strength extends to other export categories. In New Zealand, track whether growth broadens beyond services in the next GDP release."
+          ],
+          "sources": [
+            {
+              "title": "Enterprise Singapore StatLink · monthly total trade and non-oil domestic exports",
+              "url": "https://statlink.enterprisesg.gov.sg/"
+            },
+            {
+              "title": "Lianhe Zaobao · Enterprise Singapore electronics and non-electronics figures, December 17 at 08:30 SGT",
+              "url": "https://www.zaobao.com.sg/finance/singapore/story20261217-10166159"
+            },
+            {
+              "title": "Stats NZ · GDP, September 2026 quarter",
+              "url": "https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter/"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Singapore non-oil domestic exports",
+                "value": "+28.3% YoY",
+                "as_of": "2026-12-17",
+                "source_url": "https://statlink.enterprisesg.gov.sg/"
+              },
+              {
+                "label": "Singapore electronics exports",
+                "value": "+149.2% YoY",
+                "as_of": "2026-12-17T08:30:00+08:00",
+                "source_url": "https://www.zaobao.com.sg/finance/singapore/story20261217-10166159"
+              },
+              {
+                "label": "New Zealand real GDP",
+                "value": "+0.3% QoQ",
+                "as_of": "2026-12-17T05:45:00+08:00",
+                "source_url": "https://www.stats.govt.nz/information-releases/gross-domestic-product-september-2026-quarter/"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Singapore’s export growth slowed sharply after October",
+                "units": "% year on year",
+                "as_of": "2026-12-17",
+                "source_url": "https://statlink.enterprisesg.gov.sg/",
+                "points": [
+                  {
+                    "label": "September",
+                    "value": 68.2
+                  },
+                  {
+                    "label": "October",
+                    "value": 79.8
+                  },
+                  {
+                    "label": "November",
+                    "value": 28.3
+                  }
+                ],
+                "note": "Each observation compares non-oil domestic exports with the same month of 2025."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "cutoff": "2026-12-16T23:59:59.999999+08:00",
+      "reports": {
+        "news": {
+          "summary": "Tokyo closed 0.28% lower at 58,033.11. Seoul reversed its early decline and finished 0.59% higher at 5,039.69. The preceding US session had ended with the S&P 500 down 1.30%.",
+          "coverage": "Full Singapore Wednesday. US figures cover the December 15 New York session, which closed on December 16 in Singapore. The December 16 New York close falls in Thursday’s report.",
           "happened": [
             "The Dow closed at 47,713.51, down 1.62%. The Nasdaq Composite fell 0.87% to 23,106.43.",
-            "At 09:25 SGT the Nikkei 225 was 57,088.43, 1.91% below Tuesday’s close. The KOSPI was 4,895.11, down 2.29%.",
+            "Both markets recovered from their 09:25 SGT readings. Tokyo finished 165.10 points below Tuesday’s close. Seoul finished 29.65 points above it.",
             "Oracle was an exception to the US decline. Reuters reported that its shares rose about 10% in the first regular session after its quarterly results."
           ],
           "key_points": [
             "The Dow had the largest percentage decline of the three US benchmarks. Oracle’s gain shows how individual company results diverged from the index move.",
-            "Tokyo and Seoul had already fallen on Tuesday. Wednesday’s percentage changes use those lower local closes as their starting points."
+            "Tokyo and Seoul finished on opposite sides of their previous closes despite both opening the Singapore morning below Tuesday’s levels."
           ],
           "watch": [
-            "At the Asian close, check how much of the morning declines persisted. Compare Oracle’s next regular-session move with the Nasdaq Composite."
+            "Compare Thursday’s Asian trading with these closing levels and monitor whether the divergence between Tokyo and Seoul persists."
           ],
           "sources": [
             {
@@ -34,19 +369,11 @@
               "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796918400&period2=1797372000&interval=1d"
             },
             {
-              "title": "Nikkei 225 · December 16 five-minute observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797378900&period2=1797384600&interval=5m"
-            },
-            {
-              "title": "KOSPI · December 16 five-minute observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797378900&period2=1797384600&interval=5m"
-            },
-            {
-              "title": "Nikkei Indexes · Tokyo closing history",
+              "title": "Nikkei Indexes · December 16 closing level",
               "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
             },
             {
-              "title": "KOSPI via Naver Finance · Seoul closing history",
+              "title": "KOSPI via Naver Finance · December 16 closing level",
               "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
             },
             {
@@ -63,16 +390,16 @@
                 "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796918400&period2=1797372000&interval=1d"
               },
               {
-                "label": "Nikkei 225 at 09:25 SGT",
-                "value": "57,088.43",
-                "as_of": "2026-12-16T09:25:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797378900&period2=1797384600&interval=5m"
+                "label": "Nikkei 225 close",
+                "value": "58,033.11",
+                "as_of": "2026-12-16",
+                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
               },
               {
-                "label": "KOSPI at 09:25 SGT",
-                "value": "4,895.11",
-                "as_of": "2026-12-16T09:25:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797378900&period2=1797384600&interval=5m"
+                "label": "KOSPI close",
+                "value": "5,039.69",
+                "as_of": "2026-12-16",
+                "source_url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
               }
             ],
             "charts": [
@@ -101,19 +428,19 @@
           }
         },
         "bonds": {
-          "summary": "US two-year Treasury yields fell five basis points to 4.67%, while the 30-year held at 5.24%. The latest corporate spread readings widened for both high-yield and investment-grade borrowers.",
-          "coverage": "Treasury yields and the bill auction carry December 15 US dates. The latest ICE spreads were observed December 14 and published by FRED at 00:37 and 00:44 SGT on December 16.",
+          "summary": "US two-year Treasury yields fell five basis points to 4.67% in the December 15 session. Wednesday evening’s FRED update put the high-yield spread for that same session at 391 basis points.",
+          "coverage": "Treasury curve, bill auction and latest corporate spread observations all carry December 15 US dates. FRED published both credit spreads at 23:27 SGT on Wednesday.",
           "happened": [
             "On the December 15 Treasury curve, the 10-year yield eased two basis points to 4.84%. The gap between 10-year and two-year yields widened from 14 to 17 basis points.",
-            "FRED published December 14 credit observations after Singapore midnight. The US high-yield spread rose from 380 to 385 basis points and the investment-grade spread from 99 to 101.",
+            "At 23:27 SGT, FRED published December 15 observations of 391 basis points for high yield and 103 for investment grade. Those were increases of six and two basis points from December 14.",
             "The US$90 billion six-week bill offering drew bids equal to 2.88 times the amount awarded. The high discount rate was 4.135%, equivalent to an investment rate of 4.213%."
           ],
           "key_points": [
-            "Shorter Treasury yields fell more than longer yields. The corporate spreads measure extra yield over a benchmark and have an earlier observation date.",
+            "Government yields fell on December 15 while credit spreads widened. Corporate borrowers therefore saw less benefit from the decline in benchmark yields.",
             "The bill’s discount and investment rates describe the same auction price, using different calculation conventions."
           ],
           "watch": [
-            "When December 15 credit spreads arrive, compare them with the matching Treasury session to assess whether corporate borrowing costs followed government yields lower."
+            "Watch whether the next dated credit spreads continue to widen, particularly in the lower-rated high-yield index."
           ],
           "sources": [
             {
@@ -147,14 +474,14 @@
               },
               {
                 "label": "US high-yield spread",
-                "value": "385 bp",
-                "as_of": "2026-12-14",
+                "value": "391 bp",
+                "as_of": "2026-12-15",
                 "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
               },
               {
                 "label": "US investment-grade spread",
-                "value": "101 bp",
-                "as_of": "2026-12-14",
+                "value": "103 bp",
+                "as_of": "2026-12-15",
                 "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
               }
             ],
@@ -188,15 +515,17 @@
           }
         },
         "earnings": {
-          "summary": "HEICO grew fiscal fourth-quarter sales 21% and net income 33%. Nordson also reported higher sales and profit, and entered its new financial year with about US$815 million of orders in backlog.",
-          "coverage": "Both fiscal quarters ended October 31. The SEC accepted Nordson’s 8-K at 05:34 SGT and HEICO’s at 05:50 SGT on December 16. Nordson’s fiscal 2027 revenue range is guidance.",
+          "summary": "Jabil reported fiscal first-quarter revenue of US$12.5 billion and raised its full-year outlook. Earlier in the Singapore day, HEICO and Nordson reported higher quarterly sales and profits.",
+          "coverage": "HEICO and Nordson reported quarters ended October 31. The SEC accepted Jabil’s preliminary fiscal first-quarter figures at 20:33 SGT on December 16. Its fiscal 2027 estimates are guidance.",
           "happened": [
+            "Jabil reported preliminary diluted earnings of US$3.88 per share under GAAP, and US$4.96 on its core measure. It raised its fiscal 2027 revenue forecast to US$50.4 billion.",
             "HEICO earned US$250.4 million on sales of US$1.459 billion. Operating margin rose to 25.8% from 23.1% a year earlier.",
             "Nordson reported sales of US$848 million and diluted earnings of US$3.22 a share, compared with US$752 million and US$2.69 a year earlier."
           ],
           "key_points": [
             "HEICO’s operating margin gain was 2.7 percentage points, so operating profit grew faster than sales.",
-            "Nordson’s backlog was 36% higher than a year earlier, excluding newly acquired Contrinex backlog. Orders will become revenue only as they are fulfilled."
+            "Nordson’s backlog was 36% higher than a year earlier, excluding newly acquired Contrinex backlog. Orders will become revenue only as they are fulfilled.",
+            "Jabil now expects about US$27.6 billion of fiscal 2027 AI-related revenue. That figure is management’s forecast for the full year."
           ],
           "watch": [
             "Watch whether HEICO sustains its margin gain. For Nordson, compare future shipments with its fiscal 2027 sales forecast of US$3.245–3.365 billion."
@@ -217,10 +546,24 @@
             {
               "title": "SEC · Nordson filing acceptance times",
               "url": "https://data.sec.gov/submissions/CIK0000072331.json"
+            },
+            {
+              "title": "Jabil via SEC · preliminary fiscal first-quarter results",
+              "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+            },
+            {
+              "title": "SEC · Jabil filing acceptance time",
+              "url": "https://data.sec.gov/submissions/CIK0000898293.json"
             }
           ],
           "dashboard": {
             "metrics": [
+              {
+                "label": "Jabil quarterly revenue",
+                "value": "US$12.5 Bil",
+                "as_of": "2026-12-16T20:33:12+08:00",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+              },
               {
                 "label": "HEICO quarterly sales",
                 "value": "US$1.459 Bil",
@@ -262,18 +605,21 @@
           }
         },
         "economy": {
-          "summary": "Japan moved from a ¥261 billion goods trade surplus a year earlier to a ¥1.217 trillion deficit in November. Imports rose 27.5% year on year, more than twice the 11.5% rise in exports.",
-          "coverage": "Japan’s Ministry of Finance released provisional November goods trade data at 08:50 JST, or 07:50 SGT. Figures are customs-basis, non-seasonally adjusted totals.",
+          "summary": "Japan posted a ¥1.217 trillion November goods trade deficit. Later on Wednesday, US advance retail and food services sales came in virtually unchanged from October at US$748.7 billion.",
+          "coverage": "Japan’s Ministry of Finance released provisional November goods trade data at 08:50 JST, or 07:50 SGT. Figures are customs-basis, non-seasonally adjusted totals. US Census released the advance November retail estimate at 21:30 SGT.",
           "happened": [
             "Japan Customs reported ¥10.830 trillion of exports and ¥12.046 trillion of imports. Both were higher than a year earlier.",
-            "The balance deteriorated by about ¥1.478 trillion from November 2025. Imports rose by about ¥2.599 trillion, compared with a ¥1.121 trillion increase in exports."
+            "The balance deteriorated by about ¥1.478 trillion from November 2025. Imports rose by about ¥2.599 trillion, compared with a ¥1.121 trillion increase in exports.",
+            "US November retail and food services sales were 6.2% higher than a year earlier. Census revised October’s monthly growth to 0.3% from 0.2%."
           ],
           "key_points": [
             "The figures measure cross-border goods trade in current yen. They do not by themselves show how much of the import increase came from prices, exchange rates or quantities.",
-            "Comparing November with the same month a year ago limits seasonal distortion. Month-to-month comparisons require a separately adjusted series."
+            "Comparing November with the same month a year ago limits seasonal distortion. Month-to-month comparisons require a separately adjusted series.",
+            "The monthly US change rounded to 0.0%, with a ±0.4 percentage-point uncertainty interval. The figures measure spending at current prices."
           ],
           "watch": [
-            "Look to commodity-level quantities and unit values for the source of the higher import bill. Check revisions when Japan Customs issues its detailed November tables."
+            "Look to commodity-level quantities and unit values for the source of the higher import bill. Check revisions when Japan Customs issues its detailed November tables.",
+            "Check the November sales revision with the next release on January 15."
           ],
           "sources": [
             {
@@ -283,6 +629,10 @@
             {
               "title": "Japan Customs · release calendar and provisional publication time",
               "url": "https://www.customs.go.jp/toukei/calendar/calend_e.htm"
+            },
+            {
+              "title": "US Census Bureau · advance November 2026 sales, release CB26-203",
+              "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
             }
           ],
           "dashboard": {
@@ -304,6 +654,12 @@
                 "value": "+27.5%",
                 "as_of": "2026-12-16T07:50:00+08:00",
                 "source_url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf"
+              },
+              {
+                "label": "US November retail and food services sales",
+                "value": "US$748.7 Bil",
+                "as_of": "2026-12-16T21:30:00+08:00",
+                "source_url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
               }
             ],
             "charts": [
@@ -331,397 +687,6 @@
                   }
                 ],
                 "note": "Monthly goods values rounded to ¥0.001 trillion. The balance in the report uses unrounded source figures."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "cutoff": "2026-12-15T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "Tokyo’s Nikkei 225 closed 0.83% lower at 58,198.21 and Seoul’s KOSPI fell 2.36% to 5,010.04. Both recovered some ground from their morning lows. The US and Vietnam also reported progress on trade negotiations.",
-          "coverage": "Full Singapore Tuesday. The December 15 US closing bell fell on Singapore Wednesday. The Asian closing levels use the dated Tokyo and Seoul observations.",
-          "happened": [
-            "The S&P 500 lost 1.15% to 6,984.58. The Nasdaq Composite fell 1.18% to 23,308.75, and the Dow fell 1.01% to 48,499.55.",
-            "Tokyo finished 485.35 index points below Monday’s close, while Seoul lost 121.20 points. Both closed above the 10:20 SGT readings of 58,164.04 and 4,963.86, respectively.",
-            "The US and Vietnamese leaders signed a joint statement in Miami. The statement says domestic steps are still needed before the trade agreement can be signed and enter into force."
-          ],
-          "key_points": [
-            "The US benchmark levels refer to the December 14 US session, which ended Tuesday morning in Singapore. Tokyo and Seoul figures refer to their December 15 closes.",
-            "A joint statement advances negotiations. Companies still need the final legal text and an implementation date to determine which shipments qualify."
-          ],
-          "watch": [
-            "Watch whether Tokyo and Seoul hold their Tuesday closing levels when trading resumes. For US–Vietnam trade, look for the signed agreement and customs instructions."
-          ],
-          "sources": [
-            {
-              "title": "S&P 500 · daily cash index levels",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796832000&period2=1797292800&interval=1d"
-            },
-            {
-              "title": "Nasdaq Composite · daily cash index levels",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1796832000&period2=1797292800&interval=1d"
-            },
-            {
-              "title": "Dow Jones Industrial Average · daily cash index levels",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796832000&period2=1797292800&interval=1d"
-            },
-            {
-              "title": "Nikkei 225 · Tuesday five-minute observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797292500&period2=1797301500&interval=5m"
-            },
-            {
-              "title": "KOSPI · Tuesday five-minute observations",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797292500&period2=1797301500&interval=5m"
-            },
-            {
-              "title": "Nikkei 225 · previous close",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1796832000&period2=1797264000&interval=1d"
-            },
-            {
-              "title": "KOSPI · previous close",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1796832000&period2=1797264000&interval=1d"
-            },
-            {
-              "title": "White House · US–Vietnam joint statement, December 14 US date",
-              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/"
-            },
-            {
-              "title": "Nikkei Indexes · daily Nikkei 225 history",
-              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-            },
-            {
-              "title": "KOSPI via Naver Finance · daily closing levels",
-              "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
-            },
-            {
-              "title": "Yonhap · December 15 Seoul closing report",
-              "url": "https://en.yna.co.kr/view/AEN20261215006400320"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "S&P 500 close",
-                "value": "6,984.58",
-                "as_of": "2026-12-15T05:00:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796832000&period2=1797292800&interval=1d"
-              },
-              {
-                "label": "Nikkei 225 close",
-                "value": "58,198.21",
-                "as_of": "2026-12-15",
-                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-              },
-              {
-                "label": "KOSPI close",
-                "value": "5,010.04",
-                "as_of": "2026-12-15",
-                "source_url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
-              }
-            ],
-            "charts": [
-              {
-                "title": "The S&P 500 closed below its December 10 and 11 levels",
-                "units": "index points",
-                "as_of": "2026-12-15T05:00:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796832000&period2=1797292800&interval=1d",
-                "points": [
-                  {
-                    "label": "10 Dec",
-                    "value": 7046.57
-                  },
-                  {
-                    "label": "11 Dec",
-                    "value": 7066.17
-                  },
-                  {
-                    "label": "14 Dec",
-                    "value": 6984.58
-                  }
-                ],
-                "note": "Session dates are New York dates. The December 14 closing level became available on December 15 in Singapore."
-              },
-              {
-                "title": "Tokyo gave back part of Monday’s rebound",
-                "units": "index points",
-                "as_of": "2026-12-15",
-                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv",
-                "points": [
-                  {
-                    "label": "11 Dec",
-                    "value": 57564.61
-                  },
-                  {
-                    "label": "14 Dec",
-                    "value": 58683.56
-                  },
-                  {
-                    "label": "15 Dec",
-                    "value": 58198.21
-                  }
-                ],
-                "note": "Final cash index levels for three consecutive Tokyo trading sessions."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "The US 10-year Treasury par yield eased two basis points to 4.86%. At the bill auctions, the 13-week investment rate was 4.387% and the 26-week rate was 4.600%.",
-          "coverage": "US Treasury curve and auction results in this edition carry December 14 US dates. At Singapore day-end on Tuesday, the FRED spreads available were still December 11 observations.",
-          "happened": [
-            "The two-year par yield fell to 4.72% from 4.74% on Friday. The 30-year eased to 5.24% from 5.26%.",
-            "The US$95 billion 13-week offering drew bids equal to 2.72 times the amount awarded. The US$82 billion 26-week offering drew 2.76 times."
-          ],
-          "key_points": [
-            "The high discount rates were 4.280% and 4.435%. Investment rates use a different annualisation convention. Comparing the two investment rates puts the 26-week bill 21.3 basis points above the 13-week bill.",
-            "Latest corporate credit spreads were 380 basis points for US high yield and 99 for US investment grade. Those are December 11 observations."
-          ],
-          "watch": [
-            "When the December 14 corporate spreads are published, compare their movement with the same-day change in Treasury yields."
-          ],
-          "sources": [
-            {
-              "title": "US Treasury · December daily par yields",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "US Treasury · December 14 results, 91-day bill",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261214_1.pdf"
-            },
-            {
-              "title": "US Treasury · December 14 results, 182-day bill",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261214_2.pdf"
-            },
-            {
-              "title": "ICE BofA via FRED · US high-yield spread",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US corporate spread",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US 10-year par yield",
-                "value": "4.86%",
-                "as_of": "2026-12-14",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "13-week bill investment rate",
-                "value": "4.387%",
-                "as_of": "2026-12-14",
-                "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261214_1.pdf"
-              },
-              {
-                "label": "26-week bill investment rate",
-                "value": "4.600%",
-                "as_of": "2026-12-14",
-                "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261214_2.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "The 30-year Treasury yielded 52 bp more than the two-year",
-                "units": "% par yield",
-                "as_of": "2026-12-14",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2 years",
-                    "value": 4.72
-                  },
-                  {
-                    "label": "5 years",
-                    "value": 4.7
-                  },
-                  {
-                    "label": "10 years",
-                    "value": 4.86
-                  },
-                  {
-                    "label": "30 years",
-                    "value": 5.24
-                  }
-                ],
-                "note": "All four yields are from the same December 14 Treasury curve."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "Oracle reported US$22.1 billion of fiscal second-quarter revenue, up 38% year on year. Cloud infrastructure led the growth. Free cash flow was negative US$24.4 billion as the company brought forward spending on data centres.",
-          "coverage": "Fiscal quarter ended November 30. The SEC accepted the earnings filing at 05:15 SGT on December 15. The second-half cash flow and full-year spending figures are management forecasts. Pfizer filed its annual outlook at 20:05 SGT on December 15.",
-          "happened": [
-            "Cloud revenue rose 80% to US$14.3 billion. Infrastructure contributed US$10.0 billion, up 146%, and applications contributed US$4.3 billion, up 10%.",
-            "Oracle earned US$1.58 per share under GAAP and US$2.04 on its adjusted measure. Quarterly operating cash flow was US$6.4 billion.",
-            "Pfizer reaffirmed 2026 guidance and set a 2027 revenue range of US$58–61 billion, with adjusted diluted EPS of US$2.70–2.90."
-          ],
-          "key_points": [
-            "Cash spending on capacity preceded some customer receipts. Oracle maintained fiscal 2027 capital expenditure guidance of US$90–95 billion and expects roughly negative US$5 billion of free cash flow across the second half.",
-            "Unsatisfied contractual commitments totalled US$638 billion at quarter-end. Their conversion into recognised revenue depends on when the company delivers the contracted services.",
-            "Pfizer’s 2027 ranges sit below the 2026 guidance ranges of US$62–64 billion in revenue and US$2.95–3.05 in adjusted diluted EPS. Both years are forecasts."
-          ],
-          "watch": [
-            "Compare upcoming quarterly cash flows with the second-half forecast. Track how much contracted demand converts to revenue as capacity comes online.",
-            "For Pfizer, compare later guidance revisions with the December ranges."
-          ],
-          "sources": [
-            {
-              "title": "Oracle · fiscal second-quarter results, December 14 US date",
-              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
-            },
-            {
-              "title": "Oracle via SEC · fiscal Q2 2027 earnings exhibit",
-              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-            },
-            {
-              "title": "SEC · Oracle submissions and 8-K acceptance time",
-              "url": "https://data.sec.gov/submissions/CIK0001341439.json"
-            },
-            {
-              "title": "Pfizer via SEC · 2027 guidance, December 15",
-              "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Quarterly revenue",
-                "value": "US$22.1 Bil",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-              },
-              {
-                "label": "GAAP earnings per share",
-                "value": "US$1.58",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-              },
-              {
-                "label": "Quarterly free cash flow",
-                "value": "−US$24.4 Bil",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Infrastructure generated about seven-tenths of Oracle’s cloud revenue",
-                "units": "US$ billion",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-                "points": [
-                  {
-                    "label": "Infrastructure",
-                    "value": 10.0
-                  },
-                  {
-                    "label": "Applications",
-                    "value": 4.3
-                  }
-                ],
-                "note": "Reported cloud segments for the same fiscal quarter, rounded to US$0.1 billion."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "China’s industrial output rose 4.6% year on year in November, while retail sales grew 0.5%. Later on Tuesday, the US reported a 0.1% monthly decline in final-demand producer prices as cheaper goods outweighed higher services prices.",
-          "coverage": "China released its November data at 10:00 SGT. The US Bureau of Labor Statistics released November PPI at 21:30 SGT. US monthly movements are seasonally adjusted and the 12-month change is unadjusted.",
-          "happened": [
-            "The statistics bureau reported 4.8% manufacturing growth, 0.3% mining growth and 7.3% growth in electricity, heat, gas and water supply.",
-            "November retail sales totalled 4.4096 trillion yuan. Sales over January–November rose 1.0% year on year.",
-            "US final-demand goods prices fell 1.4% in November and services prices rose 0.5%. The headline index was still 5.7% higher than a year earlier."
-          ],
-          "key_points": [
-            "The November retail figure covers one month. The 1.0% figure covers eleven months.",
-            "Factory output measures real value added at larger industrial firms. Retail sales use spending at current prices, so the gap between their growth rates is not a measure of excess production.",
-            "Excluding food, energy and trade services, US producer prices rose 0.4% for a second consecutive month. The monthly headline decline masked that underlying increase."
-          ],
-          "watch": [
-            "Track whether retail sales growth broadens and whether high-tech manufacturers continue to outpace the wider industrial sector.",
-            "In the next US release, check whether services prices continue to rise while goods prices fall."
-          ],
-          "sources": [
-            {
-              "title": "National Bureau of Statistics of China · November economic activity, December 15",
-              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
-            },
-            {
-              "title": "US Bureau of Labor Statistics · November PPI, December 15 release",
-              "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Industrial output growth",
-                "value": "+4.6%",
-                "as_of": "2026-12-15T10:00:00+08:00",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
-              },
-              {
-                "label": "Retail sales growth",
-                "value": "+0.5%",
-                "as_of": "2026-12-15T10:00:00+08:00",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
-              },
-              {
-                "label": "High-tech manufacturing growth",
-                "value": "+18.3%",
-                "as_of": "2026-12-15T10:00:00+08:00",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Utilities grew faster than manufacturing and mining",
-                "units": "% year on year",
-                "as_of": "2026-12-15T10:00:00+08:00",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-                "points": [
-                  {
-                    "label": "Mining",
-                    "value": 0.3
-                  },
-                  {
-                    "label": "Manufacturing",
-                    "value": 4.8
-                  },
-                  {
-                    "label": "Utilities",
-                    "value": 7.3
-                  }
-                ],
-                "note": "November real value added by sector at industrial firms above the designated size. Utilities include electricity, heat, gas and water."
-              },
-              {
-                "title": "US goods prices pulled the headline PPI lower in November",
-                "units": "% month on month",
-                "as_of": "2026-12-15T21:30:00+08:00",
-                "source_url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
-                "points": [
-                  {
-                    "label": "Goods",
-                    "value": -1.4
-                  },
-                  {
-                    "label": "Services",
-                    "value": 0.5
-                  },
-                  {
-                    "label": "Final demand",
-                    "value": -0.1
-                  }
-                ],
-                "note": "Seasonally adjusted. Goods and services enter the headline index with different weights."
               }
             ]
           }
