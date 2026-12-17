@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA at $123 again. What changed since 2024?</title><meta name="description" content="NVIDIA earned 5.44 times as much per share at nearly the same stock price. Its five largest U.S. buyers and five largest Taiwan buyers generated an estimated 72.27% of nine-month sales. What do export controls put at risk?">
+<style>body { margin:0; background:#F9FAFC; display:flow-root; }
+#nvda-report { --ink:#122B57; --tone:#456078; --rule:#DCE2ED; --blue:#1C4286; --cool:#F0F9F8; --warm:#FAF5F0; background:#F9FAFC; color:var(--ink); width:min(100%,1064px); margin:auto; padding:32px clamp(18px,4vw,46px) 60px; font:17px/1.6 system-ui, sans-serif; font-variant-numeric:tabular-nums; }
+#nvda-report, #nvda-report * { box-sizing:border-box }
+#nvda-report :where(h1,h2,h3,h4,p,ul,ol,figure){margin:0;padding:0}
+#nvda-report a {color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+#nvda-report :focus-visible {outline:3px solid var(--blue);outline-offset:3px}
+#nvda-report :is(section,figure) {scroll-margin-top:135px}
+#nvda-report .mast,#nvda-report .jump,#nvda-report .ends,#nvda-report .legend,#nvda-report .stackhead {display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+#nvda-report .mast {border-bottom:2px solid var(--ink);padding-bottom:14px;color:var(--blue);font-size:13px;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+#nvda-report h1,#nvda-report h2,#nvda-report .stat strong,#nvda-report .ends strong {font-family:Georgia,serif;letter-spacing:-.038em;font-weight:500;line-height:1.08}
+#nvda-report h1 {font-size:clamp(39px,6.6vw,72px);max-width:22ch;margin:28px 0 18px;text-wrap:balance}
+#nvda-report h2 {font-size:clamp(31px,4.2vw,48px);text-wrap:balance}
+#nvda-report h3 {font-size:clamp(21px,2.6vw,28px);line-height:1.24;letter-spacing:-.02em;text-wrap:balance}
+#nvda-report p {margin:12px 0;color:var(--tone);max-width:80ch}
+#nvda-report p b {color:var(--ink)}
+#nvda-report #intro {font-size:clamp(18px,2.1vw,22px);margin:18px 0 23px;line-height:1.5}
+#nvda-report .jump {justify-content:flex-start;border-block:1px solid var(--rule);column-gap:28px;row-gap:4px;padding:10px 0;font-size:15px;font-weight:650}
+#nvda-report .jump a {padding:4px 0}
+#nvda-report .stats {display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:14px;margin-top:22px}
+#nvda-report .stat,#nvda-report .block {min-width:0;background:white;border:1px solid var(--rule);border-radius:16px}
+#nvda-report .stat {padding:20px;display:flex;flex-direction:column}
+#nvda-report .stat:first-child {background:var(--cool)}
+#nvda-report .stat h3 {font-size:16px}
+#nvda-report .stat strong {display:block;margin:12px 0 0;font-size:clamp(34px,4vw,48px)}
+#nvda-report .stat p {font-size:16px;line-height:1.4;margin:8px 0 14px}
+#nvda-report .stat .sub {font-size:12px;margin-top:auto;border-top:1px solid var(--rule);padding-top:10px}
+#nvda-report .sub,#nvda-report .meta,#nvda-report figcaption,#nvda-report .sources {font-size:14px;color:var(--tone);line-height:1.55}
+#nvda-report .sect {padding-top:29px;border-top:2px solid var(--ink);margin-top:46px;display:grid;grid-template-columns:auto 1fr;gap:22px}
+#nvda-report .sect>span {font-size:16px;letter-spacing:.06em;font-weight:700;color:var(--blue);padding-top:5px}
+#nvda-report .block,#nvda-report .note {margin:20px 0;padding:clamp(18px,3.2vw,32px)}
+#nvda-report .meta {font-weight:600;margin-bottom:9px}
+#nvda-report figcaption {border-top:1px solid var(--rule);margin-top:20px;padding-top:14px}
+#nvda-report .sources {margin-top:9px}
+#nvda-report .note {background:var(--cool);border-left:4px solid var(--blue);border-radius:0 14px 14px 0}
+#nvda-report #exposure .note {background:var(--warm)}
+#nvda-report .stackhead {margin:26px 0 8px;font-size:15px}
+#nvda-report .stack {display:flex;height:60px;border-radius:8px;overflow:hidden}
+#nvda-report .stack span {display:grid;place-items:center;color:white;box-shadow:inset 1.5px 0 white}
+#nvda-report .stack span:first-child {box-shadow:none}
+#nvda-report .stack span:nth-child(n+4) b {display:none}
+#nvda-report .g,#nvda-report .gh {background-color:#166534}
+#nvda-report .rh,#nvda-report .r {background-color:#B91C1C}
+#nvda-report .b {background-color:var(--blue)}
+#nvda-report .s {background-color:#64748B}
+#nvda-report .gh,#nvda-report .rh {background-image:repeating-linear-gradient(135deg,transparent,transparent 5px,#ffffff2f 5px,#ffffff2f 8px)}
+#nvda-report .key {margin-top:13px;list-style:none}
+#nvda-report .key li {display:grid;align-items:center;grid-template-columns:1fr minmax(110px,17%) minmax(85px,14%);gap:10px;text-align:right;padding:9px 0;border-bottom:1px solid var(--rule)}
+#nvda-report .key li:last-child {border-bottom:0}
+#nvda-report .key li span,#nvda-report .legend b {display:flex;align-items:center;gap:10px;text-align:left}
+#nvda-report .key li b {font-weight:500}
+#nvda-report :is(.key,.legend) i {display:inline-block;flex:none;width:14px;height:14px;border-radius:3px}
+#nvda-report .tbl {overflow-x:auto;margin-top:20px}
+#nvda-report table {border-collapse:collapse;font-size:16px;line-height:1.4;width:100%;white-space:nowrap}
+#nvda-report :is(th,td) {border-bottom:1px solid var(--rule);padding:13px 9px;text-align:right}
+#nvda-report th:first-child {text-align:left;white-space:normal}
+#nvda-report th {font-weight:650}
+#nvda-report thead {font-size:14px;background:#F9FAFC}
+#nvda-report tr:last-child :is(td,th) {background:var(--cool);font-weight:700}
+#nvda-report small {display:block;font-size:14px;color:var(--tone)}
+#nvda-report .partners h4 {margin:24px 0 10px}
+#nvda-report .brands {list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+#nvda-report .brands li {text-align:center;display:flex;flex-direction:column;align-items:center;font-size:14px;font-weight:600;line-height:1.35;padding:14px 4px;border:1px solid var(--rule);border-radius:10px}
+#nvda-report .brands img {height:33px;width:90%;object-fit:contain;display:block;margin-bottom:10px}
+#nvda-report .ends {font-size:14px;color:var(--tone);margin-top:24px}
+#nvda-report .ends b:last-child {text-align:right}
+#nvda-report .ends strong {display:block;color:var(--blue);font-size:clamp(29px,4vw,42px)}
+#nvda-report .plot {position:relative;height:clamp(208px,29vw,315px);margin:55px 9px 42px 46px}
+#nvda-report .plot svg {width:100%;height:100%;position:absolute;inset:0;overflow:visible}
+#nvda-report .gridline {position:absolute;width:100%;border-top:1px solid var(--rule)}
+#nvda-report .gridline span, #nvda-report .timelabel {position:absolute;font-size:13px;color:var(--tone)}
+#nvda-report .gridline span {right:calc(100% + 7px);transform:translateY(-50%)}
+#nvda-report .timelabel {bottom:-23px;transform:translateX(-50%);white-space:nowrap}
+#nvda-report .peak {position:absolute;top:-31px;font-size:14px}
+#nvda-report .plot i {position:absolute;transform:translate(-50%,-50%);background:var(--blue);border:2px solid white;border-radius:50%;height:12px;width:12px}
+#nvda-report .legend {font-size:14px;justify-content:flex-start;border-bottom:2px solid var(--ink);margin-top:18px;padding:12px 0}
+#nvda-report .legend span {margin-left:auto}
+#nvda-report .pair {display:grid;grid-template-columns:25% 1fr 112px;align-items:center;border-bottom:1px solid var(--rule);padding:10px 0;gap:8px;font-size:16px}
+#nvda-report .pair>b {font-weight:600;line-height:1.3}
+#nvda-report .pair strong {text-align:right;font-weight:650}
+#nvda-report .bar {display:grid;grid-template-columns:1fr 92px;gap:6px;align-items:center;text-align:right;font-size:15px;line-height:1.6}
+#nvda-report .bar:first-child {color:var(--tone)}
+#nvda-report .bar:last-child {font-weight:700}
+#nvda-report .bar div {background:#F9FAFC}
+#nvda-report .bar i {display:block;height:12px;border-radius:0 3px 3px 0}
+#nvda-report .sr {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#nvda-report .extra summary {cursor:pointer;color:var(--blue);background:white;font-weight:650;padding:18px;border:1px solid var(--rule);border-radius:12px}
+#nvda-report .refs {margin:15px 0;padding-left:25px}
+#nvda-report .refs li {font-size:16px;padding:12px 0;border-top:1px solid var(--rule)}
+#nvda-report .refs span {display:block;color:var(--tone);font-size:15px}
+#nvda-report #cutoff {overflow-wrap:anywhere}
+@media(max-width:780px){
+ #nvda-report .stats {grid-template-columns:1fr;gap:8px}
+ #nvda-report .stat {display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:15px;align-items:center}
+ #nvda-report .stat h3 {font-size:14px}
+ #nvda-report .stat strong {grid-column:2;grid-row:1/3;margin:0;font-size:29px}
+ #nvda-report .stat p {margin:0;font-size:14px}
+ #nvda-report .stat .sub {grid-column:1/-1;padding-top:6px;margin-top:5px}
+ #nvda-report .stat .sub br {display:none}
+ #nvda-report .stat .sub br+*::before {content:" "}
+ #nvda-report .brands {grid-template-columns:repeat(3,1fr)}
+ #nvda-report .stack span:nth-child(3) b {display:none}
+ #nvda-report .pair {font-size:14px;grid-template-columns:23% 1fr 82px}
+ #nvda-report .bar {font-size:14px;grid-template-columns:1fr 75px}
+ #nvda-report .key li {font-size:15px}
+ #nvda-report table {font-size:14px}
+}
+@media(max-width:580px){
+ #nvda-report {padding:16px 12px 36px;font-size:16px}
+ #nvda-report .mast {letter-spacing:.04em;font-size:11px}
+ #nvda-report h1 {font-size:clamp(30px,9.3vw,42px);margin-top:20px}
+ #nvda-report .jump {display:grid;grid-template-columns:auto auto;font-size:14px;gap:0 8px}
+ #nvda-report .sect {margin-top:32px;padding-top:15px;gap:6px;grid-template-columns:1fr}
+ #nvda-report .sect>span {font-size:13px}
+ #nvda-report .block,#nvda-report .note {padding:16px 12px;margin:14px 0}
+ #nvda-report .stackhead {font-size:13px;gap:2px}
+ #nvda-report .stack {height:48px;font-size:13px}
+ #nvda-report .key li {grid-template-columns:1fr 73px 60px;font-size:13px;line-height:1.4;gap:3px}
+ #nvda-report .key li span {gap:6px}
+ #nvda-report .brands {grid-template-columns:repeat(2,1fr)}
+ #nvda-report .brands li {font-size:13px}
+ #nvda-report .pair {grid-template-columns:1fr auto;gap:5px;padding:9px 0}
+ #nvda-report .both {grid-row:2;grid-column:1/-1}
+ #nvda-report .pair strong {font-size:13px}
+ #nvda-report .legend {font-size:12px;gap:10px}
+ #nvda-report .legend span {display:none}
+ #nvda-report .bar i {height:11px}
+ #nvda-report .plot {margin-left:38px}
+ #nvda-report .timelabel,#nvda-report .gridline span {font-size:11px}
+ #nvda-report .stat .sub {font-size:12px}
+ #nvda-report .meta {font-size:13px}
+ #nvda-report .tbl::before {content:'Scroll across for all columns →';display:block;font-size:12px;margin-bottom:6px;color:var(--tone)}
+ #nvda-report :is(th,td) {padding:10px 7px}
+ #nvda-report th:first-child {position:sticky;left:0;min-width:86px;max-width:98px;background:white;box-shadow:1px 0 var(--rule)}
+ #nvda-report thead th:first-child {background:#F9FAFC}
+}
+@media(max-width:370px){#nvda-report .stack span:nth-child(2) b {display:none} #nvda-report .stat strong{font-size:24px}}
+@media print {#nvda-report {print-color-adjust:exact;padding:0} #nvda-report .jump {display:none} #nvda-report :is(.stat,.pair,.plot,.tbl,.stack,.brands) {break-inside:avoid}}
+#nvda-report .brands img[src="foxconn.png"] {background:var(--ink);border-radius:4px;padding:4px}
+#nvda-report .stat .sub a {display:inline-block}
+@media (max-width:780px) {
+ #nvda-report .stat .sub br {display:initial}
+ #nvda-report .stat .sub br+*::before {content:none}
+}
+</style><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body><main id="nvda-report"><header class="lead"><div class="mast"><span>Equity research &nbsp; / &nbsp; NVDA</span><time datetime="2026-12-17">17 Dec 2026</time></div>
+<h1 id="title">NVIDIA at $123 again. What changed since 2024?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="ticker.nvidia_nvda" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Nvidia%20%2F%20NVDA%22">Nvidia / NVDA</a><a id="mih-auto-tag-2" data-mih-semantic="sector.semiconductors" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#DDD6FE;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Semiconductors%22">Semiconductors</a><a id="mih-auto-tag-3" data-mih-semantic="geo.united_states" class="mih-colour-chip" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">United States</a><a id="mih-auto-tag-4" data-mih-semantic="geo.taiwan" class="mih-colour-chip" style="--tag-text:#9D174D;--tag-bg:#FFF1F2;--tag-dark-text:#FDA4AF;--tag-dark-bg:#4C0519" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Taiwan%22">Taiwan</a><a id="mih-auto-tag-5" data-mih-semantic="geo.mainland_china" class="mih-colour-chip" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Mainland%20China%22">Mainland China</a></div>
+<p id="intro">NVIDIA closed at <b>$123.28</b> on 16 December 2026, just 26 cents below its 22 July 2024 close. Over the same interval, trailing earnings per share rose from <b>$1.71 to $9.31</b>. The question for shareholders is how much of that growth depends on a handful of buyers.</p></header>
+<nav class="jump" aria-label="In this report"><a href="#customers">01 &nbsp; Buyers</a><a href="#exposure">02 &nbsp; Export controls</a><a href="#comparison">03 &nbsp; 2024 vs 2026</a><a href="#sources">Sources ↓</a></nav><div class="stats">
+<div class="stat" data-mih-card id="revenue"><h3 id="revenue-title">Quarterly revenue</h3><strong>$115.84B</strong><p id="revenue-finding">Up 344.8% from $26.04B.</p><div class="sub"><span id="revenue-date">25 Oct 2026</span> · <span id="revenue-units">USD</span> <br><span id="revenue-limitations">GAAP vs Q1 FY2025</span> · <a id="revenue-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">10-Q</a> · <a id="ref1" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm" target="_blank" rel="noopener">2024</a></div></div>
+<div class="stat" data-mih-card id="profit"><h3 id="profit-title">Quarterly net income</h3><strong>$65.29B</strong><p id="profit-finding">Up 338.7% from $14.88B.</p><div class="sub"><span id="profit-date">25 Oct 2026</span> · <span id="profit-units">USD</span> <br><span id="profit-limitations">GAAP vs Q1 FY2025</span> · <a id="profit-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">10-Q</a> · <a id="ref3" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm" target="_blank" rel="noopener">2024</a></div></div>
+<div class="stat" data-mih-card id="multiple"><h3 id="multiple-title">Trailing P/E</h3><strong>13.24×</strong><p id="multiple-finding">Down from 72.25× in July 2024.</p><div class="sub"><span id="multiple-date">16 Dec 2026</span> · <span id="multiple-units">× earnings</span> <br><span id="multiple-limitations">Close ÷ trailing diluted EPS</span> · <a id="multiple-source" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq</a> · <a id="ref5" href="https://stockanalysis.com/stocks/nvda/financials/?p=trailing" target="_blank" rel="noopener">EPS</a></div></div>
+</div><section id="customers">
+<div class="sect"><span>01</span><div><h2>Who buys NVIDIA’s chips?</h2><p>The company reports the share of sales from large direct buyers without naming them. Those buyers include server manufacturers, distributors and cloud providers. End users can buy through those companies, so counting both would double-count some sales.</p></div></div>
+<figure class="block" id="split" data-mih-visual><div class="meta"><span id="split-instrument">NVIDIA · NVDA</span> · <span id="split-date">Nine months ended 25 Oct 2026</span> · <span id="split-units">USD billions &amp; % of sales</span></div><h3 id="split-title">Ten buyers accounted for about $212.24B</h3><p id="split-finding">The five largest buyers in each of the U.S. and <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.taiwan" class="mih-colour-term" style="--tag-text:#9D174D;--tag-bg:#FFF1F2;--tag-dark-text:#FDA4AF;--tag-dark-bg:#4C0519" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Taiwan%22">Taiwan</a> generated an estimated 72.27% of NVIDIA’s $293.681B in worldwide revenue. The other 27.73%, or $81.44B, came from buyers outside those groups.</p><div class="stackhead"><b>Top five in each market · 72.27%</b><span>Rest · 27.73%</span></div><div class="stack" aria-hidden="true"><span class="g" style="width:52.9234714%"><b>52.92%</b></span><span class="gh" style="width:19.3456574%"><b>19.35%</b></span><span class="b" style="width:14.0682645%"><b>14.07%</b></span><span class="rh" style="width:4.2466077%"><b>4.25%</b></span><span class="r" style="width:7.9950695%"><b>8.00%</b></span><span class="s" style="width:1.4209295%"><b>1.42%</b></span></div><ul class="key"><li><span><i class="g"></i>U.S. top five</span><strong>$155.43B</strong><b>52.92%</b></li><li><span><i class="gh"></i>Taiwan top five</span><strong>$56.81B</strong><b>19.35%</b></li><li><span><i class="b"></i>Other U.S.</span><strong>$41.32B</strong><b>14.07%</b></li><li><span><i class="rh"></i>Other Taiwan</span><strong>$12.47B</strong><b>4.25%</b></li><li><span><i class="r"></i><a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="geo.mainland_china" class="mih-colour-term" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Mainland%20China%22">China</a> incl. Hong Kong</span><strong>$23.48B</strong><b>8.00%</b></li><li><span><i class="s"></i>Other regions</span><strong>$4.17B</strong><b>1.42%</b></li></ul>
+    <figcaption><span id="split-how_to_read">The full bar represents worldwide revenue. Green marks the two top-five groups. Red combines other Taiwan buyers and all China buyers, including Hong Kong. Neither colour indicates the likelihood of loss.</span> <span id="split-limitations">NVIDIA groups sales by direct buyer headquarters. Its rounded percentages make the dollar breakdown approximate.</span><div class="sources"><a id="split-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_229" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q, p. 25</a></div></figcaption></figure>
+<figure class="block" id="regional" data-mih-visual><div class="meta"><span id="regional-instrument">NVIDIA · NVDA</span> · <span id="regional-date">Q3 and first nine months of FY2027, ended 25 Oct 2026</span> · <span id="regional-units">USD billions and %</span></div><h3 id="regional-title">How large are the top five in each market?</h3><p id="regional-finding">In Taiwan the top five accounted for 82% of nine-month sales, compared with 79% in the U.S. The larger U.S. market made its five biggest buyers nearly three times as important to total revenue.</p><div class="tbl" tabindex="0" role="region" aria-label="Top five buyers by headquarters"><table><thead><tr><th scope="col">Buyer headquarters</th><th scope="col">Q3 sales</th><th scope="col">Q3 top five</th><th scope="col">9M sales</th><th scope="col">9M top five</th></tr></thead><tbody><tr><th scope="row">United States</th><td>$72.899B</td><td>76% · $55.40B<small>47.83% worldwide</small></td><td>$196.742B</td><td>79% · $155.43B<small>52.92% worldwide</small></td></tr><tr><th scope="row">Taiwan</th><td>$30.295B</td><td>91% · $27.57B<small>23.80% worldwide</small></td><td>$69.286B</td><td>82% · $56.81B<small>19.35% worldwide</small></td></tr><tr><th scope="row">China incl. Hong Kong</th><td>$11.050B</td><td>77% · $8.51B<small>7.34% worldwide</small></td><td>$23.480B</td><td>75% · $17.61B<small>6.00% worldwide</small></td></tr><tr><th scope="row">Other markets</th><td>$1.600B</td><td>—</td><td>$4.173B</td><td>—</td></tr><tr><th scope="row">Worldwide</th><td>$115.844B</td><td>—</td><td>$293.681B</td><td>—</td></tr></tbody></table></div>
+    <figcaption><span id="regional-how_to_read">The first percentage uses local sales. The smaller percentage uses worldwide sales. Multiply local sales by the local percentage to estimate group revenue.</span> <span id="regional-limitations">A dash means NVIDIA gave no corresponding top-five figure in this breakdown. The quarter is part of the nine months.</span><div class="sources"><a id="regional-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_229" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q, p. 25</a></div></figcaption></figure>
+<figure class="block" id="direct" data-mih-visual><div class="meta"><span id="direct-instrument">NVIDIA · NVDA</span> · <span id="direct-date">Year ended 25 Jan 2026 and periods ended 25 Oct 2026</span> · <span id="direct-units">% of global revenue and USD billions</span></div><h3 id="direct-title">What NVIDIA discloses about individual buyers</h3><p id="direct-finding">Two customers accounted for 36% of FY2026 revenue. In the latest quarter, three customers together accounted for the same share. NVIDIA has not published a worldwide top-ten list.</p><div class="tbl" tabindex="0" role="region" aria-label="Direct customer shares"><table><thead><tr><th scope="col">Direct buyer</th><th scope="col">FY2026</th><th scope="col">9M FY2027</th><th scope="col">Q3 FY2027</th></tr></thead><tbody><tr><th scope="row">Largest</th><td>22% <small>$47.51B</small></td><td>13% <small>$38.18B</small></td><td>14% <small>$16.22B</small></td></tr><tr><th scope="row">Second</th><td>14% <small>$30.23B</small></td><td>12% <small>$35.24B</small></td><td>11% <small>$12.74B</small></td></tr><tr><th scope="row">Third</th><td>—</td><td>12% <small>$35.24B</small></td><td>11% <small>$12.74B</small></td></tr><tr><th scope="row">Fourth</th><td>—</td><td>11% <small>$32.30B</small></td><td>—</td></tr><tr><th scope="row">Disclosed group</th><td>36% <small>$77.74B</small></td><td>48% <small>$140.97B</small></td><td>36% <small>$41.70B</small></td></tr><tr><th scope="row">Total sales</th><td>$215.938B</td><td>$293.681B</td><td>$115.844B</td></tr></tbody></table></div>
+    <figcaption><span id="direct-how_to_read">Each column is independent. Dollar estimates use the reported share multiplied by total revenue for that column.</span> <span id="direct-limitations">Ranks can change between periods. A dash means no separate disclosure. These customers can overlap with the regional groups above.</span><div class="sources"><a id="direct-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" target="_blank" rel="noopener">Form 8-K, Exhibit 99.3, pp. 1, 7</a> · <a id="ref9" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_2373" target="_blank" rel="noopener">FY2026 Form 10-K, pp. 41, 78</a> · <a id="ref10" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_229" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q, p. 25</a></div></figcaption></figure>
+<div class="block partners"><h3>Companies NVIDIA names publicly</h3><p>These examples show who builds or uses NVIDIA systems. The filings do not identify the companies in either green segment or give a revenue share for any logo below.</p>
+<h4>Cloud, AI and systems partners</h4><ul class="brands">
+<li><img src="aws.png" alt="" loading="lazy"><span>Amazon (AWS)</span></li>
+<li><img src="anthropic-icon.png" alt="" loading="lazy"><span>Anthropic</span></li>
+<li><img src="coreweave-icon.png" alt="" loading="lazy"><span>CoreWeave</span></li>
+<li><img src="dellvl.png" alt="" loading="lazy"><span>Dell</span></li>
+<li><img src="google-cloud.png" alt="" loading="lazy"><span>Google Cloud</span></li>
+<li><img src="meta-icon.png" alt="" loading="lazy"><span>Meta</span></li>
+<li><img src="microsoft-azure.png" alt="" loading="lazy"><span>Microsoft Azure</span></li>
+<li><img src="openai-icon.png" alt="" loading="lazy"><span>OpenAI</span></li>
+<li><img src="oracle.png" alt="" loading="lazy"><span>Oracle Cloud</span></li>
+<li><img src="l-nebius.png" alt="" loading="lazy"><span>Nebius (Netherlands)</span></li>
+</ul><div class="sources"><a id="ref12" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" target="_blank" rel="noopener">Form 8-K, Exhibit 99.1</a></div>
+<h4>Five Taiwan manufacturing and systems partners</h4><ul class="brands">
+<li><img src="foxconn.png" alt="" loading="lazy"><span>Foxconn</span></li>
+<li><img src="inventec-logo.png" alt="" loading="lazy"><span>Inventec</span></li>
+<li><img src="pegatron-logo.png" alt="" loading="lazy"><span>Pegatron</span></li>
+<li><img src="qct-logo.png" alt="" loading="lazy"><span>Quanta Cloud (QCT)</span></li>
+<li><img src="logo-wistron.png" alt="" loading="lazy"><span>Wistron</span></li>
+</ul><div class="sources"><a id="ref13" href="https://blogs.nvidia.com/blog/taiwan-ecosystem-ai-infrastructure/" target="_blank" rel="noopener">NVIDIA’s Taiwan partner overview</a></div>
+</div></section><section id="exposure">
+<div class="sect"><span>02</span><div><h2>How much revenue could export controls affect?</h2><p>NVIDIA accounts for the full $293.681B by customer location. The $81.44B outside the two green groups includes about $41.32B of U.S. revenue. The filing gives no single dollar estimate of sales that export controls could eliminate.</p></div></div>
+<div class="note"><h3>Why location alone can mislead</h3><p>The red segments total <b>$35.95B, or 12.24%</b>. A Taiwan manufacturer can build a server for an <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="geo.united_states" class="mih-colour-term" style="--tag-text:#1D4ED8;--tag-bg:#EFF6FF;--tag-dark-text:#93C5FD;--tag-dark-bg:#172554" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22United%20States%22">American</a> end user. NVIDIA estimated that U.S. and European customers ultimately accounted for 76% of FY2026 Data Center revenue from Taiwan buyers. That estimate applies to a different period and only one business line. <a id="ref14" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_3370" target="_blank" rel="noopener">FY2026 Form 10-K, Note 16, p. 78</a></p>
+<p>Green still carries risk. NVIDIA reported reviewing deliveries of controlled products involving one unnamed customer in Taiwan. The filing does not say whether that customer was among the five largest. Restrictions can also apply to buyers elsewhere, depending on the product, ownership and end use.</p>
+<p>In November 2026, NVIDIA announced it had stopped shipping H200 products to China. It recorded a <b>$400M charge</b> for excess H200 inventory and purchase obligations in the first nine months of FY2027. That charge measures a cost. It does not measure lost sales. <a id="ref15" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">10-Q, pp. 30–31 and 51–52</a></p></div>
+<figure class="block" id="scenario" data-mih-visual><div class="meta"><span id="scenario-instrument">NVIDIA · NVDA</span> · <span id="scenario-date">Nine months ended 25 Oct 2026</span> · <span id="scenario-units">Revenue decline in USD billions and % of global sales</span></div><h3 id="scenario-title">If regional sales fell by 10%, 25% or 50%</h3><p id="scenario-finding">A 25% drop across all Taiwan and China buyers, including Hong Kong, would reduce worldwide sales by about $23.19B, or 7.9%, assuming no replacement sales.</p><div class="tbl" tabindex="0" role="region" aria-label="Hypothetical revenue declines"><table><thead><tr><th scope="col">Sales affected</th><th scope="col">−10%</th><th scope="col">−25%</th><th scope="col">−50%</th></tr></thead><tbody><tr><th scope="row">Taiwan</th><td>$6.93B<small>2.4%</small></td><td>$17.32B<small>5.9%</small></td><td>$34.64B<small>11.8%</small></td></tr><tr><th scope="row">China incl. Hong Kong</th><td>$2.35B<small>0.8%</small></td><td>$5.87B<small>2.0%</small></td><td>$11.74B<small>4.0%</small></td></tr><tr><th scope="row">Both markets</th><td>$9.28B<small>3.2%</small></td><td>$23.19B<small>7.9%</small></td><td>$46.38B<small>15.8%</small></td></tr></tbody></table></div>
+    <figcaption><span id="scenario-how_to_read">Choose a market and a decline. Each cell shows lost revenue and its share of the $293.681B worldwide total.</span> <span id="scenario-limitations">These hypothetical declines have no assigned probability. They cover all customers in each region, including the largest Taiwan buyers.</span><div class="sources"><a id="scenario-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_229" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q, p. 25</a></div></figcaption></figure>
+</section><section id="comparison">
+<div class="sect"><span>03</span><div><h2>Almost the same price, much higher earnings</h2><p>The comparison starts on 22 July 2024, when the closing price was within 0.21% of the 16 December 2026 close. Each column uses the latest financial statements investors had at that point.</p></div></div>
+<figure class="block" id="history0" data-mih-visual><div class="meta"><span id="history0-instrument">NVIDIA · NVDA</span> · <span id="history0-date">22 Jul 2024 – 16 Dec 2026</span> · <span id="history0-units">USD per share</span></div><h3 id="history0-title">NVDA’s path back to $123</h3><p id="history0-finding">The share price ended 48.5% below its peak close of $239.24 on 6 October 2026. The similar starting and ending prices hide that swing.</p><div class="ends"><b>22 Jul 2024 <strong>$123.54</strong></b><b>16 Dec 2026 <strong>$123.28</strong></b></div><div class="plot"><div class="gridline" style="top:88.2353%"><span>$100</span></div><div class="gridline" style="top:58.8235%"><span>$150</span></div><div class="gridline" style="top:29.4118%"><span>$200</span></div><div class="gridline" style="top:0.0000%"><span>$250</span></div><div class="timelabel" style="left:18.586%">Jan 25</div><div class="timelabel" style="left:39.225%">Jul 25</div><div class="timelabel" style="left:60.205%">Jan 26</div><div class="timelabel" style="left:80.844%">Jul 26</div><svg viewBox="0 0 1000 300" role="img" aria-label="NVDA rose from $123.54 to a peak of $239.24 and fell back to $123.28" preserveAspectRatio="none"><polygon points="0,300 0.00,223.16 1.14,224.84 2.28,239.56 3.42,243.04 4.56,241.66 7.98,244.25 9.12,258.12 10.26,234.67 11.40,248.45 12.54,251.88 15.96,263.91 17.10,257.21 18.24,266.63 19.38,255.94 20.52,256.32 23.95,248.79 25.09,236.22 26.23,232.80 27.37,224.36 28.51,221.33 31.93,211.76 33.07,216.62 34.21,214.41 35.35,222.81 36.49,212.88 39.91,218.01 41.05,214.76 42.19,219.51 43.33,233.66 44.47,230.52 49.03,250.59 50.17,253.75 51.31,251.98 52.45,259.71 55.87,253.29 57.01,250.41 58.15,234.86 59.29,230.93 60.43,231.00 63.85,235.09 64.99,237.19 66.13,241.11 67.27,233.17 68.42,236.47 71.84,236.01 72.98,227.88 74.12,223.22 75.26,222.28 76.40,226.94 79.82,226.87 80.96,234.71 82.10,231.44 83.24,224.38 84.38,220.73 87.80,215.79 88.94,206.66 90.08,207.09 91.22,203.28 92.36,203.29 95.78,197.52 96.92,208.94 98.06,201.67 99.20,199.54 100.34,197.65 103.76,187.57 104.90,187.78 106.04,194.89 107.18,193.39 108.32,191.40 111.74,193.20 112.88,191.91 114.03,195.29 115.17,206.89 116.31,202.24 119.73,201.09 120.87,194.28 122.01,184.22 123.15,178.45 124.29,180.65 127.71,184.84 128.85,179.49 129.99,183.05 131.13,182.19 132.27,190.62 135.69,193.85 136.83,181.75 137.97,183.72 139.11,182.35 140.25,190.68 143.67,201.14 144.81,199.55 145.95,202.34 148.23,197.21 151.65,196.54 152.79,193.66 153.93,185.05 155.07,185.19 156.21,189.81 159.64,196.22 160.78,202.82 161.92,195.34 163.06,198.81 164.20,204.26 167.62,208.24 168.76,211.08 169.90,213.69 171.04,210.56 172.18,203.47 175.60,194.70 176.74,193.73 179.02,194.24 180.16,199.39 183.58,198.55 184.72,204.19 187.00,197.10 188.14,186.23 191.56,177.48 192.70,193.87 193.84,193.92 196.12,201.34 199.54,206.06 200.68,208.66 201.82,200.75 202.96,205.46 204.10,198.16 208.67,192.65 209.81,181.64 210.95,181.38 212.09,189.49 215.51,232.20 216.65,213.55 217.79,222.88 218.93,221.21 220.07,229.29 223.49,235.31 224.63,231.79 225.77,220.89 226.91,214.09 228.05,212.05 231.47,205.46 232.61,206.82 233.75,209.75 234.89,202.43 236.03,196.15 240.59,195.18 241.73,195.48 242.87,193.92 244.01,203.95 247.43,211.27 248.57,217.71 249.71,209.51 250.86,229.15 252.00,220.73 255.42,239.89 256.56,236.49 257.70,234.18 258.84,246.05 259.98,242.31 263.40,252.39 264.54,249.25 265.68,236.93 266.82,237.21 267.96,226.46 271.38,230.24 272.52,237.48 273.66,233.79 274.80,232.01 275.94,233.47 279.36,226.92 280.50,228.19 281.64,240.42 282.78,244.54 283.92,247.64 287.34,249.92 288.48,246.79 289.62,246.32 290.76,261.53 291.90,274.75 295.32,268.87 296.47,271.24 297.61,239.42 298.75,251.35 299.89,245.42 303.31,245.81 304.45,243.18 305.59,256.78 306.73,262.08 311.29,270.16 312.43,266.66 313.57,259.92 314.71,253.36 315.85,245.28 319.27,249.30 320.41,248.79 321.55,248.96 322.69,244.22 323.83,239.12 327.25,240.32 328.39,240.81 329.53,234.60 330.67,234.05 331.81,235.32 335.23,224.12 336.37,211.89 337.51,202.34 338.65,203.24 339.79,202.24 343.22,201.94 344.36,204.04 345.50,208.59 346.64,206.77 347.78,209.49 352.34,202.06 353.48,203.28 354.62,195.55 355.76,202.71 359.18,198.74 360.32,191.96 361.46,190.73 362.60,194.14 363.74,191.08 367.16,189.48 368.30,187.13 369.44,189.12 370.58,185.29 371.72,190.64 375.14,185.84 376.28,186.85 377.42,184.45 379.70,187.32 383.12,186.76 384.26,180.18 385.40,168.86 386.55,167.61 387.69,162.79 391.11,162.37 392.25,170.65 393.39,163.68 394.53,159.99 399.09,161.93 400.23,158.82 401.37,153.74 402.51,151.59 403.65,150.14 407.07,151.64 408.21,139.94 409.35,138.76 410.49,135.88 411.63,136.92 415.05,138.74 416.19,146.42 417.33,139.80 418.47,134.58 419.61,135.00 423.03,129.26 424.17,131.45 425.31,124.82 426.45,127.29 427.59,134.61 431.01,123.53 432.16,126.60 433.30,124.55 434.44,122.17 435.58,118.76 439.00,119.89 440.14,117.95 441.28,120.72 442.42,119.96 443.56,122.74 446.98,119.98 448.12,131.22 449.26,131.65 450.40,132.39 451.54,127.08 454.96,123.86 456.10,120.41 457.24,120.71 458.38,123.23 459.52,133.80 464.08,139.80 465.22,140.08 466.36,138.25 467.50,146.44 470.92,144.16 472.06,139.84 473.20,128.24 474.34,128.52 475.48,127.38 478.91,127.50 480.05,132.56 481.19,140.66 482.33,130.16 483.47,129.41 486.89,117.16 488.03,126.30 489.17,128.88 490.31,127.61 491.45,126.72 494.87,120.26 496.01,111.92 497.15,110.75 498.29,107.84 499.43,110.08 502.85,113.75 503.99,114.64 505.13,107.45 506.27,101.35 507.41,117.95 510.83,108.85 511.97,123.48 513.11,123.83 514.25,120.34 515.39,117.85 518.81,118.87 519.95,121.48 521.09,123.04 522.23,119.72 523.38,112.48 526.80,103.25 527.94,86.42 529.08,75.81 530.22,83.14 531.36,83.84 534.78,76.09 535.92,90.55 537.06,96.69 538.20,109.27 539.34,109.15 542.76,89.91 543.90,100.31 545.04,99.18 546.18,111.42 547.32,105.58 550.74,111.88 551.88,121.13 553.02,112.02 554.16,122.40 555.30,125.51 558.72,119.03 559.86,127.38 561.00,123.07 563.28,128.82 566.70,123.67 567.84,120.95 568.99,124.25 570.13,117.56 571.27,119.28 574.69,113.74 575.83,114.76 576.97,116.86 578.11,121.89 579.25,132.32 582.67,130.08 583.81,127.55 584.95,139.52 586.09,133.87 587.23,121.78 590.65,117.02 591.79,107.28 592.93,108.34 595.21,104.95 598.63,109.02 599.77,110.22 600.91,112.06 603.19,107.91 606.61,109.20 607.75,110.75 608.89,107.45 610.03,114.64 611.17,114.95 614.60,114.81 615.74,113.28 616.88,117.99 618.02,111.09 619.16,112.54 623.72,126.94 624.86,117.67 626.00,114.99 627.14,109.99 630.56,112.11 631.70,108.49 632.84,103.20 633.98,101.45 635.12,103.89 638.54,113.63 639.68,122.93 640.82,133.78 641.96,137.86 643.10,113.98 646.52,105.81 647.66,108.46 648.80,105.79 649.94,111.28 651.08,118.57 655.64,114.76 656.78,109.45 657.92,109.59 659.06,106.20 662.49,103.15 663.63,100.85 664.77,96.07 665.91,114.90 667.05,128.49 670.47,119.15 671.61,123.44 672.75,118.16 673.89,117.64 675.03,127.38 678.45,118.85 679.59,115.11 680.73,112.89 681.87,117.99 683.01,123.09 686.43,117.85 687.57,120.12 688.71,122.82 689.85,126.07 690.99,136.41 694.41,131.22 695.55,132.00 696.69,125.86 697.83,138.99 698.97,145.55 702.39,149.70 703.53,133.41 704.68,131.03 705.82,128.14 710.38,127.69 711.52,126.88 712.66,119.86 713.80,116.63 714.94,108.30 718.36,107.10 719.50,94.39 720.64,90.23 721.78,91.15 722.92,85.27 726.34,84.60 727.48,88.45 728.62,83.82 729.76,88.87 730.90,73.64 734.32,58.92 735.46,64.99 736.60,71.91 737.74,88.99 738.88,90.97 742.30,90.92 743.44,94.41 744.58,74.42 745.72,67.94 746.86,61.41 750.29,53.93 751.43,51.56 752.57,42.65 753.71,25.16 754.85,43.55 758.27,48.85 759.41,51.86 760.55,46.82 761.69,53.81 762.83,61.18 767.39,62.01 768.53,66.00 769.67,63.09 770.81,68.58 774.23,45.25 775.37,47.96 776.51,62.21 777.65,55.31 778.79,79.24 782.21,72.99 783.35,73.78 784.49,87.49 785.63,79.64 786.77,79.08 790.19,66.26 791.33,75.16 792.47,80.03 793.61,69.37 798.18,72.97 799.32,88.16 800.46,90.00 801.60,95.75 802.74,101.42 806.16,97.11 807.30,88.08 808.44,92.51 809.58,97.36 814.14,96.09 815.28,93.65 816.42,80.96 817.56,83.33 818.70,68.89 822.12,82.01 823.26,67.41 824.40,66.18 825.54,75.18 826.68,83.28 830.10,82.45 831.24,75.37 832.38,66.95 833.52,72.78 834.66,76.16 838.08,94.39 839.22,93.51 840.36,105.86 841.51,96.99 842.65,86.91 846.07,76.52 847.21,67.16 848.35,54.32 849.49,54.72 850.63,45.95 854.05,57.26 855.19,57.35 856.33,45.72 857.47,43.59 858.61,43.84 862.03,44.10 863.17,53.40 864.31,57.25 865.45,58.50 866.59,62.26 870.01,73.27 871.15,65.21 872.29,71.19 873.43,38.86 874.57,57.26 877.99,51.56 879.13,57.46 880.27,45.16 881.41,38.03 882.55,34.66 887.12,42.83 888.26,46.46 889.40,55.84 890.54,55.96 893.96,68.89 895.10,66.76 896.24,63.71 897.38,54.11 898.52,48.94 901.94,39.92 903.08,37.29 904.22,43.22 905.36,44.86 906.50,43.99 909.92,37.31 911.06,40.22 912.20,38.15 913.34,33.78 914.48,28.32 917.90,19.59 919.04,18.99 920.18,22.11 921.32,34.45 922.46,36.56 925.88,41.79 927.02,37.91 928.16,50.65 929.30,57.83 930.44,63.30 933.87,58.08 935.01,59.17 936.15,49.46 937.29,66.69 938.43,68.89 941.85,60.00 942.99,56.58 944.13,61.09 945.27,64.13 946.41,80.05 949.83,84.60 950.97,76.43 952.11,88.01 953.25,120.71 954.39,111.81 957.81,125.88 958.95,143.14 960.09,134.59 961.23,147.90 962.37,153.79 965.79,165.64 966.93,166.84 968.07,174.78 969.21,183.56 970.35,219.65 973.77,149.91 974.91,166.98 976.05,177.71 978.34,175.61 981.76,171.97 982.90,164.70 984.04,173.44 985.18,175.46 986.32,196.22 989.74,210.23 990.88,212.01 992.02,206.79 993.16,219.58 994.30,216.12 997.72,223.02 998.86,230.79 1000.00,223.62 1000,300" fill="#1C4286" opacity=".075"/><polyline fill="none" stroke="#1C4286" stroke-linejoin="round" stroke-width="2.1" vector-effect="non-scaling-stroke" points="0.00,223.16 1.14,224.84 2.28,239.56 3.42,243.04 4.56,241.66 7.98,244.25 9.12,258.12 10.26,234.67 11.40,248.45 12.54,251.88 15.96,263.91 17.10,257.21 18.24,266.63 19.38,255.94 20.52,256.32 23.95,248.79 25.09,236.22 26.23,232.80 27.37,224.36 28.51,221.33 31.93,211.76 33.07,216.62 34.21,214.41 35.35,222.81 36.49,212.88 39.91,218.01 41.05,214.76 42.19,219.51 43.33,233.66 44.47,230.52 49.03,250.59 50.17,253.75 51.31,251.98 52.45,259.71 55.87,253.29 57.01,250.41 58.15,234.86 59.29,230.93 60.43,231.00 63.85,235.09 64.99,237.19 66.13,241.11 67.27,233.17 68.42,236.47 71.84,236.01 72.98,227.88 74.12,223.22 75.26,222.28 76.40,226.94 79.82,226.87 80.96,234.71 82.10,231.44 83.24,224.38 84.38,220.73 87.80,215.79 88.94,206.66 90.08,207.09 91.22,203.28 92.36,203.29 95.78,197.52 96.92,208.94 98.06,201.67 99.20,199.54 100.34,197.65 103.76,187.57 104.90,187.78 106.04,194.89 107.18,193.39 108.32,191.40 111.74,193.20 112.88,191.91 114.03,195.29 115.17,206.89 116.31,202.24 119.73,201.09 120.87,194.28 122.01,184.22 123.15,178.45 124.29,180.65 127.71,184.84 128.85,179.49 129.99,183.05 131.13,182.19 132.27,190.62 135.69,193.85 136.83,181.75 137.97,183.72 139.11,182.35 140.25,190.68 143.67,201.14 144.81,199.55 145.95,202.34 148.23,197.21 151.65,196.54 152.79,193.66 153.93,185.05 155.07,185.19 156.21,189.81 159.64,196.22 160.78,202.82 161.92,195.34 163.06,198.81 164.20,204.26 167.62,208.24 168.76,211.08 169.90,213.69 171.04,210.56 172.18,203.47 175.60,194.70 176.74,193.73 179.02,194.24 180.16,199.39 183.58,198.55 184.72,204.19 187.00,197.10 188.14,186.23 191.56,177.48 192.70,193.87 193.84,193.92 196.12,201.34 199.54,206.06 200.68,208.66 201.82,200.75 202.96,205.46 204.10,198.16 208.67,192.65 209.81,181.64 210.95,181.38 212.09,189.49 215.51,232.20 216.65,213.55 217.79,222.88 218.93,221.21 220.07,229.29 223.49,235.31 224.63,231.79 225.77,220.89 226.91,214.09 228.05,212.05 231.47,205.46 232.61,206.82 233.75,209.75 234.89,202.43 236.03,196.15 240.59,195.18 241.73,195.48 242.87,193.92 244.01,203.95 247.43,211.27 248.57,217.71 249.71,209.51 250.86,229.15 252.00,220.73 255.42,239.89 256.56,236.49 257.70,234.18 258.84,246.05 259.98,242.31 263.40,252.39 264.54,249.25 265.68,236.93 266.82,237.21 267.96,226.46 271.38,230.24 272.52,237.48 273.66,233.79 274.80,232.01 275.94,233.47 279.36,226.92 280.50,228.19 281.64,240.42 282.78,244.54 283.92,247.64 287.34,249.92 288.48,246.79 289.62,246.32 290.76,261.53 291.90,274.75 295.32,268.87 296.47,271.24 297.61,239.42 298.75,251.35 299.89,245.42 303.31,245.81 304.45,243.18 305.59,256.78 306.73,262.08 311.29,270.16 312.43,266.66 313.57,259.92 314.71,253.36 315.85,245.28 319.27,249.30 320.41,248.79 321.55,248.96 322.69,244.22 323.83,239.12 327.25,240.32 328.39,240.81 329.53,234.60 330.67,234.05 331.81,235.32 335.23,224.12 336.37,211.89 337.51,202.34 338.65,203.24 339.79,202.24 343.22,201.94 344.36,204.04 345.50,208.59 346.64,206.77 347.78,209.49 352.34,202.06 353.48,203.28 354.62,195.55 355.76,202.71 359.18,198.74 360.32,191.96 361.46,190.73 362.60,194.14 363.74,191.08 367.16,189.48 368.30,187.13 369.44,189.12 370.58,185.29 371.72,190.64 375.14,185.84 376.28,186.85 377.42,184.45 379.70,187.32 383.12,186.76 384.26,180.18 385.40,168.86 386.55,167.61 387.69,162.79 391.11,162.37 392.25,170.65 393.39,163.68 394.53,159.99 399.09,161.93 400.23,158.82 401.37,153.74 402.51,151.59 403.65,150.14 407.07,151.64 408.21,139.94 409.35,138.76 410.49,135.88 411.63,136.92 415.05,138.74 416.19,146.42 417.33,139.80 418.47,134.58 419.61,135.00 423.03,129.26 424.17,131.45 425.31,124.82 426.45,127.29 427.59,134.61 431.01,123.53 432.16,126.60 433.30,124.55 434.44,122.17 435.58,118.76 439.00,119.89 440.14,117.95 441.28,120.72 442.42,119.96 443.56,122.74 446.98,119.98 448.12,131.22 449.26,131.65 450.40,132.39 451.54,127.08 454.96,123.86 456.10,120.41 457.24,120.71 458.38,123.23 459.52,133.80 464.08,139.80 465.22,140.08 466.36,138.25 467.50,146.44 470.92,144.16 472.06,139.84 473.20,128.24 474.34,128.52 475.48,127.38 478.91,127.50 480.05,132.56 481.19,140.66 482.33,130.16 483.47,129.41 486.89,117.16 488.03,126.30 489.17,128.88 490.31,127.61 491.45,126.72 494.87,120.26 496.01,111.92 497.15,110.75 498.29,107.84 499.43,110.08 502.85,113.75 503.99,114.64 505.13,107.45 506.27,101.35 507.41,117.95 510.83,108.85 511.97,123.48 513.11,123.83 514.25,120.34 515.39,117.85 518.81,118.87 519.95,121.48 521.09,123.04 522.23,119.72 523.38,112.48 526.80,103.25 527.94,86.42 529.08,75.81 530.22,83.14 531.36,83.84 534.78,76.09 535.92,90.55 537.06,96.69 538.20,109.27 539.34,109.15 542.76,89.91 543.90,100.31 545.04,99.18 546.18,111.42 547.32,105.58 550.74,111.88 551.88,121.13 553.02,112.02 554.16,122.40 555.30,125.51 558.72,119.03 559.86,127.38 561.00,123.07 563.28,128.82 566.70,123.67 567.84,120.95 568.99,124.25 570.13,117.56 571.27,119.28 574.69,113.74 575.83,114.76 576.97,116.86 578.11,121.89 579.25,132.32 582.67,130.08 583.81,127.55 584.95,139.52 586.09,133.87 587.23,121.78 590.65,117.02 591.79,107.28 592.93,108.34 595.21,104.95 598.63,109.02 599.77,110.22 600.91,112.06 603.19,107.91 606.61,109.20 607.75,110.75 608.89,107.45 610.03,114.64 611.17,114.95 614.60,114.81 615.74,113.28 616.88,117.99 618.02,111.09 619.16,112.54 623.72,126.94 624.86,117.67 626.00,114.99 627.14,109.99 630.56,112.11 631.70,108.49 632.84,103.20 633.98,101.45 635.12,103.89 638.54,113.63 639.68,122.93 640.82,133.78 641.96,137.86 643.10,113.98 646.52,105.81 647.66,108.46 648.80,105.79 649.94,111.28 651.08,118.57 655.64,114.76 656.78,109.45 657.92,109.59 659.06,106.20 662.49,103.15 663.63,100.85 664.77,96.07 665.91,114.90 667.05,128.49 670.47,119.15 671.61,123.44 672.75,118.16 673.89,117.64 675.03,127.38 678.45,118.85 679.59,115.11 680.73,112.89 681.87,117.99 683.01,123.09 686.43,117.85 687.57,120.12 688.71,122.82 689.85,126.07 690.99,136.41 694.41,131.22 695.55,132.00 696.69,125.86 697.83,138.99 698.97,145.55 702.39,149.70 703.53,133.41 704.68,131.03 705.82,128.14 710.38,127.69 711.52,126.88 712.66,119.86 713.80,116.63 714.94,108.30 718.36,107.10 719.50,94.39 720.64,90.23 721.78,91.15 722.92,85.27 726.34,84.60 727.48,88.45 728.62,83.82 729.76,88.87 730.90,73.64 734.32,58.92 735.46,64.99 736.60,71.91 737.74,88.99 738.88,90.97 742.30,90.92 743.44,94.41 744.58,74.42 745.72,67.94 746.86,61.41 750.29,53.93 751.43,51.56 752.57,42.65 753.71,25.16 754.85,43.55 758.27,48.85 759.41,51.86 760.55,46.82 761.69,53.81 762.83,61.18 767.39,62.01 768.53,66.00 769.67,63.09 770.81,68.58 774.23,45.25 775.37,47.96 776.51,62.21 777.65,55.31 778.79,79.24 782.21,72.99 783.35,73.78 784.49,87.49 785.63,79.64 786.77,79.08 790.19,66.26 791.33,75.16 792.47,80.03 793.61,69.37 798.18,72.97 799.32,88.16 800.46,90.00 801.60,95.75 802.74,101.42 806.16,97.11 807.30,88.08 808.44,92.51 809.58,97.36 814.14,96.09 815.28,93.65 816.42,80.96 817.56,83.33 818.70,68.89 822.12,82.01 823.26,67.41 824.40,66.18 825.54,75.18 826.68,83.28 830.10,82.45 831.24,75.37 832.38,66.95 833.52,72.78 834.66,76.16 838.08,94.39 839.22,93.51 840.36,105.86 841.51,96.99 842.65,86.91 846.07,76.52 847.21,67.16 848.35,54.32 849.49,54.72 850.63,45.95 854.05,57.26 855.19,57.35 856.33,45.72 857.47,43.59 858.61,43.84 862.03,44.10 863.17,53.40 864.31,57.25 865.45,58.50 866.59,62.26 870.01,73.27 871.15,65.21 872.29,71.19 873.43,38.86 874.57,57.26 877.99,51.56 879.13,57.46 880.27,45.16 881.41,38.03 882.55,34.66 887.12,42.83 888.26,46.46 889.40,55.84 890.54,55.96 893.96,68.89 895.10,66.76 896.24,63.71 897.38,54.11 898.52,48.94 901.94,39.92 903.08,37.29 904.22,43.22 905.36,44.86 906.50,43.99 909.92,37.31 911.06,40.22 912.20,38.15 913.34,33.78 914.48,28.32 917.90,19.59 919.04,18.99 920.18,22.11 921.32,34.45 922.46,36.56 925.88,41.79 927.02,37.91 928.16,50.65 929.30,57.83 930.44,63.30 933.87,58.08 935.01,59.17 936.15,49.46 937.29,66.69 938.43,68.89 941.85,60.00 942.99,56.58 944.13,61.09 945.27,64.13 946.41,80.05 949.83,84.60 950.97,76.43 952.11,88.01 953.25,120.71 954.39,111.81 957.81,125.88 958.95,143.14 960.09,134.59 961.23,147.90 962.37,153.79 965.79,165.64 966.93,166.84 968.07,174.78 969.21,183.56 970.35,219.65 973.77,149.91 974.91,166.98 976.05,177.71 978.34,175.61 981.76,171.97 982.90,164.70 984.04,173.44 985.18,175.46 986.32,196.22 989.74,210.23 990.88,212.01 992.02,206.79 993.16,219.58 994.30,216.12 997.72,223.02 998.86,230.79 1000.00,223.62"/></svg><i style="top:74.39%;left:0.000%"></i><i style="top:6.33%;left:91.904%"></i><i style="top:74.54%;left:100.000%"></i><b class="peak" style="right:8.10%">$239.24 · 6 Oct 2026</b></div>
+    <figcaption><span id="history0-how_to_read">Read left to right. Dots mark the first, highest and last closes.</span> <span id="history0-limitations">The line shows 605 daily closes. It excludes dividends and intraday highs.</span><div class="sources"><a id="history0-source" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq daily price history</a></div></figcaption></figure>
+<figure class="block" id="bars0" data-mih-visual><div class="meta"><span id="bars0-instrument">NVIDIA · NVDA</span> · <span id="bars0-date">22 Jul 2024 vs 16 Dec 2026</span> · <span id="bars0-units">USD, billions (B), % and multiples (×)</span></div><h3 id="bars0-title">How the business changed</h3><p id="bars0-finding">Quarterly revenue reached 4.45 times its 2024 level and net income reached 4.39 times its 2024 level. The stock closed 0.21% lower.</p><div class="legend"><b><i class="s"></i>22 Jul 2024</b><b><i class="b"></i>16 Dec 2026</b><span>Change</span></div><div class="pair"><b>Share price</b><div class="both"><div class="bar"><div><i class="s" style="width:88.2429%"></i></div><span><span class="sr">2024 </span>$123.54</span></div><div class="bar"><div><i class="b" style="width:88.0571%"></i></div><span><span class="sr">2026 </span>$123.28</span></div></div><strong>−0.21%</strong></div><div class="pair"><b>Quarterly revenue</b><div class="both"><div class="bar"><div><i class="s" style="width:21.7033%"></i></div><span><span class="sr">2024 </span>$26.04B</span></div><div class="bar"><div><i class="b" style="width:96.5367%"></i></div><span><span class="sr">2026 </span>$115.84B</span></div></div><strong>+344.8%</strong></div><div class="pair"><b>Quarterly net income</b><div class="both"><div class="bar"><div><i class="s" style="width:12.4008%"></i></div><span><span class="sr">2024 </span>$14.88B</span></div><div class="bar"><div><i class="b" style="width:54.4058%"></i></div><span><span class="sr">2026 </span>$65.29B</span></div></div><strong>+338.7%</strong></div><div class="pair"><b>Gross margin</b><div class="both"><div class="bar"><div><i class="s" style="width:78.3520%"></i></div><span><span class="sr">2024 </span>78.35%</span></div><div class="bar"><div><i class="b" style="width:74.8213%"></i></div><span><span class="sr">2026 </span>74.82%</span></div></div><strong>−3.53 pts</strong></div><div class="pair"><b>Operating margin</b><div class="both"><div class="bar"><div><i class="s" style="width:64.9247%"></i></div><span><span class="sr">2024 </span>64.92%</span></div><div class="bar"><div><i class="b" style="width:66.9176%"></i></div><span><span class="sr">2026 </span>66.92%</span></div></div><strong>+1.99 pts</strong></div><div class="pair"><b>Net margin</b><div class="both"><div class="bar"><div><i class="s" style="width:57.1379%"></i></div><span><span class="sr">2024 </span>57.14%</span></div><div class="bar"><div><i class="b" style="width:56.3577%"></i></div><span><span class="sr">2026 </span>56.36%</span></div></div><strong>−0.78 pts</strong></div><div class="pair"><b>Total assets</b><div class="both"><div class="bar"><div><i class="s" style="width:19.2680%"></i></div><span><span class="sr">2024 </span>$77.07B</span></div><div class="bar"><div><i class="b" style="width:93.0470%"></i></div><span><span class="sr">2026 </span>$372.19B</span></div></div><strong>+382.9%</strong></div><div class="pair"><b>Total liabilities</b><div class="both"><div class="bar"><div><i class="s" style="width:6.9825%"></i></div><span><span class="sr">2024 </span>$27.93B</span></div><div class="bar"><div><i class="b" style="width:26.3805%"></i></div><span><span class="sr">2026 </span>$105.52B</span></div></div><strong>+277.8%</strong></div><div class="pair"><b>Revenue · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:19.9435%"></i></div><span><span class="sr">2024 </span>$79.77B</span></div><div class="bar"><div><i class="b" style="width:90.4520%"></i></div><span><span class="sr">2026 </span>$361.81B</span></div></div><strong>+353.5%</strong></div><div class="pair"><b>Net income · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:10.6495%"></i></div><span><span class="sr">2024 </span>$42.60B</span></div><div class="bar"><div><i class="b" style="width:56.5643%"></i></div><span><span class="sr">2026 </span>$226.26B</span></div></div><strong>+431.1%</strong></div><div class="pair"><b>Diluted EPS · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:17.1000%"></i></div><span><span class="sr">2024 </span>$1.71</span></div><div class="bar"><div><i class="b" style="width:93.1000%"></i></div><span><span class="sr">2026 </span>$9.31</span></div></div><strong>+444.4%</strong></div><div class="pair"><b>Trailing P/E</b><div class="both"><div class="bar"><div><i class="s" style="width:90.3070%"></i></div><span><span class="sr">2024 </span>72.25×</span></div><div class="bar"><div><i class="b" style="width:16.5521%"></i></div><span><span class="sr">2026 </span>13.24×</span></div></div><strong>−81.7%</strong></div><div class="pair"><b>Forward P/E¹</b><div class="both"><div class="bar"><div><i class="s" style="width:48.1500%"></i></div><span><span class="sr">2024 </span>38.52×</span></div><div class="bar"><div><i class="b" style="width:10.6875%"></i></div><span><span class="sr">2026 </span>8.55×</span></div></div><strong>−77.8%</strong></div><p class="sub">The latest available quarters ended 28 Apr 2024 and 25 Oct 2026. Assets and liabilities are balances at those dates. Margins use quarterly results. Trailing P/E divides each closing price by reported trailing diluted EPS.</p><p class="sub">¹ Forward P/E uses forecast earnings. The available observations are 28 Jul 2024 and 16 Dec 2026. The 2024 estimate comes from a different date than the share price, so the comparison is approximate.</p>
+    <figcaption><span id="bars0-how_to_read">Each pair starts at zero. Compare the two bars within a row. Margin changes are in percentage points.</span> <span id="bars0-limitations">Changes use unrounded inputs. A lower P/E can also reflect concern about future earnings.</span><div class="sources"><a id="bars0-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm" target="_blank" rel="noopener">Q1 FY2025 Form 10-Q, pp. 3, 5</a> · <a id="ref18" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">FY2027 10-Q, pp. 3, 5, 26, 28</a> · <a id="ref19" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq</a> · <a id="ref20" href="https://stockanalysis.com/stocks/nvda/financials/ratios/?p=quarterly" target="_blank" rel="noopener">Forward P/E</a> · <a id="ref21" href="https://stockanalysis.com/stocks/nvda/financials/?p=trailing" target="_blank" rel="noopener">Trailing results</a></div></figcaption></figure>
+<div class="note"><h3>Why earnings rose while the share price barely moved</h3>
+<p><b>AI infrastructure drove sales.</b> NVIDIA attributed growth to demand for Blackwell systems. Data Center revenue reached $107.61B in the latest quarter, about 93 cents of every sales dollar.</p>
+<p><b>Operating costs took a smaller bite.</b> Quarterly operating expenses rose from $3.50B to $9.16B, but fell from 13.4% to 7.9% of revenue. That left NVIDIA with about 67 cents of operating profit per sales dollar, up from 65 cents, even as gross and net margins declined.</p>
+<p id="valuation"><b>The price paid for each dollar of profit dropped.</b> Trailing diluted earnings per share rose 5.44-fold. At almost the same share price, investors paid $13.24 for each dollar of trailing profit, down from $72.25. Assets also grew faster than liabilities. Liabilities fell from 36.2% to 28.4% of assets.</p>
+<p id="outlook"><b>What could change the picture?</b> Fewer orders from major customers or tighter export controls could slow growth. The first nine months of FY2027 also included $25.47B of net gains on equity securities before tax. Those gains can reverse. The lower multiple depends on how much profit NVIDIA can sustain.</p>
+<div class="sources"><a id="ref23" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm" target="_blank" rel="noopener">Q1 FY2025 Form 10-Q, pp. 3, 5</a> · <a id="ref24" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">Q3 FY2027 10-Q, financial statements, other income and management discussion</a></div></div>
+<details class="extra"><summary>Compare the same date two years apart · 16 Dec 2024 vs 16 Dec 2026</summary><p>This second comparison matches the calendar date and fiscal quarter. It starts at $132.00 and uses the quarter ended 27 October 2024.</p>
+<figure class="block" id="history1" data-mih-visual><div class="meta"><span id="history1-instrument">NVIDIA · NVDA</span> · <span id="history1-date">16 Dec 2024 – 16 Dec 2026</span> · <span id="history1-units">USD per share</span></div><h3 id="history1-title">NVDA’s path back to $123</h3><p id="history1-finding">The share price ended 48.5% below its peak close of $239.24 on 6 October 2026. The similar starting and ending prices hide that swing.</p><div class="ends"><b>16 Dec 2024 <strong>$132.00</strong></b><b>16 Dec 2026 <strong>$123.28</strong></b></div><div class="plot"><div class="gridline" style="top:88.2353%"><span>$100</span></div><div class="gridline" style="top:58.8235%"><span>$150</span></div><div class="gridline" style="top:29.4118%"><span>$200</span></div><div class="gridline" style="top:0.0000%"><span>$250</span></div><div class="timelabel" style="left:26.986%">Jul 25</div><div class="timelabel" style="left:52.192%">Jan 26</div><div class="timelabel" style="left:76.986%">Jul 26</div><svg viewBox="0 0 1000 300" role="img" aria-label="NVDA rose from $132.00 to a peak of $239.24 and fell back to $123.28" preserveAspectRatio="none"><polygon points="0,300 0.00,208.24 1.37,211.08 2.74,213.69 4.11,210.56 5.48,203.47 9.59,194.70 10.96,193.73 13.70,194.24 15.07,199.39 19.18,198.55 20.55,204.19 23.29,197.10 24.66,186.23 28.77,177.48 30.14,193.87 31.51,193.92 34.25,201.34 38.36,206.06 39.73,208.66 41.10,200.75 42.47,205.46 43.84,198.16 49.32,192.65 50.68,181.64 52.05,181.38 53.42,189.49 57.53,232.20 58.90,213.55 60.27,222.88 61.64,221.21 63.01,229.29 67.12,235.31 68.49,231.79 69.86,220.89 71.23,214.09 72.60,212.05 76.71,205.46 78.08,206.82 79.45,209.75 80.82,202.43 82.19,196.15 87.67,195.18 89.04,195.48 90.41,193.92 91.78,203.95 95.89,211.27 97.26,217.71 98.63,209.51 100.00,229.15 101.37,220.73 105.48,239.89 106.85,236.49 108.22,234.18 109.59,246.05 110.96,242.31 115.07,252.39 116.44,249.25 117.81,236.93 119.18,237.21 120.55,226.46 124.66,230.24 126.03,237.48 127.40,233.79 128.77,232.01 130.14,233.47 134.25,226.92 135.62,228.19 136.99,240.42 138.36,244.54 139.73,247.64 143.84,249.92 145.21,246.79 146.58,246.32 147.95,261.53 149.32,274.75 153.42,268.87 154.79,271.24 156.16,239.42 157.53,251.35 158.90,245.42 163.01,245.81 164.38,243.18 165.75,256.78 167.12,262.08 172.60,270.16 173.97,266.66 175.34,259.92 176.71,253.36 178.08,245.28 182.19,249.30 183.56,248.79 184.93,248.96 186.30,244.22 187.67,239.12 191.78,240.32 193.15,240.81 194.52,234.60 195.89,234.05 197.26,235.32 201.37,224.12 202.74,211.89 204.11,202.34 205.48,203.24 206.85,202.24 210.96,201.94 212.33,204.04 213.70,208.59 215.07,206.77 216.44,209.49 221.92,202.06 223.29,203.28 224.66,195.55 226.03,202.71 230.14,198.74 231.51,191.96 232.88,190.73 234.25,194.14 235.62,191.08 239.73,189.48 241.10,187.13 242.47,189.12 243.84,185.29 245.21,190.64 249.32,185.84 250.68,186.85 252.05,184.45 254.79,187.32 258.90,186.76 260.27,180.18 261.64,168.86 263.01,167.61 264.38,162.79 268.49,162.37 269.86,170.65 271.23,163.68 272.60,159.99 278.08,161.93 279.45,158.82 280.82,153.74 282.19,151.59 283.56,150.14 287.67,151.64 289.04,139.94 290.41,138.76 291.78,135.88 293.15,136.92 297.26,138.74 298.63,146.42 300.00,139.80 301.37,134.58 302.74,135.00 306.85,129.26 308.22,131.45 309.59,124.82 310.96,127.29 312.33,134.61 316.44,123.53 317.81,126.60 319.18,124.55 320.55,122.17 321.92,118.76 326.03,119.89 327.40,117.95 328.77,120.72 330.14,119.96 331.51,122.74 335.62,119.98 336.99,131.22 338.36,131.65 339.73,132.39 341.10,127.08 345.21,123.86 346.58,120.41 347.95,120.71 349.32,123.23 350.68,133.80 356.16,139.80 357.53,140.08 358.90,138.25 360.27,146.44 364.38,144.16 365.75,139.84 367.12,128.24 368.49,128.52 369.86,127.38 373.97,127.50 375.34,132.56 376.71,140.66 378.08,130.16 379.45,129.41 383.56,117.16 384.93,126.30 386.30,128.88 387.67,127.61 389.04,126.72 393.15,120.26 394.52,111.92 395.89,110.75 397.26,107.84 398.63,110.08 402.74,113.75 404.11,114.64 405.48,107.45 406.85,101.35 408.22,117.95 412.33,108.85 413.70,123.48 415.07,123.83 416.44,120.34 417.81,117.85 421.92,118.87 423.29,121.48 424.66,123.04 426.03,119.72 427.40,112.48 431.51,103.25 432.88,86.42 434.25,75.81 435.62,83.14 436.99,83.84 441.10,76.09 442.47,90.55 443.84,96.69 445.21,109.27 446.58,109.15 450.68,89.91 452.05,100.31 453.42,99.18 454.79,111.42 456.16,105.58 460.27,111.88 461.64,121.13 463.01,112.02 464.38,122.40 465.75,125.51 469.86,119.03 471.23,127.38 472.60,123.07 475.34,128.82 479.45,123.67 480.82,120.95 482.19,124.25 483.56,117.56 484.93,119.28 489.04,113.74 490.41,114.76 491.78,116.86 493.15,121.89 494.52,132.32 498.63,130.08 500.00,127.55 501.37,139.52 502.74,133.87 504.11,121.78 508.22,117.02 509.59,107.28 510.96,108.34 513.70,104.95 517.81,109.02 519.18,110.22 520.55,112.06 523.29,107.91 527.40,109.20 528.77,110.75 530.14,107.45 531.51,114.64 532.88,114.95 536.99,114.81 538.36,113.28 539.73,117.99 541.10,111.09 542.47,112.54 547.95,126.94 549.32,117.67 550.68,114.99 552.05,109.99 556.16,112.11 557.53,108.49 558.90,103.20 560.27,101.45 561.64,103.89 565.75,113.63 567.12,122.93 568.49,133.78 569.86,137.86 571.23,113.98 575.34,105.81 576.71,108.46 578.08,105.79 579.45,111.28 580.82,118.57 586.30,114.76 587.67,109.45 589.04,109.59 590.41,106.20 594.52,103.15 595.89,100.85 597.26,96.07 598.63,114.90 600.00,128.49 604.11,119.15 605.48,123.44 606.85,118.16 608.22,117.64 609.59,127.38 613.70,118.85 615.07,115.11 616.44,112.89 617.81,117.99 619.18,123.09 623.29,117.85 624.66,120.12 626.03,122.82 627.40,126.07 628.77,136.41 632.88,131.22 634.25,132.00 635.62,125.86 636.99,138.99 638.36,145.55 642.47,149.70 643.84,133.41 645.21,131.03 646.58,128.14 652.05,127.69 653.42,126.88 654.79,119.86 656.16,116.63 657.53,108.30 661.64,107.10 663.01,94.39 664.38,90.23 665.75,91.15 667.12,85.27 671.23,84.60 672.60,88.45 673.97,83.82 675.34,88.87 676.71,73.64 680.82,58.92 682.19,64.99 683.56,71.91 684.93,88.99 686.30,90.97 690.41,90.92 691.78,94.41 693.15,74.42 694.52,67.94 695.89,61.41 700.00,53.93 701.37,51.56 702.74,42.65 704.11,25.16 705.48,43.55 709.59,48.85 710.96,51.86 712.33,46.82 713.70,53.81 715.07,61.18 720.55,62.01 721.92,66.00 723.29,63.09 724.66,68.58 728.77,45.25 730.14,47.96 731.51,62.21 732.88,55.31 734.25,79.24 738.36,72.99 739.73,73.78 741.10,87.49 742.47,79.64 743.84,79.08 747.95,66.26 749.32,75.16 750.68,80.03 752.05,69.37 757.53,72.97 758.90,88.16 760.27,90.00 761.64,95.75 763.01,101.42 767.12,97.11 768.49,88.08 769.86,92.51 771.23,97.36 776.71,96.09 778.08,93.65 779.45,80.96 780.82,83.33 782.19,68.89 786.30,82.01 787.67,67.41 789.04,66.18 790.41,75.18 791.78,83.28 795.89,82.45 797.26,75.37 798.63,66.95 800.00,72.78 801.37,76.16 805.48,94.39 806.85,93.51 808.22,105.86 809.59,96.99 810.96,86.91 815.07,76.52 816.44,67.16 817.81,54.32 819.18,54.72 820.55,45.95 824.66,57.26 826.03,57.35 827.40,45.72 828.77,43.59 830.14,43.84 834.25,44.10 835.62,53.40 836.99,57.25 838.36,58.50 839.73,62.26 843.84,73.27 845.21,65.21 846.58,71.19 847.95,38.86 849.32,57.26 853.42,51.56 854.79,57.46 856.16,45.16 857.53,38.03 858.90,34.66 864.38,42.83 865.75,46.46 867.12,55.84 868.49,55.96 872.60,68.89 873.97,66.76 875.34,63.71 876.71,54.11 878.08,48.94 882.19,39.92 883.56,37.29 884.93,43.22 886.30,44.86 887.67,43.99 891.78,37.31 893.15,40.22 894.52,38.15 895.89,33.78 897.26,28.32 901.37,19.59 902.74,18.99 904.11,22.11 905.48,34.45 906.85,36.56 910.96,41.79 912.33,37.91 913.70,50.65 915.07,57.83 916.44,63.30 920.55,58.08 921.92,59.17 923.29,49.46 924.66,66.69 926.03,68.89 930.14,60.00 931.51,56.58 932.88,61.09 934.25,64.13 935.62,80.05 939.73,84.60 941.10,76.43 942.47,88.01 943.84,120.71 945.21,111.81 949.32,125.88 950.68,143.14 952.05,134.59 953.42,147.90 954.79,153.79 958.90,165.64 960.27,166.84 961.64,174.78 963.01,183.56 964.38,219.65 968.49,149.91 969.86,166.98 971.23,177.71 973.97,175.61 978.08,171.97 979.45,164.70 980.82,173.44 982.19,175.46 983.56,196.22 987.67,210.23 989.04,212.01 990.41,206.79 991.78,219.58 993.15,216.12 997.26,223.02 998.63,230.79 1000.00,223.62 1000,300" fill="#1C4286" opacity=".075"/><polyline fill="none" stroke="#1C4286" stroke-linejoin="round" stroke-width="2.1" vector-effect="non-scaling-stroke" points="0.00,208.24 1.37,211.08 2.74,213.69 4.11,210.56 5.48,203.47 9.59,194.70 10.96,193.73 13.70,194.24 15.07,199.39 19.18,198.55 20.55,204.19 23.29,197.10 24.66,186.23 28.77,177.48 30.14,193.87 31.51,193.92 34.25,201.34 38.36,206.06 39.73,208.66 41.10,200.75 42.47,205.46 43.84,198.16 49.32,192.65 50.68,181.64 52.05,181.38 53.42,189.49 57.53,232.20 58.90,213.55 60.27,222.88 61.64,221.21 63.01,229.29 67.12,235.31 68.49,231.79 69.86,220.89 71.23,214.09 72.60,212.05 76.71,205.46 78.08,206.82 79.45,209.75 80.82,202.43 82.19,196.15 87.67,195.18 89.04,195.48 90.41,193.92 91.78,203.95 95.89,211.27 97.26,217.71 98.63,209.51 100.00,229.15 101.37,220.73 105.48,239.89 106.85,236.49 108.22,234.18 109.59,246.05 110.96,242.31 115.07,252.39 116.44,249.25 117.81,236.93 119.18,237.21 120.55,226.46 124.66,230.24 126.03,237.48 127.40,233.79 128.77,232.01 130.14,233.47 134.25,226.92 135.62,228.19 136.99,240.42 138.36,244.54 139.73,247.64 143.84,249.92 145.21,246.79 146.58,246.32 147.95,261.53 149.32,274.75 153.42,268.87 154.79,271.24 156.16,239.42 157.53,251.35 158.90,245.42 163.01,245.81 164.38,243.18 165.75,256.78 167.12,262.08 172.60,270.16 173.97,266.66 175.34,259.92 176.71,253.36 178.08,245.28 182.19,249.30 183.56,248.79 184.93,248.96 186.30,244.22 187.67,239.12 191.78,240.32 193.15,240.81 194.52,234.60 195.89,234.05 197.26,235.32 201.37,224.12 202.74,211.89 204.11,202.34 205.48,203.24 206.85,202.24 210.96,201.94 212.33,204.04 213.70,208.59 215.07,206.77 216.44,209.49 221.92,202.06 223.29,203.28 224.66,195.55 226.03,202.71 230.14,198.74 231.51,191.96 232.88,190.73 234.25,194.14 235.62,191.08 239.73,189.48 241.10,187.13 242.47,189.12 243.84,185.29 245.21,190.64 249.32,185.84 250.68,186.85 252.05,184.45 254.79,187.32 258.90,186.76 260.27,180.18 261.64,168.86 263.01,167.61 264.38,162.79 268.49,162.37 269.86,170.65 271.23,163.68 272.60,159.99 278.08,161.93 279.45,158.82 280.82,153.74 282.19,151.59 283.56,150.14 287.67,151.64 289.04,139.94 290.41,138.76 291.78,135.88 293.15,136.92 297.26,138.74 298.63,146.42 300.00,139.80 301.37,134.58 302.74,135.00 306.85,129.26 308.22,131.45 309.59,124.82 310.96,127.29 312.33,134.61 316.44,123.53 317.81,126.60 319.18,124.55 320.55,122.17 321.92,118.76 326.03,119.89 327.40,117.95 328.77,120.72 330.14,119.96 331.51,122.74 335.62,119.98 336.99,131.22 338.36,131.65 339.73,132.39 341.10,127.08 345.21,123.86 346.58,120.41 347.95,120.71 349.32,123.23 350.68,133.80 356.16,139.80 357.53,140.08 358.90,138.25 360.27,146.44 364.38,144.16 365.75,139.84 367.12,128.24 368.49,128.52 369.86,127.38 373.97,127.50 375.34,132.56 376.71,140.66 378.08,130.16 379.45,129.41 383.56,117.16 384.93,126.30 386.30,128.88 387.67,127.61 389.04,126.72 393.15,120.26 394.52,111.92 395.89,110.75 397.26,107.84 398.63,110.08 402.74,113.75 404.11,114.64 405.48,107.45 406.85,101.35 408.22,117.95 412.33,108.85 413.70,123.48 415.07,123.83 416.44,120.34 417.81,117.85 421.92,118.87 423.29,121.48 424.66,123.04 426.03,119.72 427.40,112.48 431.51,103.25 432.88,86.42 434.25,75.81 435.62,83.14 436.99,83.84 441.10,76.09 442.47,90.55 443.84,96.69 445.21,109.27 446.58,109.15 450.68,89.91 452.05,100.31 453.42,99.18 454.79,111.42 456.16,105.58 460.27,111.88 461.64,121.13 463.01,112.02 464.38,122.40 465.75,125.51 469.86,119.03 471.23,127.38 472.60,123.07 475.34,128.82 479.45,123.67 480.82,120.95 482.19,124.25 483.56,117.56 484.93,119.28 489.04,113.74 490.41,114.76 491.78,116.86 493.15,121.89 494.52,132.32 498.63,130.08 500.00,127.55 501.37,139.52 502.74,133.87 504.11,121.78 508.22,117.02 509.59,107.28 510.96,108.34 513.70,104.95 517.81,109.02 519.18,110.22 520.55,112.06 523.29,107.91 527.40,109.20 528.77,110.75 530.14,107.45 531.51,114.64 532.88,114.95 536.99,114.81 538.36,113.28 539.73,117.99 541.10,111.09 542.47,112.54 547.95,126.94 549.32,117.67 550.68,114.99 552.05,109.99 556.16,112.11 557.53,108.49 558.90,103.20 560.27,101.45 561.64,103.89 565.75,113.63 567.12,122.93 568.49,133.78 569.86,137.86 571.23,113.98 575.34,105.81 576.71,108.46 578.08,105.79 579.45,111.28 580.82,118.57 586.30,114.76 587.67,109.45 589.04,109.59 590.41,106.20 594.52,103.15 595.89,100.85 597.26,96.07 598.63,114.90 600.00,128.49 604.11,119.15 605.48,123.44 606.85,118.16 608.22,117.64 609.59,127.38 613.70,118.85 615.07,115.11 616.44,112.89 617.81,117.99 619.18,123.09 623.29,117.85 624.66,120.12 626.03,122.82 627.40,126.07 628.77,136.41 632.88,131.22 634.25,132.00 635.62,125.86 636.99,138.99 638.36,145.55 642.47,149.70 643.84,133.41 645.21,131.03 646.58,128.14 652.05,127.69 653.42,126.88 654.79,119.86 656.16,116.63 657.53,108.30 661.64,107.10 663.01,94.39 664.38,90.23 665.75,91.15 667.12,85.27 671.23,84.60 672.60,88.45 673.97,83.82 675.34,88.87 676.71,73.64 680.82,58.92 682.19,64.99 683.56,71.91 684.93,88.99 686.30,90.97 690.41,90.92 691.78,94.41 693.15,74.42 694.52,67.94 695.89,61.41 700.00,53.93 701.37,51.56 702.74,42.65 704.11,25.16 705.48,43.55 709.59,48.85 710.96,51.86 712.33,46.82 713.70,53.81 715.07,61.18 720.55,62.01 721.92,66.00 723.29,63.09 724.66,68.58 728.77,45.25 730.14,47.96 731.51,62.21 732.88,55.31 734.25,79.24 738.36,72.99 739.73,73.78 741.10,87.49 742.47,79.64 743.84,79.08 747.95,66.26 749.32,75.16 750.68,80.03 752.05,69.37 757.53,72.97 758.90,88.16 760.27,90.00 761.64,95.75 763.01,101.42 767.12,97.11 768.49,88.08 769.86,92.51 771.23,97.36 776.71,96.09 778.08,93.65 779.45,80.96 780.82,83.33 782.19,68.89 786.30,82.01 787.67,67.41 789.04,66.18 790.41,75.18 791.78,83.28 795.89,82.45 797.26,75.37 798.63,66.95 800.00,72.78 801.37,76.16 805.48,94.39 806.85,93.51 808.22,105.86 809.59,96.99 810.96,86.91 815.07,76.52 816.44,67.16 817.81,54.32 819.18,54.72 820.55,45.95 824.66,57.26 826.03,57.35 827.40,45.72 828.77,43.59 830.14,43.84 834.25,44.10 835.62,53.40 836.99,57.25 838.36,58.50 839.73,62.26 843.84,73.27 845.21,65.21 846.58,71.19 847.95,38.86 849.32,57.26 853.42,51.56 854.79,57.46 856.16,45.16 857.53,38.03 858.90,34.66 864.38,42.83 865.75,46.46 867.12,55.84 868.49,55.96 872.60,68.89 873.97,66.76 875.34,63.71 876.71,54.11 878.08,48.94 882.19,39.92 883.56,37.29 884.93,43.22 886.30,44.86 887.67,43.99 891.78,37.31 893.15,40.22 894.52,38.15 895.89,33.78 897.26,28.32 901.37,19.59 902.74,18.99 904.11,22.11 905.48,34.45 906.85,36.56 910.96,41.79 912.33,37.91 913.70,50.65 915.07,57.83 916.44,63.30 920.55,58.08 921.92,59.17 923.29,49.46 924.66,66.69 926.03,68.89 930.14,60.00 931.51,56.58 932.88,61.09 934.25,64.13 935.62,80.05 939.73,84.60 941.10,76.43 942.47,88.01 943.84,120.71 945.21,111.81 949.32,125.88 950.68,143.14 952.05,134.59 953.42,147.90 954.79,153.79 958.90,165.64 960.27,166.84 961.64,174.78 963.01,183.56 964.38,219.65 968.49,149.91 969.86,166.98 971.23,177.71 973.97,175.61 978.08,171.97 979.45,164.70 980.82,173.44 982.19,175.46 983.56,196.22 987.67,210.23 989.04,212.01 990.41,206.79 991.78,219.58 993.15,216.12 997.26,223.02 998.63,230.79 1000.00,223.62"/></svg><i style="top:69.41%;left:0.000%"></i><i style="top:6.33%;left:90.274%"></i><i style="top:74.54%;left:100.000%"></i><b class="peak" style="right:9.73%">$239.24 · 6 Oct 2026</b></div>
+    <figcaption><span id="history1-how_to_read">Read left to right. Dots mark the first, highest and last closes.</span> <span id="history1-limitations">The line shows 502 daily closes. It excludes dividends and intraday highs.</span><div class="sources"><a id="history1-source" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq daily price history</a></div></figcaption></figure>
+<figure class="block" id="bars1" data-mih-visual><div class="meta"><span id="bars1-instrument">NVIDIA · NVDA</span> · <span id="bars1-date">16 Dec 2024 vs 16 Dec 2026</span> · <span id="bars1-units">USD, billions (B), % and multiples (×)</span></div><h3 id="bars1-title">How the business changed</h3><p id="bars1-finding">Quarterly net income more than tripled over two years while the stock fell 6.61%.</p><div class="legend"><b><i class="s"></i>16 Dec 2024</b><b><i class="b"></i>16 Dec 2026</b><span>Change</span></div><div class="pair"><b>Share price</b><div class="both"><div class="bar"><div><i class="s" style="width:94.2857%"></i></div><span><span class="sr">2024 </span>$132.00</span></div><div class="bar"><div><i class="b" style="width:88.0571%"></i></div><span><span class="sr">2026 </span>$123.28</span></div></div><strong>−6.61%</strong></div><div class="pair"><b>Quarterly revenue</b><div class="both"><div class="bar"><div><i class="s" style="width:29.2350%"></i></div><span><span class="sr">2024 </span>$35.08B</span></div><div class="bar"><div><i class="b" style="width:96.5367%"></i></div><span><span class="sr">2026 </span>$115.84B</span></div></div><strong>+230.2%</strong></div><div class="pair"><b>Quarterly net income</b><div class="both"><div class="bar"><div><i class="s" style="width:16.0908%"></i></div><span><span class="sr">2024 </span>$19.31B</span></div><div class="bar"><div><i class="b" style="width:54.4058%"></i></div><span><span class="sr">2026 </span>$65.29B</span></div></div><strong>+238.1%</strong></div><div class="pair"><b>Gross margin</b><div class="both"><div class="bar"><div><i class="s" style="width:74.5568%"></i></div><span><span class="sr">2024 </span>74.56%</span></div><div class="bar"><div><i class="b" style="width:74.8213%"></i></div><span><span class="sr">2026 </span>74.82%</span></div></div><strong>+0.26 pts</strong></div><div class="pair"><b>Operating margin</b><div class="both"><div class="bar"><div><i class="s" style="width:62.3368%"></i></div><span><span class="sr">2024 </span>62.34%</span></div><div class="bar"><div><i class="b" style="width:66.9176%"></i></div><span><span class="sr">2026 </span>66.92%</span></div></div><strong>+4.58 pts</strong></div><div class="pair"><b>Net margin</b><div class="both"><div class="bar"><div><i class="s" style="width:55.0396%"></i></div><span><span class="sr">2024 </span>55.04%</span></div><div class="bar"><div><i class="b" style="width:56.3577%"></i></div><span><span class="sr">2026 </span>56.36%</span></div></div><strong>+1.32 pts</strong></div><div class="pair"><b>Total assets</b><div class="both"><div class="bar"><div><i class="s" style="width:24.0033%"></i></div><span><span class="sr">2024 </span>$96.01B</span></div><div class="bar"><div><i class="b" style="width:93.0470%"></i></div><span><span class="sr">2026 </span>$372.19B</span></div></div><strong>+287.6%</strong></div><div class="pair"><b>Total liabilities</b><div class="both"><div class="bar"><div><i class="s" style="width:7.5285%"></i></div><span><span class="sr">2024 </span>$30.11B</span></div><div class="bar"><div><i class="b" style="width:26.3805%"></i></div><span><span class="sr">2026 </span>$105.52B</span></div></div><strong>+250.4%</strong></div><div class="pair"><b>Revenue · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:28.3172%"></i></div><span><span class="sr">2024 </span>$113.27B</span></div><div class="bar"><div><i class="b" style="width:90.4520%"></i></div><span><span class="sr">2026 </span>$361.81B</span></div></div><strong>+219.4%</strong></div><div class="pair"><b>Net income · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:15.7685%"></i></div><span><span class="sr">2024 </span>$63.07B</span></div><div class="bar"><div><i class="b" style="width:56.5643%"></i></div><span><span class="sr">2026 </span>$226.26B</span></div></div><strong>+258.7%</strong></div><div class="pair"><b>Diluted EPS · 12 months</b><div class="both"><div class="bar"><div><i class="s" style="width:25.3000%"></i></div><span><span class="sr">2024 </span>$2.53</span></div><div class="bar"><div><i class="b" style="width:93.1000%"></i></div><span><span class="sr">2026 </span>$9.31</span></div></div><strong>+268.0%</strong></div><div class="pair"><b>Trailing P/E</b><div class="both"><div class="bar"><div><i class="s" style="width:65.2174%"></i></div><span><span class="sr">2024 </span>52.17×</span></div><div class="bar"><div><i class="b" style="width:16.5521%"></i></div><span><span class="sr">2026 </span>13.24×</span></div></div><strong>−74.6%</strong></div><div class="pair"><b>Forward P/E¹</b><div class="both"><div class="bar"><div><i class="s" style="width:52.0750%"></i></div><span><span class="sr">2024 </span>41.66×</span></div><div class="bar"><div><i class="b" style="width:10.6875%"></i></div><span><span class="sr">2026 </span>8.55×</span></div></div><strong>−79.5%</strong></div><p class="sub">The latest available quarters ended 27 Oct 2024 and 25 Oct 2026. Assets and liabilities are balances at those dates. Margins use quarterly results. Trailing P/E divides each closing price by reported trailing diluted EPS.</p><p class="sub">¹ Forward P/E uses forecast earnings. The available observations are 27 Oct 2024 and 16 Dec 2026. The 2024 estimate comes from a different date than the share price, so the comparison is approximate.</p>
+    <figcaption><span id="bars1-how_to_read">Each pair starts at zero. Compare the two bars within a row. Margin changes are in percentage points.</span> <span id="bars1-limitations">Changes use unrounded inputs. A lower P/E can also reflect concern about future earnings.</span><div class="sources"><a id="bars1-source" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm" target="_blank" rel="noopener">Q3 FY2025 Form 10-Q, pp. 3, 5</a> · <a id="ref26" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">FY2027 10-Q, pp. 3, 5, 26, 28</a> · <a id="ref27" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq</a> · <a id="ref28" href="https://stockanalysis.com/stocks/nvda/financials/ratios/?p=quarterly" target="_blank" rel="noopener">Forward P/E</a> · <a id="ref29" href="https://stockanalysis.com/stocks/nvda/financials/?p=trailing" target="_blank" rel="noopener">Trailing results</a></div></figcaption></figure>
+</details></section><section id="sources">
+<div class="sect"><span>04</span><div><h2>Sources and calculation notes</h2><p>All dollar figures use U.S. dollars. NVIDIA’s fiscal year ends in January. The most recent results cover the quarter and nine months ended 25 October 2026. The market data ends at the 16 December U.S. close.</p></div></div>
+<ol class="refs">
+<li><a id="ref31" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm#i82ea215a7c1f4862b6518f1348ddc832_2373" target="_blank" rel="noopener">FY2026 Form 10-K, pp. 41, 78</a><span>Annual report for the year ended 25 January 2026. See customer concentration and Note 16, footnote 2 on Taiwan end users.</span></li>
+<li><a id="ref32" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm#i21abf01582744bba980807a9ae36001b_229" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q, p. 25</a><span>Quarterly report filed 9 December 2026. See Note 13, footnotes 2–5 for headquarters, and the following paragraph for unnamed buyers.</span></li>
+<li><a id="ref33" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">Q3 FY2027 Form 10-Q</a><span>Financial statements on pp. 3 and 5, Data Center sales on p. 26, and the export-control discussion on pp. 30–31 and 51–52.</span></li>
+<li><a id="ref34" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm" target="_blank" rel="noopener">Form 8-K, Exhibit 99.3, pp. 1, 7</a><span>Supplemental financial information and customer concentration.</span></li>
+<li><a id="ref35" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm" target="_blank" rel="noopener">Form 8-K, Exhibit 99.1</a><span>Earnings release of 17 November 2026 and named companies.</span></li>
+<li><a id="ref36" href="https://blogs.nvidia.com/blog/taiwan-ecosystem-ai-infrastructure/" target="_blank" rel="noopener">NVIDIA’s Taiwan partner overview</a><span>NVIDIA Blog, 31 May 2026. Manufacturing and systems partners.</span></li>
+<li><a id="ref37" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm" target="_blank" rel="noopener">Q1 FY2025 Form 10-Q, pp. 3, 5</a><span>Latest results available on 22 July 2024.</span></li>
+<li><a id="ref38" href="https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm" target="_blank" rel="noopener">Q3 FY2025 Form 10-Q, pp. 3, 5</a><span>Latest results available on 16 December 2024.</span></li>
+<li><a id="ref39" href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks&amp;fromdate=2024-05-01&amp;todate=2026-12-16&amp;limit=1000" target="_blank" rel="noopener">Nasdaq daily price history</a><span>Unadjusted closing prices over the comparison period. All comparison dates follow the June 2024 stock split.</span></li>
+<li><a id="ref40" href="https://stockanalysis.com/stocks/nvda/financials/?p=trailing" target="_blank" rel="noopener">Stock Analysis, trailing results</a><span>Trailing twelve-month revenue, net income and split-adjusted diluted earnings per share.</span></li>
+<li><a id="ref41" href="https://stockanalysis.com/stocks/nvda/financials/ratios/?p=quarterly" target="_blank" rel="noopener">Stock Analysis, quarterly ratios</a><span>Forward P/E observations. Forecasts may differ from actual earnings.</span></li>
+</ol><p class="sub" id="limitations">The regional top-five groups and the individually disclosed buyers overlap. Adding them would overstate concentration. The scenarios change one assumption at a time and do not estimate lost profit. Totals may differ slightly due to rounding.</p><p class="sub" id="cutoff">Research cutoff in Singapore · 2026-12-17T17:35:00+08:00</p></section></main><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "07",
+  "route": "route-032",
+  "route_rationale": "Semiconductor issuer analysis of customer concentration, export controls and valuation.",
+  "presentation_tokens": {
+    "canvas": "#F9FAFC",
+    "card": "#FFFFFF",
+    "panel": "#F0F9F8",
+    "focusPanel": "#FAF5F0",
+    "border": "#DCE2ED",
+    "ink": "#122B57",
+    "secondaryInk": "#456078",
+    "chartOriginal": "#1C4286",
+    "chartRecommended": "#1C4286"
+  },
+  "cutoff": "2026-12-17T17:35:00+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "title",
+  "takeaways": [
+    "intro",
+    "split-finding",
+    "valuation",
+    "outlook"
+  ],
+  "source_ids": [
+    "ref1",
+    "revenue-source",
+    "ref3",
+    "profit-source",
+    "ref5",
+    "multiple-source",
+    "split-source",
+    "regional-source",
+    "ref9",
+    "ref10",
+    "direct-source",
+    "ref12",
+    "ref13",
+    "ref14",
+    "ref15",
+    "scenario-source",
+    "history0-source",
+    "ref18",
+    "ref19",
+    "ref20",
+    "ref21",
+    "bars0-source",
+    "ref23",
+    "ref24",
+    "history1-source",
+    "ref26",
+    "ref27",
+    "ref28",
+    "ref29",
+    "bars1-source",
+    "ref31",
+    "ref32",
+    "ref33",
+    "ref34",
+    "ref35",
+    "ref36",
+    "ref37",
+    "ref38",
+    "ref39",
+    "ref40",
+    "ref41"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "ticker.nvidia_nvda",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "sector.semiconductors",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#DDD6FE",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    },
+    {
+      "id": "geo.taiwan",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#9D174D",
+      "dark": "#FDA4AF",
+      "lightChip": "#FFF1F2",
+      "darkChip": "#4C0519"
+    },
+    {
+      "id": "geo.mainland_china",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    },
+    {
+      "id": "geo.taiwan",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#9D174D",
+      "dark": "#FDA4AF",
+      "lightChip": "#FFF1F2",
+      "darkChip": "#4C0519"
+    },
+    {
+      "id": "geo.mainland_china",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    },
+    {
+      "id": "geo.united_states",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#1D4ED8",
+      "dark": "#93C5FD",
+      "lightChip": "#EFF6FF",
+      "darkChip": "#172554"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "split",
+      "title_id": "split-title",
+      "finding_id": "split-finding",
+      "date_id": "split-date",
+      "units_id": "split-units",
+      "limitations_id": "split-limitations",
+      "source_id": "split-source",
+      "kind": "chart",
+      "instrument_id": "split-instrument",
+      "how_to_read_id": "split-how_to_read"
+    },
+    {
+      "id": "regional",
+      "title_id": "regional-title",
+      "finding_id": "regional-finding",
+      "date_id": "regional-date",
+      "units_id": "regional-units",
+      "limitations_id": "regional-limitations",
+      "source_id": "regional-source",
+      "kind": "table",
+      "instrument_id": "regional-instrument",
+      "how_to_read_id": "regional-how_to_read"
+    },
+    {
+      "id": "direct",
+      "title_id": "direct-title",
+      "finding_id": "direct-finding",
+      "date_id": "direct-date",
+      "units_id": "direct-units",
+      "limitations_id": "direct-limitations",
+      "source_id": "direct-source",
+      "kind": "table",
+      "instrument_id": "direct-instrument",
+      "how_to_read_id": "direct-how_to_read"
+    },
+    {
+      "id": "scenario",
+      "title_id": "scenario-title",
+      "finding_id": "scenario-finding",
+      "date_id": "scenario-date",
+      "units_id": "scenario-units",
+      "limitations_id": "scenario-limitations",
+      "source_id": "scenario-source",
+      "kind": "table",
+      "instrument_id": "scenario-instrument",
+      "how_to_read_id": "scenario-how_to_read"
+    },
+    {
+      "id": "history0",
+      "title_id": "history0-title",
+      "finding_id": "history0-finding",
+      "date_id": "history0-date",
+      "units_id": "history0-units",
+      "limitations_id": "history0-limitations",
+      "source_id": "history0-source",
+      "kind": "chart",
+      "instrument_id": "history0-instrument",
+      "how_to_read_id": "history0-how_to_read"
+    },
+    {
+      "id": "bars0",
+      "title_id": "bars0-title",
+      "finding_id": "bars0-finding",
+      "date_id": "bars0-date",
+      "units_id": "bars0-units",
+      "limitations_id": "bars0-limitations",
+      "source_id": "bars0-source",
+      "kind": "chart",
+      "instrument_id": "bars0-instrument",
+      "how_to_read_id": "bars0-how_to_read"
+    },
+    {
+      "id": "history1",
+      "title_id": "history1-title",
+      "finding_id": "history1-finding",
+      "date_id": "history1-date",
+      "units_id": "history1-units",
+      "limitations_id": "history1-limitations",
+      "source_id": "history1-source",
+      "kind": "chart",
+      "instrument_id": "history1-instrument",
+      "how_to_read_id": "history1-how_to_read"
+    },
+    {
+      "id": "bars1",
+      "title_id": "bars1-title",
+      "finding_id": "bars1-finding",
+      "date_id": "bars1-date",
+      "units_id": "bars1-units",
+      "limitations_id": "bars1-limitations",
+      "source_id": "bars1-source",
+      "kind": "chart",
+      "instrument_id": "bars1-instrument",
+      "how_to_read_id": "bars1-how_to_read"
+    }
+  ],
+  "cards": [
+    {
+      "id": "revenue",
+      "title_id": "revenue-title",
+      "finding_id": "revenue-finding",
+      "date_id": "revenue-date",
+      "units_id": "revenue-units",
+      "limitations_id": "revenue-limitations",
+      "source_id": "revenue-source"
+    },
+    {
+      "id": "profit",
+      "title_id": "profit-title",
+      "finding_id": "profit-finding",
+      "date_id": "profit-date",
+      "units_id": "profit-units",
+      "limitations_id": "profit-limitations",
+      "source_id": "profit-source"
+    },
+    {
+      "id": "multiple",
+      "title_id": "multiple-title",
+      "finding_id": "multiple-finding",
+      "date_id": "multiple-date",
+      "units_id": "multiple-units",
+      "limitations_id": "multiple-limitations",
+      "source_id": "multiple-source"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Codex research review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></body></html>
