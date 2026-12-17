@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="mih-content-type" content="research"><meta name="description" content="US money funds attracted US$95.98bn in four weeks. Explore when cash arrived, which Treasuries investors bought and how the franc and gold moved as stocks fell.">
+<title>Where did the money go? | Global fund flows · Market Intel</title><style>:root{color-scheme:light}
+body{margin:0;background:#f7f7f2;color:#172b43}
+#money-story{--navy:#172b43;--muted:#536576;--line:#dce2e1;--teal:#0e6c73;--pale:#eaf3f0;width:min(1090px,92%);margin:auto;padding:0 0 32px;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+#money-story *,#money-story *::before,#money-story *::after{box-sizing:border-box}
+#money-story :is(a,button,summary){cursor:pointer;text-underline-offset:3px}
+#money-story a{color:var(--teal)}
+#money-story a:hover{text-decoration-thickness:2px}
+#money-story :focus-visible{outline:3px solid #db8629;outline-offset:3px}
+#money-story :is(section,figure){scroll-margin-top:58px}
+#money-story .mast,#money-story footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--navy);font-size:13px;color:var(--muted)}
+#money-story .mast a{text-decoration:none;color:var(--navy);display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:780;letter-spacing:1.3px}
+#money-story .mark{font:31px/1 Georgia;color:var(--teal)}
+#money-story .slash{color:#90a39a}
+#money-story .opening,#money-story .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+#money-story .opening{align-items:center;grid-template-columns:1.14fr 1fr;gap:5%;padding:44px 0 38px}
+#money-story .intro{min-width:0}
+#money-story .eyebrow{color:var(--teal);font-weight:750;font-size:12px;letter-spacing:1.85px;text-transform:uppercase}
+#money-story h1,#money-story h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.046em;line-height:1.04;text-wrap:balance;margin:12px 0 20px}
+#money-story h1{font-size:clamp(56px,6.5vw,86px);max-width:12ch}
+#money-story h2{font-size:clamp(32px,4.25vw,47px);max-width:35ch;line-height:1.12}
+#money-story h3{margin:0;font-size:clamp(21px,2.4vw,26px);line-height:1.2;letter-spacing:-.035em;text-wrap:balance}
+#money-story p{max-width:790px;font-size:18px;line-height:1.57;margin:0 0 24px;color:#33465b}
+#money-story p strong,#money-story p b{color:var(--navy)}
+#money-story #lead{font-size:clamp(19px,2vw,23px);line-height:1.43;margin:20px 0}
+#money-story #timing{font-size:16px;margin:0;color:var(--muted)}
+#money-story .usd{color:#126244!important}
+#money-story .sgd{color:#1d4ed8!important}
+#money-story .cash{--co:#334155;color:var(--co)}
+#money-story .eq{--co:#0e7490;color:var(--co)!important}
+#money-story .bond{--co:#166534;color:var(--co)!important}
+#money-story .gold{--co:#92400e;color:var(--co)!important}
+#money-story .fx{color:#6d28d9}
+#money-story .contents{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 22px;border-block:1px solid #bccbc8;padding:7px 0}
+#money-story .contents a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 0}
+#money-story .contents a:hover{text-decoration:underline}
+#money-story section{padding:55px 0 0}
+#money-story figure{border:1px solid var(--line);border-radius:17px;background:#fff;padding:clamp(20px,2.6vw,32px);margin:0;min-width:0;box-shadow:0 5px 15px #17333704}
+#money-story .basis,#money-story .axis{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px;font-weight:700;margin:11px 0;color:var(--muted)}
+#money-story .basis{padding-bottom:13px;border-bottom:1px solid var(--line)}
+#money-story .guide,#money-story .small{font-size:14px;color:var(--muted);line-height:1.45}
+#money-story .guide{margin:14px 0 19px}
+#money-story .small{font-size:13px;margin-top:10px}
+#money-story .insight{font-size:16px;line-height:1.5;margin-top:19px;padding-top:15px;border-top:1px solid var(--line)}
+#money-story .hero-chart{background:#142f45;color:#f5fbff;border:none;--muted:#c1d4e3;--line:#ffffff35;--teal:#afe3d9}
+#money-story .histogram{position:relative;display:flex;height:188px;margin:29px 0 48px}
+#money-story .histogram::before{position:absolute;content:"";top:80%;width:100%;border-top:1px solid #b5c8d5}
+#money-story .week{flex:1;position:relative;text-align:center;color:#fff;font-size:15px;text-decoration:none;border-radius:5px}
+#money-story .week:hover,#money-story .week.active{background:#ffffff12}
+#money-story .week span{position:absolute;background:#8fe2c9;left:21%;width:58%;border-radius:4px 4px 0 0}
+#money-story .week strong,#money-story .week em{position:absolute;display:block;left:50%;transform:translateX(-50%);white-space:nowrap}
+#money-story .week strong{bottom:calc(100% + 3px)}
+#money-story .week:nth-child(-n+2) span{background:#f9aa8f;border-radius:0 0 4px 4px}
+#money-story .week:nth-child(-n+2) strong{top:calc(100% + 2px);bottom:auto}
+#money-story .week em{top:106%;font-size:13px;color:var(--muted);font-style:normal}
+#money-story .switch{display:flex;gap:3px;background:#f0f3f2;padding:4px;border-radius:11px;width:fit-content;margin:16px 0;max-width:100%}
+#money-story button{font:inherit;font-size:14px;font-weight:700;color:#405468;border:0;background:transparent;border-radius:8px;padding:9px 15px;min-height:42px}
+#money-story button:hover{background:#dee8e6}
+#money-story button[aria-pressed=true]{background:var(--navy);color:#fff}
+#money-story .axis{margin-top:20px;font-size:13px}
+#money-story .axis b{color:var(--navy)}
+#money-story .barrow{display:grid;grid-template-columns:35% minmax(0,1fr) 64px;align-items:center;gap:10px;min-height:40px;font-weight:600;font-size:14px;line-height:1.35}
+#money-story .barrow b{font-size:16px;text-align:right}
+#money-story #allbars .barrow{grid-template-columns:245px minmax(0,1fr) 72px;min-height:43px;font-size:15px}
+#money-story .geo{display:inline-block;min-width:98px;color:#45576b}
+#money-story .plot{position:relative;height:15px;background:#f3f6f6;border-radius:3px}
+#money-story .plot::before{content:"";position:absolute;left:var(--z);top:-8px;bottom:-8px;width:1px;background:#b4c2ca}
+#money-story .plot i{position:absolute;top:0;height:100%;background:var(--co);border-radius:2px;min-width:1px}
+#money-story .barrow small{color:var(--muted);font-size:13px}
+#money-story details{margin-top:16px}
+#money-story summary{font-size:14px;font-weight:bold;color:var(--teal);padding:6px 0}
+#money-story .wrap{overflow:auto;max-width:100%;margin:8px 0}
+#money-story table{border-collapse:collapse;width:100%;font-size:15px;white-space:nowrap}
+#money-story :is(th,td){text-align:right;padding:11px 6px;border-bottom:1px solid #e4eaea}
+#money-story th:first-child{text-align:left;padding-left:2px}
+#money-story thead th{font-size:13px;color:var(--muted);font-weight:600}
+#money-story tr:hover{background:#f7faf9}
+#money-story #assets tbody tr:last-child,#money-story .chosen{background:var(--pale)}
+#money-story #yields tbody td{color:#1e40af}
+#money-story .fxgrid :is(td,th){padding-block:5px}
+#money-story .fxgrid button span{margin-right:9px}
+#money-story .fxgrid button[aria-pressed=true]{background:#553596}
+#money-story .calc{display:grid;gap:16px;grid-template-columns:minmax(120px,1fr) 4fr;align-items:center;padding:18px;background:#f4f2fa;border-radius:10px;margin-top:14px;font-size:13px;color:#535272}
+#money-story input{font:inherit;font-size:17px;font-weight:700;padding:8px;border-radius:6px;border:1px solid #b7b3c6;color:var(--navy);display:block;width:100%;margin-top:4px}
+#money-story #conversion{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#money-story #conversion b{display:block;font-size:16px;color:#47297c;overflow-wrap:anywhere}
+#money-story p.note{border-left:3px solid #709c97;margin:23px 0 0;padding-left:18px;font-size:16px;max-width:850px}
+#money-story .goldsplit{align-items:center}
+#money-story .closing{margin-top:45px;padding:32px 4%;border-radius:14px;background:#e5efec}
+#money-story .closing p{margin:0}
+#money-story .refs{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}
+#money-story .refs>div{border-top:1px solid #cfd9d6;padding:14px 0 4px}
+#money-story dt{font-weight:700}
+#money-story dd{margin:4px 0 0;display:flex;gap:2px 15px;flex-wrap:wrap;font-size:14px}
+#money-story dd a{padding:6px 0}
+#money-story footer{border-top:1px solid #c4cfcc;border-bottom:0}
+@media(max-width:940px){
+ #money-story .duo{grid-template-columns:minmax(0,1fr)}
+ #money-story .opening{gap:22px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ #money-story .week{font-size:13px}
+ #money-story .goldsplit{gap:0}
+ #money-story #conversion{grid-template-columns:1fr 1fr}
+ #money-story .calc{grid-template-columns:1fr 2fr}
+}
+@media(max-width:750px){
+ #money-story .opening{grid-template-columns:minmax(0,1fr);padding:28px 0 22px}
+ #money-story h1{font-size:clamp(44px,12.7vw,70px);margin:12px 0}
+ #money-story .refs{grid-template-columns:1fr;gap:4px}
+ #money-story section{padding-top:38px}
+ #money-story #allbars .barrow{grid-template-columns:130px minmax(0,1fr) 60px;padding:6px 0;font-size:14px}
+ #money-story .geo{display:block;font-size:12px}
+ #money-story .contents{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4px;text-align:center}
+ #money-story .contents a{font-size:13px}
+ #money-story .fxgrid :is(td,th):nth-child(2),#money-story .fxgrid :is(td,th):nth-child(3){display:none}
+ #money-story .fxgrid button span{display:none}
+ #money-story .calc{grid-template-columns:1fr}
+ #money-story .calc label{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:5px}
+ #money-story .calc input{margin:0}
+ #money-story #conversion b{font-size:15px}
+ #money-story .mast a{font-size:11px;letter-spacing:.8px;gap:7px}
+ #money-story .mast time{font-size:12px}
+ #money-story .mast{padding:10px 0}
+ #money-story .switch{width:100%}
+ #money-story .switch button{flex:auto;padding:6px 4px;font-size:13px}
+}
+@media(max-width:520px){
+ #money-story figure{border-radius:12px;padding:18px 14px}
+ #money-story .barrow,#money-story #allbars .barrow{gap:6px;font-size:13px}
+ #money-story #allbars .barrow{grid-template-columns:106px minmax(0,1fr) 53px}
+ #money-story .barrow b{font-size:14px}
+ #money-story .barrow small{display:block}
+ #money-story .axis{font-size:11px}
+ #money-story p{font-size:16px}
+ #money-story .eyebrow{font-size:11px;letter-spacing:1.4px}
+ #money-story table{font-size:13px}
+ #money-story :is(td,th){padding:9px 4px}
+ #money-story thead th{font-size:12px}
+ #money-story .fxgrid button{padding:6px 5px;font-size:12px}
+ #money-story .calc{padding:12px}
+ #money-story .histogram{height:162px}
+ #money-story .basis{font-size:12px}
+ #money-story .switch button{font-size:12px;padding:6px 3px}
+ #money-story .insight{font-size:15px}
+ #money-story .flowgrid th:first-child{position:sticky;left:0;background:#fff;white-space:normal;min-width:107px}
+}
+@media(max-width:370px){
+ #money-story .week{font-size:12px}
+ #money-story .contents{grid-template-columns:repeat(2,1fr)}
+ #money-story .switch button{font-size:11px}
+ #money-story .mast a{letter-spacing:0}
+ #money-story .fxgrid{font-size:12px}
+ #money-story .fxgrid :is(td,th){padding-inline:2px}
+ #money-story .fxgrid thead th{font-size:11px;white-space:normal}
+ #money-story .barrow,#money-story #allbars .barrow{grid-template-columns:95px minmax(0,1fr) 51px;font-size:12px}
+ #money-story .barrow b{font-size:13px}
+}
+@media print{
+ body{background:white}
+ #money-story{width:100%;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ #money-story figure,#money-story .closing{break-inside:avoid}
+ #money-story .contents{display:none}
+ #money-story .duo,#money-story .opening{grid-template-columns:minmax(0,1fr)}
+ #money-story .fxgrid :is(td,th){display:table-cell!important}
+}
+#money-story .intro [data-mih-auto-row]{font-size:13px}
+#money-story .fxgrid button,#money-story .switch button{min-height:44px}
+#money-story .fxgrid .chosen td{font-weight:700}
+#money-story .geo{white-space:nowrap}
+#money-story .barrow>span:first-child{overflow-wrap:anywhere}
+</style><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body id="top"><main id="money-story">
+<header class="mast"><a href="https://notwins.github.io/market-intelligence-hub/market-understanding/#my-research" target="_blank" rel="noopener noreferrer"><span class="mark" aria-hidden="true">✳</span> MARKET INTEL <span class="slash">/</span> MY BLOG</a><time datetime="2026-12-16">16 Dec 2026</time></header>
+<article>
+<div class="opening"><div class="intro">
+<div class="eyebrow">Global fund flows &nbsp; / &nbsp; December 2026</div>
+<h1 id="headline">Where did the money go?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-chip" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">Cash / deposits</a><a id="mih-auto-tag-2" data-mih-semantic="asset.us_treasuries" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22US%20Treasuries%22">US Treasuries</a><a id="mih-auto-tag-3" data-mih-semantic="asset.equities_shares" class="mih-colour-chip" style="--tag-text:#0E7490;--tag-bg:#ECFEFF;--tag-dark-text:#67E8F9;--tag-dark-bg:#083344" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Equities%20%2F%20shares%22">Equities / shares</a><a id="mih-auto-tag-4" data-mih-semantic="asset.chf_sgd" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22CHF%2FSGD%22">CHF/SGD</a><a id="mih-auto-tag-5" data-mih-semantic="asset.gold" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FDE68A;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Gold%22">Gold</a></div>
+<p id="lead"><strong>US money market funds drew <span class="usd">US$95.98bn</span></strong> in the four weeks to 9 December. European equity funds attracted <strong class="eq">US$44.38bn</strong> even as US equity funds lost <strong>US$5.09bn</strong>.</p>
+<p id="timing"><b>The timing matters.</b> The biggest rush into cash came in the week to 2 December. The S&amp;P 500 fell 5.02% between 9 and 15 December, after the fund data ended. Those flows can’t tell us where sellers put their money during the slide.</p>
+</div><figure class="hero-chart" data-mih-visual id="surge"><figcaption><h3 id="surge-t">US money market flows</h3>
+ <div class="basis"><a href="https://whtc.com/2026/12/04/us-money-market-fund-inflows-hit-a-6-1-2-year-high-on-expectations-of-fed-rate-hikes/" target="_blank" rel="noopener noreferrer" id="surge-link"><span id="surge-date">18 Nov – 9 Dec 2026</span></a><span id="surge-unit">US$bn</span></div></figcaption>
+ <div id="surge-how" class="guide">Select a week to compare markets.</div><div class="histogram"><a class="week" href="#flows" data-week="0" aria-label="18 Nov, −19.12 billion US dollars. Compare all funds for this week">
+ <span style="height:11.381%;top:80%"><strong>−19.12</strong></span><em>18 Nov</em></a><a class="week" href="#flows" data-week="1" aria-label="25 Nov, −18.15 billion US dollars. Compare all funds for this week">
+ <span style="height:10.804%;top:80%"><strong>−18.15</strong></span><em>25 Nov</em></a><a class="week" href="#flows" data-week="2" aria-label="2 Dec, +124.27 billion US dollars. Compare all funds for this week">
+ <span style="height:73.970%;bottom:20%"><strong>+124.27</strong></span><em>2 Dec</em></a><a class="week" href="#flows" data-week="3" aria-label="9 Dec, +8.98 billion US dollars. Compare all funds for this week">
+ <span style="height:5.345%;bottom:20%"><strong>+8.98</strong></span><em>9 Dec</em></a></div>
+ <div class="insight" id="surge-f">The US$124.27bn inflow on 2 Dec more than offset two weeks of withdrawals.</div><div class="small" id="surge-l">Weekly net flows, by period end.</div></figure></div>
+<nav class="contents" aria-label="Article sections"><a href="#markets">Fund flows</a><a href="#funds">Money markets</a><a href="#bills">Treasuries</a><a href="#forex">FX calculator</a><a href="#metal">Gold</a><a href="#sources">Sources ↓</a></nav>
+<section id="markets"><div class="eyebrow">01 &nbsp; / &nbsp; Markets</div>
+<h2>US cash funds led. European stocks drew steady inflows.</h2>
+<p><b>The last week looked different from the month.</b> Investors pulled US$20.92bn from US equity funds in the week to 9 December. European equity funds attracted US$10.44bn that week, more than the US$8.98bn that went into US money market funds.</p>
+<figure class="" data-mih-visual id="flows"><figcaption><h3 id="flows-t">Which funds gained or lost money?</h3>
+ <div class="basis"><a href="https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/" target="_blank" rel="noopener noreferrer" id="flows-link"><span id="flows-date">Four weeks to 9 Dec 2026</span></a><span id="flows-unit">US$ billions</span></div></figcaption>
+ <div id="flows-how" class="guide">Choose a week or the full period. Bars to the left show withdrawals.</div><div class="switch" role="group" aria-label="Net flow period" data-pick="period"><button type="button" aria-pressed="true">4 weeks</button><button type="button" aria-pressed="false">18 Nov</button><button type="button" aria-pressed="false">25 Nov</button><button type="button" aria-pressed="false">2 Dec</button><button type="button" aria-pressed="false">9 Dec</button></div><div class="axis"><span>− Outflows</span><b id="periodlabel">4 weeks to 9 Dec</b><span>Inflows +</span></div><div id="allbars"><div class="barrow cash"><span><span class="geo">🇺🇸 US</span> Money market</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:16.6667%;width:79.9833%"></i></span><b>+95.98</b></div><div class="barrow cash"><span><span class="geo">◎ Global</span> Money market</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:16.6667%;width:71.3500%"></i></span><b>+85.62</b></div><div class="barrow eq"><span><span class="geo">◎ Global</span> Equities</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:16.6667%;width:38.6083%"></i></span><b>+46.33</b></div><div class="barrow eq"><span><span class="geo">🌍 Europe</span> Equities</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:16.6667%;width:36.9833%"></i></span><b>+44.38</b></div><div class="barrow bond"><span><span class="geo">🇺🇸 US</span> Short / mid govt</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:16.6667%;width:9.6667%"></i></span><b>+11.60</b></div><div class="barrow eq"><span><span class="geo">🌏 Asia</span> Equities</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:14.5333%;width:2.1333%"></i></span><b>−2.56</b></div><div class="barrow eq"><span><span class="geo">🇺🇸 US</span> Equities</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:12.4250%;width:4.2417%"></i></span><b>−5.09</b></div><div class="barrow bond"><span><span class="geo">🇺🇸 US</span> All bonds</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:9.1658%;width:7.5008%"></i></span><b>−9.00</b></div><div class="barrow bond"><span><span class="geo">◎ Global</span> Bonds</span><span class="plot" aria-hidden="true" style="--z:16.6667%"><i style="left:5.6333%;width:11.0333%"></i></span><b>−13.24</b></div></div><details><summary>Weekly figures and four-week totals</summary><div class="wrap"><table class="flowgrid"><thead><tr><th scope="col">Fund market</th><th scope="col">18 Nov</th><th scope="col">25 Nov</th><th scope="col">2 Dec</th><th scope="col">9 Dec</th><th scope="col">4 weeks</th></tr></thead><tbody><tr><th scope="row"><span class="cash">Global · Money market</span></th><td>−13.89</td><td>−49.42</td><td>+115.37</td><td>+33.56</td><td>+85.62</td></tr><tr><th scope="row"><span class="eq">Global · Equities</span></th><td>+59.23</td><td>−22.73</td><td>+17.14</td><td>−7.31</td><td>+46.33</td></tr><tr><th scope="row"><span class="bond">Global · Bonds</span></th><td>−3.20</td><td>−3.51</td><td>−4.49</td><td>−2.04</td><td>−13.24</td></tr><tr><th scope="row"><span class="cash">US · Money market</span></th><td>−19.12</td><td>−18.15</td><td>+124.27</td><td>+8.98</td><td>+95.98</td></tr><tr><th scope="row"><span class="eq">US · Equities</span></th><td>+45.71</td><td>−30.57</td><td>+0.69</td><td>−20.92</td><td>−5.09</td></tr><tr><th scope="row"><span class="bond">US · All bonds</span></th><td>−5.58</td><td>−0.649</td><td>+0.248</td><td>−3.02</td><td>−9.00</td></tr><tr><th scope="row"><span class="bond">US · Short / mid govt</span></th><td>+1.27</td><td>+5.21</td><td>+1.92</td><td>+3.20</td><td>+11.60</td></tr><tr><th scope="row"><span class="eq">Europe · Equities</span></th><td>+15.00</td><td>+7.29</td><td>+11.65</td><td>+10.44</td><td>+44.38</td></tr><tr><th scope="row"><span class="eq">Asia · Equities</span></th><td>−2.78</td><td>−2.75</td><td>+1.75</td><td>+1.22</td><td>−2.56</td></tr></tbody></table></div></details>
+ <div class="insight" id="flows-f"><strong>European equity funds gained in all four weeks.</strong> US equity funds alternated between inflows and outflows. Short and intermediate US government funds gained US$11.60bn despite withdrawals from bond funds overall.</div><div class="small" id="flows-l">Global totals include the regions shown. US bonds include government funds. Four-week figures sum first-published weekly estimates.</div></figure></section>
+<section id="funds"><div class="eyebrow">02 &nbsp; / &nbsp; Money markets</div><h2>Where did the cash funds invest?</h2>
+<p><b>Government money funds attracted the most <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="asset.cash_deposits" class="mih-colour-term" style="--tag-text:#334155;--tag-bg:#F1F5F9;--tag-dark-text:#CBD5E1;--tag-dark-bg:#1E293B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Cash%20%2F%20deposits%22">cash</a>.</b> Their managers can hold Treasury bills directly or lend cash against securities. The two views below show how fund balances changed and what managers bought.</p><div class="duo"><figure class="" data-mih-visual id="assets"><figcaption><h3 id="assets-t">Government funds grew fastest</h3>
+ <div class="basis"><a href="https://www.ici.org/research/stats/mmf" target="_blank" rel="noopener noreferrer" id="assets-link"><span id="assets-date">Week to 9 Dec</span></a><span id="assets-unit">US$bn</span></div></figcaption>
+ <div id="assets-how" class="guide">Compare each balance with its weekly change.</div><div class="wrap"><table class=""><thead><tr><th scope="col">Fund type</th><th scope="col">Balance</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">Government</th><td>6,705.49</td><td>+19.03</td></tr><tr><th scope="row">Prime</th><td>1,224.40</td><td>−3.34</td></tr><tr><th scope="row">Tax-exempt</th><td>160.90</td><td>−0.51</td></tr><tr><th scope="row"><b>All funds</b></th><td><b>8,090.79</b></td><td><b>+15.18</b></td></tr></tbody></table></div>
+ <div class="insight" id="assets-f"><b>Retail balances rose US$11.84bn.</b> Institutions added US$3.34bn.</div><div class="small" id="assets-l">ICI uses changes in fund assets to approximate flows. Lipper measured net subscriptions of US$8.98bn in a different sample.</div></figure><figure class="" data-mih-visual id="portfolio"><figcaption><h3 id="portfolio-t">Treasury holdings rose US$108.1bn</h3>
+ <div class="basis"><a href="https://k8.cranedata.com/archives/all-articles/11638/" target="_blank" rel="noopener noreferrer" id="portfolio-link"><span id="portfolio-date">November 2026</span></a><span id="portfolio-unit">US$bn</span></div></figcaption>
+ <div id="portfolio-how" class="guide">Selected changes in taxable US fund portfolios.</div><div class="barrow bond"><span>Treasuries</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:12.4031%;width:83.7984%"></i></span><b>+108.1</b></div><div class="barrow cash"><span>Repo lending</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:12.4031%;width:57.1318%"></i></span><b>+73.7</b></div><div class="barrow bond"><span>Agency debt</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:8.1395%;width:4.2636%"></i></span><b>−5.5</b></div><div class="barrow cash"><span>Commercial paper</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:9.8450%;width:2.5581%"></i></span><b>−3.3</b></div><div class="barrow cash"><span>Certificates of deposit</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:8.3721%;width:4.0310%"></i></span><b>−5.2</b></div><div class="barrow cash"><span>Other, mainly deposits</span><span class="plot" aria-hidden="true" style="--z:12.4031%"><i style="left:4.2636%;width:8.1395%"></i></span><b>−10.5</b></div>
+ <div class="insight" id="portfolio-f"><b>US$62.6bn of the increase in repo lending</b> was backed by Treasuries. A repo is a secured loan.</div><div class="small" id="portfolio-l">The portfolio also changes when managers switch investments. Adding these amounts to investor subscriptions would count some money twice.</div></figure></div>
+<p class="note"><b>Some of the cash had already moved out by 11 December.</b> Crane Data recorded a US$20.2bn drop in US money fund assets that week. Balances were still up US$55.4bn for December to date.</p></section>
+<section id="bills"><div class="eyebrow bond">03 &nbsp; / &nbsp; US Treasuries</div><h2>Treasury bills drew the biggest inflows</h2>
+<p id="treasury-take"><b>Investors favoured shorter maturities.</b> In the week to 9 December, short- and intermediate-term US government and Treasury funds took in <strong class="bond">US$3.20bn</strong>. Investors withdrew <b>US$1.10bn</b> from long-term funds.</p>
+<div class="duo"><figure class="" data-mih-visual id="treasuries"><figcaption><h3 id="treasuries-t">Which maturities attracted buyers?</h3>
+ <div class="basis"><a href="https://etfiq.com/flows/rankings/category/bonds/inflows/" target="_blank" rel="noopener noreferrer" id="treasuries-link"><span id="treasuries-date">Periods ending 11 Dec</span></a><span id="treasuries-unit">US$ millions</span></div></figcaption>
+ <div id="treasuries-how" class="guide">Compare each fund’s estimated net inflow or withdrawal by maturity.</div><div class="switch" role="group" aria-label="Treasury ETF period" data-pick="term"><button type="button" aria-pressed="false">7–11 Dec</button><button type="button" aria-pressed="true">12 Nov – 11 Dec</button></div><div id="etfbars"><div class="barrow bond"><span><strong>SGOV</strong> <small>0–3 months</small></span><span class="plot" aria-hidden="true" style="--z:15.7895%"><i style="left:15.7895%;width:77.8947%"></i></span><b>+7,400</b></div><div class="barrow bond"><span><strong>BIL</strong> <small>1–3 months</small></span><span class="plot" aria-hidden="true" style="--z:15.7895%"><i style="left:15.7895%;width:32.6316%"></i></span><b>+3,100</b></div><div class="barrow bond"><span><strong>SHY</strong> <small>1–3 years</small></span><span class="plot" aria-hidden="true" style="--z:15.7895%"><i style="left:3.1579%;width:12.6316%"></i></span><b>−1,200</b></div><div class="barrow bond"><span><strong>IEF</strong> <small>7–10 years</small></span><span class="plot" aria-hidden="true" style="--z:15.7895%"><i style="left:15.7895%;width:10.2737%"></i></span><b>+976</b></div><div class="barrow bond"><span><strong>TLT</strong> <small>20+ years</small></span><span class="plot" aria-hidden="true" style="--z:15.7895%"><i style="left:15.7895%;width:31.5789%"></i></span><b>+3,000</b></div></div><details><summary>Both periods by ticker</summary><div class="wrap"><table class=""><thead><tr><th scope="col">ETF</th><th scope="col">Term</th><th scope="col">Week</th><th scope="col">Month</th></tr></thead><tbody><tr><th scope="row">SGOV</th><td>0–3 months</td><td>+2,300</td><td>+7,400</td></tr><tr><th scope="row">BIL</th><td>1–3 months</td><td>+774</td><td>+3,100</td></tr><tr><th scope="row">SHY</th><td>1–3 years</td><td>−341</td><td>−1,200</td></tr><tr><th scope="row">IEF</th><td>7–10 years</td><td>−345</td><td>+976</td></tr><tr><th scope="row">TLT</th><td>20+ years</td><td>+450</td><td>+3,000</td></tr></tbody></table></div></details>
+ <div class="insight" id="treasuries-f"><b>SGOV and BIL, two Treasury bill ETFs, gained about US$10.5bn together.</b> The 20+ year fund TLT received US$3bn over the same month.</div><div class="small" id="treasuries-l">Five selected ETFs. The broader government fund series ends two days earlier. TLT alone took in US$668m on 11 Dec.</div></figure><figure class="" data-mih-visual id="yields"><figcaption><h3 id="yields-t">The 10-year yield fell 13 basis points</h3>
+ <div class="basis"><a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer" id="yields-link"><span id="yields-date">4–11 Dec</span></a><span id="yields-unit">Yield • change in bp</span></div></figcaption>
+ <div id="yields-how" class="guide">One basis point equals 0.01 percentage point.</div><div class="wrap"><table class=""><thead><tr><th scope="col">Term</th><th scope="col">4 Dec</th><th scope="col">11 Dec</th><th scope="col">Change</th></tr></thead><tbody><tr><th scope="row">3 mo</th><td>4.34%</td><td>4.37%</td><td>+3 bp</td></tr><tr><th scope="row">2 yr</th><td>4.79%</td><td>4.74%</td><td>−5 bp</td></tr><tr><th scope="row">10 yr</th><td>5.01%</td><td>4.88%</td><td>−13 bp</td></tr><tr><th scope="row">30 yr</th><td>5.37%</td><td>5.26%</td><td>−11 bp</td></tr></tbody></table></div>
+ <div class="insight" id="yields-f"><b>Longer bonds rallied.</b> Prices rise when yields fall. The yield change tells us the direction of prices, but cannot tell us how much cash investors committed.</div><div class="small" id="yields-l">US Treasury constant maturity rates.</div></figure></div>
+<p class="note"><b>Why did long bonds rally despite those withdrawals?</b> Bond prices reflect trades across the whole market. The fund figures cover one group of buyers and sellers. Even within that group, a single ETF can gain cash while its broader category loses it.</p></section>
+<section id="forex"><div class="eyebrow fx">04 &nbsp; / &nbsp; Foreign exchange</div><h2>What did a weaker franc mean in Singapore?</h2>
+<p><b>One Swiss franc bought <span class="sgd">S$1.4980</span> on 15 December, down from <span class="sgd">S$1.5373</span> on 30 November.</b> The US dollar strengthened against the franc and the Singapore dollar over the same period.</p>
+<figure class="" data-mih-visual id="exchange"><figcaption><h3 id="exchange-t">The US dollar gained against five currencies</h3>
+ <div class="basis"><a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-chf.en.html" target="_blank" rel="noopener noreferrer" id="exchange-link"><span id="exchange-date">30 Nov – 15 Dec</span></a><span id="exchange-unit">ECB reference rates</span></div></figcaption>
+ <div id="exchange-how" class="guide">Select a pair to see how much the same amount bought on each date.</div><div class="wrap"><table class="fxgrid"><thead><tr><th scope="col">Pair</th><th scope="col">30 Nov</th><th scope="col">8 Dec</th><th scope="col">15 Dec</th><th scope="col">1 week</th><th scope="col">Dec to date</th></tr></thead><tbody><tr><th scope="row"><button type="button" data-fx="0" aria-pressed="true"><span>🇨🇭 🇸🇬</span>CHF/SGD</button></th><td>1.5373</td><td>1.5120</td><td>1.4980</td><td>−0.92%</td><td>−2.56%</td></tr><tr><th scope="row"><button type="button" data-fx="1" aria-pressed="false"><span>🇺🇸 🇸🇬</span>USD/SGD</button></th><td>1.2916</td><td>1.2934</td><td>1.3009</td><td>+0.58%</td><td>+0.72%</td></tr><tr><th scope="row"><button type="button" data-fx="2" aria-pressed="false"><span>🇺🇸 🇨🇭</span>USD/CHF</button></th><td>0.8402</td><td>0.8554</td><td>0.8684</td><td>+1.52%</td><td>+3.36%</td></tr><tr><th scope="row"><button type="button" data-fx="3" aria-pressed="false"><span>🇪🇺 🇺🇸</span>EUR/USD</button></th><td>1.0894</td><td>1.0846</td><td>1.0733</td><td>−1.04%</td><td>−1.48%</td></tr><tr><th scope="row"><button type="button" data-fx="4" aria-pressed="false"><span>🇬🇧 🇺🇸</span>GBP/USD</button></th><td>1.3048</td><td>1.2991</td><td>1.2825</td><td>−1.27%</td><td>−1.71%</td></tr><tr><th scope="row"><button type="button" data-fx="5" aria-pressed="false"><span>🇺🇸 🇯🇵</span>USD/JPY</button></th><td>159.6383</td><td>160.6583</td><td>162.0423</td><td>+0.86%</td><td>+1.51%</td></tr></tbody></table></div><div class="calc"><label for="amount">Amount in <b id="ccy">CHF</b><input id="amount" type="number" placeholder="Enter amount" inputmode="decimal" min="0" step="any" value="1"></label><div id="conversion" aria-live="polite"></div></div>
+ <div class="insight" id="exchange-f"><b>CHF/SGD dropped 2.56% from 30 November to 15 December.</b> Asset managers increased their net short franc futures position by CHF1.446bn in the week to 8 Dec. Futures positioning measures their exposure.</div><div class="small" id="exchange-l">The rate shows units of the second currency per unit of the first. Percentage changes use unrounded euro cross rates.</div></figure>
+<p class="note"><b>US cash offered a yield advantage.</b> The Crane 100 money fund index had a 3.86% annualised seven-day yield. The Fed’s target range was 4.00–4.25%, while the Swiss National Bank’s policy rate was 0.00%.</p></section>
+<section id="metal"><div class="eyebrow gold">05 &nbsp; / &nbsp; Gold</div><h2>Gold fell even as ETFs gained buyers</h2>
+<div class="duo goldsplit"><div><p id="gold-take"><b>The London afternoon <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.gold" class="mih-colour-term" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FDE68A;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Gold%22">gold</a> price fell 0.9% to <span class="gold">US$3,692 an ounce</span></b> in the week to 11 December. Global gold ETFs took in US$727.5m over those same days.</p>
+<p><b>Europe accounted for most of the inflows.</b> That weekly gain followed a US$1.6bn global withdrawal in November, when India gained US$1bn and China lost US$984m.</p>
+<p><b>Spot gold traded at <span class="gold">US$3,682.05</span> an ounce</b> at 11:37 am Singapore time on 16 December.</p></div><figure class="" data-mih-visual id="gold"><figcaption><h3 id="gold-t">Europe led a return to gold ETFs</h3>
+ <div class="basis"><a href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf" target="_blank" rel="noopener noreferrer" id="gold-link"><span id="gold-date">Week to 11 Dec</span></a><span id="gold-unit">US$ millions</span></div></figcaption>
+ <div id="gold-how" class="guide">Each bar shows the net flow into physically backed gold ETFs in one region.</div><div class="barrow gold"><span>Europe</span><span class="plot" aria-hidden="true" style="--z:10.3896%"><i style="left:10.3896%;width:85.8571%"></i></span><b>+661.1</b></div><div class="barrow gold"><span>North America</span><span class="plot" aria-hidden="true" style="--z:10.3896%"><i style="left:10.3896%;width:10.3117%"></i></span><b>+79.4</b></div><div class="barrow gold"><span>Other regions</span><span class="plot" aria-hidden="true" style="--z:10.3896%"><i style="left:10.3896%;width:5.0130%"></i></span><b>+38.6</b></div><div class="barrow gold"><span>Asia</span><span class="plot" aria-hidden="true" style="--z:10.3896%"><i style="left:3.6883%;width:6.7013%"></i></span><b>−51.6</b></div>
+ <div class="insight" id="gold-f"><strong>Global inflows reached US$727.5m.</strong> Europe accounted for about 91% of the net total.</div><div class="small" id="gold-l">Preliminary World Gold Council data covered 77.2% of assets.</div></figure></div>
+</section>
+<div class="closing"><div class="eyebrow">What to watch next</div><h2>Does the money stay in bills?</h2><p><b>Compare the next weekly flows into long Treasury funds with flows into short maturities.</b> If long funds start taking in cash as yields fall, that would signal investors are becoming more willing to hold bonds whose prices move sharply with interest rates.</p></div>
+<section id="sources"><div class="eyebrow">Source directory</div><h2>Follow the flows</h2>
+<p><b>Start with Lipper for weekly net flows.</b> ICI tracks US money fund balances. Crane Data and the US Office of Financial Research show what those funds hold.</p>
+<dl class="refs">
+  <div><dt>Global flows · LSEG Lipper via Reuters</dt><dd>
+    <a id="ref-1" href="https://www.reuters.com/world/china/global-markets-flows-graphic-2026-11-20/" target="_blank" rel="noopener noreferrer">20 Nov</a>
+    <a id="ref-2" href="https://www.reuters.com/world/china/global-markets-flows-graphic-2026-11-27/" target="_blank" rel="noopener noreferrer">27 Nov</a>
+    <a id="ref-3" href="https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762" target="_blank" rel="noopener noreferrer">4 Dec</a>
+    <a id="ref-4" href="https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-11/" target="_blank" rel="noopener noreferrer">11 Dec</a>
+  </dd></div>
+  <div><dt>US flows · LSEG Lipper via Reuters</dt><dd>
+    <a id="ref-5" href="https://www.marketscreener.com/news/us-equity-funds-draw-inflows-for-a-third-straight-week-ce785ed3d881fe2d" target="_blank" rel="noopener noreferrer">20 Nov</a>
+    <a id="ref-6" href="https://www.reuters.com/business/us-equity-funds-post-biggest-outflows-11-weeks-tech-rout-weighs-2026-11-27/" target="_blank" rel="noopener noreferrer">27 Nov</a>
+    <a id="ref-7" href="https://whtc.com/2026/12/04/us-money-market-fund-inflows-hit-a-6-1-2-year-high-on-expectations-of-fed-rate-hikes/" target="_blank" rel="noopener noreferrer">4 Dec</a>
+    <a id="ref-8" href="https://www.reuters.com/legal/transactional/us-equity-funds-post-weekly-outflows-ai-rate-concerns-2026-12-11/" target="_blank" rel="noopener noreferrer">11 Dec</a>
+  </dd></div>
+  <div><dt>US money market funds</dt><dd>
+    <a id="ref-9" href="https://www.ici.org/research/stats/mmf" target="_blank" rel="noopener noreferrer">ICI assets · 10 Dec</a>
+    <a id="ref-10" href="https://k8.cranedata.com/archives/all-articles/11638/" target="_blank" rel="noopener noreferrer">Crane holdings · 10 Dec</a>
+    <a id="ref-11" href="https://k8.cranedata.com/archives/all-articles/11643/" target="_blank" rel="noopener noreferrer">Crane yields and assets · 15 Dec</a>
+    <a id="ref-12" href="https://www.financialresearch.gov/money-market-funds/" target="_blank" rel="noopener noreferrer">OFR portfolio monitor</a>
+  </dd></div>
+  <div><dt>Treasury ETFs · ETFIQ</dt><dd>
+    <a id="ref-13" href="https://etfiq.com/flows/rankings/category/bonds/inflows/" target="_blank" rel="noopener noreferrer">Flows to 11 Dec</a>
+    <a id="ref-14" href="https://etfiq.com/funds/sgov" target="_blank" rel="noopener noreferrer">SGOV</a>
+    <a id="ref-15" href="https://etfiq.com/funds/bil" target="_blank" rel="noopener noreferrer">BIL</a>
+    <a id="ref-16" href="https://etfiq.com/funds/shy" target="_blank" rel="noopener noreferrer">SHY</a>
+    <a id="ref-17" href="https://etfiq.com/funds/ief" target="_blank" rel="noopener noreferrer">IEF</a>
+    <a id="ref-18" href="https://etfiq.com/funds/tlt" target="_blank" rel="noopener noreferrer">TLT</a>
+  </dd></div>
+  <div><dt>Stocks and yields · FRED</dt><dd>
+    <a id="ref-19" href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener noreferrer">S&amp;P 500</a>
+    <a id="ref-20" href="https://fred.stlouisfed.org/series/DGS3MO" target="_blank" rel="noopener noreferrer">3 months</a>
+    <a id="ref-21" href="https://fred.stlouisfed.org/series/DGS2" target="_blank" rel="noopener noreferrer">2 years</a>
+    <a id="ref-22" href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener noreferrer">10 years</a>
+    <a id="ref-23" href="https://fred.stlouisfed.org/series/DGS30" target="_blank" rel="noopener noreferrer">30 years</a>
+  </dd></div>
+  <div><dt>Policy rates</dt><dd>
+    <a id="ref-24" href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener noreferrer">Federal Reserve · 9 Dec</a>
+    <a id="ref-25" href="https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210" target="_blank" rel="noopener noreferrer">Swiss National Bank · 10 Dec</a>
+  </dd></div>
+  <div><dt>FX and positioning</dt><dd>
+    <a id="ref-26" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-sgd.en.html" target="_blank" rel="noopener noreferrer">ECB SGD</a>
+    <a id="ref-27" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html" target="_blank" rel="noopener noreferrer">ECB USD</a>
+    <a id="ref-28" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-chf.en.html" target="_blank" rel="noopener noreferrer">ECB CHF</a>
+    <a id="ref-29" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-gbp.en.html" target="_blank" rel="noopener noreferrer">ECB GBP</a>
+    <a id="ref-30" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-jpy.en.html" target="_blank" rel="noopener noreferrer">ECB JPY</a>
+    <a id="ref-31" href="https://www.cftc.gov/dea/futures/financial_lf.htm" target="_blank" rel="noopener noreferrer">CFTC futures · as of 8 Dec</a>
+  </dd></div>
+  <div><dt>Gold</dt><dd>
+    <a id="ref-32" href="https://www.gold.org/download/file/21479/WMM_14_Dec_2026_False_claims.pdf" target="_blank" rel="noopener noreferrer">World Gold Council · 14 Dec, pp. 3 and 20</a>
+    <a id="ref-33" href="https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12" target="_blank" rel="noopener noreferrer">World Gold Council · 8 Dec</a>
+    <a id="ref-34" href="https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/" target="_blank" rel="noopener noreferrer">Reuters spot gold · 16 Dec</a>
+  </dd></div>
+</dl>
+
+<footer><span>Singapore cutoff &nbsp; <time id="cutoff" datetime="2026-12-16T11:37:00+08:00">2026-12-16T11:37:00+08:00</time></span><a href="#top">Back to top ↑</a></footer></section>
+</article></main>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-083",
+  "route_rationale": "Compare fund flows across global markets, then examine US Treasury demand, CHF exchange rates and gold.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-16T11:37:00+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "headline",
+  "takeaways": [
+    "lead",
+    "treasury-take",
+    "gold-take"
+  ],
+  "source_ids": [
+    "ref-1",
+    "ref-2",
+    "ref-3",
+    "ref-4",
+    "ref-5",
+    "ref-6",
+    "ref-7",
+    "ref-8",
+    "ref-9",
+    "ref-10",
+    "ref-11",
+    "ref-12",
+    "ref-13",
+    "ref-14",
+    "ref-15",
+    "ref-16",
+    "ref-17",
+    "ref-18",
+    "ref-19",
+    "ref-20",
+    "ref-21",
+    "ref-22",
+    "ref-23",
+    "ref-24",
+    "ref-25",
+    "ref-26",
+    "ref-27",
+    "ref-28",
+    "ref-29",
+    "ref-30",
+    "ref-31",
+    "ref-32",
+    "ref-33",
+    "ref-34",
+    "surge-link",
+    "flows-link",
+    "assets-link",
+    "portfolio-link",
+    "treasuries-link",
+    "yields-link",
+    "exchange-link",
+    "gold-link"
+  ],
+  "limitations_id": "timing",
+  "semantic_tags": [
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.us_treasuries",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "asset.equities_shares",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#0E7490",
+      "dark": "#67E8F9",
+      "lightChip": "#ECFEFF",
+      "darkChip": "#083344"
+    },
+    {
+      "id": "asset.chf_sgd",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.gold",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FDE68A",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "asset.cash_deposits",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#334155",
+      "dark": "#CBD5E1",
+      "lightChip": "#F1F5F9",
+      "darkChip": "#1E293B"
+    },
+    {
+      "id": "asset.gold",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FDE68A",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "surge",
+      "kind": "chart",
+      "title_id": "surge-t",
+      "date_id": "surge-date",
+      "units_id": "surge-unit",
+      "source_id": "surge-link",
+      "finding_id": "surge-f",
+      "limitations_id": "surge-l",
+      "instrument_id": "surge-t",
+      "how_to_read_id": "surge-how"
+    },
+    {
+      "id": "flows",
+      "kind": "chart",
+      "title_id": "flows-t",
+      "date_id": "flows-date",
+      "units_id": "flows-unit",
+      "source_id": "flows-link",
+      "finding_id": "flows-f",
+      "limitations_id": "flows-l",
+      "instrument_id": "flows-t",
+      "how_to_read_id": "flows-how"
+    },
+    {
+      "id": "assets",
+      "kind": "table",
+      "title_id": "assets-t",
+      "date_id": "assets-date",
+      "units_id": "assets-unit",
+      "source_id": "assets-link",
+      "finding_id": "assets-f",
+      "limitations_id": "assets-l",
+      "instrument_id": "assets-t",
+      "how_to_read_id": "assets-how"
+    },
+    {
+      "id": "portfolio",
+      "kind": "chart",
+      "title_id": "portfolio-t",
+      "date_id": "portfolio-date",
+      "units_id": "portfolio-unit",
+      "source_id": "portfolio-link",
+      "finding_id": "portfolio-f",
+      "limitations_id": "portfolio-l",
+      "instrument_id": "portfolio-t",
+      "how_to_read_id": "portfolio-how"
+    },
+    {
+      "id": "treasuries",
+      "kind": "chart",
+      "title_id": "treasuries-t",
+      "date_id": "treasuries-date",
+      "units_id": "treasuries-unit",
+      "source_id": "treasuries-link",
+      "finding_id": "treasuries-f",
+      "limitations_id": "treasuries-l",
+      "instrument_id": "treasuries-t",
+      "how_to_read_id": "treasuries-how"
+    },
+    {
+      "id": "yields",
+      "kind": "table",
+      "title_id": "yields-t",
+      "date_id": "yields-date",
+      "units_id": "yields-unit",
+      "source_id": "yields-link",
+      "finding_id": "yields-f",
+      "limitations_id": "yields-l",
+      "instrument_id": "yields-t",
+      "how_to_read_id": "yields-how"
+    },
+    {
+      "id": "exchange",
+      "kind": "table",
+      "title_id": "exchange-t",
+      "date_id": "exchange-date",
+      "units_id": "exchange-unit",
+      "source_id": "exchange-link",
+      "finding_id": "exchange-f",
+      "limitations_id": "exchange-l",
+      "instrument_id": "exchange-t",
+      "how_to_read_id": "exchange-how"
+    },
+    {
+      "id": "gold",
+      "kind": "chart",
+      "title_id": "gold-t",
+      "date_id": "gold-date",
+      "units_id": "gold-unit",
+      "source_id": "gold-link",
+      "finding_id": "gold-f",
+      "limitations_id": "gold-l",
+      "instrument_id": "gold-t",
+      "how_to_read_id": "gold-how"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "The article uses labelled figures and narrative sections. Data comparisons are registered as visuals.",
+  "editorial_review": {
+    "reviewer": "OpenAI Codex",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+<script>(()=>{"use strict";const snapshot={"data": [["Global", "Money market", "cash", [-13.89, -49.42, 115.37, 33.56, 85.62]], ["Global", "Equities", "eq", [59.23, -22.73, 17.14, -7.31, 46.33]], ["Global", "Bonds", "bond", [-3.2, -3.51, -4.49, -2.04, -13.24]], ["US", "Money market", "cash", [-19.12, -18.15, 124.27, 8.98, 95.98]], ["US", "Equities", "eq", [45.71, -30.57, 0.69, -20.92, -5.09]], ["US", "All bonds", "bond", [-5.58, -0.649, 0.248, -3.02, -9.001]], ["US", "Short / mid govt", "bond", [1.27, 5.21, 1.92, 3.2, 11.6]], ["Europe", "Equities", "eq", [15, 7.29, 11.65, 10.44, 44.38]], ["Asia", "Equities", "eq", [-2.78, -2.75, 1.75, 1.22, -2.56]]], "dates": ["18 Nov", "25 Nov", "2 Dec", "9 Dec"], "bills": [["SGOV", "0–3 months", 2300, 7400], ["BIL", "1–3 months", 774, 3100], ["SHY", "1–3 years", -341, -1200], ["IEF", "7–10 years", -345, 976], ["TLT", "20+ years", 450, 3000]], "cross": [["CHF", "SGD", [1.5373101715284607, 1.511963785298556, 1.4980152344169082]], ["USD", "SGD", [1.2916284193133836, 1.2933800479439426, 1.3009410230131373]], ["USD", "CHF", [0.8401872590416744, 0.8554305734833118, 0.8684431193515327]], ["EUR", "USD", [1.0894, 1.0846, 1.0733]], ["GBP", "USD", [1.304826925380285, 1.2990777338603425, 1.282547648921551]], ["USD", "JPY", [159.63833302735452, 160.65830721003135, 162.04229945029348]]]};
+const get=id=>document.getElementById(id);
+const all=q=>Array.from(document.querySelectorAll('#money-story '+q));
+const number=(x,n)=>Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n});
+const signed=(x,n=2)=>(x<0?'−':x>0?'+':'')+number(x,n);
+function bind(buttons,render){
+ function select(i){
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+  render(i);
+ }
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));
+ return select;
+}
+function paint(id,series,unit){
+ const lo=Math.ceil(Math.max(0,...series.map(a=>-a[1]))/unit)*unit;
+ const hi=Math.ceil(Math.max(0,...series.map(a=>a[1]))/unit)*unit;
+ const zero=100*lo/(lo+hi);
+ const container=get(id);
+ container.replaceChildren();
+ series.forEach(([label,x,co,n])=>{
+  const r=document.createElement('div');
+  r.className='barrow '+co;
+  const name=document.createElement('span');
+  name.innerHTML=label;
+  const plot=document.createElement('span');
+  plot.className='plot';
+  plot.setAttribute('aria-hidden','true');
+  plot.style.setProperty('--z',zero+'%');
+  const mark=document.createElement('i'),d=x*100/(lo+hi);
+  mark.style.left=(zero+Math.min(0,d))+'%';
+  mark.style.width=Math.abs(d)+'%';
+  plot.append(mark);
+  const value=document.createElement('b');
+  value.textContent=signed(x,n);
+  r.append(name,plot,value);
+  container.append(r);
+ });
+}
+const flags={US:'🇺🇸',Europe:'🌍',Asia:'🌏',Global:'◎'};
+const comment=[get('flows-f').innerHTML,
+ '<b>US equity funds attracted US$45.71bn.</b> Cash funds saw withdrawals in the US and worldwide.',
+ '<b>Investors pulled money from both US stocks and cash funds.</b> European equity funds still gained US$7.29bn.',
+ '<b>US money funds drew US$124.27bn.</b> That was more than the global total because cash funds elsewhere saw net withdrawals.',
+ '<b>US equity funds lost US$20.92bn.</b> European equities gained US$10.44bn, while US money funds took in US$8.98bn.'];
+get('flows-f').setAttribute('aria-live','polite');
+const change=bind(all('[data-pick="period"] button'),i=>{
+ const idx=i?i-1:4;
+ const rows=snapshot.data.map(([geo,name,c,v],j)=>['<span class="geo">'+flags[geo]+' '+geo+'</span> '+name,v[idx],c,(j===5&&(idx===1||idx===2))?3:2]);
+ paint('allbars',rows.sort((a,b)=>b[1]-a[1]),10);
+ get('flows-f').innerHTML=comment[i];
+ get('periodlabel').textContent=i?'Week to '+snapshot.dates[idx]:'4 weeks to 9 Dec';
+ all('[data-week]').forEach((a,j)=>a.classList.toggle('active',j===idx));
+});
+all('[data-week]').forEach((a,i)=>a.addEventListener('click',()=>change(i+1)));
+const month=get('treasuries-f').innerHTML;
+get('treasuries-f').setAttribute('aria-live','polite');
+bind(all('[data-pick="term"] button'),i=>{
+ paint('etfbars',snapshot.bills.map(row=>['<strong>'+row[0]+'</strong> <small>'+row[1]+'</small>',row[i+2],'bond',0]),500);
+ get('treasuries-f').innerHTML=i?month:'<b>SGOV and BIL gained about US$3.07bn together.</b> Investors withdrew a combined US$686m from SHY and IEF during the week.';
+});
+const input=get('amount');
+let current=0;
+function convert(){
+ const [a,b,r]=snapshot.cross[current],x=input.valueAsNumber,output=get('conversion');
+ get('ccy').textContent=a;
+ if(!Number.isFinite(x)||x<0||x>1e15){
+  output.textContent='Enter an amount from 0 to 1,000,000,000,000,000.';
+  return;
+ }
+ const d=x<100?4:2;
+ const pair=['30 Nov','8 Dec','15 Dec','1 week'];
+ const values=[...r.map(v=>number(v*x,d)),signed((r[2]-r[1])*x,d)];
+ output.replaceChildren();
+ values.forEach((v,i)=>{
+  const part=document.createElement('div'),value=document.createElement('b');
+  value.className=b.toLowerCase();
+  value.textContent=b+' '+v;
+  part.append(pair[i],value);
+  output.append(part);
+ });
+}
+input.max='1000000000000000';
+input.addEventListener('input',convert);
+const selectFx=bind(all('[data-fx]'),i=>{
+ current=i;
+ all('.fxgrid tbody tr').forEach((r,n)=>r.classList.toggle('chosen',n===i));
+ convert();
+});
+selectFx(0);
+
+})();</script></body></html>
