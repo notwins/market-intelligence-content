@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en-SG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mih-content-type" content="research">
+<title>Weekly Corporate Credit · 14–18 December 2026</title><style>
+:root{color-scheme:light;--canvas:#FEFDFB;--card:#FFFFFF;--panel:#F4F5F1;--focus:#EBF4F6;--border:#D8E9EE;--ink:#222D31;--secondary:#45535A;--chart:#007190;--bond:#166534;--credit:#92400E;--distress:#B91C1C;--rates:#1E40AF;--singapore:#047857}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.58 system-ui,sans-serif}
+a{color:#075774;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:.17em}
+:focus-visible{outline:3px solid #007190;outline-offset:4px}
+.skip{position:absolute;left:.75rem;top:.5rem;z-index:2;padding:.55rem;background:white;transform:translateY(-160%)}
+.skip:focus{transform:none}
+.wrap{width:min(100%,76rem);margin:auto;padding:0 clamp(.85rem,3.4vw,2.65rem)}
+.masthead{border-bottom:1px solid var(--border);background:var(--panel)}
+.masthead .wrap{display:flex;justify-content:space-between;align-items:center;gap:.5rem 1.3rem;flex-wrap:wrap;padding-block:.65rem}
+.masthead p{margin:0;font-size:.93rem;color:var(--secondary)}
+.masthead a{font-size:.9rem}
+.hero{padding:clamp(1.65rem,5.5vw,4rem) 0 1.2rem}
+.eyebrow,.status{display:inline-block;color:var(--secondary);font-size:.79rem;font-weight:720;letter-spacing:.025em}
+h1,h2,h3{line-height:1.17;overflow-wrap:break-word;text-wrap:balance}
+h1{font-family:Georgia,serif;font-size:clamp(2.1rem,6.4vw,4.4rem);letter-spacing:-.035em;max-width:17ch;margin:.45rem 0 .7rem}
+h2{font-size:clamp(1.4rem,2.9vw,2.14rem);margin:.1rem 0 .9rem}
+h3{font-size:clamp(1.19rem,2.1vw,1.52rem);margin:.36rem 0 .7rem}
+.hero p{margin:.3rem 0;color:var(--secondary);max-width:74ch}
+.takeaways{padding:1.1rem clamp(.9rem,3vw,1.75rem);background:var(--focus);border:1px solid var(--border);border-left:.23rem solid var(--chart);border-radius:.8rem}
+.takeaways h2{font-size:1.34rem;margin:0}
+.takeaways ul{padding-left:1.25rem;margin:.55rem 0 .15rem}
+.takeaways li{margin:.48rem 0}
+nav{padding:1rem 0;border-bottom:1px solid var(--border)}
+nav ul{display:flex;flex-wrap:wrap;gap:.2rem .95rem;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:.32rem .15rem;font-size:.9rem;font-weight:650}
+section{margin:clamp(1.55rem,4.8vw,2.65rem) 0;scroll-margin-top:1rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.05rem}
+.card{min-width:0;padding:clamp(.88rem,2.65vw,1.45rem);border:1px solid var(--border);border-radius:.9rem;background:var(--card)}
+.wide{grid-column:1/-1}
+.card p{margin:.7rem 0}
+.status{border:1px solid currentColor;border-radius:.35rem;padding:.1rem .38rem}
+.status.issuance{color:var(--bond)}
+.status.stress{color:var(--distress)}
+.status.rating{color:var(--credit)}
+.status.rates{color:var(--rates)}
+figure{min-width:0;margin:.9rem 0;padding:clamp(.63rem,2vw,1.05rem);border-radius:.62rem;background:var(--panel);border:1px solid #e3e8e6}
+figcaption{font-weight:750;line-height:1.27}
+.fine,.context,.source,caption{font-size:.87rem;color:var(--secondary);line-height:1.48}
+.context{margin:.24rem 0 .62rem}
+.source{overflow-wrap:anywhere}
+.source a{white-space:normal}
+.table-wrap{max-width:100%;overflow:auto;padding:2px}
+table{width:100%;border-collapse:collapse;font-size:.91rem;text-align:left}
+caption{text-align:left}
+tbody th{font-weight:700}
+th,td{border-bottom:1px solid #c4cfcd;padding:.48rem .37rem;vertical-align:top;overflow-wrap:anywhere}
+thead th{vertical-align:bottom;background:#e6edeb}
+tbody tr:last-child>*{border-bottom:none}
+.num,.date,time,.price{font-variant-numeric:tabular-nums}
+.timeout{overflow-wrap:anywhere}.timeout time{display:inline-block;font-size:.875rem}
+.legends{display:flex;flex-wrap:wrap;gap:.3rem 1.45rem;padding:0;margin:.55rem 0 0;list-style:none;font-size:.9rem;font-weight:650}
+.legends li{display:flex;align-items:center;gap:.42rem}
+.sample{display:inline-block;width:1.45rem;border-top:3px solid var(--rates)}
+.sample.sg{border-top:3px dashed var(--singapore)}
+.chart{display:block;width:100%;max-width:43rem;height:auto;margin:.45rem auto}
+.barline{margin:.62rem 0}
+.barlabels{display:flex;align-items:baseline;justify-content:space-between;gap:.35rem;font-size:.88rem}
+.track{position:relative;border:1px solid #879997;background:white;border-radius:.22rem;height:.86rem;margin-top:.22rem;overflow:hidden}
+.bar{height:100%;background:#3c535b}
+.bar.plan{border-right:2px solid #374952;background:repeating-linear-gradient(135deg,#fff 0 4px,#6b797c 4px 7px)}
+.axis{display:flex;justify-content:space-between;font-size:.78rem;color:var(--secondary);font-variant-numeric:tabular-nums}
+.supplement{margin-top:.75rem}
+.supplement summary{cursor:pointer;font-weight:650;font-size:.92rem;color:#075774}
+.ledger{padding-left:1.25rem;margin:.55rem 0}
+.ledger li{padding:.22rem 0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--border);padding:1rem 0 1.7rem;color:var(--secondary);font-size:.86rem}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.wide{grid-column:auto}.chart{max-width:33rem}}
+@media(max-width:430px){table{font-size:.84rem}td,th{padding:.39rem .21rem}.fine,.source,.context{font-size:.82rem}}
+@media print{nav,.masthead,.skip{display:none}.grid{display:block}.card{break-inside:avoid;margin-bottom:.7rem}.wrap{max-width:none;padding:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body>
+<a class="skip" href="#main">Skip to report</a>
+<header class="masthead"><div class="wrap"><p><strong>Weekly Corporate Credit</strong></p><a href="https://notwins.github.io/market-intelligence-hub/v4.html#credit">Market Intelligence Hub Credit archive</a></div></header>
+<main class="wrap" id="main">
+<header class="hero"><div class="eyebrow">14–18 December 2026 · Global credit and Singapore rates</div>
+<h1 id="report-title">Large borrowers found funding as stressed issuers sought relief</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="asset.fixed_income_bonds" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Fixed%20income%20%2F%20bonds%22">Fixed income / bonds</a><a id="mih-auto-tag-2" data-mih-semantic="event.bond_issue_placement" class="mih-colour-chip" style="--tag-text:#166534;--tag-bg:#F0FDF4;--tag-dark-text:#86EFAC;--tag-dark-bg:#052E16" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Bond%20issue%20%2F%20placement%22">Bond issue / placement</a><a id="mih-auto-tag-3" data-mih-semantic="event.default_restructuring" class="mih-colour-chip" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Default%20%2F%20restructuring%22">Default / restructuring</a><a id="mih-auto-tag-4" data-mih-semantic="event.credit_downgrade_upgrade" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Credit%20downgrade%20%2F%20upgrade%22">Credit downgrade / upgrade</a><a id="mih-auto-tag-5" data-mih-semantic="geo.singapore" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a></div>
+<p id="cutoff" class="timeout"><strong>Research cutoff.</strong> Saturday, 19 December 2026 at 07:00 Singapore time (+08:00). <time datetime="2026-12-19T07:00:00+08:00">2026-12-19T07:00:00+08:00</time></p>
+<p><strong>Coverage.</strong> Corporate bond, loan and issuer credit developments from Monday 14 to Friday 18 December. Market data follow the instrument’s local observation date.</p>
+</header>
+<div class="takeaways"><h2>Key takeaways</h2><ul><li id="takeaway-1"><strong>TeraWulf’s project vehicle priced US$5.25bn of secured debt.</strong> The 10.250% coupon, 97.500 issue price and interest-sharing with Anthropic show how much structure sat behind a large funding headline. Closing was still pending at the cutoff.</li><li id="takeaway-2"><strong>Optimum entered Chapter 11 with a plan to cut funded debt to US$7.4bn.</strong> That figure is the company’s proposed outcome, subject to the court process.</li><li id="takeaway-3"><strong>Vista Land paid its ₱3.17bn retail bonds using shareholder advances.</strong> The Philippine issuer confirmed a 15 December settlement after missing the original 7 December maturity. It also disclosed a PhilRatings reclassification to Ca.</li><li id="takeaway-4"><strong>Fitch cut <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.mainland_china" class="mih-colour-term" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Mainland%20China%22">China</a> Vanke’s issuer ratings to Restricted Default.</strong> The Hong Kong entity stayed at CC and the listed offshore bonds stayed at C. The ratings apply to distinct legal entities and obligations.</li><li id="takeaway-5"><strong>The U.S. and <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a> 10-year yields moved in opposite directions.</strong> The U.S. benchmark rose 10 basis points to 4.98% over the week, while the Singapore benchmark fell 3 basis points to 2.15%.</li></ul></div>
+<nav aria-label="Report sections"><ul><li><a href="#funding">Funding and collateral</a></li><li><a href="#stress">Distress and ratings</a></li><li><a href="#market">Rates and outlook</a></li><li><a href="#evidence">Sources and coverage</a></li></ul></nav>
+<section id="funding" aria-labelledby="funding-heading"><h2 id="funding-heading">Issuance, refinancing and collateral</h2><div class="grid"><article id="raylan" class="card" data-mih-card>
+    <span class="status issuance">Verified · priced</span><h3 id="raylan-title">TeraWulf priced a large project bond at a discount</h3>
+    <p><strong id="raylan-finding">Raylan Finance priced US$5.25bn of senior secured 2031 notes on 16 December.</strong> The 10.250% fixed coupon is paid on face value. The 97.500 issue price means investors pay US$97.50 for US$100 of debt. The letter agreement assigns 8.5625 percentage points of annual coupon cost to TeraWulf and 1.6875 points to Anthropic.</p>
+    <figure id="raylan-visual" data-mih-visual aria-labelledby="raylan-visual-title">
+      <figcaption id="raylan-visual-title">Three numbers describe three different cash amounts</figcaption><div class="context" id="raylan-visual-instrument">Raylan Finance LLC 10.250% senior secured notes due 2031</div>
+      <div class="table-wrap"><table aria-label="Raylan bond economics"><thead><tr><th scope="col">Item</th><th scope="col">Amount</th><th scope="col">Meaning</th></tr></thead><tbody><tr><th scope="row">Face value</th><td>US$5.250bn</td><td>Principal owed</td></tr><tr><th scope="row">Gross at issue price</th><td>US$5.11875bn</td><td>Issue proceeds before fees</td></tr><tr><th scope="row">Annual coupon</th><td>US$538.125m</td><td>10.250% of face value</td></tr></tbody></table></div>
+      <p class="fine" id="raylan-visual-reading"><strong>How to read it.</strong> <span id="raylan-visual-finding">The discount reduces cash raised on day one. The coupon is calculated on the whole principal.</span></p>
+      <div class="fine" id="raylan-visual-limits">Gross proceeds and coupon are calculated from the published terms. No comparable primary spread or secondary trade is used.</div>
+      <div class="source"><span id="raylan-visual-date">Pricing and public release 16 Dec</span> · <span id="raylan-visual-units">USD and fixed coupon % p.a.</span> · <a id="raylan-visual-source" href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf final pricing release</a></div>
+    </figure>
+    <p class="fine" id="raylan-limits"><strong>Credit implications.</strong> The disclosed collateral includes project assets and equity pledges, and TeraWulf provides completion guarantees. A 20-year Anthropic lease supports the project case. Construction, counterparty concentration and guarantor capacity still matter. The issuer expected closing on 28 December subject to conditions.</p>
+    <div class="source"><span id="raylan-date">16 Dec event and release</span> · <span id="raylan-units">USD</span> · <a id="raylan-source" href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf final pricing release</a> · <a href="https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm">TeraWulf SEC Form 8-K</a></div>
+    </article><article id="loan" class="card" data-mih-card>
+    <span class="status issuance">Verified · loans</span><h3 id="loan-title">A drawn loan and an available facility carry different risks</h3>
+    <p><strong id="loan-finding">CVR drew its entire US$1bn term loan. Wiley disclosed a smaller initial revolver borrowing alongside its term loan.</strong> A revolver allows repeated borrowing up to the committed limit. A funded term loan adds debt immediately.</p>
+    <figure id="loan-visual" data-mih-visual aria-labelledby="loan-visual-title">
+      <figcaption id="loan-visual-title">A commitment is the ceiling; drawn debt is the balance</figcaption><div class="context" id="loan-visual-instrument">CVR Energy, Wiley and CoreWeave credit agreements</div>
+      <div class="table-wrap"><table aria-label="Loan commitments and draws"><thead><tr><th scope="col">Issuer</th><th scope="col">Verified facility</th><th scope="col">Draw / maturity</th></tr></thead><tbody><tr><th scope="row">CVR Energy</th><td>US$1bn term loan</td><td>Fully borrowed 15 Dec · 2033</td></tr><tr><th scope="row">Wiley</th><td>US$550m term + US$1.1bn revolver</td><td>Term and initial revolver borrowings used at closing · 2029 / 2031</td></tr><tr><th scope="row">CoreWeave¹</th><td>US$4.347bn delayed-draw facility</td><td>Availability until Sep 2027 · 2032</td></tr></tbody></table></div>
+      <p class="fine" id="loan-visual-reading"><strong>How to read it.</strong> <span id="loan-visual-finding">Read the final column before adding a facility to current debt.</span></p>
+      <div class="fine" id="loan-visual-limits">¹ CoreWeave signed on 11 Dec and filed on 14 Dec. Its facility is prior-week event context and excluded from this week’s transaction totals.</div>
+      <div class="source"><span id="loan-visual-date">Agreements 11 / 15 Dec · filings 14–16 Dec</span> · <span id="loan-visual-units">USD face amount</span> · <a id="loan-visual-source" href="https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm">CVR Energy SEC Form 8-K</a></div>
+    </figure>
+    <p class="fine" id="loan-limits"><strong>Collateral and covenants matter.</strong> CVR’s 2% original issue discount implies US$980m before other costs. Its floating option is adjusted term SOFR + 425 bp. CVR’s existing 2031 and 2034 notes gained liens sharing the new notes’ priority on the same collateral. Wiley’s agreement includes maximum leverage and minimum interest coverage tests.</p>
+    <div class="source"><span id="loan-date">15 Dec transactions · 15–16 Dec disclosures</span> · <span id="loan-units">USD and bp on floating rate</span> · <a id="loan-source" href="https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/jwa-20261215.htm">Wiley SEC Form 8-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm">CVR Energy SEC Form 8-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm">CoreWeave SEC Form 8-K</a></div>
+    </article><article id="refi" class="card wide" data-mih-card>
+    <span class="status issuance">Verified terms · mixed completion</span><h3 id="refi-title">Funding can be issued, accepted or still conditional</h3>
+    <p><strong id="refi-finding">Equinix issued US$750m. NRC was still finalising bank financing, and Alcoa had accepted tendered notes.</strong> These events change refinancing exposure at different points in the process. A tender is an issuer’s cash offer to buy back outstanding bonds.</p>
+    <figure id="refi-visual" data-mih-visual aria-labelledby="refi-visual-title">
+      <figcaption id="refi-visual-title">Status matters as much as the headline amount</figcaption><div class="context" id="refi-visual-instrument">Equinix, NRC Group and Alcoa note or facility announcements</div>
+      <div class="table-wrap"><table aria-label="Issuer financing status"><thead><tr><th scope="col">Name</th><th scope="col">Public terms</th><th scope="col">Stage at cutoff</th></tr></thead><tbody><tr><th scope="row">Equinix</th><td>US$750m · 6.300% due 2034</td><td>Issued 14 Dec. Underwriting was agreed 7 Dec.</td></tr><tr><th scope="row">NRC Group</th><td>NOK 870m bank facilities</td><td>Proposed on 14 Dec. Bond call conditional on binding documents.</td></tr><tr><th scope="row">Alcoa subsidiaries</th><td>US$267.352m of 2029 notes accepted</td><td>Results filed 17 Dec. Settlement expected 18 Dec. No 2030 notes accepted.</td></tr></tbody></table></div>
+      <p class="fine" id="refi-visual-reading"><strong>How to read it.</strong> <span id="refi-visual-finding">Read stage before comparing the amounts. The currencies and transaction types differ.</span></p>
+      <div class="fine" id="refi-visual-limits">No later settlement confirmation is used for the Alcoa tender.</div>
+      <div class="source"><span id="refi-visual-date">Events and public disclosures 14–17 Dec</span> · <span id="refi-visual-units">USD / NOK; coupon % p.a.</span> · <a id="refi-visual-source" href="https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm">Equinix SEC Form 8-K</a></div>
+    </figure>
+    <p class="fine" id="refi-limits"><strong>The effective borrowing cost depends on the instrument.</strong> Equinix disclosed a roughly 4.77% euro rate after swaps. The contractual USD coupon remains 6.300%. Alcoa’s accepted consideration was about US$259.714m before accrued interest. NRC projected about NOK 20m in annual interest savings if it completed the financing.</p>
+    <div class="source"><span id="refi-date">14–17 Dec disclosures</span> · <span id="refi-units">USD / NOK and % p.a.</span> · <a id="refi-source" href="https://www.nrcgroup.com/investor/stock-exchange-notices/nrc-group-asa-to-redeem-outstanding-bond-in-full-and-secure-nok-870-million-new-bank-financing">NRC Group exchange announcement</a> · <a href="https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm">Equinix SEC Form 8-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/d208876dex991.htm">Alcoa SEC tender results exhibit</a></div>
+    </article></div></section><section id="stress" aria-labelledby="stress-heading"><h2 id="stress-heading">Distress, repayment and ratings</h2><div class="grid"><article id="optimum" class="card" data-mih-card>
+    <span class="status stress">Verified filing · issuer plan</span><h3 id="optimum-title">Optimum filed for Chapter 11 with a funded-debt reduction plan</h3>
+    <p><strong id="optimum-finding">Optimum and certain subsidiaries filed voluntary petitions on 16 December.</strong> Optimum CSC and its subsidiaries, which include Lightpath, remained outside the cases. A prepackaged Chapter 11 generally seeks confirmation of a plan negotiated with creditors before filing.</p>
+    <figure id="optimum-visual" data-mih-visual aria-labelledby="optimum-visual-title">
+      <figcaption id="optimum-visual-title">Optimum proposes reducing funded debt by about US$17.9bn</figcaption><div class="context" id="optimum-visual-instrument">Optimum group total funded debt, issuer figures</div>
+      <div class="barline"><div class="barlabels"><span>Pre-plan debt, issuer estimate</span><strong class="num">US$25.3bn</strong></div><div class="track" aria-hidden="true"><div class="bar" style="width:84.33333%"></div></div></div><div class="barline"><div class="barlabels"><span>Proposed after restructuring</span><strong class="num">US$7.4bn</strong></div><div class="track" aria-hidden="true"><div class="bar plan" style="width:24.66667%"></div></div></div><div class="axis" aria-hidden="true"><span>0</span><span>US$30bn</span></div>
+      <p class="fine" id="optimum-visual-reading"><strong>How to read it.</strong> <span id="optimum-visual-finding">The solid bar shows pre-plan debt. The hatched bar shows what the issuer expects if the plan takes effect.</span></p>
+      <div class="fine" id="optimum-visual-limits">The US$17.9bn difference is arithmetic on rounded issuer figures. Debt remaining is not a recovery estimate.</div>
+      <div class="source"><span id="optimum-visual-date">Petition and announcement 16 Dec · SEC filing 17 Dec</span> · <span id="optimum-visual-units">USD billions</span> · <a id="optimum-visual-source" href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm">Optimum issuer announcement filed with SEC</a></div>
+    </figure>
+    <p class="fine" id="optimum-limits"><strong>Creditor outcomes depend on claim class.</strong> The filing describes existing secured loans, note claims and an intercreditor settlement. Confirmation, effective-date conditions and the value of any new equity can change what holders recover.</p>
+    <div class="source"><span id="optimum-date">16 Dec petition · 17 Dec filing</span> · <span id="optimum-units">USD and claim status</span> · <a id="optimum-source" href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm">Optimum SEC Form 8-K</a> · <a href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm">Optimum issuer announcement filed with SEC</a></div>
+    </article><article id="vista" class="card" data-mih-card>
+    <span class="status stress">Verified exchange disclosure</span><h3 id="vista-title">Vista Land paid the retail bond with shareholder funding</h3>
+    <p><strong id="vista-finding">Vista Land reported settling ₱3.17bn of retail bonds on 15 December.</strong> The amount included principal and interest. In a 14 December filing, the issuer said it had missed the 7 December maturity and that PhilRatings had reclassified its rating to Ca after the delay.</p>
+    <figure id="vista-visual" data-mih-visual aria-labelledby="vista-visual-title">
+      <figcaption id="vista-visual-title">The funding source is part of the credit story</figcaption><div class="context" id="vista-visual-instrument">Vista Land &amp; Lifescapes Series F retail bonds</div>
+      <div class="table-wrap"><table aria-label="Vista Land disclosures"><thead><tr><th scope="col">Date</th><th scope="col">Exchange-disclosed event</th></tr></thead><tbody><tr><th scope="row">7 Dec</th><td>Original maturity. Vista Land later confirmed it missed payment.</td></tr><tr><th scope="row">14 Dec</th><td>Issuer disclosed the missed payment and reported PhilRatings’ Ca reclassification.</td></tr><tr><th scope="row">15 Dec</th><td>Issuer says it settled ₱3.17bn using shareholder advances on the stated final day of its grace period.</td></tr><tr><th scope="row">16 Dec</th><td>Vista Land disclosed settlement on PSE EDGE.</td></tr></tbody></table></div>
+      <p class="fine" id="vista-visual-reading"><strong>How to read it.</strong> <span id="vista-visual-finding">The maturity miss predates this week. The issuer disclosed the miss, rating action and subsequent cash settlement during the review period.</span></p>
+      <div class="fine" id="vista-visual-limits">Advance repayment terms and funding for subsequent maturities were not established from the settlement notice.</div>
+      <div class="source"><span id="vista-visual-date">Events 7–15 Dec · disclosures 14 and 16 Dec</span> · <span id="vista-visual-units">PHP; local event dates</span> · <a id="vista-visual-source" href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=2dfc8bbb118e7d8264d70b69f0a3140b">Vista Land settlement disclosure on PSE EDGE</a></div>
+    </figure>
+    <p class="fine" id="vista-limits"><strong>Funding risk continues.</strong> The next evidence is the tenor and ranking of the advances and how the issuer finances the next maturities. A shareholder backstop can support liquidity while leaving independent market access uncertain.</p>
+    <div class="source"><span id="vista-date">15 Dec payment · 16 Dec disclosure</span> · <span id="vista-units">PHP</span> · <a id="vista-source" href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=2dfc8bbb118e7d8264d70b69f0a3140b">Vista Land settlement disclosure on PSE EDGE</a> · <a href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=9b57de75f92096a564d70b69f0a3140b">Vista Land Series F disclosure on PSE EDGE</a></div>
+    </article><article id="vanke" class="card" data-mih-card>
+    <span class="status stress">Rating-agency opinion · downgrade</span><h3 id="vanke-title">Fitch cut China Vanke to Restricted Default</h3>
+    <p><strong id="vanke-finding">Fitch downgraded China Vanke’s long-term issuer ratings, including local currency, to RD.</strong> Restricted Default is Fitch’s classification when it identifies a default on a material obligation and the issuer continues operating outside a formal winding-up process.</p>
+    <figure id="vanke-visual" data-mih-visual aria-labelledby="vanke-visual-title">
+      <figcaption id="vanke-visual-title">The parent, offshore subsidiary and bonds have distinct assessments</figcaption><div class="context" id="vanke-visual-instrument">Fitch ratings for China Vanke and related offshore exposure</div>
+      <div class="table-wrap"><table aria-label="China Vanke related Fitch ratings"><thead><tr><th scope="col">Entity or obligation</th><th scope="col">Action</th><th scope="col">Rating</th></tr></thead><tbody><tr><th scope="row">China Vanke Co., Ltd.</th><td>Issuer downgrade</td><td>RD</td></tr><tr><th scope="row">Vanke Real Estate (Hong Kong)</th><td>Issuer rating affirmed</td><td>CC</td></tr><tr><th scope="row">USD 2027 and 2029 notes</th><td>Issue ratings affirmed</td><td>C</td></tr></tbody></table></div>
+      <p class="fine" id="vanke-visual-reading"><strong>How to read it.</strong> <span id="vanke-visual-finding">Read the issuer label before applying the parent’s <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="event.credit_downgrade_upgrade" class="mih-colour-term" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Credit%20downgrade%20%2F%20upgrade%22">downgrade</a> to an offshore bond.</span></p>
+      <div class="fine" id="vanke-visual-limits">The regulatory disclosure confirms the rating action. Separate onshore payment or vote terms were not independently verified for this edition.</div>
+      <div class="source"><span id="vanke-visual-date">Public rating action 17 Dec</span> · <span id="vanke-visual-units">Fitch issuer and issue rating scales</span> · <a id="vanke-visual-source" href="https://assets.fitchratings.com/downloadFile?reportType=doddFrank&amp;sfReport=false&amp;slug=corporate-finance%2Ffitch-downgrades-china-vanke-to-rd-17-12-2026">Fitch’s China Vanke rating disclosure</a></div>
+    </figure>
+    <p class="fine" id="vanke-limits"><strong>Recovery depends on the entity that owes the debt and the terms of the claim.</strong> Fitch indicated it would reassess the parent after expected debt restructurings. The timing and creditor treatment remain open.</p>
+    <div class="source"><span id="vanke-date">17 Dec rating publication</span> · <span id="vanke-units">Fitch rating scale</span> · <a id="vanke-source" href="https://assets.fitchratings.com/downloadFile?reportType=doddFrank&amp;sfReport=false&amp;slug=corporate-finance%2Ffitch-downgrades-china-vanke-to-rd-17-12-2026">Fitch’s China Vanke rating disclosure</a></div>
+    </article><article id="ecopetrol" class="card" data-mih-card>
+    <span class="status rating">Rating-agency opinion</span><h3 id="ecopetrol-title">Ecopetrol stays at Ba2 as News Corp moves up to BBB+</h3>
+    <p><strong id="ecopetrol-finding">Moody’s affirmed Ecopetrol’s issuer and senior unsecured ratings at Ba2 on 18 December.</strong> It also affirmed the b1 baseline credit assessment, which measures standalone strength. Fitch separately upgraded News Corporation on 17 December to BBB+ with a Stable outlook.</p>
+    <figure id="ecopetrol-visual" data-mih-visual aria-labelledby="ecopetrol-visual-title">
+      <figcaption id="ecopetrol-visual-title">An affirmation and an upgrade point to different issuer risks</figcaption><div class="context" id="ecopetrol-visual-instrument">Moody’s Ecopetrol and Colombia assessments and Fitch’s News Corp rating</div>
+      <div class="table-wrap"><table aria-label="Ecopetrol rating and sovereign support"><thead><tr><th scope="col">Measure</th><th scope="col">Assessment</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><th scope="row">Ecopetrol issuer / senior unsecured</th><td>Ba2 · Negative</td><td>Corporate ratings affirmed</td></tr><tr><th scope="row">Ecopetrol standalone</th><td>b1</td><td>Company’s own credit strength under Moody’s method</td></tr><tr><th scope="row">Colombia sovereign</th><td>Baa3 · Negative</td><td>Referenced action moved sovereign outlook from Stable</td></tr><tr><th scope="row">News Corporation</th><td>BBB+ · Stable</td><td>Fitch upgraded issuer and rated 2029 and 2032 notes</td></tr></tbody></table></div>
+      <p class="fine" id="ecopetrol-visual-reading"><strong>How to read it.</strong> <span id="ecopetrol-visual-finding">Read the company’s b1 standalone assessment apart from its Ba2 debt rating. Fitch rates News Corp on its own scale.</span></p>
+      <div class="fine" id="ecopetrol-visual-limits">Ratings are agency opinions. The outlook does not specify a future downgrade date.</div>
+      <div class="source"><span id="ecopetrol-visual-date">Rating actions 17–18 Dec · SEC exhibit 18 Dec</span> · <span id="ecopetrol-visual-units">Moody’s and Fitch scales</span> · <a id="ecopetrol-visual-source" href="https://www.sec.gov/Archives/edgar/data/1444406/000129281426005588/ex99-1.htm">Ecopetrol SEC Form 6-K exhibit with Moody’s action</a></div>
+    </figure>
+    <p class="fine" id="ecopetrol-limits"><strong>Track government ties and cash collection together.</strong> Moody’s cited the sovereign outlook and timing of fuel-fund reimbursements as risks. It also noted that refinancing short-term acquisition debt helped support the affirmation. Fitch’s disclosure separately confirms the News Corp issuer and note upgrades.</p>
+    <div class="source"><span id="ecopetrol-date">17–18 Dec agency actions</span> · <span id="ecopetrol-units">Moody’s and Fitch scales</span> · <a id="ecopetrol-source" href="https://www.sec.gov/Archives/edgar/data/1444406/000129281426005588/ex99-1.htm">Ecopetrol SEC Form 6-K exhibit with Moody’s action</a> · <a href="https://assets.fitchratings.com/downloadFile?reportType=doddFrank&amp;sfReport=false&amp;slug=corporate-finance%2Ffitch-upgrades-news-corporation-to-bbb-outlook-stable-17-12-2026">Fitch’s News Corporation rating disclosure</a></div>
+    </article></div></section><section id="market" aria-labelledby="market-heading"><h2 id="market-heading">Benchmark yields and what to watch</h2><div class="grid"><article id="rates" class="card wide" data-mih-card>
+    <span class="status rates">Verified · local benchmark closes</span><h3 id="rates-title">U.S. yields rose as Singapore’s 10-year yield eased</h3>
+    <p><strong id="rates-finding">The U.S. 10-year rose to 4.98% (+10 bp). The Singapore 10-year fell to 2.15% (−3 bp).</strong> Both changes compare Friday 18 December with Friday 11 December. A basis point, or bp, equals 0.01 percentage point.</p>
+    <figure id="rates-visual" data-mih-visual aria-labelledby="rates-visual-title">
+      <figcaption id="rates-visual-title">U.S. and Singapore 10-year yields diverged through Friday</figcaption><div class="context" id="rates-visual-instrument">Change from the 11 Dec local observation · actual government yields</div>
+      <ul class="legends"><li><span class="sample" aria-hidden="true"></span>U.S. 10-year USD</li><li><span class="sample sg" aria-hidden="true"></span>Singapore 10-year SGD</li></ul><svg class="chart" viewBox="0 0 362 144" role="img" aria-labelledby="rates-svg-title rates-svg-desc"><title id="rates-svg-title">Daily change in 10-year benchmark yields since 11 December</title><desc id="rates-svg-desc">The solid U.S. line ends up 10 basis points. The dashed Singapore line ends down 3 basis points. The table gives the daily yields.</desc><path d="M 34 38 H 295" stroke="#a6b8b8" stroke-width="0.7"/><text x="5" y="42" fill="#45535A" font-size="11">+10</text><path d="M 34 63 H 295" stroke="#a6b8b8" stroke-width="0.7"/><text x="5" y="67" fill="#45535A" font-size="11">+5</text><path d="M 34 88 H 295" stroke="#a6b8b8" stroke-width="1.45"/><text x="5" y="92" fill="#45535A" font-size="11">+0</text><path d="M 34 113 H 295" stroke="#a6b8b8" stroke-width="0.7"/><text x="5" y="117" fill="#45535A" font-size="11">-5</text><text x="36" y="133" text-anchor="middle" fill="#45535A" font-size="11">11</text><text x="87" y="133" text-anchor="middle" fill="#45535A" font-size="11">14</text><text x="138" y="133" text-anchor="middle" fill="#45535A" font-size="11">15</text><text x="189" y="133" text-anchor="middle" fill="#45535A" font-size="11">16</text><text x="240" y="133" text-anchor="middle" fill="#45535A" font-size="11">17</text><text x="291" y="133" text-anchor="middle" fill="#45535A" font-size="11">18</text><text x="310" y="133" fill="#45535A" font-size="11">Dec</text><text x="5" y="21" fill="#45535A" font-size="11">bp</text><polyline points="36,88 87,98 138,108 189,78 240,33 291,38" fill="none" stroke="#1E40AF" stroke-width="2.5"/><circle cx="36" cy="88" r="2.7" fill="#1E40AF"/><circle cx="87" cy="98" r="2.7" fill="#1E40AF"/><circle cx="138" cy="108" r="2.7" fill="#1E40AF"/><circle cx="189" cy="78" r="2.7" fill="#1E40AF"/><circle cx="240" cy="33" r="2.7" fill="#1E40AF"/><circle cx="291" cy="38" r="2.7" fill="#1E40AF"/><text x="300" y="42" fill="#1E40AF" font-size="12" font-weight="700">+10 bp</text><polyline points="36,88 87,83 138,103 189,113 240,113 291,103" fill="none" stroke="#047857" stroke-width="2.5" stroke-dasharray="5 4"/><rect x="33.5" y="85.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><rect x="84.5" y="80.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><rect x="135.5" y="100.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><rect x="186.5" y="110.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><rect x="237.5" y="110.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><rect x="288.5" y="100.5" width="5" height="5" fill="white" stroke="#047857" stroke-width="1.4"/><text x="300" y="107" fill="#047857" font-size="12" font-weight="700">-3 bp</text></svg><div class="table-wrap"><table aria-label="Exact daily government yields"><thead><tr><th scope="col">Local date</th><th scope="col">U.S. 10-year</th><th scope="col">Singapore 10-year</th></tr></thead><tbody><tr><th scope="row">11 Dec</th><td>4.88%</td><td>2.18%</td></tr><tr><th scope="row">14 Dec</th><td>4.86%</td><td>2.19%</td></tr><tr><th scope="row">15 Dec</th><td>4.84%</td><td>2.15%</td></tr><tr><th scope="row">16 Dec</th><td>4.90%</td><td>2.13%</td></tr><tr><th scope="row">17 Dec</th><td>4.99%</td><td>2.13%</td></tr><tr><th scope="row">18 Dec</th><td>4.98%</td><td>2.15%</td></tr></tbody></table></div><details class="supplement"><summary>Compare the 2-, 5-, 10- and 30-year yields</summary><div class="table-wrap"><table aria-label="Government yields by tenor"><thead><tr><th scope="col">Market / tenor</th><th scope="col">11 Dec</th><th scope="col">18 Dec</th><th scope="col">Weekly Δ</th></tr></thead><tbody><tr><th scope="row">U.S. USD 2-year</th><td>4.74%</td><td>4.81%</td><td>+7 bp</td></tr><tr><th scope="row">U.S. USD 5-year</th><td>4.73%</td><td>4.82%</td><td>+9 bp</td></tr><tr><th scope="row">U.S. USD 10-year</th><td>4.88%</td><td>4.98%</td><td>+10 bp</td></tr><tr><th scope="row">U.S. USD 30-year</th><td>5.26%</td><td>5.37%</td><td>+11 bp</td></tr><tr><th scope="row">Singapore SGD 2-year</th><td>2.03%</td><td>2.04%</td><td>+1 bp</td></tr><tr><th scope="row">Singapore SGD 5-year</th><td>2.02%</td><td>2.01%</td><td>-1 bp</td></tr><tr><th scope="row">Singapore SGD 10-year</th><td>2.18%</td><td>2.15%</td><td>-3 bp</td></tr><tr><th scope="row">Singapore SGD 30-year</th><td>2.30%</td><td>2.29%</td><td>-1 bp</td></tr></tbody></table></div></details>
+      <p class="fine" id="rates-visual-reading"><strong>How to read it.</strong> <span id="rates-visual-finding">The solid and dashed lines start at zero on 11 December. The table gives the level underlying each daily change.</span></p>
+      <div class="fine" id="rates-visual-limits">U.S. Treasury par yields and MAS SGS dealer-bid benchmark issue yields use different methodologies. No holidays or missing observations in these two selected series during 14–18 Dec.</div>
+      <div class="source"><span id="rates-visual-date">Local observations 11 and 14–18 Dec</span> · <span id="rates-visual-units">USD and SGD yields % p.a.; changes in bp</span> · <a id="rates-visual-source" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">U.S. Treasury December par yields</a></div>
+    </figure>
+    <p class="fine" id="rates-limits"><strong>Rates affect refinancing before credit spread is added.</strong> A higher Treasury yield raises the benchmark for new fixed-rate USD borrowing at a constant spread. Corporate spreads can move the other way. Friday’s U.S. Treasury table recorded an update at 20:49 UTC on 18 December, ahead of the 23:00 UTC cutoff.</p>
+    <div class="source"><span id="rates-date">11 and 14–18 Dec local dates</span> · <span id="rates-units">USD / SGD yields, % p.a. and bp</span> · <a id="rates-source" href="https://eservices.mas.gov.sg/statistics/fdanet/SgsBenchmarkIssuePrices.aspx">MAS SGS benchmark closing levels</a> · <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">U.S. Treasury December par yields</a></div>
+    </article><article id="policy" class="card" data-mih-card>
+    <span class="status rates">Verified decisions · analysis</span><h3 id="policy-title">Japan’s rate increase adds a separate Asian funding signal</h3>
+    <p><strong id="policy-finding">The Bank of Japan targeted about 1.50% for the overnight call rate. The Bank of England held Bank Rate at 4.00%.</strong> Both are domestic overnight policy settings. They offer funding context for issuers with currency-specific debt or hedges.</p>
+    <figure id="policy-visual" data-mih-visual aria-labelledby="policy-visual-title">
+      <figcaption id="policy-visual-title">Central-bank decisions differed</figcaption><div class="context" id="policy-visual-instrument">Official short-term policy settings</div>
+      <div class="table-wrap"><table aria-label="Central bank decisions"><thead><tr><th scope="col">Central bank</th><th scope="col">Result</th><th scope="col">Public release</th></tr></thead><tbody><tr><th scope="row">Bank of Japan</th><td>Guideline increased to around 1.50%</td><td>18 Dec</td></tr><tr><th scope="row">Bank of England</th><td>Bank Rate held at 4.00%</td><td>17 Dec</td></tr></tbody></table></div>
+      <p class="fine" id="policy-visual-reading"><strong>How to read it.</strong> <span id="policy-visual-finding">Compare the decisions within each currency. The absolute levels are distinct domestic policy settings.</span></p>
+      <div class="fine" id="policy-visual-limits">Policy rates are not the yield on a corporate note or the cost of a currency hedge.</div>
+      <div class="source"><span id="policy-visual-date">Meetings ended 16 and 18 Dec · releases 17 and 18 Dec</span> · <span id="policy-visual-units">JPY / GBP policy rates in % p.a.</span> · <a id="policy-visual-source" href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">Bank of Japan 18 December decision</a></div>
+    </figure>
+    <p class="fine" id="policy-limits"><strong>Singapore investors also face currency and hedging costs.</strong> A lower SGS yield can help new SGD funding at a stable spread. For a USD or JPY bond, the relevant government curve, issuer spread and currency hedge can all move independently.</p>
+    <div class="source"><span id="policy-date">17–18 Dec public releases</span> · <span id="policy-units">Short-term policy rate % p.a.</span> · <a id="policy-source" href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026">Bank of England December minutes</a> · <a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">Bank of Japan 18 December decision</a></div>
+    </article><article id="watch" class="card" data-mih-card>
+    <span class="status ">Original analysis · qualitative cases</span><h3 id="watch-title">The next decision depends on cash, priority and settlement</h3>
+    <p><strong id="watch-finding">This week’s evidence supports selective market access and issuer-specific stress.</strong> A large secured issue was priced and loans were available to named borrowers. A restructuring and a shareholder-funded payment show where ordinary financing could be harder.</p>
+    <figure id="watch-visual" data-mih-visual aria-labelledby="watch-visual-title">
+      <figcaption id="watch-visual-title">Follow the terms and the cash</figcaption><div class="context" id="watch-visual-instrument">Credit monitoring scenarios for the issuers above</div>
+      <div class="table-wrap"><table aria-label="What would change the credit view"><thead><tr><th scope="col">If the next evidence shows…</th><th scope="col">Why it would change the view</th></tr></thead><tbody><tr><th scope="row">Raylan closes and hits construction milestones</th><td>Improves confidence in project funding and delivery.</td></tr><tr><th scope="row">Vista discloses durable funding for the next maturities</th><td>Reduces reliance on last-minute shareholder liquidity.</td></tr><tr><th scope="row">Optimum’s court process or allowed claims change</th><td>Could shift the timing and value of creditor recoveries.</td></tr><tr><th scope="row">Borrowing costs climb alongside weaker interest coverage</th><td>Raises refinancing risk for issuers with near-term maturities.</td></tr></tbody></table></div>
+      <p class="fine" id="watch-visual-reading"><strong>How to read it.</strong> <span id="watch-visual-finding">Each row is a condition to watch. Compare the next verified disclosure with the current evidence.</span></p>
+      <div class="fine" id="watch-visual-limits">No numerical credit targets or probabilities were established for these cases.</div>
+      <div class="source"><span id="watch-visual-date">Assessment at 19 Dec cutoff</span> · <span id="watch-visual-units">Qualitative conditions</span> · <a id="watch-visual-source" href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm">Optimum SEC Form 8-K</a></div>
+    </figure>
+    <p class="fine" id="watch-limits"><strong>The strongest counterpoint is the completed borrowing.</strong> Equinix’s issuance, the CVR draw and Wiley’s refinancing show that funding remained available for some issuers. This sample is selective and cannot establish market-wide primary activity or default rates.</p>
+    <div class="source"><span id="watch-date">19 Dec research cutoff</span> · <span id="watch-units">Qualitative credit assessment</span> · <a id="watch-source" href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf final pricing release</a> · <a href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=2dfc8bbb118e7d8264d70b69f0a3140b">Vista Land settlement disclosure on PSE EDGE</a> · <a href="https://www.sec.gov/Archives/edgar/data/1444406/000129281426005588/ex99-1.htm">Ecopetrol SEC Form 6-K exhibit with Moody’s action</a> · <a href="https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm">Equinix SEC Form 8-K</a></div>
+    </article></div></section>
+<section id="evidence" aria-labelledby="evidence-heading"><h2 id="evidence-heading">Sources and coverage</h2>
+<div class="card" id="limitations">
+<p><strong>Coverage is selective.</strong> Public filings captured individual deals, but a comprehensive global issuance, default and covenant census was unavailable. Private loan draws remain partial. On this evidence, Singapore coverage is the SGD benchmark curve and local funding implications. The public SGX query did not provide a reliable week-wide transaction extract. Fitch’s Vanke rating disclosure was available. Onshore vote terms and final terms for several other reported Asian issuances could not be confirmed from primary documents.</p>
+<p><strong>Market data have separate publication schedules.</strong> The U.S. and Singapore government series contain observations for all five dates. Comparable corporate secondary quotes were unavailable for the featured deals. Equity and FX price series were omitted because the credit evidence did not require them. Investment-grade and high-yield option-adjusted spreads, which compare corporate bonds with government rates after accounting for embedded options, are linked because ICE redistribution rights were not established. The loans and bonds shown use filed terms and offer amounts.</p>
+<p><strong>Calculations retain source precision.</strong> Raylan gross proceeds = US$5.25bn × 0.975. Annual contractual coupon = US$5.25bn × 0.1025. CVR’s US$980m is US$1bn less the stated 2% original issue discount. Optimum’s US$17.9bn is the difference between two rounded company figures. Yield changes use (18 Dec yield − 11 Dec yield) × 100 with rates expressed in percentage points.</p>
+<p><strong>Colour &amp;amp; Tagging Standard V1.2 Merged applied.</strong> The current matched workbook and visual design guide were verified. Canonical colours follow the workbook’s context and whole-phrase rules. Unmapped issuer names, including Raylan Finance and Vista Land, remain plain text. Earth and Slate supplies the report surfaces. Solid and dashed lines, point shapes, signed labels and a hatched estimate preserve meaning in greyscale.</p>
+<details class="supplement" open><summary>Source register</summary><ol class="ledger"><li>16 Dec · issuer pricing, coupon, interest-sharing and collateral. <a id="source-tera" href="https://investors.terawulf.com/news-events/press-releases/detail/152/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus">TeraWulf final pricing release</a></li><li>16 Dec · confirms the pricing disclosure was furnished before cutoff. <a id="source-tera8" href="https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm">TeraWulf SEC Form 8-K</a></li><li>14 Dec · issue and disclosed swap rate. <a id="source-equinix" href="https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm">Equinix SEC Form 8-K</a></li><li>16 Dec · 15 Dec agreement, draw and collateral. <a id="source-wiley" href="https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/jwa-20261215.htm">Wiley SEC Form 8-K</a></li><li>15 Dec · acquisition closing, loan terms and bond collateral. <a id="source-cvr" href="https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/cvi-20261215.htm">CVR Energy SEC Form 8-K</a></li><li>14 Dec filing · 11 Dec event, shown as earlier-period context. <a id="source-core" href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm">CoreWeave SEC Form 8-K</a></li><li>14 Dec · proposed bank package, savings estimate and conditional call. <a id="source-nrc" href="https://www.nrcgroup.com/investor/stock-exchange-notices/nrc-group-asa-to-redeem-outstanding-bond-in-full-and-secure-nok-870-million-new-bank-financing">NRC Group exchange announcement</a></li><li>17 Dec · accepted principal, consideration and scheduled settlement. <a id="source-alcoa" href="https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/d208876dex991.htm">Alcoa SEC tender results exhibit</a></li><li>17 Dec · 16 Dec petition, included entities and treatment by creditor group. <a id="source-opt" href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm">Optimum SEC Form 8-K</a></li><li>16 Dec announcement · actual vs proposed funded debt. <a id="source-optplan" href="https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea031577601ex99-1.htm">Optimum issuer announcement filed with SEC</a></li><li>16 Dec · 15 Dec payment and shareholder advances. <a id="source-vista" href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=2dfc8bbb118e7d8264d70b69f0a3140b">Vista Land settlement disclosure on PSE EDGE</a></li><li>14 Dec · Series F bond disclosure and attached Form 17-C. <a id="source-vistarating" href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=9b57de75f92096a564d70b69f0a3140b">Vista Land Series F disclosure on PSE EDGE</a></li><li>17 Dec public rating action · Chinese parent downgraded to RD; offshore entity and notes retained separate ratings. <a id="source-vanke" href="https://assets.fitchratings.com/downloadFile?reportType=doddFrank&amp;sfReport=false&amp;slug=corporate-finance%2Ffitch-downgrades-china-vanke-to-rd-17-12-2026">Fitch’s China Vanke rating disclosure</a></li><li>17 Dec · issuer and two bonds upgraded to BBB+. <a id="source-newscorp" href="https://assets.fitchratings.com/downloadFile?reportType=doddFrank&amp;sfReport=false&amp;slug=corporate-finance%2Ffitch-upgrades-news-corporation-to-bbb-outlook-stable-17-12-2026">Fitch’s News Corporation rating disclosure</a></li><li>18 Dec · Ba2 and b1 affirmations, Negative outlook and factors. <a id="source-ecop" href="https://www.sec.gov/Archives/edgar/data/1444406/000129281426005588/ex99-1.htm">Ecopetrol SEC Form 6-K exhibit with Moody’s action</a></li><li>official USD constant-maturity observations, Friday release 20:49 UTC. <a id="source-ust" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">U.S. Treasury December par yields</a></li><li>official SGD benchmark issue bid yields, locally dated. <a id="source-mas" href="https://eservices.mas.gov.sg/statistics/fdanet/SgsBenchmarkIssuePrices.aspx">MAS SGS benchmark closing levels</a></li><li>18 Dec · official decision on the overnight call-rate guideline. <a id="source-boj" href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf">Bank of Japan 18 December decision</a></li><li>17 Dec · official release, meeting ended 16 Dec. <a id="source-boe" href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026">Bank of England December minutes</a></li><li>external investment-grade secondary spread series, linked only. <a id="source-ig" href="https://fred.stlouisfed.org/series/BAMLC0A0CM">ICE BofA U.S. Corporate OAS via FRED</a></li><li>external high-yield secondary spread series, linked only. <a id="source-hy" href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2">ICE BofA U.S. High Yield OAS via FRED</a></li><li>research discovery and navigation. <a id="source-hub" href="https://notwins.github.io/market-intelligence-hub/v4.html#credit">Market Intelligence Hub Credit archive</a></li><li>12 Dec · earlier context and comparison. <a id="source-prior" href="https://notwins.github.io/market-intelligence-content/research/bond-credit-full-2026-12-12/index.html">Previous Weekly Corporate Credit edition</a></li><li>open announcements page, incomplete transaction-level coverage for this edition. <a id="source-sgx" href="https://www.sgx.com/securities/company-announcements">SGX company announcements</a></li></ol></details>
+</div></section>
+</main><footer><div class="wrap">Weekly Corporate Credit · 14–18 December 2026</div></footer>
+<script id="mih-research-contract" type="application/json">{
+  "version": 3,
+  "theme": "03",
+  "route": "route-008",
+  "route_rationale": "Earth and Slate is the approved V3 presentation route for a broad fixed income and corporate credit report.",
+  "presentation_tokens": {
+    "canvas": "#FEFDFB",
+    "card": "#FFFFFF",
+    "panel": "#F4F5F1",
+    "focusPanel": "#EBF4F6",
+    "border": "#D8E9EE",
+    "ink": "#222D31",
+    "secondaryInk": "#45535A",
+    "chartOriginal": "#007190",
+    "chartRecommended": "#007190"
+  },
+  "cutoff": "2026-12-19T07:00:00+08:00",
+  "cutoff_id": "cutoff",
+  "title_id": "report-title",
+  "takeaways": [
+    "takeaway-1",
+    "takeaway-2",
+    "takeaway-3",
+    "takeaway-4",
+    "takeaway-5"
+  ],
+  "source_ids": [
+    "raylan-visual-source",
+    "raylan-source",
+    "loan-visual-source",
+    "loan-source",
+    "refi-visual-source",
+    "refi-source",
+    "optimum-visual-source",
+    "optimum-source",
+    "vista-visual-source",
+    "vista-source",
+    "vanke-visual-source",
+    "vanke-source",
+    "ecopetrol-visual-source",
+    "ecopetrol-source",
+    "rates-visual-source",
+    "rates-source",
+    "policy-visual-source",
+    "policy-source",
+    "watch-visual-source",
+    "watch-source",
+    "source-tera",
+    "source-tera8",
+    "source-equinix",
+    "source-wiley",
+    "source-cvr",
+    "source-core",
+    "source-nrc",
+    "source-alcoa",
+    "source-opt",
+    "source-optplan",
+    "source-vista",
+    "source-vistarating",
+    "source-vanke",
+    "source-newscorp",
+    "source-ecop",
+    "source-ust",
+    "source-mas",
+    "source-boj",
+    "source-boe",
+    "source-ig",
+    "source-hy",
+    "source-hub",
+    "source-prior",
+    "source-sgx"
+  ],
+  "limitations_id": "limitations",
+  "semantic_tags": [
+    {
+      "id": "asset.fixed_income_bonds",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "event.bond_issue_placement",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#166534",
+      "dark": "#86EFAC",
+      "lightChip": "#F0FDF4",
+      "darkChip": "#052E16"
+    },
+    {
+      "id": "event.default_restructuring",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    },
+    {
+      "id": "event.credit_downgrade_upgrade",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "geo.mainland_china",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "event.credit_downgrade_upgrade",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "raylan-visual",
+      "title_id": "raylan-visual-title",
+      "date_id": "raylan-visual-date",
+      "units_id": "raylan-visual-units",
+      "source_id": "raylan-visual-source",
+      "finding_id": "raylan-visual-finding",
+      "limitations_id": "raylan-visual-limits",
+      "kind": "table",
+      "instrument_id": "raylan-visual-instrument",
+      "how_to_read_id": "raylan-visual-reading"
+    },
+    {
+      "id": "loan-visual",
+      "title_id": "loan-visual-title",
+      "date_id": "loan-visual-date",
+      "units_id": "loan-visual-units",
+      "source_id": "loan-visual-source",
+      "finding_id": "loan-visual-finding",
+      "limitations_id": "loan-visual-limits",
+      "kind": "table",
+      "instrument_id": "loan-visual-instrument",
+      "how_to_read_id": "loan-visual-reading"
+    },
+    {
+      "id": "refi-visual",
+      "title_id": "refi-visual-title",
+      "date_id": "refi-visual-date",
+      "units_id": "refi-visual-units",
+      "source_id": "refi-visual-source",
+      "finding_id": "refi-visual-finding",
+      "limitations_id": "refi-visual-limits",
+      "kind": "table",
+      "instrument_id": "refi-visual-instrument",
+      "how_to_read_id": "refi-visual-reading"
+    },
+    {
+      "id": "optimum-visual",
+      "title_id": "optimum-visual-title",
+      "date_id": "optimum-visual-date",
+      "units_id": "optimum-visual-units",
+      "source_id": "optimum-visual-source",
+      "finding_id": "optimum-visual-finding",
+      "limitations_id": "optimum-visual-limits",
+      "kind": "chart",
+      "instrument_id": "optimum-visual-instrument",
+      "how_to_read_id": "optimum-visual-reading"
+    },
+    {
+      "id": "vista-visual",
+      "title_id": "vista-visual-title",
+      "date_id": "vista-visual-date",
+      "units_id": "vista-visual-units",
+      "source_id": "vista-visual-source",
+      "finding_id": "vista-visual-finding",
+      "limitations_id": "vista-visual-limits",
+      "kind": "table",
+      "instrument_id": "vista-visual-instrument",
+      "how_to_read_id": "vista-visual-reading"
+    },
+    {
+      "id": "vanke-visual",
+      "title_id": "vanke-visual-title",
+      "date_id": "vanke-visual-date",
+      "units_id": "vanke-visual-units",
+      "source_id": "vanke-visual-source",
+      "finding_id": "vanke-visual-finding",
+      "limitations_id": "vanke-visual-limits",
+      "kind": "table",
+      "instrument_id": "vanke-visual-instrument",
+      "how_to_read_id": "vanke-visual-reading"
+    },
+    {
+      "id": "ecopetrol-visual",
+      "title_id": "ecopetrol-visual-title",
+      "date_id": "ecopetrol-visual-date",
+      "units_id": "ecopetrol-visual-units",
+      "source_id": "ecopetrol-visual-source",
+      "finding_id": "ecopetrol-visual-finding",
+      "limitations_id": "ecopetrol-visual-limits",
+      "kind": "table",
+      "instrument_id": "ecopetrol-visual-instrument",
+      "how_to_read_id": "ecopetrol-visual-reading"
+    },
+    {
+      "id": "rates-visual",
+      "title_id": "rates-visual-title",
+      "date_id": "rates-visual-date",
+      "units_id": "rates-visual-units",
+      "source_id": "rates-visual-source",
+      "finding_id": "rates-visual-finding",
+      "limitations_id": "rates-visual-limits",
+      "kind": "chart",
+      "instrument_id": "rates-visual-instrument",
+      "how_to_read_id": "rates-visual-reading"
+    },
+    {
+      "id": "policy-visual",
+      "title_id": "policy-visual-title",
+      "date_id": "policy-visual-date",
+      "units_id": "policy-visual-units",
+      "source_id": "policy-visual-source",
+      "finding_id": "policy-visual-finding",
+      "limitations_id": "policy-visual-limits",
+      "kind": "table",
+      "instrument_id": "policy-visual-instrument",
+      "how_to_read_id": "policy-visual-reading"
+    },
+    {
+      "id": "watch-visual",
+      "title_id": "watch-visual-title",
+      "date_id": "watch-visual-date",
+      "units_id": "watch-visual-units",
+      "source_id": "watch-visual-source",
+      "finding_id": "watch-visual-finding",
+      "limitations_id": "watch-visual-limits",
+      "kind": "table",
+      "instrument_id": "watch-visual-instrument",
+      "how_to_read_id": "watch-visual-reading"
+    }
+  ],
+  "cards": [
+    {
+      "id": "raylan",
+      "title_id": "raylan-title",
+      "date_id": "raylan-date",
+      "units_id": "raylan-units",
+      "source_id": "raylan-source",
+      "finding_id": "raylan-finding",
+      "limitations_id": "raylan-limits"
+    },
+    {
+      "id": "loan",
+      "title_id": "loan-title",
+      "date_id": "loan-date",
+      "units_id": "loan-units",
+      "source_id": "loan-source",
+      "finding_id": "loan-finding",
+      "limitations_id": "loan-limits"
+    },
+    {
+      "id": "refi",
+      "title_id": "refi-title",
+      "date_id": "refi-date",
+      "units_id": "refi-units",
+      "source_id": "refi-source",
+      "finding_id": "refi-finding",
+      "limitations_id": "refi-limits"
+    },
+    {
+      "id": "optimum",
+      "title_id": "optimum-title",
+      "date_id": "optimum-date",
+      "units_id": "optimum-units",
+      "source_id": "optimum-source",
+      "finding_id": "optimum-finding",
+      "limitations_id": "optimum-limits"
+    },
+    {
+      "id": "vista",
+      "title_id": "vista-title",
+      "date_id": "vista-date",
+      "units_id": "vista-units",
+      "source_id": "vista-source",
+      "finding_id": "vista-finding",
+      "limitations_id": "vista-limits"
+    },
+    {
+      "id": "vanke",
+      "title_id": "vanke-title",
+      "date_id": "vanke-date",
+      "units_id": "vanke-units",
+      "source_id": "vanke-source",
+      "finding_id": "vanke-finding",
+      "limitations_id": "vanke-limits"
+    },
+    {
+      "id": "ecopetrol",
+      "title_id": "ecopetrol-title",
+      "date_id": "ecopetrol-date",
+      "units_id": "ecopetrol-units",
+      "source_id": "ecopetrol-source",
+      "finding_id": "ecopetrol-finding",
+      "limitations_id": "ecopetrol-limits"
+    },
+    {
+      "id": "rates",
+      "title_id": "rates-title",
+      "date_id": "rates-date",
+      "units_id": "rates-units",
+      "source_id": "rates-source",
+      "finding_id": "rates-finding",
+      "limitations_id": "rates-limits"
+    },
+    {
+      "id": "policy",
+      "title_id": "policy-title",
+      "date_id": "policy-date",
+      "units_id": "policy-units",
+      "source_id": "policy-source",
+      "finding_id": "policy-finding",
+      "limitations_id": "policy-limits"
+    },
+    {
+      "id": "watch",
+      "title_id": "watch-title",
+      "date_id": "watch-date",
+      "units_id": "watch-units",
+      "source_id": "watch-source",
+      "finding_id": "watch-finding",
+      "limitations_id": "watch-limits"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "Market Intelligence editorial review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script>
+</body></html>
