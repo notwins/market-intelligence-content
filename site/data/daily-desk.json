@@ -2,23 +2,462 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-22",
+      "cutoff": "2026-12-22T10:44:01.348+08:00",
+      "reports": {
+        "news": {
+          "summary": "The US House passed a bill tightening chip export controls by 331–0 after the New York close. By 10:20 SGT, South Korea’s KOSPI had given back part of Monday’s gain while Tokyo and Singapore were slightly higher.",
+          "coverage": "Tuesday through 10:44 SGT. US figures are December 21 regular-session closes. Asian levels use completed five-minute intervals ending 10:20 SGT. The Hub’s hourly feed still ended on December 3, so the report uses direct records and Reuters.",
+          "happened": [
+            "The vote came at 05:33 SGT. The bill would require licences for specified chip transfers involving countries of concern. Presidential action was still pending in the reporting verified by the cutoff.",
+            "At 05:00 SGT, the S&P 500 closed up 0.66% at 7,349.16 and the Nasdaq Composite rose 0.52% to 25,017.28. Both gained for a fourth session. The Dow added 225.20 points to 49,799.83.",
+            "At 10:20 SGT, the KOSPI stood at 5,200.68, down 1.69%. The Nikkei 225 was up 0.13% at 61,520.89 and Singapore’s STI gained 0.29% to 4,788.04."
+          ],
+          "key_points": [
+            "The US close preceded the House vote by 33 minutes. Alphabet’s Class A shares gained 2.72% and Meta added 1.41%, while the Philadelphia Semiconductor Index slipped 0.67%.",
+            "The S&P 500 gained 6.61% from its December 15 close. The chip index finished Monday below Friday’s close despite gains in the broader market."
+          ],
+          "watch": [
+            "Check the White House decision and implementation dates before estimating sales exposure. Compare chip shares with the broader Asian indices at the close."
+          ],
+          "sources": [
+            {
+              "title": "US House Clerk · Roll call 382 on S. 6088 · Dec 21 US time",
+              "url": "https://clerk.house.gov/Votes/2026382"
+            },
+            {
+              "title": "US Government Publishing Office · S. 6088 · Senate-passed text",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/pdf/BILLS-119s6088es.pdf"
+            },
+            {
+              "title": "AFP via CNA · Bill sent for presidential action · Dec 22",
+              "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+            },
+            {
+              "title": "Reuters via CNA · Asian markets · Dec 22",
+              "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+            },
+            {
+              "title": "Reuters via MarketScreener · New York close · Dec 21",
+              "url": "https://in.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+            },
+            {
+              "title": "Yahoo Finance · S&P 500 closes · Dec 15–21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797264000&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Nasdaq Composite · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797264000&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Dow Jones Industrial Average · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797264000&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Alphabet Class A · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?period1=1797863100&period2=1797887400&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Meta · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1797863100&period2=1797887400&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Philadelphia Semiconductor Index · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1797264000&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · KOSPI · Dec 22",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797840000&period2=1797907200&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Nikkei 225 · Dec 22",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797840000&period2=1797907200&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Straits Times Index · Dec 22",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797840000&period2=1797907200&interval=5m"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "S&P 500 · close",
+                "value": "7,349.16",
+                "as_of": "2026-12-22T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797264000&period2=1797890400&interval=1d"
+              },
+              {
+                "label": "KOSPI · 10:20 SGT",
+                "value": "−1.69%",
+                "as_of": "2026-12-22T10:20:00+08:00",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797840000&period2=1797907200&interval=5m"
+              },
+              {
+                "label": "STI · 10:20 SGT",
+                "value": "4,788.04",
+                "as_of": "2026-12-22T10:20:00+08:00",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797840000&period2=1797907200&interval=5m"
+              }
+            ],
+            "charts": [
+              {
+                "title": "S&P 500 over four rising sessions",
+                "units": "points",
+                "as_of": "2026-12-22T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797264000&period2=1797890400&interval=1d",
+                "points": [
+                  {
+                    "label": "Dec 15",
+                    "value": 6893.46
+                  },
+                  {
+                    "label": "Dec 16",
+                    "value": 6974.08
+                  },
+                  {
+                    "label": "Dec 17",
+                    "value": 7196.6
+                  },
+                  {
+                    "label": "Dec 18",
+                    "value": 7301.33
+                  },
+                  {
+                    "label": "Dec 21",
+                    "value": 7349.16
+                  }
+                ],
+                "note": "New York trading dates. The last session ended at 05:00 SGT on December 22."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "The US ten-year Treasury yield moved back above 5%, rising four basis points to 5.02%. Japan’s final overnight call rate rose exactly 25 basis points on the first day of the higher policy target.",
+          "coverage": "US Treasury quotes were observed around 15:30 New York time on December 21, or 04:30 SGT on December 22. Competitive bids closed at 00:30 SGT. Bill rates use the discount convention. Japan published final December 21 data on December 22.",
+          "happened": [
+            "The US two-year yield rose five basis points to 4.86%, matching the five-year yield. The 30-year rose four basis points to 5.41%. The ten-year premium over the two-year narrowed from 17 to 16 basis points.",
+            "US$95 billion of 13-week bills drew a high discount rate of 4.345%, with bids covering 2.82 times the amount awarded. For US$82 billion of 26-week bills the figures were 4.500% and 2.69 times.",
+            "Japan’s overnight rate averaged 1.477% on December 21, up from 1.227% on December 18. The Bank of Japan’s new target is around 1.50%."
+          ],
+          "key_points": [
+            "The final Japanese rate was 2.3 basis points below the target level. The US dollar bought ¥161.721 and S$1.3014 in the interval ending at 10:20 SGT.",
+            "The latest confirmed US high-yield spread was 365 basis points and investment grade was 97, both for December 18. Using them with Monday’s Treasury yields would mix trading dates."
+          ],
+          "watch": [
+            "Check whether the next US credit release shows a wider spread as government yields rose. Compare Japan’s next overnight fixing with the first day under the new target."
+          ],
+          "sources": [
+            {
+              "title": "US Treasury · Daily par yield curve · Dec 18 and 21",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "US Treasury · How and when the curve is measured",
+              "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
+            },
+            {
+              "title": "US Treasury · 13-week bill auction result · Dec 21",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_1.pdf"
+            },
+            {
+              "title": "US Treasury · 26-week bill auction result · Dec 21",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261221_2.pdf"
+            },
+            {
+              "title": "US Treasury · 13-week bid deadline · Dec 17",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_2.pdf"
+            },
+            {
+              "title": "US Treasury · 26-week bid deadline · Dec 17",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_3.pdf"
+            },
+            {
+              "title": "Bank of Japan · Final overnight rate releases · Dec 22",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/index.htm"
+            },
+            {
+              "title": "Bank of Japan · Overnight call rate · Dec 21",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/2026/md20261221.xlsx"
+            },
+            {
+              "title": "Bank of Japan · Overnight call rate · Dec 18",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/2026/md20261218.xlsx"
+            },
+            {
+              "title": "Bank of Japan · Policy change effective Dec 21",
+              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+            },
+            {
+              "title": "Yahoo Finance · USD/JPY · Dec 22",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/JPY%3DX?period1=1797840000&period2=1797907200&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · USD/SGD · Dec 22",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1797840000&period2=1797907200&interval=5m"
+            },
+            {
+              "title": "ICE BofA via FRED · US high yield · Dec 18",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US investment grade · Dec 18",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "US 10-year",
+                "value": "5.02%",
+                "as_of": "2026-12-21",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "US 10-year less 2-year",
+                "value": "16 bp",
+                "as_of": "2026-12-21",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "Japan overnight",
+                "value": "1.477%",
+                "as_of": "2026-12-21",
+                "source_url": "https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/2026/md20261221.xlsx"
+              }
+            ],
+            "charts": [
+              {
+                "title": "US Treasury par yields",
+                "units": "%",
+                "as_of": "2026-12-21",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "2 years",
+                    "value": 4.86
+                  },
+                  {
+                    "label": "5 years",
+                    "value": 4.86
+                  },
+                  {
+                    "label": "10 years",
+                    "value": 5.02
+                  },
+                  {
+                    "label": "30 years",
+                    "value": 5.41
+                  }
+                ],
+                "note": "December 21 New York curve. The two-year and five-year yields finished at the same level."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "RF Industries reported record quarterly sales of US$24.9 million. A US$3.7 million non-cash tax benefit accounted for most of its US$5.24 million net profit.",
+          "coverage": "RF Industries’ fiscal year ended October 31. Ennis reported during Monday evening in Singapore. Its first US close after the release falls in Tuesday’s window. SGX announcements could not be retrieved, limiting local coverage.",
+          "happened": [
+            "Quarterly sales grew 10% year on year. Operating profit rose 89% to US$1.71 million even as gross margin slipped from 36.8% to 33.1%.",
+            "Diluted earnings rose to US$0.46 from US$0.02 a year earlier. Adjusted earnings per share held at US$0.20. Full-year sales reached US$88.52 million.",
+            "Ennis closed at US$18.47, unchanged after its quarterly results. The company had reported US$0.39 per diluted share, down from US$0.42 a year earlier."
+          ],
+          "key_points": [
+            "RF Industries reversed an allowance against deferred tax assets. Its operating profit gives a clearer picture of recurring performance than the jump in reported net income.",
+            "RF Industries shares closed at US$8.95, up 1.82%. That close came before the SEC accepted the results filing at 05:08 SGT."
+          ],
+          "watch": [
+            "RF Industries’ backlog eased from US$17.1 million at October 31 to US$16.6 million on December 21. Watch how much converts to sales next quarter.",
+            "Paychex plans to report before the US open, with a call at 22:30 SGT on December 22. KB Home plans to report after the close, with a call at 06:00 SGT on December 23."
+          ],
+          "sources": [
+            {
+              "title": "RF Industries via SEC · Fiscal 2026 results · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
+            },
+            {
+              "title": "SEC · RF Industries filing acceptance · Dec 21 US time",
+              "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.html"
+            },
+            {
+              "title": "Yahoo Finance · RF Industries closes · Dec 18 and 21",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/RFIL?period1=1797523200&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Ennis via SEC · November quarter results · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm"
+            },
+            {
+              "title": "SEC · Ennis filing acceptance · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.html"
+            },
+            {
+              "title": "Yahoo Finance · Ennis closes · Dec 18 and 21",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/EBF?period1=1797523200&period2=1797890400&interval=1d"
+            },
+            {
+              "title": "Paychex · December 22 call announcement · Dec 8",
+              "url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
+            },
+            {
+              "title": "KB Home · December 22 results timetable · Dec 8",
+              "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "RF quarterly sales",
+                "value": "US$24.90 million",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
+              },
+              {
+                "label": "RF diluted EPS",
+                "value": "US$0.46",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
+              },
+              {
+                "label": "RF adjusted EPS",
+                "value": "US$0.20",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "RF Industries quarterly operating profit",
+                "units": "US$ million",
+                "as_of": "2026-10-31",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
+                "points": [
+                  {
+                    "label": "Q4 FY2025",
+                    "value": 0.903
+                  },
+                  {
+                    "label": "Q4 FY2026",
+                    "value": 1.711
+                  }
+                ],
+                "note": "Operating profit excludes the tax benefit. The two quarters ended on October 31, one year apart."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "A larger share of US survey respondents looked for work in November. The average minimum salary they would accept reached a record US$90,016. In Australia, minutes showed unanimous backing for holding rates at 4.85%.",
+          "coverage": "The New York Fed scheduled publication of its November survey for 11:00 New York time on December 21, midnight in Singapore on December 22. The RBA released the minutes at 08:30 SGT. US wage figures are nominal annual amounts. Month-end dates identify the survey period.",
+          "happened": [
+            "In the New York Fed’s November survey, 27.1% of respondents had looked for work in the preceding four weeks, up from 24.9% in July. The average perceived chance of a job offer in the next four months rose from 18.0% to 18.7%.",
+            "The average minimum acceptable wage rose from US$88,387 in July. Satisfaction with benefits and promotion prospects fell to the lowest levels recorded by the survey.",
+            "The Reserve Bank of Australia’s December 8 minutes noted that unemployment had risen faster than expected. Members wanted restrictive policy to continue for a time while keeping open the option to move rates in either direction."
+          ],
+          "key_points": [
+            "The US$90,016 figure measures the lowest pay respondents would accept for a new job. It is a survey average, separate from wages employers paid or offered.",
+            "Australia’s 4.85% decision was made on December 8. Tuesday’s publication explains the vote and the competing employment and inflation risks."
+          ],
+          "watch": [
+            "Compare the job-search figures with US consumer confidence due at 23:00 SGT on December 22. The next US personal income and spending release is scheduled for 21:30 SGT on December 23."
+          ],
+          "sources": [
+            {
+              "title": "New York Fed · November SCE Labor Market Survey",
+              "url": "https://www.newyorkfed.org/microeconomics/sce/labor"
+            },
+            {
+              "title": "New York Fed · Survey data through November 2026",
+              "url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-labor-chart-data-public.xlsx"
+            },
+            {
+              "title": "New York Fed · December economic release calendar",
+              "url": "https://www.newyorkfed.org/research/calendars/i-dec26"
+            },
+            {
+              "title": "Reserve Bank of Australia · December 8 meeting minutes",
+              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+            },
+            {
+              "title": "Reserve Bank of Australia · December 22 publication time",
+              "url": "https://www.rba.gov.au/schedules-events/calendar/"
+            },
+            {
+              "title": "US Bureau of Economic Analysis · December release schedule",
+              "url": "https://www.bea.gov/news/schedule"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "US job seekers",
+                "value": "27.1%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.newyorkfed.org/microeconomics/sce/labor"
+              },
+              {
+                "label": "Minimum acceptable pay",
+                "value": "US$90,016",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.newyorkfed.org/microeconomics/sce/labor"
+              },
+              {
+                "label": "Australian cash rate",
+                "value": "4.85%",
+                "as_of": "2026-12-08",
+                "source_url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Average minimum annual pay respondents would accept",
+                "units": "US$",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-labor-chart-data-public.xlsx",
+                "points": [
+                  {
+                    "label": "Nov 2025",
+                    "value": 80434
+                  },
+                  {
+                    "label": "Mar 2026",
+                    "value": 84762
+                  },
+                  {
+                    "label": "Jul 2026",
+                    "value": 88387
+                  },
+                  {
+                    "label": "Nov 2026",
+                    "value": 90016
+                  }
+                ],
+                "note": "Four-monthly New York Fed survey. Each label is the survey month, with amounts rounded to the nearest dollar."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "date": "2026-12-21",
-      "cutoff": "2026-12-21T16:07:24.929+08:00",
+      "cutoff": "2026-12-21T23:59:59.999999+08:00",
       "reports": {
         "news": {
           "summary": "South Korea posted record exports for the first 20 days of December, with chips accounting for nearly half. Seoul’s KOSPI gained 2.72% and Japan’s Nikkei 225 rose 1.58%.",
-          "coverage": "December 21 through 16:07 SGT. Nikkei and Naver provide local closes. The STI reading is the last index value in the five-minute interval ending 15:50 SGT. The Hub’s hourly feed stopped on December 3, so market figures were checked directly.",
+          "coverage": "Full Singapore day, December 21. Singapore and Hong Kong closing levels replace the afternoon indications. Earlier STI chart readings use five-minute intervals. The Hub’s hourly feed ended on December 3.",
           "happened": [
             "The KOSPI closed at 5,290.34, up 139.86 points from Friday. The Nikkei added 956.41 points to finish at 61,438.76.",
             "South Korea’s financial watchdog confirmed the stock market stabilisation fund was operating. Reuters reported that financial firms were discussing adding capital. The regulator gave no figure for the potential increase.",
-            "In Singapore, the Straits Times Index reached 4,768.43 at 15:50 SGT, up 1.34% from Friday’s 4,705.43 close."
+            "Singapore’s Straits Times Index closed at 4,774.39, up 1.47% from Friday. Hong Kong’s Hang Seng rose 0.95% to 22,214.80."
           ],
           "key_points": [
-            "The Seoul and Tokyo gains are closing moves. Singapore was still trading at the briefing cutoff.",
+            "The STI added another 5.96 points between the 15:50 SGT reading of 4,768.43 and the close. Both Singapore and Hong Kong finished the day higher.",
             "The regulator gave no trade amounts or dates. That leaves the fund’s contribution to the rally unknown."
           ],
           "watch": [
-            "Compare Singapore’s final close with the afternoon reading. For Korea, watch for a published size and breakdown of the fund’s purchases."
+            "Check whether the next session extends the gains in Singapore and Seoul. For Korea, watch for disclosure of how much the fund has invested."
           ],
           "sources": [
             {
@@ -40,6 +479,14 @@
             {
               "title": "Yahoo Finance · STI five-minute observations · Dec 21",
               "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797782400&period2=1797840000&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Straits Times Index closes · Dec 18 and 21",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797523200&period2=1797868800&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Hang Seng closes · Dec 18 and 21",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797523200&period2=1797868800&interval=1d"
             }
           ],
           "dashboard": {
@@ -57,10 +504,10 @@
                 "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
               },
               {
-                "label": "STI · 15:50 SGT",
-                "value": "4,768.43",
-                "as_of": "2026-12-21T15:50:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797782400&period2=1797840000&interval=5m"
+                "label": "STI · close",
+                "value": "4,774.39",
+                "as_of": "2026-12-21",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797523200&period2=1797868800&interval=1d"
               }
             ],
             "charts": [
@@ -87,21 +534,21 @@
                     "value": 4768.43
                   }
                 ],
-                "note": "Selected five-minute intervals labelled by end time in Singapore. Friday’s close was 4,705.43."
+                "note": "Five-minute intervals labelled by end time, through 15:50 SGT. The index later closed at 4,774.39."
               }
             ]
           }
         },
         "bonds": {
           "summary": "China kept its one-year loan prime rate at 3.00% and the rate for loans over five years at 3.50%. The central bank will also tender RMB60 billion of bills in Hong Kong on December 23.",
-          "coverage": "China’s fixings were posted at 09:00 SGT and the HKMA notice at 14:45. FX uses the five-minute intervals ending at 16:00. The Japanese figure is a target. US cash yields and credit spreads predate Monday’s session.",
+          "coverage": "China’s lending rates were posted at 09:00 SGT and the HKMA notice at 14:45. FX uses intervals ending at 16:00. FRED posted December 18 investment-grade spreads at 23:06 SGT and high-yield spreads at 23:10 on December 21. The US bill auctions close after midnight Singapore time.",
           "happened": [
             "Both lending benchmarks matched November’s fixings. The offshore tender offers RMB40 billion for six months and RMB20 billion for one year. Settlement is scheduled for December 28.",
             "The Bank of Japan’s target of around 1.50% for the overnight call rate took effect today following Friday’s decision. At 16:00 SGT the US dollar bought ¥161.737 and S$1.3026."
           ],
           "key_points": [
             "The loan prime rates guide bank lending. The central bank bill coupons will be set through bidding, so the 3.00% and 3.50% rates do not price the bills.",
-            "The US ten-year Treasury last yielded 4.98% on December 18. The latest US high-yield spread was 371 basis points on December 17, versus 99 for investment grade. The gap was 272 basis points."
+            "US high-yield spreads narrowed six basis points to 365 and investment-grade spreads narrowed two to 97 on December 18. The gap fell to 268 basis points from 272. The ten-year Treasury ended that day at 4.98%."
           ],
           "watch": [
             "Compare the six-month and one-year clearing rates on December 23. For Japan, check where overnight transactions settle relative to the new target.",
@@ -145,11 +592,11 @@
               "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
             },
             {
-              "title": "ICE BofA via FRED · US high-yield spread · Dec 17",
+              "title": "ICE BofA via FRED · US high-yield spread · Dec 18",
               "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
             },
             {
-              "title": "ICE BofA via FRED · US corporate spread · Dec 17",
+              "title": "ICE BofA via FRED · US corporate spread · Dec 18",
               "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
             },
             {
@@ -205,15 +652,17 @@
         },
         "earnings": {
           "summary": "GMO Internet cut its 2026 net profit forecast by 40.7% to ¥3.5 billion and now expects no final dividend. The company kept its sales and operating profit forecasts unchanged.",
-          "coverage": "Tokyo disclosures through 16:07 SGT. The two GMO releases are forecasts for the year ending December 31. Oomitsu reported actual first-half results. Mizuho is included once for context. The SGX announcements request was blocked, limiting Singapore coverage.",
+          "coverage": "GMO forecasts cover the year ending December 31. Oomitsu and Kiddieland reported half-year results. HKEX posted Kiddieland at 19:11 SGT and the SEC accepted the Ennis filing at 22:31 SGT. Mizuho’s earlier filing is context. The SGX announcement request was blocked.",
           "happened": [
             "GMO Internet expects to book an extraordinary loss in the fourth quarter for customer compensation following unauthorised access to its services. It lowered expected annual dividends from ¥21.51 to ¥16.97 per share.",
             "GMO Commerce, a separate listed company, raised forecast net profit from ¥447 million to ¥458 million and its expected final dividend from ¥53.01 to ¥54.27 per share.",
-            "Food distributor Oomitsu reported an attributable loss of ¥183 million for the six months to November 30, against a ¥92 million profit a year earlier. Sales grew 8.7% to ¥41.19 billion."
+            "Food distributor Oomitsu reported an attributable loss of ¥183 million for the six months to November 30, against a ¥92 million profit a year earlier. Sales grew 8.7% to ¥41.19 billion.",
+            "Kiddieland reported HK$168.57 million in sales for the six months to October 31, up 31%. Profit attributable to shareholders rose from HK$3.85 million to HK$14.29 million."
           ],
           "key_points": [
             "GMO Internet kept its operating profit forecast at ¥9.46 billion. The net profit forecast fell by ¥2.4 billion. The amount of the compensation charge is still being calculated.",
-            "Mizuho’s Monday release repeated US GAAP results filed with the SEC on December 18. Net income attributable to shareholders was ¥315.37 billion for April–September, down 61.3% from a year earlier."
+            "Mizuho’s Monday release repeated US GAAP results filed with the SEC on December 18. Net income attributable to shareholders was ¥315.37 billion for April–September, down 61.3% from a year earlier.",
+            "Ennis reported US$100 million in quarterly sales, down 0.2%. Its gross margin fell from 31.9% to 30.4%, and diluted earnings slipped from US$0.42 to US$0.39 per share."
           ],
           "watch": [
             "Look for GMO Internet’s final compensation charge. Oomitsu needs about ¥224 million in second-half operating profit to reach its ¥150 million annual target after a ¥74 million first-half operating loss."
@@ -242,6 +691,18 @@
             {
               "title": "Tokyo Stock Exchange · TDnet filing times · Dec 21",
               "url": "https://www.release.tdnet.info/inbs/I_list_001_20261221.html"
+            },
+            {
+              "title": "Kiddieland via HKEX · Interim results · Dec 21",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122101040.pdf"
+            },
+            {
+              "title": "Ennis via SEC · Quarter ended Nov 30 · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm"
+            },
+            {
+              "title": "SEC · Ennis filing acceptance · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.html"
             }
           ],
           "dashboard": {
@@ -288,11 +749,12 @@
         },
         "economy": {
           "summary": "South Korea exported a record US$78.86 billion in the first 20 days of December, up 83.5% year on year. Semiconductors accounted for 49.8% of exports.",
-          "coverage": "Korea Customs released provisional figures at 08:00 SGT on December 21 for December 1–20. Hong Kong released its provisional annual estimate at 15:00 SGT. It describes 2025 activity.",
+          "coverage": "Korea Customs released provisional figures at 08:00 SGT on December 21 for December 1–20. Hong Kong released its provisional annual estimate at 15:00 SGT. It describes 2025 activity. The ECB issued its policy update at 19:00 SGT on December 21.",
           "happened": [
             "Korea Customs reported imports of US$50.10 billion, up 27.8%. The trade surplus rose to US$28.76 billion from US$3.77 billion in the same period last year.",
             "Chip shipments rose 237.3% to about US$39.3 billion. Passenger car exports grew 7.6%.",
-            "Hong Kong separately estimated that manufacturing and related industrial activities added HK$129.6 billion in 2025, up 8.8% and equivalent to about 4.0% of GDP."
+            "Hong Kong separately estimated that manufacturing and related industrial activities added HK$129.6 billion in 2025, up 8.8% and equivalent to about 4.0% of GDP.",
+            "In a strategy update on Monday, the European Central Bank backed building bank capital buffers early and gradually so regulators can release them in a downturn."
           ],
           "key_points": [
             "Korea had 15.5 working days in the period, down from 16.5. Exports per working day rose 95.4%. The chip share increased 22.7 percentage points, leaving the rise concentrated in one industry.",
@@ -313,6 +775,10 @@
             {
               "title": "Hong Kong government · Industrial value added in 2025 · Dec 21",
               "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100282.htm"
+            },
+            {
+              "title": "ECB · Updated banking sector policy strategy · Dec 21",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
             }
           ],
           "dashboard": {
@@ -357,382 +823,6 @@
                   }
                 ],
                 "note": "Day 1 through day 20 of each month. Customs values are in current US dollars and working days vary."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "cutoff": "2026-12-20T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "Yemen’s Houthis threatened Saudi Red Sea ports. A maritime advisory later reported no confirmed attacks or disruptions in the southern Red Sea and Bab el Mandeb during its review period. Saudi equities gained 1.29%.",
-          "coverage": "Full Singapore day, December 20. CNA published the Reuters story at 03:43 SGT and updated it at 07:21. The maritime review ended three hours before the day closed. Coinbase comparisons use completed hours after maintenance. The Hub’s hourly feed ended on December 3.",
-          "happened": [
-            "Reuters reported the threat on Sunday morning in Singapore. The Saudi-led coalition said it had acted against three vessels at the Yemeni port on Saturday, alleging they lacked permits and bypassed inspections.",
-            "The Saudi All Share Index closed at 9,957.83, up 126.80 points. The Saudi Press Agency counted 248 shares advancing and 20 declining.",
-            "Bitcoin finished the last hour of Sunday in Singapore at US$46,346.72 on Coinbase, down 1.33% from 10:00 SGT. Ether ended at US$1,532.72, down 1.88% over the same interval."
-          ],
-          "key_points": [
-            "The Joint Maritime Information Center’s 72-hour assessment ran through 21:00 SGT. It covered the southern Red Sea and Bab el Mandeb separately from the Gulf of Aden.",
-            "The threat alone does not establish an interruption to Saudi oil exports. Port notices and actual loadings are the more direct tests."
-          ],
-          "watch": [
-            "Check Saudi port notices and carrier advisories for diversions or delayed loadings. Compare any confirmed disruption with crude prices when futures reopen."
-          ],
-          "sources": [
-            {
-              "title": "Reuters via CNA · Ras Isa and the threat to Saudi ports · Dec 20",
-              "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426"
-            },
-            {
-              "title": "Joint Maritime Information Center · Update 124, section 2F · Dec 20",
-              "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_124_final_20-dec-2026.pdf?rev=0321fe754fb542b4aebfd400f0023743"
-            },
-            {
-              "title": "Saudi Press Agency · Market close and breadth · Dec 20",
-              "url": "https://www.spa.gov.sa/N2760949"
-            },
-            {
-              "title": "Coinbase Exchange · BTC/USD hourly trades · Dec 20 SGT",
-              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-19T16:00:00Z&end=2026-12-20T16:00:00Z"
-            },
-            {
-              "title": "Coinbase Exchange · ETH/USD hourly trades · Dec 20 SGT",
-              "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2026-12-19T16:00:00Z&end=2026-12-20T16:00:00Z"
-            },
-            {
-              "title": "Coinbase · Maintenance updates · Dec 19 Pacific time",
-              "url": "https://status.coinbase.com/incidents/djgtrkkpk9mt"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Saudi All Share",
-                "value": "9,957.83",
-                "as_of": "2026-12-20",
-                "source_url": "https://www.spa.gov.sa/N2760949"
-              },
-              {
-                "label": "Bitcoin · day end",
-                "value": "US$46,346.72",
-                "as_of": "2026-12-20",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-19T16:00:00Z&end=2026-12-20T16:00:00Z"
-              },
-              {
-                "label": "Ether · day end",
-                "value": "US$1,532.72",
-                "as_of": "2026-12-20",
-                "source_url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=3600&start=2026-12-19T16:00:00Z&end=2026-12-20T16:00:00Z"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Bitcoin on Sunday",
-                "units": "US$",
-                "as_of": "2026-12-20",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-19T16:00:00Z&end=2026-12-20T16:00:00Z",
-                "points": [
-                  {
-                    "label": "10:00",
-                    "value": 46973.22
-                  },
-                  {
-                    "label": "12:00",
-                    "value": 46470.08
-                  },
-                  {
-                    "label": "16:00",
-                    "value": 46517.9
-                  },
-                  {
-                    "label": "18:00",
-                    "value": 46444.02
-                  },
-                  {
-                    "label": "20:00",
-                    "value": 46466.6
-                  },
-                  {
-                    "label": "22:00",
-                    "value": 47048.26
-                  },
-                  {
-                    "label": "24:00",
-                    "value": 46346.72
-                  }
-                ],
-                "note": "Selected Coinbase hourly closes in Singapore time. The final point ends the December 20 trading day in Singapore."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "China pledged financing for AI development in partner countries. The announcement gave no loan terms. Two upcoming US Treasury bill auctions total US$177 billion.",
-          "coverage": "No new US cash yields or credit spreads were verified on Sunday. The Treasury announced the bill offerings on December 17. Results are pending. The US bid deadline is December 21 at 11:30 New York time. Hope Life filed its completion notice with HKEX at 18:08 SGT on December 20.",
-          "happened": [
-            "In a report updated at 09:50 SGT, Xinhua said China would support members of the World Artificial Intelligence Cooperation Organization with financing, data and help training AI models. Foreign Minister Wang Yi outlined the plans in Shanghai on Saturday.",
-            "The last US Treasury curve available on Sunday showed a two-year yield of 4.81% and a ten-year yield of 4.98% on December 18. The gap was 17 basis points.",
-            "Hope Life International disclosed on Sunday that it had settled HK$29.37 million in debt on December 18. It issued 326.3 million shares to the creditor at HK$0.09 each."
-          ],
-          "key_points": [
-            "The AI announcement gave no amount, rate, lender or bond terms. There is no announced issuance size to add to the borrowing calendar.",
-            "The latest US high-yield and investment-grade spreads were 371 and 99 basis points respectively. Both observations are for December 17.",
-            "The new shares represented 14.88% of the enlarged share count. The conversion extinguished the loan without raising cash."
-          ],
-          "watch": [
-            "Look for named borrowers and loan conditions in follow-up announcements.",
-            "On Monday, December 21, the Bank of Japan’s new overnight rate target of around 1.50% takes effect. Watch the first overnight readings.",
-            "Competitive bids for US$95 billion of 13-week bills and US$82 billion of 26-week bills close at 00:30 SGT on Tuesday, December 22. Compare the two auction rates once published."
-          ],
-          "sources": [
-            {
-              "title": "Xinhua via China’s State Council · AI financing pledge · Dec 20",
-              "url": "https://english.www.gov.cn/news/202612/20/content_WS6b27347ec6d00ca5f9a0f0e2.html"
-            },
-            {
-              "title": "US Treasury · Daily par yields · Dec 18",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "ICE BofA via FRED · US high-yield spread · Dec 17",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US corporate spread · Dec 17",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            },
-            {
-              "title": "Bank of Japan · Policy decision · Dec 18",
-              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-            },
-            {
-              "title": "US Treasury · 13-week bill announcement · Dec 17",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_2.pdf"
-            },
-            {
-              "title": "US Treasury · 26-week bill announcement · Dec 17",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_3.pdf"
-            },
-            {
-              "title": "Hope Life International via HKEX · Debt conversion completed Dec 18 · Filed Dec 20",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1220/2026122000003.pdf"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US 10-year · Dec 18",
-                "value": "4.98%",
-                "as_of": "2026-12-18",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "US high yield · Dec 17",
-                "value": "371 bp",
-                "as_of": "2026-12-17",
-                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-              },
-              {
-                "label": "US investment grade · Dec 17",
-                "value": "99 bp",
-                "as_of": "2026-12-17",
-                "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US Treasury yields at the last close",
-                "units": "%",
-                "as_of": "2026-12-18",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2 years",
-                    "value": 4.81
-                  },
-                  {
-                    "label": "5 years",
-                    "value": 4.82
-                  },
-                  {
-                    "label": "10 years",
-                    "value": 4.98
-                  },
-                  {
-                    "label": "30 years",
-                    "value": 5.37
-                  }
-                ],
-                "note": "US Treasury par yields for Friday, December 18. No Sunday observation was available."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "China Isotope & Radiation disclosed an agreement that would cut its stake in CNGT to 74.52%. Separately, Coinbase restored services after maintenance without estimating the financial impact.",
-          "coverage": "No fresh quarterly earnings release was verified in the Sunday checks. HKEX posted the CNGT agreement at 19:27 SGT. Its profit figures and Coinbase’s September quarter are historical context. SEC searches found no December 19–20 Forms 8-K or 6-K. SGX announcements were unavailable.",
-          "happened": [
-            "Three investors agreed on December 18 to subscribe for nearly RMB600 million in new CNGT shares. The company disclosed the agreement on Sunday. The investors would own 20% after completion.",
-            "At 03:37 SGT on Sunday, Coinbase said delayed transactions would continue processing. It marked maintenance complete at 03:43 SGT.",
-            "For scale, Coinbase reported US$590.2 million in transaction revenue and US$570.2 million from subscriptions and services in the quarter ended September 30."
-          ],
-          "key_points": [
-            "China Isotope & Radiation would retain control, with its share falling from 93.15% to 74.52%. The filing showed standalone after-tax profit at CNGT of RMB49.23 million in 2025 and RMB11.94 million in the first quarter of 2026.",
-            "Transaction revenue accounted for 50.9% of the company’s US$1.16 billion in quarterly net revenue. That share explains why trading activity matters to earnings.",
-            "Delayed processing alone does not establish lost trading volume or fees. The status notice contained no new earnings guidance."
-          ],
-          "watch": [
-            "Check for confirmation that the subscriptions close and for the date the ownership change begins to affect earnings attributable to the parent.",
-            "Check for a follow-up on delayed transactions. In the next financial disclosure, compare transaction volume and fee revenue with the September quarter."
-          ],
-          "sources": [
-            {
-              "title": "China Isotope & Radiation via HKEX · CNGT capital increase · Dec 20",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1220/2026122000041.pdf"
-            },
-            {
-              "title": "Coinbase · Scheduled maintenance log · Dec 19 Pacific time",
-              "url": "https://status.coinbase.com/incidents/djgtrkkpk9mt"
-            },
-            {
-              "title": "Coinbase via SEC · Form 10-Q, Note 5 · Quarter ended Sep 30",
-              "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
-            },
-            {
-              "title": "SEC EDGAR · Forms 8-K and 6-K · Dec 19–20",
-              "url": "https://efts.sec.gov/LATEST/search-index?dateRange=custom&startdt=2026-12-19&enddt=2026-12-20&forms=8-K%2C6-K"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "CNGT stake if completed",
-                "value": "74.52%",
-                "as_of": "2026-12-20",
-                "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1220/2026122000041.pdf"
-              },
-              {
-                "label": "Coinbase restored",
-                "value": "03:37 SGT",
-                "as_of": "2026-12-20T03:37:00+08:00",
-                "source_url": "https://status.coinbase.com/incidents/djgtrkkpk9mt"
-              },
-              {
-                "label": "Q3 net revenue",
-                "value": "US$1.16 billion",
-                "as_of": "2026-09-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Parent’s stake in CNGT",
-                "units": "%",
-                "as_of": "2026-12-20",
-                "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1220/2026122000041.pdf",
-                "points": [
-                  {
-                    "label": "Before",
-                    "value": 93.1533
-                  },
-                  {
-                    "label": "If completed",
-                    "value": 74.5227
-                  }
-                ],
-                "note": "The agreement was signed December 18. The new ownership split depends on completion."
-              },
-              {
-                "title": "Coinbase net revenue by source",
-                "units": "US$ million",
-                "as_of": "2026-09-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
-                "points": [
-                  {
-                    "label": "Transactions",
-                    "value": 590.224
-                  },
-                  {
-                    "label": "Subscriptions and services",
-                    "value": 570.238
-                  }
-                ],
-                "note": "Historical figures for the quarter ended September 30, 2026. Coinbase has not quantified any effect of Sunday’s maintenance."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "Singapore’s savings rate is at the centre of a US trade dispute. In Sunday’s CNA commentary, economist Danny Quah argued that high savings alone do not establish unfair support for exporters.",
-          "coverage": "CNA published the commentary at 06:00 SGT on December 20. The tariff terms and dates come from the December 3 US notice. No new tariff decision was verified in the Sunday window.",
-          "happened": [
-            "Quah distinguished a current account surplus, which reflects saving in excess of investment, from evidence of market manipulation or subsidies.",
-            "In a December 3 notice, the US Trade Representative sought comment on tariffs of up to 20% on Singapore goods, net of existing Section 301 tariffs and with exemptions for some products."
-          ],
-          "key_points": [
-            "The notice also discusses a possible 10% rate if Singapore makes qualifying commitments in negotiations. Neither rate is a new duty taking effect this morning.",
-            "The US notice cites average personal consumption of 30.0% of GDP in Singapore and 67.9% in the US for 2021–2025. The difference is descriptive. Whether it shows an unfair trade practice is disputed."
-          ],
-          "watch": [
-            "Check individual product exemptions before estimating costs for exporters. Written comments and requests to speak are due January 5, 2027. Hearings are scheduled to begin January 25.",
-            "The next US releases to watch are the third estimate of third-quarter GDP and November personal income and outlays. Both are scheduled for December 23 at 21:30 SGT."
-          ],
-          "sources": [
-            {
-              "title": "Danny Quah in CNA · Singapore savings and US trade policy · Dec 20",
-              "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296"
-            },
-            {
-              "title": "US Trade Representative · Section 301 notice · Dec 3",
-              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24546.pdf"
-            },
-            {
-              "title": "US Bureau of Economic Analysis · December 2026 release schedule",
-              "url": "https://www.bea.gov/news/schedule"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Proposed ceiling",
-                "value": "20%",
-                "as_of": "2026-12-03",
-                "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24546.pdf"
-              },
-              {
-                "label": "Comments due",
-                "value": "5 Jan 2027",
-                "as_of": "2026-12-03",
-                "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24546.pdf"
-              },
-              {
-                "label": "Hearings begin",
-                "value": "25 Jan 2027",
-                "as_of": "2026-12-03",
-                "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24546.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Personal consumption as a share of GDP",
-                "units": "%",
-                "as_of": "2026-12-03",
-                "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24546.pdf",
-                "points": [
-                  {
-                    "label": "Singapore",
-                    "value": 30.0
-                  },
-                  {
-                    "label": "United States",
-                    "value": 67.9
-                  }
-                ],
-                "note": "Averages for 2021–2025 cited in the December 3 US trade notice. These are historical consumption shares."
               }
             ]
           }
