@@ -2,23 +2,458 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-22",
-      "cutoff": "2026-12-22T10:44:01.348+08:00",
+      "date": "2026-12-23",
+      "cutoff": "2026-12-23T15:49:19.012+08:00",
       "reports": {
         "news": {
-          "summary": "The US House passed a bill tightening chip export controls by 331–0 after the New York close. By 10:20 SGT, South Korea’s KOSPI had given back part of Monday’s gain while Tokyo and Singapore were slightly higher.",
-          "coverage": "Tuesday through 10:44 SGT. US figures are December 21 regular-session closes. Asian levels use completed five-minute intervals ending 10:20 SGT. The Hub’s hourly feed still ended on December 3, so the report uses direct records and Reuters.",
+          "summary": "S&P cut NVIDIA’s credit rating during a broad sell-off in chip stocks. NVIDIA fell 4.60% and the Philadelphia Semiconductor Index lost 4.57%. The S&P 500 ended a four-session winning streak.",
+          "coverage": "Through 15:49 SGT on December 23. US closes are for December 22 in New York. Tokyo and Seoul are final, Singapore is intraday. The Hub’s hourly feed ended on December 3. Prices come from dated market observations.",
+          "happened": [
+            "NVIDIA finished at US$134.93, down from US$141.44. The chip index closed at 9,662.63. S&P lowered NVIDIA’s long-term rating to AA− at 01:02 SGT, citing weaknesses in controls and oversight.",
+            "At 05:00 SGT, the S&P 500 closed down 0.42% at 7,318.07. The Nasdaq Composite fell 1.08% to 24,745.98 and the Dow slipped 0.04% to 49,781.23.",
+            "Tokyo’s Nikkei 225 fell 1.34% to 60,196.63. Seoul’s KOSPI recovered 0.97% to 5,223.44 after losing 2.21% on Tuesday. Singapore’s STI stood at 4,801.09 at 15:40 SGT."
+          ],
+          "key_points": [
+            "NVIDIA was already trading at US$135.75 at 23:05 SGT on Tuesday, nearly two hours before the downgrade. Most of the day’s decline had already occurred by then.",
+            "The chip index lost over four times as much in percentage terms as the Nasdaq. Seoul’s rebound still left it below Monday’s 5,290.34 close."
+          ],
+          "watch": [
+            "Compare chip shares with the broader Nasdaq at the next US open. Check NVIDIA’s disclosures for specific steps to address the control weaknesses.",
+            "Compare the STI’s closing level with the 15:40 reading to see how much of the afternoon gain held."
+          ],
+          "sources": [
+            {
+              "title": "S&P Global Ratings · NVIDIA rating decision · Dec 22 US time",
+              "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+            },
+            {
+              "title": "Yahoo Finance · NVIDIA intraday and close · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · NVIDIA previous close · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797264000&period2=1797976800&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Philadelphia Semiconductor Index · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · S&P 500 close · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · S&P 500 closing history · Dec 15–21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797264000&period2=1797976800&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Nasdaq Composite · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Dow Jones Industrial Average · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Dow previous close · Dec 21",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797264000&period2=1797976800&interval=1d"
+            },
+            {
+              "title": "Nikkei · Nikkei 225 closes · Dec 22–23",
+              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
+            },
+            {
+              "title": "Naver Finance · KOSPI closes · Dec 21–23",
+              "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
+            },
+            {
+              "title": "Yahoo Finance · Straits Times Index · Dec 23",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797926400&period2=1798011900&interval=5m"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "NVIDIA · close",
+                "value": "US$134.93",
+                "as_of": "2026-12-23T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797949500&period2=1797974100&interval=5m"
+              },
+              {
+                "label": "US chip index",
+                "value": "−4.57%",
+                "as_of": "2026-12-23T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1797949500&period2=1797974100&interval=5m"
+              },
+              {
+                "label": "STI · 15:40 SGT",
+                "value": "4,801.09",
+                "as_of": "2026-12-23T15:40:00+08:00",
+                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797926400&period2=1798011900&interval=5m"
+              }
+            ],
+            "charts": [
+              {
+                "title": "NVIDIA around the rating decision",
+                "units": "US$ per share",
+                "as_of": "2026-12-23T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797949500&period2=1797974100&interval=5m",
+                "points": [
+                  {
+                    "label": "23:05",
+                    "value": 135.75
+                  },
+                  {
+                    "label": "00:05",
+                    "value": 135.5
+                  },
+                  {
+                    "label": "01:05",
+                    "value": 134.3
+                  },
+                  {
+                    "label": "03:05",
+                    "value": 135.45
+                  },
+                  {
+                    "label": "05:00",
+                    "value": 134.93
+                  }
+                ],
+                "note": "Singapore time, December 22–23. Selected five-minute intervals and the official session close. S&P published at 01:02 SGT."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "S&P cut NVIDIA’s long-term issuer rating from AA to AA− with a negative outlook. The US Treasury sold US$13 billion of 20-year bonds at a high yield of 5.440%. The ten-year yield held at 5.02%.",
+          "coverage": "New York, December 22. Bill and bond bidding closed at 00:30 and 02:00 SGT on December 23. Treasury curve quotes are from about 04:30 SGT. Bill discount rates and bond yields use different conventions. No December 22 US credit index reading was verified by cutoff.",
+          "happened": [
+            "S&P cited disclosed weaknesses in internal controls, gaps in executive oversight and ongoing investigations. It kept the short-term issuer and commercial paper ratings at A-1+.",
+            "The two-year Treasury yield slipped one basis point to 4.85%. Five-, ten- and 30-year yields held at 4.86%, 5.02% and 5.41%. The ten-year premium over the two-year widened from 16 to 17 basis points.",
+            "Bids for the reopened 20-year bond covered 2.80 times the amount sold. Its coupon is 5.375%. Six-week and 52-week bills sold at high discount rates of 4.220% and 4.515%, respectively.",
+            "The Bank of Japan confirmed a 1.477% overnight call rate for December 22, unchanged from the previous day. At 15:40 SGT on Wednesday, one US dollar bought S$1.30158 and ¥161.718."
+          ],
+          "key_points": [
+            "S&P said NVIDIA’s business and financial fundamentals remained strong. Potential export-control violations are under investigation. The rating decision does not establish that a breach occurred.",
+            "The last verified US high-yield and investment-grade spreads were 357 and 96 basis points for December 21. Both predate the rating action and cannot show its impact."
+          ],
+          "watch": [
+            "Look for changes in NVIDIA bond spreads relative to comparable issuers once December 22 credit quotes are available. Compare the next 20-year market yield with the 5.440% auction yield."
+          ],
+          "sources": [
+            {
+              "title": "S&P Global Ratings · NVIDIA rating decision · Dec 22 US time",
+              "url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+            },
+            {
+              "title": "US Treasury · Par yields · Dec 21–22",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "US Treasury · Curve observation time",
+              "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology"
+            },
+            {
+              "title": "US Treasury · Reopened bond auction · Dec 22",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261222_3.pdf"
+            },
+            {
+              "title": "TreasuryDirect · 912810UZ9 bid deadline · Dec 22",
+              "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Bond"
+            },
+            {
+              "title": "US Treasury · Six-week bill result · Dec 22",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261222_1.pdf"
+            },
+            {
+              "title": "US Treasury · 52-week bill result · Dec 22",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261222_2.pdf"
+            },
+            {
+              "title": "US Treasury · Six-week bill deadline · Dec 17",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_1.pdf"
+            },
+            {
+              "title": "US Treasury · 52-week bill deadline · Dec 17",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_4.pdf"
+            },
+            {
+              "title": "Bank of Japan · Final rate release · Dec 23",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/index.htm"
+            },
+            {
+              "title": "Bank of Japan · Overnight call rate · Dec 22",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/2026/md20261222.xlsx"
+            },
+            {
+              "title": "Bank of Japan · Overnight call rate · Dec 21",
+              "url": "https://www.boj.or.jp/en/statistics/market/short/mutan/d_release/md/2026/md20261221.xlsx"
+            },
+            {
+              "title": "Yahoo Finance · USD/SGD · Dec 23",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1797926400&period2=1798011900&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · USD/JPY · Dec 23",
+              "url": "https://query2.finance.yahoo.com/v8/finance/chart/JPY%3DX?period1=1797926400&period2=1798011900&interval=5m"
+            },
+            {
+              "title": "ICE BofA via FRED · US high yield · Dec 21",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US investment grade · Dec 21",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "NVIDIA · long term",
+                "value": "AA−",
+                "as_of": "2026-12-23T01:02:40+08:00",
+                "source_url": "https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945"
+              },
+              {
+                "label": "US 10-year",
+                "value": "5.02%",
+                "as_of": "2026-12-22",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "20-year auction",
+                "value": "5.440%",
+                "as_of": "2026-12-22",
+                "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261222_3.pdf"
+              }
+            ],
+            "charts": [
+              {
+                "title": "US Treasury par yield curve",
+                "units": "%",
+                "as_of": "2026-12-22",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "2Y",
+                    "value": 4.85
+                  },
+                  {
+                    "label": "5Y",
+                    "value": 4.86
+                  },
+                  {
+                    "label": "10Y",
+                    "value": 5.02
+                  },
+                  {
+                    "label": "20Y",
+                    "value": 5.44
+                  },
+                  {
+                    "label": "30Y",
+                    "value": 5.41
+                  }
+                ],
+                "note": "December 22 in New York. The 20-year par yield was three basis points above the 30-year yield."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "KB Home’s quarterly net orders fell 24%, more than twice the 10% drop in homes delivered. A small rise in selling prices was too little to offset lower volume and a narrower margin.",
+          "coverage": "US market closes were at 05:00 SGT on December 23. The SEC accepted Aflac’s filing at 05:10 SGT and KB Home’s at 05:15 SGT. KB Home’s comparisons are year on year. Access to SGX announcements was limited, so coverage focuses on verified US disclosures.",
+          "happened": [
+            "KB Home reported at 05:10 SGT. Revenue fell 9% to US$1.54 billion in the quarter ended November 30. It delivered 3,240 homes at an average price of US$469,900, up from US$465,600 a year earlier.",
+            "Net income fell to US$65.5 million from US$101.5 million. Diluted earnings fell to US$1.07 from US$1.55 per share. Housing gross margin narrowed to 14.1% from 17.0%.",
+            "Net orders fell to 1,827 homes. Cancellations rose from 18% to 25% of gross orders. The backlog of 2,985 homes was worth US$1.34 billion, down 5% by both number and value.",
+            "Aflac filed revised historical figures that separate Aflac Re from Corporate and other. The filing changes how past earnings are grouped and provides no new quarterly result."
+          ],
+          "key_points": [
+            "KB Home closed up 2.65% at US$38.70, ten minutes before the release.",
+            "Paychex closed at US$109.50, up 1.90% from US$107.46. This was its first US close after the results published on Tuesday evening in Singapore."
+          ],
+          "watch": [
+            "Track whether KB Home can reduce cancellations without further pressure on gross margin. Each community averaged 2.2 net orders per month, down from 3.0 a year ago.",
+            "Use Aflac’s revised segment history when comparing future reinsurance earnings with prior periods."
+          ],
+          "sources": [
+            {
+              "title": "KB Home via SEC · Fiscal Q4 earnings and release time · Dec 22",
+              "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+            },
+            {
+              "title": "SEC · KB Home filing time · Dec 22",
+              "url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.html"
+            },
+            {
+              "title": "Yahoo Finance · KB Home close · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/KBH?period1=1797949500&period2=1797974100&interval=5m"
+            },
+            {
+              "title": "Aflac via SEC · Revised segment history · Dec 22",
+              "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/afl-20261222.htm"
+            },
+            {
+              "title": "SEC · Aflac filing time · Dec 22",
+              "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.html"
+            },
+            {
+              "title": "Paychex · Fiscal Q2 earnings · Dec 22",
+              "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+            },
+            {
+              "title": "Yahoo Finance · Paychex close · Dec 22",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/PAYX?period1=1797949500&period2=1797974100&interval=5m"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "KB Home EPS",
+                "value": "US$1.07",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+              },
+              {
+                "label": "Net orders",
+                "value": "1,827",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+              },
+              {
+                "label": "Cancellation rate",
+                "value": "25%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "KB Home housing gross margin",
+                "units": "%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+                "points": [
+                  {
+                    "label": "Q4 FY25",
+                    "value": 17.0
+                  },
+                  {
+                    "label": "Q4 FY26",
+                    "value": 14.1
+                  }
+                ],
+                "note": "Reported margins include inventory charges. Both quarters ended November 30. The decline was 2.9 percentage points."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "Singapore’s core inflation rose to 1.9% in November from 1.5% in October. Headline inflation reached 2.3%, with services, food and private transport contributing to the acceleration.",
+          "coverage": "Singapore published the November figures on December 23. The official releases give a date only. Annual changes compare with November 2025. Monthly changes compare with October 2026. US calendar entries are scheduled releases.",
+          "happened": [
+            "Core prices increased 0.3% from October. The Ministry of Energy, Trade and Industry attributed most of the rise in annual core inflation to services and food.",
+            "The all-items index rose 0.6% over the month. Annual headline inflation picked up from 1.9% in October to 2.3% in November.",
+            "SingStat highlighted faster price increases for cars, airfares, healthcare services, holidays and food."
+          ],
+          "key_points": [
+            "Core and headline inflation each accelerated by 0.4 percentage points. The gap between them stayed at 0.4 points, even with faster private transport inflation.",
+            "The monthly rise in the all-items index was twice the increase in core prices. Both figures describe one month and are separate from the annual inflation rates."
+          ],
+          "watch": [
+            "Check US November personal income and spending, including PCE inflation, and the third estimate of third-quarter GDP at 21:30 SGT on December 23. Both were still pending at cutoff.",
+            "Singapore’s December CPI release is scheduled for January 25, 2027. Watch whether services and food keep pushing core inflation higher."
+          ],
+          "sources": [
+            {
+              "title": "Singapore Ministry of Energy, Trade and Industry · November consumer prices · Dec 23",
+              "url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/"
+            },
+            {
+              "title": "SingStat · Consumer Price Index · Dec 23",
+              "url": "https://www.singstat.gov.sg/news/singapore-consumer-price-index-nov2026"
+            },
+            {
+              "title": "Monetary Authority of Singapore · CPI release calendar",
+              "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar"
+            },
+            {
+              "title": "US Bureau of Economic Analysis · December 23 release schedule",
+              "url": "https://www.bea.gov/news/schedule"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Core · year on year",
+                "value": "1.9%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/"
+              },
+              {
+                "label": "All items · year on year",
+                "value": "2.3%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/"
+              },
+              {
+                "label": "All items · monthly",
+                "value": "+0.6%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Singapore annual inflation",
+                "units": "%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/",
+                "points": [
+                  {
+                    "label": "Oct core",
+                    "value": 1.5
+                  },
+                  {
+                    "label": "Nov core",
+                    "value": 1.9
+                  },
+                  {
+                    "label": "Oct CPI",
+                    "value": 1.9
+                  },
+                  {
+                    "label": "Nov CPI",
+                    "value": 2.3
+                  }
+                ],
+                "note": "Each pair compares October with November 2026. CPI covers all items."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "cutoff": "2026-12-22T23:59:59.999999+08:00",
+      "reports": {
+        "news": {
+          "summary": "The US House backed tighter chip export controls by 331–0 after Wall Street closed. South Korea’s KOSPI fell 2.21% on Tuesday, giving up more of Monday’s gains as the day progressed.",
+          "coverage": "Full Singapore day, December 22. US closes are for December 21 in New York. The Singapore reading is intraday. The Hub’s hourly feed ended on December 3, so this edition uses direct records and wire reports.",
           "happened": [
             "The vote came at 05:33 SGT. The bill would require licences for specified chip transfers involving countries of concern. Presidential action was still pending in the reporting verified by the cutoff.",
             "At 05:00 SGT, the S&P 500 closed up 0.66% at 7,349.16 and the Nasdaq Composite rose 0.52% to 25,017.28. Both gained for a fourth session. The Dow added 225.20 points to 49,799.83.",
-            "At 10:20 SGT, the KOSPI stood at 5,200.68, down 1.69%. The Nikkei 225 was up 0.13% at 61,520.89 and Singapore’s STI gained 0.29% to 4,788.04."
+            "The KOSPI fell from 5,200.68 at 10:20 SGT to close at 5,173.41. The Nikkei 225 reversed a small early gain to finish down 0.69% at 61,013.60. Singapore’s STI stood at 4,788.04 at 10:20 SGT."
           ],
           "key_points": [
             "The US close preceded the House vote by 33 minutes. Alphabet’s Class A shares gained 2.72% and Meta added 1.41%, while the Philadelphia Semiconductor Index slipped 0.67%.",
             "The S&P 500 gained 6.61% from its December 15 close. The chip index finished Monday below Friday’s close despite gains in the broader market."
           ],
           "watch": [
-            "Check the White House decision and implementation dates before estimating sales exposure. Compare chip shares with the broader Asian indices at the close."
+            "Check presidential action and the effective dates for export licences before estimating how much chip revenue is exposed."
           ],
           "sources": [
             {
@@ -76,6 +511,14 @@
             {
               "title": "Yahoo Finance · Straits Times Index · Dec 22",
               "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797840000&period2=1797907200&interval=5m"
+            },
+            {
+              "title": "Nikkei · December 21–22 closes",
+              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
+            },
+            {
+              "title": "Naver Finance · KOSPI close · Dec 22",
+              "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
             }
           ],
           "dashboard": {
@@ -87,16 +530,16 @@
                 "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797264000&period2=1797890400&interval=1d"
               },
               {
-                "label": "KOSPI · 10:20 SGT",
-                "value": "−1.69%",
-                "as_of": "2026-12-22T10:20:00+08:00",
-                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797840000&period2=1797907200&interval=5m"
+                "label": "KOSPI · close",
+                "value": "−2.21%",
+                "as_of": "2026-12-22",
+                "source_url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
               },
               {
-                "label": "STI · 10:20 SGT",
-                "value": "4,788.04",
-                "as_of": "2026-12-22T10:20:00+08:00",
-                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797840000&period2=1797907200&interval=5m"
+                "label": "Nikkei 225 · close",
+                "value": "61,013.60",
+                "as_of": "2026-12-22",
+                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
               }
             ],
             "charts": [
@@ -142,10 +585,10 @@
           ],
           "key_points": [
             "The final Japanese rate was 2.3 basis points below the target level. The US dollar bought ¥161.721 and S$1.3014 in the interval ending at 10:20 SGT.",
-            "The latest confirmed US high-yield spread was 365 basis points and investment grade was 97, both for December 18. Using them with Monday’s Treasury yields would mix trading dates."
+            "US credit spreads narrowed even as Treasury yields rose on December 21. High yield fell eight basis points to 357 and investment grade fell one to 96. FRED updated both series after 23:00 SGT on Tuesday."
           ],
           "watch": [
-            "Check whether the next US credit release shows a wider spread as government yields rose. Compare Japan’s next overnight fixing with the first day under the new target."
+            "Check whether credit spreads continue to narrow in the next US close. Compare Japan’s next final overnight reading with the first day under the new target."
           ],
           "sources": [
             {
@@ -197,11 +640,11 @@
               "url": "https://query2.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1797840000&period2=1797907200&interval=5m"
             },
             {
-              "title": "ICE BofA via FRED · US high yield · Dec 18",
+              "title": "ICE BofA via FRED · US high yield · Dec 18 and 21",
               "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
             },
             {
-              "title": "ICE BofA via FRED · US investment grade · Dec 18",
+              "title": "ICE BofA via FRED · US investment grade · Dec 18 and 21",
               "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
             }
           ],
@@ -256,22 +699,36 @@
           }
         },
         "earnings": {
-          "summary": "RF Industries reported record quarterly sales of US$24.9 million. A US$3.7 million non-cash tax benefit accounted for most of its US$5.24 million net profit.",
-          "coverage": "RF Industries’ fiscal year ended October 31. Ennis reported during Monday evening in Singapore. Its first US close after the release falls in Tuesday’s window. SGX announcements could not be retrieved, limiting local coverage.",
+          "summary": "Paychex raised its insurance and employment services forecast while cutting its management services outlook. RF Industries reported record quarterly sales, with most of its net profit coming from a tax benefit.",
+          "coverage": "Paychex’s quarter ended November 30. RF Industries’ fiscal year ended October 31. Ennis reported Monday evening in Singapore and its first subsequent close fell on Tuesday. SGX announcements were inaccessible.",
           "happened": [
-            "Quarterly sales grew 10% year on year. Operating profit rose 89% to US$1.71 million even as gross margin slipped from 36.8% to 33.1%.",
-            "Diluted earnings rose to US$0.46 from US$0.02 a year earlier. Adjusted earnings per share held at US$0.20. Full-year sales reached US$88.52 million.",
+            "Paychex reported at 21:30 SGT. Fiscal second-quarter revenue rose 4% to US$1.626 billion. Operating income edged up to US$573.8 million from US$571.9 million. Diluted earnings per share rose from US$1.10 to US$1.13, or US$1.30 on an adjusted basis.",
+            "RF Industries grew sales 10% to US$24.9 million. Operating income rose 89% to US$1.71 million as gross margin slipped to 33.1% from 36.8%.",
+            "A US$3.7 million tax benefit contributed to RF Industries’ US$5.24 million net profit. Diluted earnings rose to US$0.46 from US$0.02. Adjusted earnings held at US$0.20 per share.",
             "Ennis closed at US$18.47, unchanged after its quarterly results. The company had reported US$0.39 per diluted share, down from US$0.42 a year earlier."
           ],
           "key_points": [
+            "Paychex still expects fiscal 2027 revenue to grow 5–6%. It raised the growth range for PEO and Insurance Solutions to 8.5–9.5% from 7–8%, while cutting Management Solutions to 4–4.5% from 5–6%.",
             "RF Industries reversed an allowance against deferred tax assets. Its operating profit gives a clearer picture of recurring performance than the jump in reported net income.",
             "RF Industries shares closed at US$8.95, up 1.82%. That close came before the SEC accepted the results filing at 05:08 SGT."
           ],
           "watch": [
             "RF Industries’ backlog eased from US$17.1 million at October 31 to US$16.6 million on December 21. Watch how much converts to sales next quarter.",
-            "Paychex plans to report before the US open, with a call at 22:30 SGT on December 22. KB Home plans to report after the close, with a call at 06:00 SGT on December 23."
+            "Track whether growth in insurance and outsourced HR offsets slower growth in Management Solutions. KB Home is due to report after Tuesday’s US close, on Wednesday morning in Singapore."
           ],
           "sources": [
+            {
+              "title": "Paychex · Fiscal Q2 results and guidance · Dec 22",
+              "url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+            },
+            {
+              "title": "Paychex · Publication time · Dec 22",
+              "url": "https://investor.paychex.com/news-events/press-releases"
+            },
+            {
+              "title": "Paychex via SEC · Earnings exhibit · Dec 22",
+              "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm"
+            },
             {
               "title": "RF Industries via SEC · Fiscal 2026 results · Dec 21",
               "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
@@ -297,10 +754,6 @@
               "url": "https://query2.finance.yahoo.com/v8/finance/chart/EBF?period1=1797523200&period2=1797890400&interval=1d"
             },
             {
-              "title": "Paychex · December 22 call announcement · Dec 8",
-              "url": "https://investor.paychex.com/news-events/press-releases/detail/862/paychex-schedules-second-quarter-fiscal-2027-earnings"
-            },
-            {
               "title": "KB Home · December 22 results timetable · Dec 8",
               "url": "https://investor.kbhome.com/company-news/news-releases/press-release-details/2026/KB-HOME-TO-RELEASE-2026-FOURTH-QUARTER-AND-FULL-YEAR-EARNINGS-ON-DECEMBER-22-2026/default.aspx"
             }
@@ -308,20 +761,20 @@
           "dashboard": {
             "metrics": [
               {
+                "label": "Paychex revenue",
+                "value": "US$1.626 billion",
+                "as_of": "2026-11-30",
+                "source_url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+              },
+              {
+                "label": "Paychex diluted EPS",
+                "value": "US$1.13",
+                "as_of": "2026-11-30",
+                "source_url": "https://investor.paychex.com/news-events/press-releases/detail/865/paychex-reports-second-quarter-fiscal-2027-results"
+              },
+              {
                 "label": "RF quarterly sales",
                 "value": "US$24.90 million",
-                "as_of": "2026-10-31",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
-              },
-              {
-                "label": "RF diluted EPS",
-                "value": "US$0.46",
-                "as_of": "2026-10-31",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
-              },
-              {
-                "label": "RF adjusted EPS",
-                "value": "US$0.20",
                 "as_of": "2026-10-31",
                 "source_url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm"
               }
@@ -348,11 +801,12 @@
           }
         },
         "economy": {
-          "summary": "A larger share of US survey respondents looked for work in November. The average minimum salary they would accept reached a record US$90,016. In Australia, minutes showed unanimous backing for holding rates at 4.85%.",
-          "coverage": "The New York Fed scheduled publication of its November survey for 11:00 New York time on December 21, midnight in Singapore on December 22. The RBA released the minutes at 08:30 SGT. US wage figures are nominal annual amounts. Month-end dates identify the survey period.",
+          "summary": "US consumer confidence fell 10.2 points in December, reversing most of November’s rise. The New York Fed found more people looking for work in November. Australia’s December minutes showed a unanimous vote to hold rates at 4.85%.",
+          "coverage": "The Conference Board released preliminary responses from December 1–16 at 23:00 SGT on December 22. The New York Fed’s November survey was scheduled for 00:00 SGT and the RBA minutes for 08:30 SGT. Wage figures are nominal annual amounts.",
           "happened": [
+            "The Conference Board’s preliminary confidence index fell to 92.2 from 102.4 in November. Its measure of current conditions lost 11.4 points to 119.9 and expectations fell 9.2 points to 73.8.",
             "In the New York Fed’s November survey, 27.1% of respondents had looked for work in the preceding four weeks, up from 24.9% in July. The average perceived chance of a job offer in the next four months rose from 18.0% to 18.7%.",
-            "The average minimum acceptable wage rose from US$88,387 in July. Satisfaction with benefits and promotion prospects fell to the lowest levels recorded by the survey.",
+            "The average minimum salary respondents would accept rose to a record US$90,016 from US$88,387 in July. Satisfaction with benefits and promotion prospects reached survey lows.",
             "The Reserve Bank of Australia’s December 8 minutes noted that unemployment had risen faster than expected. Members wanted restrictive policy to continue for a time while keeping open the option to move rates in either direction."
           ],
           "key_points": [
@@ -360,9 +814,17 @@
             "Australia’s 4.85% decision was made on December 8. Tuesday’s publication explains the vote and the competing employment and inflation risks."
           ],
           "watch": [
-            "Compare the job-search figures with US consumer confidence due at 23:00 SGT on December 22. The next US personal income and spending release is scheduled for 21:30 SGT on December 23."
+            "Compare the decline in confidence with actual household spending in the US November personal income and outlays release, scheduled for December 23 at 21:30 SGT. The survey covers a later month."
           ],
           "sources": [
+            {
+              "title": "The Conference Board · December confidence survey · Dec 22",
+              "url": "https://www.conference-board.org/topics/consumer-confidence"
+            },
+            {
+              "title": "The Conference Board via PR Newswire · Release time · Dec 22",
+              "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+            },
             {
               "title": "New York Fed · November SCE Labor Market Survey",
               "url": "https://www.newyorkfed.org/microeconomics/sce/labor"
@@ -391,14 +853,14 @@
           "dashboard": {
             "metrics": [
               {
-                "label": "US job seekers",
-                "value": "27.1%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.newyorkfed.org/microeconomics/sce/labor"
+                "label": "US confidence",
+                "value": "92.2",
+                "as_of": "2026-12-16",
+                "source_url": "https://www.conference-board.org/topics/consumer-confidence"
               },
               {
-                "label": "Minimum acceptable pay",
-                "value": "US$90,016",
+                "label": "US job seekers",
+                "value": "27.1%",
                 "as_of": "2026-11-30",
                 "source_url": "https://www.newyorkfed.org/microeconomics/sce/labor"
               },
@@ -411,418 +873,21 @@
             ],
             "charts": [
               {
-                "title": "Average minimum annual pay respondents would accept",
-                "units": "US$",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.newyorkfed.org/medialibrary/media/research/microeconomics/interactive/downloads/sce-labor-chart-data-public.xlsx",
+                "title": "US consumer confidence",
+                "units": "Index, 1985 = 100",
+                "as_of": "2026-12-16",
+                "source_url": "https://www.conference-board.org/topics/consumer-confidence",
                 "points": [
                   {
-                    "label": "Nov 2025",
-                    "value": 80434
+                    "label": "Nov",
+                    "value": 102.4
                   },
                   {
-                    "label": "Mar 2026",
-                    "value": 84762
-                  },
-                  {
-                    "label": "Jul 2026",
-                    "value": 88387
-                  },
-                  {
-                    "label": "Nov 2026",
-                    "value": 90016
+                    "label": "Dec",
+                    "value": 92.2
                   }
                 ],
-                "note": "Four-monthly New York Fed survey. Each label is the survey month, with amounts rounded to the nearest dollar."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "cutoff": "2026-12-21T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "South Korea posted record exports for the first 20 days of December, with chips accounting for nearly half. Seoul’s KOSPI gained 2.72% and Japan’s Nikkei 225 rose 1.58%.",
-          "coverage": "Full Singapore day, December 21. Singapore and Hong Kong closing levels replace the afternoon indications. Earlier STI chart readings use five-minute intervals. The Hub’s hourly feed ended on December 3.",
-          "happened": [
-            "The KOSPI closed at 5,290.34, up 139.86 points from Friday. The Nikkei added 956.41 points to finish at 61,438.76.",
-            "South Korea’s financial watchdog confirmed the stock market stabilisation fund was operating. Reuters reported that financial firms were discussing adding capital. The regulator gave no figure for the potential increase.",
-            "Singapore’s Straits Times Index closed at 4,774.39, up 1.47% from Friday. Hong Kong’s Hang Seng rose 0.95% to 22,214.80."
-          ],
-          "key_points": [
-            "The STI added another 5.96 points between the 15:50 SGT reading of 4,768.43 and the close. Both Singapore and Hong Kong finished the day higher.",
-            "The regulator gave no trade amounts or dates. That leaves the fund’s contribution to the rally unknown."
-          ],
-          "watch": [
-            "Check whether the next session extends the gains in Singapore and Seoul. For Korea, watch for disclosure of how much the fund has invested."
-          ],
-          "sources": [
-            {
-              "title": "Reuters via CNA · Korean stabilisation fund · Dec 21",
-              "url": "https://www.channelnewsasia.com/business/south-korean-stock-stabilisation-fund-has-been-activated-says-market-watchdog-chief-6729136"
-            },
-            {
-              "title": "Korea Customs Service · First 20 days of December · Dec 21",
-              "url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN"
-            },
-            {
-              "title": "Naver Finance · KOSPI closes · Dec 18 and 21",
-              "url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
-            },
-            {
-              "title": "Nikkei Indexes · Daily closing levels · Dec 18 and 21",
-              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-            },
-            {
-              "title": "Yahoo Finance · STI five-minute observations · Dec 21",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797782400&period2=1797840000&interval=5m"
-            },
-            {
-              "title": "Yahoo Finance · Straits Times Index closes · Dec 18 and 21",
-              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797523200&period2=1797868800&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Hang Seng closes · Dec 18 and 21",
-              "url": "https://query2.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797523200&period2=1797868800&interval=1d"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "KOSPI · close",
-                "value": "5,290.34",
-                "as_of": "2026-12-21",
-                "source_url": "https://m.stock.naver.com/api/index/KOSPI/price?page=1&pageSize=10"
-              },
-              {
-                "label": "Nikkei 225 · close",
-                "value": "61,438.76",
-                "as_of": "2026-12-21",
-                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-              },
-              {
-                "label": "STI · close",
-                "value": "4,774.39",
-                "as_of": "2026-12-21",
-                "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797523200&period2=1797868800&interval=1d"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Straits Times Index during Monday trading",
-                "units": "points",
-                "as_of": "2026-12-21T15:50:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797782400&period2=1797840000&interval=5m",
-                "points": [
-                  {
-                    "label": "10:00",
-                    "value": 4758.46
-                  },
-                  {
-                    "label": "12:00",
-                    "value": 4762.97
-                  },
-                  {
-                    "label": "14:00",
-                    "value": 4765.92
-                  },
-                  {
-                    "label": "15:50",
-                    "value": 4768.43
-                  }
-                ],
-                "note": "Five-minute intervals labelled by end time, through 15:50 SGT. The index later closed at 4,774.39."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "China kept its one-year loan prime rate at 3.00% and the rate for loans over five years at 3.50%. The central bank will also tender RMB60 billion of bills in Hong Kong on December 23.",
-          "coverage": "China’s lending rates were posted at 09:00 SGT and the HKMA notice at 14:45. FX uses intervals ending at 16:00. FRED posted December 18 investment-grade spreads at 23:06 SGT and high-yield spreads at 23:10 on December 21. The US bill auctions close after midnight Singapore time.",
-          "happened": [
-            "Both lending benchmarks matched November’s fixings. The offshore tender offers RMB40 billion for six months and RMB20 billion for one year. Settlement is scheduled for December 28.",
-            "The Bank of Japan’s target of around 1.50% for the overnight call rate took effect today following Friday’s decision. At 16:00 SGT the US dollar bought ¥161.737 and S$1.3026."
-          ],
-          "key_points": [
-            "The loan prime rates guide bank lending. The central bank bill coupons will be set through bidding, so the 3.00% and 3.50% rates do not price the bills.",
-            "US high-yield spreads narrowed six basis points to 365 and investment-grade spreads narrowed two to 97 on December 18. The gap fell to 268 basis points from 272. The ten-year Treasury ended that day at 4.98%."
-          ],
-          "watch": [
-            "Compare the six-month and one-year clearing rates on December 23. For Japan, check where overnight transactions settle relative to the new target.",
-            "US competitive bidding closes at 00:30 SGT on December 22 for US$95 billion of 13-week bills and US$82 billion of 26-week bills."
-          ],
-          "sources": [
-            {
-              "title": "China Foreign Exchange Trade System · LPR fixings · Dec 21",
-              "url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/bk-lpr.json"
-            },
-            {
-              "title": "CFETS · Loan prime rate maturities and method",
-              "url": "https://www.chinamoney.com.cn/english/bmklpr/"
-            },
-            {
-              "title": "Postal Savings Bank of China · Previous LPR fixings · Nov 20",
-              "url": "https://www.psbc.com/cn/common/bjfw/dkscbjllcx/"
-            },
-            {
-              "title": "HKMA · Announcement and attachments · Dec 21",
-              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100372.htm"
-            },
-            {
-              "title": "People’s Bank of China · RMB bill tender notice · Dec 21",
-              "url": "https://gia.info.gov.hk/general/202612/21/P2026122100372_557946_1_1797835096434.pdf"
-            },
-            {
-              "title": "Bank of Japan · Decision dated Dec 18, effective Dec 21",
-              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-            },
-            {
-              "title": "Yahoo Finance · USD/JPY five-minute observations · Dec 21",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?period1=1797782400&period2=1797840000&interval=5m"
-            },
-            {
-              "title": "Yahoo Finance · USD/SGD five-minute observations · Dec 21",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1797782400&period2=1797840000&interval=5m"
-            },
-            {
-              "title": "US Treasury · Daily par yields · Dec 18",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "ICE BofA via FRED · US high-yield spread · Dec 18",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US corporate spread · Dec 18",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            },
-            {
-              "title": "US Treasury · 13-week bill announcement · Dec 17",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_2.pdf"
-            },
-            {
-              "title": "US Treasury · 26-week bill announcement · Dec 17",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261217_3.pdf"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "China · 1-year LPR",
-                "value": "3.00%",
-                "as_of": "2026-12-21T09:00:00+08:00",
-                "source_url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/bk-lpr.json"
-              },
-              {
-                "label": "China · over 5 years",
-                "value": "3.50%",
-                "as_of": "2026-12-21T09:00:00+08:00",
-                "source_url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/bk-lpr.json"
-              },
-              {
-                "label": "Japan · overnight target",
-                "value": "≈1.50%",
-                "as_of": "2026-12-21",
-                "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Renminbi bills offered in Hong Kong",
-                "units": "RMB billion",
-                "as_of": "2026-12-21",
-                "source_url": "https://gia.info.gov.hk/general/202612/21/P2026122100372_557946_1_1797835096434.pdf",
-                "points": [
-                  {
-                    "label": "6 months",
-                    "value": 40
-                  },
-                  {
-                    "label": "1 year",
-                    "value": 20
-                  }
-                ],
-                "note": "Announced amounts for the December 23 tender. The central bank will issue the bills at par."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "GMO Internet cut its 2026 net profit forecast by 40.7% to ¥3.5 billion and now expects no final dividend. The company kept its sales and operating profit forecasts unchanged.",
-          "coverage": "GMO forecasts cover the year ending December 31. Oomitsu and Kiddieland reported half-year results. HKEX posted Kiddieland at 19:11 SGT and the SEC accepted the Ennis filing at 22:31 SGT. Mizuho’s earlier filing is context. The SGX announcement request was blocked.",
-          "happened": [
-            "GMO Internet expects to book an extraordinary loss in the fourth quarter for customer compensation following unauthorised access to its services. It lowered expected annual dividends from ¥21.51 to ¥16.97 per share.",
-            "GMO Commerce, a separate listed company, raised forecast net profit from ¥447 million to ¥458 million and its expected final dividend from ¥53.01 to ¥54.27 per share.",
-            "Food distributor Oomitsu reported an attributable loss of ¥183 million for the six months to November 30, against a ¥92 million profit a year earlier. Sales grew 8.7% to ¥41.19 billion.",
-            "Kiddieland reported HK$168.57 million in sales for the six months to October 31, up 31%. Profit attributable to shareholders rose from HK$3.85 million to HK$14.29 million."
-          ],
-          "key_points": [
-            "GMO Internet kept its operating profit forecast at ¥9.46 billion. The net profit forecast fell by ¥2.4 billion. The amount of the compensation charge is still being calculated.",
-            "Mizuho’s Monday release repeated US GAAP results filed with the SEC on December 18. Net income attributable to shareholders was ¥315.37 billion for April–September, down 61.3% from a year earlier.",
-            "Ennis reported US$100 million in quarterly sales, down 0.2%. Its gross margin fell from 31.9% to 30.4%, and diluted earnings slipped from US$0.42 to US$0.39 per share."
-          ],
-          "watch": [
-            "Look for GMO Internet’s final compensation charge. Oomitsu needs about ¥224 million in second-half operating profit to reach its ¥150 million annual target after a ¥74 million first-half operating loss."
-          ],
-          "sources": [
-            {
-              "title": "GMO Internet · Forecast and dividend revision · Dec 21",
-              "url": "https://www.release.tdnet.info/inbs/140120261221500256.pdf"
-            },
-            {
-              "title": "GMO Commerce · Forecast and dividend revision · Dec 21",
-              "url": "https://www.release.tdnet.info/inbs/140120261221599853.pdf"
-            },
-            {
-              "title": "Oomitsu · Half-year financial results · Dec 21",
-              "url": "https://www.release.tdnet.info/inbs/140120261217598706.pdf"
-            },
-            {
-              "title": "Mizuho Financial Group · US GAAP interim summary · Dec 21",
-              "url": "https://www.release.tdnet.info/inbs/140120261217598861.pdf"
-            },
-            {
-              "title": "Mizuho via SEC · Form 6-K · Dec 18",
-              "url": "https://www.sec.gov/Archives/edgar/data/1335730/000119312526502000/d109491d6k.htm"
-            },
-            {
-              "title": "Tokyo Stock Exchange · TDnet filing times · Dec 21",
-              "url": "https://www.release.tdnet.info/inbs/I_list_001_20261221.html"
-            },
-            {
-              "title": "Kiddieland via HKEX · Interim results · Dec 21",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122101040.pdf"
-            },
-            {
-              "title": "Ennis via SEC · Quarter ended Nov 30 · Dec 21",
-              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/ebf-ex99_1.htm"
-            },
-            {
-              "title": "SEC · Ennis filing acceptance · Dec 21",
-              "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "GMO Internet · forecast cut",
-                "value": "−40.7%",
-                "as_of": "2026-12-21",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261221500256.pdf"
-              },
-              {
-                "label": "GMO Commerce · forecast rise",
-                "value": "+2.5%",
-                "as_of": "2026-12-21",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261221599853.pdf"
-              },
-              {
-                "label": "Oomitsu · half-year result",
-                "value": "−¥183 million",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261217598706.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "GMO Internet net profit forecast",
-                "units": "¥ billion",
-                "as_of": "2026-12-21",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261221500256.pdf",
-                "points": [
-                  {
-                    "label": "Previous",
-                    "value": 5.9
-                  },
-                  {
-                    "label": "Revised",
-                    "value": 3.5
-                  }
-                ],
-                "note": "Both forecasts cover the year ending December 31, 2026. The company has yet to finalise the extraordinary loss."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "South Korea exported a record US$78.86 billion in the first 20 days of December, up 83.5% year on year. Semiconductors accounted for 49.8% of exports.",
-          "coverage": "Korea Customs released provisional figures at 08:00 SGT on December 21 for December 1–20. Hong Kong released its provisional annual estimate at 15:00 SGT. It describes 2025 activity. The ECB issued its policy update at 19:00 SGT on December 21.",
-          "happened": [
-            "Korea Customs reported imports of US$50.10 billion, up 27.8%. The trade surplus rose to US$28.76 billion from US$3.77 billion in the same period last year.",
-            "Chip shipments rose 237.3% to about US$39.3 billion. Passenger car exports grew 7.6%.",
-            "Hong Kong separately estimated that manufacturing and related industrial activities added HK$129.6 billion in 2025, up 8.8% and equivalent to about 4.0% of GDP.",
-            "In a strategy update on Monday, the European Central Bank backed building bank capital buffers early and gradually so regulators can release them in a downturn."
-          ],
-          "key_points": [
-            "Korea had 15.5 working days in the period, down from 16.5. Exports per working day rose 95.4%. The chip share increased 22.7 percentage points, leaving the rise concentrated in one industry.",
-            "Hong Kong’s measure includes eligible outsourced production and technology design. Manufacturing and qualifying outsourced production alone accounted for about 1.9% of GDP."
-          ],
-          "watch": [
-            "Check the full December Korean release for the contribution from non-chip exports. For Hong Kong, use the same industry definition when comparing future estimates."
-          ],
-          "sources": [
-            {
-              "title": "Korea Customs Service · Preliminary trade tables · Dec 21",
-              "url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN"
-            },
-            {
-              "title": "Korean government · Customs release and attachments · Dec 21",
-              "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794646"
-            },
-            {
-              "title": "Hong Kong government · Industrial value added in 2025 · Dec 21",
-              "url": "https://www.info.gov.hk/gia/general/202612/21/P2026122100282.htm"
-            },
-            {
-              "title": "ECB · Updated banking sector policy strategy · Dec 21",
-              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Korea · exports",
-                "value": "US$78.86 billion",
-                "as_of": "2026-12-20",
-                "source_url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN"
-              },
-              {
-                "label": "Korea · chip share",
-                "value": "49.8%",
-                "as_of": "2026-12-20",
-                "source_url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN"
-              },
-              {
-                "label": "Korea · trade surplus",
-                "value": "US$28.76 billion",
-                "as_of": "2026-12-20",
-                "source_url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Korean exports in the first 20 days",
-                "units": "US$ billion",
-                "as_of": "2026-12-20",
-                "source_url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN",
-                "points": [
-                  {
-                    "label": "Dec 2025",
-                    "value": 42.972
-                  },
-                  {
-                    "label": "Nov 2026",
-                    "value": 77.414
-                  },
-                  {
-                    "label": "Dec 2026",
-                    "value": 78.858
-                  }
-                ],
-                "note": "Day 1 through day 20 of each month. Customs values are in current US dollars and working days vary."
+                "note": "December is preliminary and covers responses through December 16."
               }
             ]
           }
