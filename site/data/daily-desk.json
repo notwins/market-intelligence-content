@@ -2,24 +2,424 @@
   "schema_version": 1,
   "editions": [
     {
-      "date": "2026-12-26",
-      "cutoff": "2026-12-26T09:26:10.922+08:00",
+      "date": "2026-12-27",
+      "cutoff": "2026-12-27T09:25:55.322+08:00",
       "reports": {
         "news": {
-          "summary": "AFP journalists heard explosions in Kyiv after the Christmas ceasefire expired. Separately, Reuters reported that Nexi had disclosed a theft of payment data. Bitcoin traded above US$50,000 briefly before returning below it.",
-          "coverage": "December 26 through 09:26 SGT. US exchanges were closed for Christmas on December 25. Bitcoin uses completed Coinbase hours through 09:00. The Hub’s hourly feed has been paused since December 3. This report uses direct publisher checks.",
+          "summary": "SK hynix has started producing its next generation of AI memory. The eight-layer chips are ready for customer testing. The company did not give a date for bulk shipments.",
+          "coverage": "December 27 through 09:25 SGT. Coinbase’s statement was made on Friday and reported in this window. Bitcoin uses completed hours through 09:00. The Hub hourly feed has been paused since December 3.",
           "happened": [
-            "AFP reported explosions around 06:00 SGT following a missile alert in Kyiv. The 48-hour ceasefire had ended about an hour earlier. The report identified further planned pauses for New Year and Orthodox Christmas.",
-            "Reuters reported at 00:34 SGT that Italian payments group Nexi had confirmed the theft of transaction and card details. Nexi detected the incident on December 10 and described it on December 21. It said it had contained the incident and increased fraud checks.",
-            "On Coinbase, bitcoin opened the Singapore day at US$49,433.13. It reached US$50,239.86 in the hour ending 07:00. By 09:00 it was at US$49,877.85, up 0.90% from midnight."
+            "SK hynix said its eight-layer HBM4E stack holds 32 GB. It reported speeds above 16 gigabits per second per pin and over 20% better power efficiency than HBM4. In June it sent out samples of a different, 12-layer version.",
+            "Reuters reported that Coinbase said someone stole a small amount of its corporate cash. Its security chief said customer funds were unaffected and the fault was fixed. The company did not disclose a loss amount.",
+            "President Zelenskyy said at least 3,000 apartment buildings in Kyiv were without heating after strikes following the Christmas truce. AFP reported the update at 01:40 SGT.",
+            "In Riyadh, Saudi authorities reported two deaths and 24 injuries from debris after a missile interception on December 26. Reuters reported the incident at 02:17 SGT.",
+            "Bitcoin traded at US$49,194.29 on Coinbase at 09:00 SGT, down 0.29% from its Singapore midnight opening price of US$49,335.89."
           ],
           "key_points": [
-            "The Kyiv report did not establish an impact on energy supplies. A price change in a continuously traded asset alone cannot establish how oil or equities will respond.",
-            "The Nexi report gives no estimate of financial losses. The publication time in Singapore is later than the company’s disclosure."
+            "Customer approval is the next step for the new memory. SK hynix did not disclose order volumes or name the customers testing it.",
+            "The reports from Kyiv and Riyadh concern separate events. No disruption to oil supply was established. No link between bitcoin’s price and the Coinbase disclosure was established."
           ],
           "watch": [
-            "Check for confirmed damage to energy or transport infrastructure and any change to the planned ceasefires. For Nexi, watch for an affected card count and any estimate of fraud costs.",
-            "For chipmakers, check the White House for action on the export bill. Friday’s statement of intent and China’s warning remain separate from enactment."
+            "Watch for the first customer approvals and a timetable for large shipments. For Coinbase, check whether the company quantifies the loss or reports recoveries.",
+            "Look for an update on heating restoration in Kyiv and any confirmed disruption to transport or energy infrastructure."
+          ],
+          "sources": [
+            {
+              "title": "SK hynix · HBM4E production announcement · Dec 27",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "title": "Reuters via CNA · Customer testing and timing · Dec 27",
+              "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+            },
+            {
+              "title": "Reuters via CNA · Coinbase statement · Dec 27",
+              "url": "https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926"
+            },
+            {
+              "title": "AFP via CNA · Heating outages in Kyiv · Dec 27",
+              "url": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736"
+            },
+            {
+              "title": "Reuters via CNA · Riyadh interception · Dec 27",
+              "url": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761"
+            },
+            {
+              "title": "Coinbase Exchange · Hourly BTC/USD data · Dec 27 SGT",
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-26T16:00:00Z&end=2026-12-27T01:00:00Z"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "HBM4E capacity",
+                "value": "32 GB",
+                "as_of": "2026-12-27",
+                "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+              },
+              {
+                "label": "Efficiency gain",
+                "value": ">20%",
+                "as_of": "2026-12-27",
+                "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+              },
+              {
+                "label": "Bitcoin · 09:00 SGT",
+                "value": "US$49,194.29",
+                "as_of": "2026-12-27T09:00:00+08:00",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-26T16:00:00Z&end=2026-12-27T01:00:00Z"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Bitcoin on Coinbase",
+                "units": "US$ per BTC",
+                "as_of": "2026-12-27T09:00:00+08:00",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-26T16:00:00Z&end=2026-12-27T01:00:00Z",
+                "points": [
+                  {
+                    "label": "01:00",
+                    "value": 49317.79
+                  },
+                  {
+                    "label": "03:00",
+                    "value": 49590.66
+                  },
+                  {
+                    "label": "05:00",
+                    "value": 49408.14
+                  },
+                  {
+                    "label": "07:00",
+                    "value": 49219.96
+                  },
+                  {
+                    "label": "09:00",
+                    "value": 49194.29
+                  }
+                ],
+                "note": "Selected hourly closes in Singapore time. The running hour is excluded."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "A quarter-point rise in borrowing costs could add about KRW 1.9 trillion to the annual interest bill of South Korea’s self-employed borrowers. US Treasury note auctions total US$183 billion over December 28 and 29.",
+          "coverage": "December 27 weekend review. The Korean estimates use September balances and were reported at 05:33 SGT. US auctions are upcoming events from December 23 notices. No new US holiday or weekend yields were available.",
+          "happened": [
+            "Yonhap reported the Bank of Korea’s sensitivity estimates on Sunday. The central bank put third-quarter loans to self-employed borrowers at KRW 1,097.4 trillion, including KRW 750.3 trillion of business loans and KRW 347.1 trillion of household borrowing.",
+            "At September 30, 2.04% of these loans were overdue, up from 1.99% at June 30. The delinquency rate for loans from nonbank lenders was 4.20%, compared with 0.53% for banks.",
+            "The US Treasury plans to auction US$69 billion of two-year notes and US$70 billion of five-year notes on Monday, then US$44 billion of seven-year notes on Tuesday. All three settle on December 31."
+          ],
+          "key_points": [
+            "The interest estimate assumes the full rate move passes through to the roughly 70.2% of balances on floating rates. The result is a scenario for annual interest expense.",
+            "The latest US ten-year Treasury yield was 5.04% on December 24. US high-yield and investment-grade spreads were 355 and 96 basis points on December 23. Comparing them requires allowing for the different dates."
+          ],
+          "watch": [
+            "In Singapore time, competitive bids close on December 29 at 00:30 for the two-year and 02:00 for the five-year, then December 30 at 02:00 for the seven-year. Check the winning yields and demand at each auction.",
+            "Watch whether the gap in arrears between banks and other lenders narrows in the next quarterly figures."
+          ],
+          "sources": [
+            {
+              "title": "Yonhap · Bank of Korea interest scenarios · Dec 27",
+              "url": "https://www.yna.co.kr/view/AKR20261226047400002"
+            },
+            {
+              "title": "Bank of Korea · Self-employed borrowers, appendix 1 · Dec 23",
+              "url": "https://www.bok.or.kr/fileSrc/portal/4b2a93ba54654ee98d7b04e3be55e67f/10/7b37d63772db4eedb8fca60eecbe14be.pdf"
+            },
+            {
+              "title": "Bank of Korea · Financial Stability Report · Dec 23",
+              "url": "https://www.bok.or.kr/portal/bbs/P0000593/view.do?nttId=11068040&menuNo=200068&programType=newsData&relate=Y&depth=200068"
+            },
+            {
+              "title": "US Treasury · Two-year note announcement · Dec 23",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_4.pdf"
+            },
+            {
+              "title": "US Treasury · Five-year note announcement · Dec 23",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_5.pdf"
+            },
+            {
+              "title": "US Treasury · Seven-year note announcement · Dec 23",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_6.pdf"
+            },
+            {
+              "title": "US Treasury · Daily par yields · Dec 24",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "ICE BofA via FRED · High yield · Dec 23",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · Investment grade · Dec 23",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "SIFMA · US holiday schedule · Dec 24–25",
+              "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule/"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Loans outstanding",
+                "value": "KRW 1,097.4tn",
+                "as_of": "2026-09-30",
+                "source_url": "https://www.bok.or.kr/fileSrc/portal/4b2a93ba54654ee98d7b04e3be55e67f/10/7b37d63772db4eedb8fca60eecbe14be.pdf"
+              },
+              {
+                "label": "Delinquency rate",
+                "value": "2.04%",
+                "as_of": "2026-09-30",
+                "source_url": "https://www.bok.or.kr/fileSrc/portal/4b2a93ba54654ee98d7b04e3be55e67f/10/7b37d63772db4eedb8fca60eecbe14be.pdf"
+              },
+              {
+                "label": "US 10-year",
+                "value": "5.04%",
+                "as_of": "2026-12-24",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Extra annual interest if rates rise",
+                "units": "KRW trillion",
+                "as_of": "2026-09-30",
+                "source_url": "https://www.bok.or.kr/fileSrc/portal/4b2a93ba54654ee98d7b04e3be55e67f/10/7b37d63772db4eedb8fca60eecbe14be.pdf",
+                "points": [
+                  {
+                    "label": "0 bp",
+                    "value": 0.0
+                  },
+                  {
+                    "label": "25 bp",
+                    "value": 1.93
+                  },
+                  {
+                    "label": "50 bp",
+                    "value": 3.85
+                  },
+                  {
+                    "label": "75 bp",
+                    "value": 5.78
+                  }
+                ],
+                "note": "Illustration using the floating-rate share of third-quarter balances. Each 25 basis points equals 0.25 percentage points. Balances stay fixed."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "Korean analysts see higher 2027 profits for Samsung Electronics and SK hynix, but the timing depends on memory prices and shipments. Their latest reported quarters show how much the two businesses rely on chips.",
+          "coverage": "December 27 earnings outlook. No fresh quarterly result was verified for either company. The figures are from October releases for the September quarter. Analyst views come from Segye Ilbo. The underlying forecast database was unavailable, so consensus amounts are omitted.",
+          "happened": [
+            "In a report published at 04:25 SGT, Segye Ilbo described forecasts for strong annual profit growth at both companies. It also reported that Daol Investment & Securities had cut its fourth-quarter Samsung estimate, citing delayed memory shipments and higher costs in consumer products.",
+            "For SK hynix, the paper described a Kiwoom Securities scenario in which profit peaks in the second quarter of 2027 and eases as memory prices fall. That is one analyst’s scenario.",
+            "Samsung reported third-quarter operating profit of KRW 107.4 trillion on revenue of KRW 195.3 trillion. Its Device Solutions division earned KRW 106.5 trillion in operating profit while Device eXperience lost KRW 0.8 trillion.",
+            "SK hynix reported third-quarter operating profit of KRW 83.33 trillion on revenue of KRW 104.62 trillion. Operating profit rose 38% from the second quarter, while net income fell 58% to KRW 39.78 trillion."
+          ],
+          "key_points": [
+            "For Samsung, a change in chip profit can outweigh changes in the consumer business. For SK hynix, operating and net profit moved in opposite directions last quarter.",
+            "SK hynix said in October that long-term agreements covered over half of 2027–28 capacity. Revenue still depends on prices, the mix of products sold and when customers take delivery."
+          ],
+          "watch": [
+            "Compare fourth-quarter shipments with the first quarter of 2027 to see whether delayed deliveries catch up. Watch what each company says about memory prices, customer approvals and hardware costs."
+          ],
+          "sources": [
+            {
+              "title": "Segye Ilbo · Semiconductor earnings outlook · Dec 27",
+              "url": "https://2026.segye.com/newsView/20261225504933"
+            },
+            {
+              "title": "Samsung Electronics · Q3 results · Oct 29",
+              "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+            },
+            {
+              "title": "SK hynix · Q3 results and capacity contracts · Oct 28",
+              "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+            },
+            {
+              "title": "SK hynix · Q2 financial results · Jul 29",
+              "url": "https://news.skhynix.com/en/q2-2026-business-results/"
+            },
+            {
+              "title": "SK hynix · HBM4E customer testing · Dec 27",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Samsung operating profit",
+                "value": "KRW 107.4tn",
+                "as_of": "2026-09-30",
+                "source_url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+              },
+              {
+                "label": "SK hynix operating profit",
+                "value": "KRW 83.33tn",
+                "as_of": "2026-09-30",
+                "source_url": "https://news.skhynix.com/en/q3-2026-business-results/"
+              },
+              {
+                "label": "SK hynix operating margin",
+                "value": "80%",
+                "as_of": "2026-09-30",
+                "source_url": "https://news.skhynix.com/en/q3-2026-business-results/"
+              }
+            ],
+            "charts": [
+              {
+                "title": "SK hynix operating profit",
+                "units": "KRW trillion",
+                "as_of": "2026-09-30",
+                "source_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+                "points": [
+                  {
+                    "label": "Q3 2025",
+                    "value": 11.383
+                  },
+                  {
+                    "label": "Q2 2026",
+                    "value": 60.543
+                  },
+                  {
+                    "label": "Q3 2026",
+                    "value": 83.334
+                  }
+                ],
+                "note": "Selected quarters from the company’s third-quarter comparison table. The first point is the year-earlier quarter."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "Six research institute heads forecast average growth of 3.7% for South Korea in 2027. In Singapore, drink producers face different packaging fees even when consumers pay the same refundable deposit.",
+          "coverage": "December 27 through 09:25 SGT. Yonhap published its survey at 04:47 SGT. Singapore coverage concerns existing fees. China’s scheduled release falls after the cutoff and is excluded.",
+          "happened": [
+            "Yonhap’s Sunday survey put 2027 growth estimates for South Korea between 3.4% and 4.0%. The 3.7% average is slightly below the group’s 3.8% estimate for 2026.",
+            "All six expected strength in semiconductors to continue through 2027. Five identified a pullback in global AI investment as the biggest risk to the Korean economy.",
+            "CNA examined whether producers in Singapore might switch from bottles or cans to cartons. The scheme operator lists first-year fees before GST of 3.7 Singapore cents per plastic container and 3.1 cents per metal container. Cartons and glass are excluded."
+          ],
+          "key_points": [
+            "The Korean numbers are survey forecasts. A shift in chip demand would affect exports and could change the outlook for investment.",
+            "For 100,000 eligible units, the Singapore producer fee difference is S$600 before GST. The separate 10-cent deposit on eligible containers is refundable to consumers. Total packaging costs also depend on materials and equipment."
+          ],
+          "watch": [
+            "China’s National Bureau of Statistics scheduled its industrial profit report for 09:30 SGT. Compare the next year-to-date growth rate with 16.0% in January–October. The October-only increase was 20.1% year on year.",
+            "Look for evidence of changes in Singapore’s packaging mix and retail prices before drawing conclusions about consumer costs."
+          ],
+          "sources": [
+            {
+              "title": "Yonhap · Six-institute growth survey · Dec 27",
+              "url": "https://www.yna.co.kr/view/AKR20261226045300002"
+            },
+            {
+              "title": "Yonhap · Semiconductor cycle and risks · Dec 27",
+              "url": "https://www.yna.co.kr/view/AKR20261226035000002"
+            },
+            {
+              "title": "CNA · Singapore beverage packaging · Dec 27",
+              "url": "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326"
+            },
+            {
+              "title": "BCRS Ltd · First-year producer fees and exemptions · Checked Dec 27",
+              "url": "https://bcrs.sg/p/producers"
+            },
+            {
+              "title": "Singapore NEA · Refundable deposit and eligible sizes · Checked Dec 27",
+              "url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
+            },
+            {
+              "title": "China NBS · 2026 economic release calendar · Dec 27 entry",
+              "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+            },
+            {
+              "title": "China NBS · January–October industrial profits · Nov 27",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Korea 2027 forecast",
+                "value": "3.7%",
+                "as_of": "2026-12-27",
+                "source_url": "https://www.yna.co.kr/view/AKR20261226045300002"
+              },
+              {
+                "label": "Forecast range",
+                "value": "3.4–4.0%",
+                "as_of": "2026-12-27",
+                "source_url": "https://www.yna.co.kr/view/AKR20261226045300002"
+              },
+              {
+                "label": "Singapore deposit",
+                "value": "S$0.10",
+                "as_of": "2026-12-27",
+                "source_url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Korea’s 2027 growth forecasts",
+                "units": "Real GDP growth, %",
+                "as_of": "2026-12-27",
+                "source_url": "https://www.yna.co.kr/view/AKR20261226045300002",
+                "points": [
+                  {
+                    "label": "KCIF",
+                    "value": 3.4
+                  },
+                  {
+                    "label": "KIET",
+                    "value": 3.5
+                  },
+                  {
+                    "label": "LG",
+                    "value": 3.6
+                  },
+                  {
+                    "label": "KERI",
+                    "value": 3.9
+                  },
+                  {
+                    "label": "KIEP",
+                    "value": 3.9
+                  },
+                  {
+                    "label": "KIPF",
+                    "value": 4
+                  }
+                ],
+                "note": "Six survey responses ordered from low to high. Each point represents a different institution. KCIF based its response on overseas bank research."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "cutoff": "2026-12-26T23:59:59.999999+08:00",
+      "reports": {
+        "news": {
+          "summary": "Explosions followed the Christmas ceasefire in Kyiv. Nexi put the scope of its data theft at about 42,000 transactions. In the US, attention turned to the voting rights held by Warren Buffett’s estate.",
+          "coverage": "Full Singapore day, December 26. The Kyiv item retains Saturday’s original AFP coverage. The live article has since been updated. US stock exchanges were closed and the bitcoin figures refer to Coinbase only.",
+          "happened": [
+            "AFP reported explosions around 06:00 SGT following a missile alert in Kyiv. The 48-hour ceasefire had ended about an hour earlier. The report identified further planned pauses for New Year and Orthodox Christmas.",
+            "Reuters updated its Nexi report at 20:08 SGT. The Italian payments group said the stolen card data related to roughly 42,000 transactions. It detected the incident on December 10 and described it on December 21.",
+            "CNBC highlighted a December 21 SEC filing in which the Buffett estate reported 182,140 Berkshire Hathaway Class A shares and 1,162 Class B shares. Together they represent 29.6% of total voting power and 12.9% of the economic interest.",
+            "On Coinbase, bitcoin ranged from US$48,619.65 to US$50,239.86. The final hour of the Singapore day ended at US$49,335.88, down 0.20% from its opening price at midnight."
+          ],
+          "key_points": [
+            "Nexi counted affected transactions. A customer or card may appear more than once, so that figure cannot establish the number of customers or the financial loss.",
+            "The estate’s share of votes exceeds its economic stake because the two share classes carry different voting rights. Saturday’s coverage examines an earlier filing."
+          ],
+          "watch": [
+            "Watch for confirmed damage to infrastructure in Ukraine, any additional disclosure on fraud losses at Nexi and changes in the estate’s reported voting position."
           ],
           "sources": [
             {
@@ -27,84 +427,80 @@
               "url": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251"
             },
             {
-              "title": "Reuters via CNA · Nexi disclosure · Dec 26",
-              "url": "https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161"
+              "title": "Reuters via CNA · Nexi transaction count · Updated Dec 26",
+              "url": "https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161"
+            },
+            {
+              "title": "CNBC · Berkshire voting power · Dec 26",
+              "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+            },
+            {
+              "title": "SEC · Berkshire ownership filing date · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/0001193125-26-505717-index.htm"
+            },
+            {
+              "title": "SEC · Schedule 13D amendment 83 · Dec 21",
+              "url": "https://www.sec.gov/Archives/edgar/data/315090/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml"
             },
             {
               "title": "Coinbase Exchange · BTC/USD hourly trades · Dec 26 SGT",
-              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T01:00:00Z"
+              "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T15:00:00Z"
             },
             {
-              "title": "Nasdaq · Christmas closure · Dec 25",
+              "title": "Nasdaq · Holiday schedule · Dec 25",
               "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
-            },
-            {
-              "title": "White House · Statements checked Dec 26",
-              "url": "https://www.whitehouse.gov/briefings-statements/"
-            },
-            {
-              "title": "White House · Presidential actions checked Dec 26",
-              "url": "https://www.whitehouse.gov/presidential-actions/"
-            },
-            {
-              "title": "Reuters via CNA · Chip bill background · Dec 25",
-              "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
-            },
-            {
-              "title": "China Ministry of Commerce · Export controls · Dec 25",
-              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
             }
           ],
           "dashboard": {
             "metrics": [
               {
-                "label": "BTC · 09:00 SGT",
-                "value": "US$49,877.85",
-                "as_of": "2026-12-26T09:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T01:00:00Z"
+                "label": "Berkshire voting power",
+                "value": "29.6%",
+                "as_of": "2026-12-21",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/315090/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml"
               },
               {
-                "label": "Since midnight",
-                "value": "+0.90%",
-                "as_of": "2026-12-26T09:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T01:00:00Z"
+                "label": "Nexi transactions",
+                "value": "≈42,000",
+                "as_of": "2026-12-26T20:08:00+08:00",
+                "source_url": "https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161"
               },
               {
-                "label": "High through 09:00",
-                "value": "US$50,239.86",
-                "as_of": "2026-12-26T09:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T01:00:00Z"
+                "label": "BTC · final hour",
+                "value": "US$49,335.88",
+                "as_of": "2026-12-26",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T15:00:00Z"
               }
             ],
             "charts": [
               {
                 "title": "Bitcoin on Coinbase",
                 "units": "US$ per BTC",
-                "as_of": "2026-12-26T09:00:00+08:00",
-                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T01:00:00Z",
+                "as_of": "2026-12-26",
+                "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-12-25T16:00:00Z&end=2026-12-26T15:00:00Z",
                 "points": [
                   {
-                    "label": "01:00",
-                    "value": 49512.95
-                  },
-                  {
-                    "label": "03:00",
-                    "value": 49459.85
-                  },
-                  {
-                    "label": "05:00",
-                    "value": 49365.47
-                  },
-                  {
-                    "label": "07:00",
-                    "value": 49899.87
+                    "label": "04:00",
+                    "value": 49424.65
                   },
                   {
                     "label": "09:00",
                     "value": 49877.85
+                  },
+                  {
+                    "label": "14:00",
+                    "value": 48965.87
+                  },
+                  {
+                    "label": "19:00",
+                    "value": 49342.61
+                  },
+                  {
+                    "label": "24:00",
+                    "value": 49335.88
                   }
                 ],
-                "note": "Selected hourly closes in Singapore time. The intraday high occurred between closes."
+                "note": "Selected hourly closes for December 26 in Singapore time. The last point is the end of the day."
               }
             ]
           }
@@ -223,19 +619,22 @@
           }
         },
         "earnings": {
-          "summary": "Zhejiang Sling raised reported third-quarter revenue but cut profit attributable to shareholders by RMB 836,722. The correction widened the year-on-year profit decline from 7.89% to 9.94%.",
-          "coverage": "CNINFO lists these documents on December 26 without an intraday release time. Sling’s board approved the correction on December 25. Offcn met investors on December 24. EDGAR was closed December 24–25 and Tokyo listed no new Saturday filings by cutoff.",
+          "summary": "Zhejiang Sling corrected third-quarter profit down by RMB 836,722. In Singapore, Casa Holdings outlined an online sales target after a financial year in which a large acquisition gain lifted earnings.",
+          "coverage": "CNINFO dates the Chinese disclosures December 26. Sling approved its correction on December 25 and Offcn’s meeting was on December 24. The Singapore interview appeared December 26. Casa filed results on November 28. Tokyo listed no December 26 announcements and US EDGAR was closed for Christmas.",
           "happened": [
             "Zhejiang Sling Intelligent Drive revised July–September sales from RMB 225.02 million to RMB 227.38 million. Profit attributable to shareholders fell from the originally reported RMB 37.44 million to RMB 36.60 million.",
             "For January–September, corrected sales grew 11.57% year on year to RMB 648.35 million. Attributable profit fell 18.60% to RMB 113.82 million. Operating cash flow rose 14.88% to RMB 175.79 million.",
-            "In a separate investor meeting record, Offcn Education reported nine-month revenue of RMB 1.557 billion and operating cash flow of RMB 339 million. Management described near-term earnings pressure and plans to expand job training."
+            "In a separate investor meeting record, Offcn Education reported nine-month revenue of RMB 1.557 billion and operating cash flow of RMB 339 million. Management described near-term earnings pressure and plans to expand job training.",
+            "Casa’s chief executive told CNA that he wants digital channels to generate half of revenue in four to five years. For the year ended September 30, the company reported revenue of S$19.41 million, down 4.5%, and a group profit after tax of S$11.24 million."
           ],
           "key_points": [
             "Sling identified changes to when sales and costs were recognised, additional expenses and higher impairment charges. Higher reported revenue did not carry through to profit.",
-            "Sling’s corrected basic earnings per share stayed at RMB 0.11 for the quarter at the precision shown. Offcn’s numbers are a management update on the first nine months."
+            "Sling’s corrected basic earnings per share stayed at RMB 0.11 for the quarter at the precision shown. Offcn’s numbers are a management update on the first nine months.",
+            "Casa’s unaudited accounts include a S$14.2 million gain on buying 80% of Polybuilding. This one-off gain exceeded the group’s annual profit after tax. The digital revenue target is a management ambition."
           ],
           "watch": [
-            "Compare Sling’s year-end receivables and inventory provisions with the corrected September figures. Watch whether Offcn’s training expansion translates into revenue and cash receipts."
+            "Compare Sling’s year-end receivables and inventory provisions with the corrected September figures. Watch whether Offcn’s training expansion translates into revenue and cash receipts.",
+            "Look for disclosures of Casa’s online revenue share and gross profit after the acquisition."
           ],
           "sources": [
             {
@@ -257,24 +656,32 @@
             {
               "title": "Tokyo Stock Exchange · TDnet disclosures · Dec 26",
               "url": "https://www.release.tdnet.info/inbs/I_list_001_20261226.html"
+            },
+            {
+              "title": "CNA · Casa Holdings interview · Dec 26",
+              "url": "https://www.channelnewsasia.com/luxury/people/stefan-lim-ceo-casa-holdings-singapore-6731146"
+            },
+            {
+              "title": "Casa via SGX · FY2026 results and attached statements · Nov 28",
+              "url": "https://links.sgx.com/1.0.0/corporate-announcements/CW9X3VKYQWH5KDA7/24400aecda034aaef0fa9434ef63d0addbd0002c09ab3919306838b0d2a3dfc6"
             }
           ],
           "dashboard": {
             "metrics": [
               {
-                "label": "Sling Q3 revenue",
-                "value": "RMB 227.38m",
+                "label": "Casa annual revenue",
+                "value": "S$19.41m",
                 "as_of": "2026-09-30",
-                "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745840.PDF"
+                "source_url": "https://links.sgx.com/1.0.0/corporate-announcements/CW9X3VKYQWH5KDA7/24400aecda034aaef0fa9434ef63d0addbd0002c09ab3919306838b0d2a3dfc6"
               },
               {
-                "label": "Q3 profit",
+                "label": "Sling Q3 profit",
                 "value": "RMB 36.60m",
                 "as_of": "2026-09-30",
                 "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745840.PDF"
               },
               {
-                "label": "Profit year on year",
+                "label": "Sling profit year on year",
                 "value": "−9.94%",
                 "as_of": "2026-09-30",
                 "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225745840.PDF"
@@ -303,18 +710,21 @@
         },
         "economy": {
           "summary": "China’s central bank wants to keep funding costs low while watching bond trading more closely. The finance ministry plans higher spending in 2027. USD/SGD stood at 1.2987 at 06:00 SGT.",
-          "coverage": "December 26 SGT. The policy items are overnight reporting on earlier decisions. No new policy rate or numerical spending target was verified. USD/SGD uses indicative five-minute quotes, with no claim about the cause of the move.",
+          "coverage": "Full Singapore day, December 26. The Chinese policy reports covered earlier decisions. USD/SGD uses indicative quotes for the stated interval. Singapore’s opening time comes from CNA’s on-site report.",
           "happened": [
             "At 01:08 SGT, Securities Times detailed the People’s Bank of China’s call for ample liquidity and closer monitoring of unusually aggressive bond trading by major investors. The committee met on December 19 and released its statement on December 25.",
             "The overnight fiscal report highlighted support for consumer demand and private investment. The finance ministry also wants to speed up project spending, direct more funds to local governments and tackle hidden local debt.",
-            "One US dollar bought S$1.2987 in the five-minute interval ending 06:00 SGT. The corresponding quote at 05:10 was S$1.2983."
+            "One US dollar bought S$1.2987 in the five-minute interval ending 06:00 SGT. The corresponding quote at 05:10 was S$1.2983.",
+            "Singapore opened Bedok South, Xilin and Sungei Bedok stations at noon. The 4.3 km of extensions connect the Thomson-East Coast and Downtown lines at Sungei Bedok."
           ],
           "key_points": [
             "China’s one-year loan prime rate was 3.00% on December 21 and the over-five-year rate was 3.50%. These are the reference rates in force when the committee’s statement appeared.",
-            "The committee listed policy rates, reserve requirements and market operations as available tools. It did not specify a cut. The holiday FX quotes give a limited indication of trading conditions."
+            "The committee listed policy rates, reserve requirements and market operations as available tools. It did not specify a cut. The holiday FX quotes give a limited indication of trading conditions.",
+            "The Land Transport Authority estimates that Havelock to Changi Business Park can now take about 45 minutes, down from 70 minutes. This is a route estimate. Actual savings depend on transfers and waiting times."
           ],
           "watch": [
-            "Watch for an actual change in central bank operations or loan prime rates. For fiscal support, look for the amount and timing of transfers to provinces and the share committed to new projects."
+            "Watch for an actual change in central bank operations or loan prime rates. For fiscal support, look for the amount and timing of transfers to provinces and the share committed to new projects.",
+            "Compare weekday travel times on the new connection with the estimate once regular commuting resumes."
           ],
           "sources": [
             {
@@ -340,6 +750,18 @@
             {
               "title": "Yahoo Finance · USD/SGD intraday · Dec 26 SGT",
               "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1798214400&period2=1798243200&interval=5m"
+            },
+            {
+              "title": "CNA · First passengers on the new lines · Dec 26",
+              "url": "https://www.channelnewsasia.com/singapore/bedok-south-xilin-sungei-bedok-mrt-stations-open-6737281"
+            },
+            {
+              "title": "Singapore LTA · Extension lengths and travel times · Nov 4",
+              "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/11/news-releases/tel5-dtl3e-passenger-service-26-dec-2026.html"
+            },
+            {
+              "title": "Singapore LTA · Downtown Line extension opening · Dec 26",
+              "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/downtown_line_2_and_3_extensions.html"
             }
           ],
           "dashboard": {
@@ -396,493 +818,6 @@
                   }
                 ],
                 "note": "Five-minute closing quotes sampled every ten minutes. One pip is S$0.0001 per US dollar. The base quote was 1.2983."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "cutoff": "2026-12-25T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "China’s commerce ministry warned of countermeasures if the US implements the proposed chip export controls. The Nikkei lost 0.61% on Friday. The S&P 500 gained 1.78% over the shortened week, while the Philadelphia Semiconductor Index fell 4.43%.",
-          "coverage": "Full Singapore day, December 25. US stocks closed on December 24 in New York and Japanese stocks on December 25 in Tokyo. Weekly returns use December 18 as the base. The hourly feed was paused.",
-          "happened": [
-            "In an NBC interview, President Trump said he would sign the chip bill, according to Reuters. In a 19:51 SGT response, China’s commerce ministry warned of disruption to supply chains and said it would retaliate. The bill would require licences for specified transfers of advanced chips.",
-            "At the 02:00 SGT close, the S&P 500 gained 0.71% to 7,430.93, the Nasdaq Composite rose 0.63% to 25,187.15 and the Dow added 432.69 points to 50,539.15. NVIDIA rose 0.72% to US$141.83.",
-            "The Nikkei 225 closed at 60,245.04, down 370.35 points. Japan Tobacco gained 1.52% to ¥6,143. It said Altria has until January 15 at 17:00 London time to state whether it intends to bid for Imperial Brands."
-          ],
-          "key_points": [
-            "The US and China confirmed a trade extension on Thursday. The proposed chip licensing rules are a separate issue. No signed law or new Chinese restrictions were verified by cutoff.",
-            "The US market closed before the Reuters story appeared and before the Chinese ministry responded. The weekly move in chip stocks cannot be attributed to that response."
-          ],
-          "watch": [
-            "Check for a signed bill and published licence requirements before estimating sales at risk. Watch for Altria’s decision by January 15."
-          ],
-          "sources": [
-            {
-              "title": "Reuters via CNA · US chip bill and Chinese response · Dec 25",
-              "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
-            },
-            {
-              "title": "US Government Publishing Office · Enrolled text of S. 6088",
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf"
-            },
-            {
-              "title": "China Ministry of Commerce · Trade extension · Dec 24",
-              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_53ed777ad568450b8ea17c31a795f9f1.html"
-            },
-            {
-              "title": "Nasdaq · Christmas trading hours · Dec 24–25",
-              "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
-            },
-            {
-              "title": "Yahoo Finance · S&P 500 closes · Dec 18–24",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · S&P 500 shortened session · Dec 24",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1798122300&period2=1798136100&interval=5m"
-            },
-            {
-              "title": "Yahoo Finance · Nasdaq Composite closes · Dec 23–24",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1mo&interval=1d"
-            },
-            {
-              "title": "S&P Dow Jones Indices via FRED · Dow close · Dec 24",
-              "url": "https://fred.stlouisfed.org/series/DJIA"
-            },
-            {
-              "title": "Yahoo Finance · Philadelphia Semiconductor Index · Dec 18–24",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1mo&interval=1d"
-            },
-            {
-              "title": "Nasdaq · NVIDIA regular-session close · Dec 24",
-              "url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks"
-            },
-            {
-              "title": "Japan Tobacco · Possible Imperial Brands offer · Dec 25",
-              "url": "https://www.jt.com/media/news/2026/pdf/20261225_02.pdf"
-            },
-            {
-              "title": "China Ministry of Commerce · Chip bill response · Dec 25",
-              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html"
-            },
-            {
-              "title": "Tokyo Stock Exchange · Morning disclosures · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/I_list_004_20261225.html"
-            },
-            {
-              "title": "Yahoo Finance · Japan Tobacco closes · Dec 24–25",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/2914.T?range=1mo&interval=1d"
-            },
-            {
-              "title": "Nikkei Indexes · Official Nikkei 225 closes · Dec 24–25",
-              "url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "S&P 500 · close",
-                "value": "7,430.93",
-                "as_of": "2026-12-25T02:00:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
-              },
-              {
-                "label": "NVIDIA · close",
-                "value": "US$141.83",
-                "as_of": "2026-12-25T02:00:00+08:00",
-                "source_url": "https://api.nasdaq.com/api/quote/NVDA/info?assetclass=stocks"
-              },
-              {
-                "label": "Nikkei · close",
-                "value": "60,245.04",
-                "as_of": "2026-12-25",
-                "source_url": "https://indexes.nikkei.co.jp/nkave/historical/nikkei_stock_average_daily_jp.csv"
-              }
-            ],
-            "charts": [
-              {
-                "title": "S&P 500 through Christmas Eve",
-                "units": "Index points",
-                "as_of": "2026-12-24",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-                "points": [
-                  {
-                    "label": "18 Dec",
-                    "value": 7301.33
-                  },
-                  {
-                    "label": "21 Dec",
-                    "value": 7349.16
-                  },
-                  {
-                    "label": "22 Dec",
-                    "value": 7318.07
-                  },
-                  {
-                    "label": "23 Dec",
-                    "value": 7378.44
-                  },
-                  {
-                    "label": "24 Dec",
-                    "value": 7430.93
-                  }
-                ],
-                "note": "New York trading dates. The last two sessions more than reversed Tuesday’s decline."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "The US ten-year Treasury yield rose to 5.04%, widening the gap over two-year debt to 19 basis points. The Bank of Japan outlined about ¥2.1 trillion of government bond purchases per month for January through March.",
-          "coverage": "The December 24 New York session ended on December 25 in Singapore. SIFMA recommended a 14:00 New York close. The precise holiday quote time was unavailable. Credit data lag the curve by one trading day. Japanese purchase amounts are indicative.",
-          "happened": [
-            "The US two- and five-year yields each fell one basis point, to 4.85% and 4.86%. The ten-, 20- and 30-year yields each rose one basis point, to 5.04%, 5.46% and 5.43%.",
-            "FRED updated both US credit indices at 01:17 SGT. High-yield spreads fell to 355 basis points from 358 and investment-grade spreads narrowed to 96 from 97. The observations are for December 23.",
-            "Konaka and a subsidiary extended ¥5.711 billion of loan principal from December 30 to March 31, 2027. A separate ¥1.568 billion tranche still matures on May 14, 2027.",
-            "The Bank of Japan released its quarterly schedule at 16:00 SGT. Planned monthly purchases include ¥590 billion for maturities over one to three years, ¥530 billion over three to five years and ¥550 billion over five to ten years."
-          ],
-          "key_points": [
-            "The ten-year real yield also rose one basis point to 2.87%. The ten-year breakeven inflation rate held at 2.17%, so the rise in the nominal yield matched the rise in the real yield.",
-            "Konaka has more time to refinance. The amended loan requires its subsidiary to meet operating profit targets at the half-year and year-end."
-          ],
-          "watch": [
-            "Check the Bank of Japan’s January auction notices for actual purchase amounts. Compare the next credit spread release with the December 24 Treasury curve and follow Konaka’s refinancing ahead of March 31."
-          ],
-          "sources": [
-            {
-              "title": "US Treasury · Nominal par yields · Dec 23–24",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "US Treasury · Real par yields · Dec 23–24",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "St. Louis Fed · Ten-year breakeven inflation · Dec 23–24",
-              "url": "https://fred.stlouisfed.org/series/T10YIE"
-            },
-            {
-              "title": "SIFMA · US bond market holiday recommendation · Dec 24",
-              "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule/"
-            },
-            {
-              "title": "ICE BofA via FRED · US high yield · Dec 22–23",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US investment grade · Dec 22–23",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            },
-            {
-              "title": "Konaka via TDnet · Loan terms and covenants · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/140120261225503186.pdf"
-            },
-            {
-              "title": "Tokyo Stock Exchange · Konaka filing time · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/I_list_004_20261225.html"
-            },
-            {
-              "title": "Bank of Japan · January–March purchase schedule · Dec 25",
-              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf"
-            },
-            {
-              "title": "Bank of Japan · Announcement times · Dec 25",
-              "url": "https://www.boj.or.jp/en/rss/whatsnew.xml"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US 10-year",
-                "value": "5.04%",
-                "as_of": "2026-12-24",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "10-year less 2-year",
-                "value": "19 bp",
-                "as_of": "2026-12-24",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "High-yield spread",
-                "value": "355 bp",
-                "as_of": "2026-12-23",
-                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US Treasury par yield curve",
-                "units": "%",
-                "as_of": "2026-12-24",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2Y",
-                    "value": 4.85
-                  },
-                  {
-                    "label": "5Y",
-                    "value": 4.86
-                  },
-                  {
-                    "label": "10Y",
-                    "value": 5.04
-                  },
-                  {
-                    "label": "20Y",
-                    "value": 5.46
-                  },
-                  {
-                    "label": "30Y",
-                    "value": 5.43
-                  }
-                ],
-                "note": "The gap between the ten- and two-year yields widened by two basis points from December 23."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "Takashimaya grew operating profit while J. Front Retailing reported a decline. Takashimaya’s net profit fell and J. Front’s rose. In the US, Goosehead fell 6.65% in the first session after its results.",
-          "coverage": "Full Singapore day, December 25. Both department stores filed at 15:30 in Tokyo. US share moves are from the December 24 New York close after December 23 results. EDGAR was closed for December 24–25.",
-          "happened": [
-            "In the nine months through November, Takashimaya’s operating revenue rose 2.3% to ¥361.86 billion. Operating profit rose 9.4% to ¥40.75 billion and attributable net income fell 11.8% to ¥26.22 billion.",
-            "J. Front Retailing’s revenue fell 1.7% to ¥322.66 billion. Operating profit declined 1.9% to ¥39.92 billion, while profit attributable to owners rose 3.1% to ¥25.46 billion.",
-            "Goosehead closed at US$38.20, down US$2.72. Its September-quarter revenue rose 17% to US$110.1 million, while operating expenses rose to US$87.2 million from US$71.5 million. Net income fell to US$12.4 million from US$13.9 million.",
-            "Daily Journal closed at US$455.00, down 0.30%. For the September year-end, it reported operating income of US$11.1 million and a US$54.5 million net loss, including US$90.9 million of unrealised losses on securities before tax.",
-            "After reporting on December 24, Shimamura gained 0.70% to ¥3,327 and Heiwado lost 1.21% to ¥2,538 at the Tokyo close. Their nine-month operating profits rose 6.4% and fell 20.4%, respectively."
-          ],
-          "key_points": [
-            "Takashimaya uses Japanese accounting standards and J. Front uses IFRS. Each company also reports gross sales on a different basis from its recognised revenue. The growth rates compare each company with its own prior period.",
-            "Goosehead’s revenue grew more slowly than its operating expenses. Daily Journal’s securities losses outweighed its operating profit."
-          ],
-          "watch": [
-            "Watch the next Tokyo session for the first trading response to the department store results. Check for new US company filings when EDGAR reopens on December 28."
-          ],
-          "sources": [
-            {
-              "title": "Takashimaya · Nine months to November · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/140120261222500599.pdf"
-            },
-            {
-              "title": "J. Front Retailing · Nine months to November · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/140120261225503577.pdf"
-            },
-            {
-              "title": "TDnet · Takashimaya filing time · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/I_list_003_20261225.html"
-            },
-            {
-              "title": "TDnet · J. Front filing time · Dec 25",
-              "url": "https://www.release.tdnet.info/inbs/I_list_002_20261225.html"
-            },
-            {
-              "title": "Nasdaq · Goosehead close · Dec 24",
-              "url": "https://api.nasdaq.com/api/quote/GSHD/info?assetclass=stocks"
-            },
-            {
-              "title": "Goosehead via SEC · Third quarter · Dec 23",
-              "url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm"
-            },
-            {
-              "title": "Yahoo Finance · Goosehead intraday · Dec 24",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/GSHD?period1=1798122300&period2=1798136100&interval=5m"
-            },
-            {
-              "title": "Nasdaq · Daily Journal close · Dec 24",
-              "url": "https://api.nasdaq.com/api/quote/DJCO/info?assetclass=stocks"
-            },
-            {
-              "title": "Daily Journal via SEC · Annual results · Dec 23",
-              "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm"
-            },
-            {
-              "title": "Shimamura · Nine-month results · Dec 24",
-              "url": "https://www.release.tdnet.info/inbs/140120261223501524.pdf"
-            },
-            {
-              "title": "Heiwado · Nine-month results · Dec 24",
-              "url": "https://www.release.tdnet.info/inbs/140120261223501820.pdf"
-            },
-            {
-              "title": "Yahoo Finance · Shimamura closes · Dec 24–25",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/8227.T?range=1mo&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Heiwado closes · Dec 24–25",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/8276.T?range=1mo&interval=1d"
-            },
-            {
-              "title": "SEC · EDGAR holiday notice · Dec 24–25",
-              "url": "https://www.sec.gov/submit-filings/edgar-news-announcements/edgar-will-be-closed-dec-24-2026-dec-25-2026"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Takashimaya · operating profit",
-                "value": "+9.4%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261222500599.pdf"
-              },
-              {
-                "label": "J. Front · operating profit",
-                "value": "−1.9%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261225503577.pdf"
-              },
-              {
-                "label": "Goosehead · close",
-                "value": "−6.65%",
-                "as_of": "2026-12-25T02:00:00+08:00",
-                "source_url": "https://api.nasdaq.com/api/quote/GSHD/info?assetclass=stocks"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Goosehead in the shortened US session",
-                "units": "US$ per share",
-                "as_of": "2026-12-25T02:00:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GSHD?period1=1798122300&period2=1798136100&interval=5m",
-                "points": [
-                  {
-                    "label": "00:05",
-                    "value": 37.86
-                  },
-                  {
-                    "label": "00:35",
-                    "value": 37.15
-                  },
-                  {
-                    "label": "01:05",
-                    "value": 37.02
-                  },
-                  {
-                    "label": "01:35",
-                    "value": 38.07
-                  },
-                  {
-                    "label": "02:00",
-                    "value": 38.2
-                  }
-                ],
-                "note": "Selected five-minute interval closes in Singapore time and the December 24 US closing price."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "Tokyo’s core inflation rose to 3.1% in December from 2.8% in November. China’s central bank backed continued monetary support and its finance ministry laid out plans to increase spending in 2027.",
-          "coverage": "Japan’s Statistics Bureau released both surveys at 07:30 SGT on December 25. The CPI is a preliminary mid-December reading for Tokyo’s wards, using 2025 as the base year. Employment figures cover all Japan in November. China’s statements describe policy intentions. Neither specifies a new policy rate or a total budget.",
-          "happened": [
-            "In Tokyo’s 23 wards, headline inflation and the rate excluding fresh food both reached 3.1% year on year. Each price index rose 0.2% from November after seasonal adjustment.",
-            "Energy inflation accelerated from 9.5% to 12.9%. Electricity prices rose 11.6% from a year earlier and city gas rose 18.5%. Excluding fresh food and energy, prices increased 2.6% after 2.5% in November.",
-            "Japan’s seasonally adjusted unemployment rate rose 0.1 percentage point in November. Employment reached 68.78 million, up 160,000 year on year. The number of unemployed fell by 30,000 to 1.68 million over the year.",
-            "China’s central bank published its December 19 meeting statement at 18:10 SGT. It called for ample liquidity and closer scrutiny of bond trading by large investors.",
-            "At the close of its two-day fiscal conference, China’s finance ministry announced plans to raise spending in 2027 and direct local bond proceeds to priority projects."
-          ],
-          "key_points": [
-            "Energy contributed 0.58 percentage points to Tokyo’s headline inflation, up from 0.43 points in November. Energy accounted for about half of the 0.3 percentage point increase in headline inflation.",
-            "The unemployment rate compares consecutive months, while the headcounts compare November with a year earlier. Those changes can move in opposite directions."
-          ],
-          "watch": [
-            "Compare Tokyo’s preliminary figures with Japan’s national December CPI, due January 22. The Bank of Japan meets January 21–22. Watch whether price pressures extend beyond energy."
-          ],
-          "sources": [
-            {
-              "title": "Statistics Bureau of Japan · Tokyo December CPI tables · Dec 25",
-              "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf"
-            },
-            {
-              "title": "Statistics Bureau of Japan · Preliminary Tokyo release · Dec 25",
-              "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html"
-            },
-            {
-              "title": "Reuters via CNA · Tokyo inflation · Dec 25",
-              "url": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606"
-            },
-            {
-              "title": "Statistics Bureau of Japan · November labour force survey · Dec 25",
-              "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
-            },
-            {
-              "title": "Statistics Bureau of Japan · Survey publication times",
-              "url": "https://www.stat.go.jp/data/guide/3.htm"
-            },
-            {
-              "title": "Statistics Bureau of Japan · National and Tokyo CPI calendar",
-              "url": "https://www.stat.go.jp/english/data/cpi/1582.html"
-            },
-            {
-              "title": "Bank of Japan · 2027 policy meeting schedule · Jul 31",
-              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref260731a.pdf"
-            },
-            {
-              "title": "People’s Bank of China · Monetary policy committee · Dec 25",
-              "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html"
-            },
-            {
-              "title": "China Ministry of Finance · 2027 plans · Dec 25",
-              "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Tokyo core CPI",
-                "value": "3.1%",
-                "as_of": "2026-12-25",
-                "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf"
-              },
-              {
-                "label": "Excl. fresh food and energy",
-                "value": "2.6%",
-                "as_of": "2026-12-25",
-                "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf"
-              },
-              {
-                "label": "Japan unemployment",
-                "value": "2.5%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Tokyo inflation excluding fresh food",
-                "units": "% year on year",
-                "as_of": "2026-12-25",
-                "source_url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
-                "points": [
-                  {
-                    "label": "Aug",
-                    "value": 1.8
-                  },
-                  {
-                    "label": "Sep",
-                    "value": 2.7
-                  },
-                  {
-                    "label": "Oct",
-                    "value": 2.6
-                  },
-                  {
-                    "label": "Nov",
-                    "value": 2.8
-                  },
-                  {
-                    "label": "Dec",
-                    "value": 3.1
-                  }
-                ],
-                "note": "December is preliminary. The Japanese core measure excludes fresh food and includes energy."
               }
             ]
           }
