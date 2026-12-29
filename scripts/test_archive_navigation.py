@@ -2,7 +2,8 @@ import unittest
 
 from archive_navigation import (
     NAVIGATION, NVDA_ACCUMULATOR_EDITION, NVDA_ACCUMULATOR_ENTRIES, NVDA_ACCUMULATOR_V2,
-    NVDA_ACCUMULATOR_V3, NVDA_LAYMAN_ENTRY, USD_ILLUSTRATED_ENTRY, decorate,
+    NVDA_ACCUMULATOR_V3, NVDA_LAYMAN_ENTRY, NVDA_SN_PRICING_EDITION, NVDA_SN_PRICING_V2,
+    USD_ILLUSTRATED_ENTRY, decorate,
     nvda_accumulator_routes, restore,
 )
 
@@ -53,6 +54,12 @@ class ArchiveNavigationTests(unittest.TestCase):
         self.assertEqual(nvda_accumulator_routes(earlier | {NVDA_ACCUMULATOR_V3}), {
             NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V3,
             NVDA_ACCUMULATOR_V2: NVDA_ACCUMULATOR_V3,
+        })
+
+    def test_pricing_revision_routes_only_the_prior_pricing_edition(self):
+        self.assertEqual(nvda_accumulator_routes({NVDA_SN_PRICING_EDITION}), {})
+        self.assertEqual(nvda_accumulator_routes({NVDA_SN_PRICING_EDITION, NVDA_SN_PRICING_V2}), {
+            NVDA_SN_PRICING_EDITION: NVDA_SN_PRICING_V2,
         })
 
     def test_accumulator_entries_restore_the_exact_original(self):

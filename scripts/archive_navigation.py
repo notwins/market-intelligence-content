@@ -27,6 +27,8 @@ USD_ILLUSTRATED_ENTRY = (
 NVDA_ACCUMULATOR_EDITION = 'standalone-nvda-accumulator-in-plain-english-2026-12-03'
 NVDA_ACCUMULATOR_V2 = NVDA_ACCUMULATOR_EDITION + '-r2'
 NVDA_ACCUMULATOR_V3 = NVDA_ACCUMULATOR_EDITION + '-r3'
+NVDA_SN_PRICING_EDITION = 'standalone-nvda-sn-pricing-2026-12-29'
+NVDA_SN_PRICING_V2 = NVDA_SN_PRICING_EDITION + '-r2'
 NVDA_ACCUMULATOR_ENTRIES = {
     edition: (
         '<script data-mih-accumulator-edition>(()=>{'
@@ -35,7 +37,7 @@ NVDA_ACCUMULATOR_ENTRIES = {
         'next.search=location.search;next.hash=location.hash;location.replace(next.href);'
         '})();</script>'
     ).encode('ascii')
-    for edition in (NVDA_ACCUMULATOR_V2, NVDA_ACCUMULATOR_V3)
+    for edition in (NVDA_ACCUMULATOR_V2, NVDA_ACCUMULATOR_V3, NVDA_SN_PRICING_V2)
 }
 EDITION_ENTRIES = (*NVDA_ACCUMULATOR_ENTRIES.values(), USD_ILLUSTRATED_ENTRY, NVDA_LAYMAN_ENTRY)
 INSERT_BEFORE = (
@@ -46,14 +48,15 @@ INSERT_BEFORE = (
 
 
 def nvda_accumulator_routes(record_ids):
+    routes = {}
     if NVDA_ACCUMULATOR_V3 in record_ids:
-        return {
-            NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V3,
-            NVDA_ACCUMULATOR_V2: NVDA_ACCUMULATOR_V3,
-        }
-    if NVDA_ACCUMULATOR_V2 in record_ids:
-        return {NVDA_ACCUMULATOR_EDITION: NVDA_ACCUMULATOR_V2}
-    return {}
+        routes[NVDA_ACCUMULATOR_EDITION] = NVDA_ACCUMULATOR_V3
+        routes[NVDA_ACCUMULATOR_V2] = NVDA_ACCUMULATOR_V3
+    elif NVDA_ACCUMULATOR_V2 in record_ids:
+        routes[NVDA_ACCUMULATOR_EDITION] = NVDA_ACCUMULATOR_V2
+    if NVDA_SN_PRICING_V2 in record_ids:
+        routes[NVDA_SN_PRICING_EDITION] = NVDA_SN_PRICING_V2
+    return routes
 
 
 def decorate(original, *, nvda_layman_entry=False, usd_illustrated_entry=False, nvda_accumulator_target=None):
