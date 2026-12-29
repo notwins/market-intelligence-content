@@ -1,0 +1,450 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Is US credit stress spreading? The CCC–BB gap · Market Intel</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The gap between CCC and BB spreads widened 414 bp. A check of bank lending, private credit and the Fed staff recession model, with 12 source screenshots and a refinancing calculator."><link rel="stylesheet" href="report.css"><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head>
+<body><main><header><a href="https://notwins.github.io/market-intelligence-hub/">MARKET INTEL</a><span>29 DEC 2026</span><button onclick="window.print()">Print / PDF</button></header>
+<div class="intro"><div class="k">US credit &nbsp; / &nbsp; Video fact check</div><h1 id="title">Is US credit stress spreading?</h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="macro.ig_hy_credit_spreads" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22IG%20%2F%20HY%20credit%20spreads%22">IG / HY credit spreads</a><a id="mih-auto-tag-2" data-mih-semantic="asset.high_yield_credit" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22High-yield%20credit%22">High-yield credit</a><a id="mih-auto-tag-3" data-mih-semantic="asset.private_credit" class="mih-colour-chip" style="--tag-text:#92400E;--tag-bg:#FFFBEB;--tag-dark-text:#FCD34D;--tag-dark-bg:#451A03" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Private%20credit%22">Private credit</a><a id="mih-auto-tag-4" data-mih-semantic="institution.federal_reserve" class="mih-colour-chip" style="--tag-text:#4338CA;--tag-bg:#EEF2FF;--tag-dark-text:#A5B4FC;--tag-dark-bg:#1E1B4B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Federal%20Reserve%22">Federal Reserve</a><a id="mih-auto-tag-5" data-mih-semantic="event.recession_hard_landing" class="mih-colour-chip" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Recession%20%2F%20hard%20landing%22">Recession / hard landing</a></div>
+<p class="lead" id="lead">Investors demand much more yield to hold the weakest US corporate bonds. Banks are also getting tougher on financial intermediaries. Most large businesses still face little change in lending standards.</p></div>
+<nav><a href="#numbers">Spreads</a><a href="#banks">Lending</a><a href="#cost">Refinancing</a><a href="#past">History</a><a href="#evidence">12 screenshots</a></nav>
+<div class="tiles">
+<section class="tile" id="gap" data-mih-card><div class="k" id="gaptitle">CCC minus BB</div><strong class="amber" id="gapunits">+414 bp</strong><b id="gapfinding">Widening in the gap</b><small id="gapdate">31 Dec 2025 to 24 Dec 2026</small><small id="gaplimitations">Difference in spread changes.</small><div class="source"><a id="gapsource" href="https://fred.stlouisfed.org/data/BAMLH0A3HYC">CCC &amp; lower</a></div></section>
+<section class="tile" id="odds" data-mih-card><div class="k" id="oddstitle">12-month recession risk</div><strong class="blue" id="oddsunits">17.4%</strong><b id="oddsfinding">Up 8.3 percentage points</b><small id="oddsdate">Sep to Nov 2026 · staff model</small><small id="oddslimitations">Subject to revision.</small><div class="source"><a id="oddssource" href="https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv">Fed data · CSV</a></div></section>
+<section class="tile" id="middle" data-mih-card><div class="k" id="middletitle">Lower middle market</div><strong class="red" id="middleunits">6.6%</strong><b id="middlefinding">Up from 5.8% in Oct</b><small id="middledate">November 2026 · trailing 12 months</small><small id="middlelimitations">KBRA default monitor by borrower count. The wider assessed group was at 3.9%.</small><div class="source"><a id="middlesource" href="https://www.privatecredit.kbra.com/publications/RvSbvBhv/kbra-releases-research-private-credit-middle-market-monthly-pulse-november-2026-relief-exhausted-in-the-lower-middle-market?format=web">KBRA · 14 Dec</a></div></section>
+</div><p class="meta">Video under review &nbsp;·&nbsp; <a id="s3" href="https://www.youtube.com/watch?v=Py1wm4mjdkM">Casual Finance, <i>The Economy Is Breaking Where Nobody Is Looking</i></a> &nbsp;·&nbsp; 28 Dec 2026 &nbsp;·&nbsp; 12 min 15 sec</p>
+<div class="printonly aside"><h3>What to take away</h3><p><b>Pricing.</b> Investors demanded much more compensation at the bottom of the credit market. CCC spreads widened 451 bp against just 37 bp for BB.</p><p><b>Transmission.</b> Banks tightened more often for financial intermediaries than for larger corporate borrowers. A wider squeeze depends on whether those lenders cut credit to their own customers.</p><p><b>Timing.</b> Check the maturity schedule first. A higher market yield affects bond prices immediately. The increase in cash interest depends on how much fixed-rate debt comes due.</p></div><section class="section" id="numbers"><div class="k">01 &nbsp; The bond market</div><h2>Two measures, two different questions</h2>
+<p id="finding"><b>The video gets the size of the split right.</b> At <a id="s4" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=602s">10:02</a> it puts this year’s widening near 4½ percentage points for CCC and under half a point for BB. Using the same closing dates for both, we get 451 and 37 basis points. Subtracting the two gives a 414 bp increase in the gap. One basis point is 0.01 percentage point.</p>
+<div class="two"><figure id="rating" data-mih-visual><div class="k" id="ratinginstrument">US corporate bonds</div><h3 id="ratingtitle">Change in option-adjusted spread</h3><small><span id="ratingdate">31 Dec 2025 → 24 Dec 2026</span> · <span id="ratingunits">basis points</span></small><div class="bar"><span>CCC &amp; lower</span><span class="track"><i style="width:90.2%"></i></span><b>+451</b></div><div class="bar"><span>Single B</span><span class="track"><i style="width:18.6%"></i></span><b>+93</b></div><div class="bar"><span>BB</span><span class="track"><i style="width:7.4%"></i></span><b>+37</b></div><div class="bar"><span>All HY</span><span class="track"><i style="width:14.4%"></i></span><b>+72</b></div><div class="bar"><span>All IG</span><span class="track"><i style="width:3.4%"></i></span><b>+17</b></div>
+<p id="ratingfinding"><b>About 65% of the CCC widening came after August.</b> The spread rose 294 bp from 31 August to 24 December, even after narrowing 45 bp from 10 December.</p>
+<figcaption><span id="ratinghow">Longer bars mean investors demanded more compensation over the Treasury curve, after adjusting for bond options.</span> <span id="ratinglimitations">The HY aggregate includes the three speculative grades. IG covers investment grade. Constituents change, so the bars do not track identical issuers.</span></figcaption>
+<div class="source"><a id="ratingsource" href="https://fred.stlouisfed.org/data/BAMLH0A3HYC">CCC</a><a id="s6" href="https://fred.stlouisfed.org/data/BAMLH0A1HYBB">BB</a><a id="s7" href="https://fred.stlouisfed.org/data/BAMLH0A2HYB">B</a><a id="s8" href="https://fred.stlouisfed.org/data/BAMLH0A0HYM2">HY</a><a id="s9" href="https://fred.stlouisfed.org/data/BAMLC0A0CM">IG</a></div><small>Market Intel calculations using ICE BofA series via FRED.</small></figure>
+<figure id="model" data-mih-visual><div class="k" id="modelinstrument">Fed staff credit model</div><h3 id="modeltitle">Chance of entering recession in 12 months</h3><small><span id="modeldate">Jan–Nov 2026</span> · <span id="modelunits">probability (%)</span></small><svg viewBox="0 0 462 234" role="img" aria-label="Fed staff model, January to November 2026. Probability fell to 9.2 percent in September and rose to 17.4 percent in November." style="font:14px system-ui;fill:#405768"><path d="M41 198.0H438" stroke="#dbe0e4"/><text x="34" y="203.0" text-anchor="end">0%</text><path d="M41 155.75H438" stroke="#dbe0e4"/><text x="34" y="160.75" text-anchor="end">5%</text><path d="M41 113.5H438" stroke="#dbe0e4"/><text x="34" y="118.5" text-anchor="end">10%</text><path d="M41 71.25000000000001H438" stroke="#dbe0e4"/><text x="34" y="76.25000000000001" text-anchor="end">15%</text><path d="M41 29.0H438" stroke="#dbe0e4"/><text x="34" y="34.0" text-anchor="end">20%</text><polyline points="44.0,95.8 82.6,95.4 121.2,96.5 159.8,82.6 198.4,118.3 237.0,101.3 275.6,106.3 314.2,88.7 352.8,120.6 391.4,96.0 430.0,50.8" fill="none" stroke="#12354e" stroke-width="4" stroke-linejoin="round"/><circle cx="44.0" cy="95.83615553099703" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="44.0" y="221" text-anchor="middle">Jan</text><text x="44.0" y="83.83615553099703" font-size="16" font-weight="bold" fill="#92400e" text-anchor="middle">12.1%</text><circle cx="82.6" cy="95.41007899018896" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><circle cx="121.2" cy="96.54617096872448" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="121.2" y="221" text-anchor="middle">Mar</text><circle cx="159.8" cy="82.62908985154077" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><circle cx="198.4" cy="118.27039198479773" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="198.4" y="221" text-anchor="middle">May</text><circle cx="237.0" cy="101.29464647627503" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><circle cx="275.6" cy="106.27778204276146" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="275.6" y="221" text-anchor="middle">Jul</text><circle cx="314.2" cy="88.69604619270557" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><circle cx="352.8" cy="120.5874937444653" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="352.8" y="221" text-anchor="middle">Sep</text><text x="352.8" y="144.5874937444653" font-size="16" font-weight="bold" fill="#92400e" text-anchor="middle">9.2%</text><circle cx="391.40000000000003" cy="96.02861425425262" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><circle cx="430.0" cy="50.832656026412366" r="4.4" fill="#12354e" stroke="#fff" stroke-width="1.5"/><text x="430.0" y="221" text-anchor="middle">Nov</text><text x="430.0" y="38.832656026412366" font-size="16" font-weight="bold" fill="#92400e" text-anchor="middle">17.4%</text></svg>
+<p id="modelfinding"><b>Risk rose for two months.</b> From 9.2% in September, the model climbed to 12.1% in October and 17.4% in November. Changes use unrounded values.</p>
+<figcaption><span id="modelhow">Each point looks ahead a year from that month.</span> <span id="modellimitations">This is a revisable staff estimate. It is separate from the FOMC’s economic projections and ends before the December market close.</span></figcaption>
+<div class="source"><a id="modelsource" href="https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html">Method</a><a id="s11" href="https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv">Monthly CSV</a></div><details><summary>View monthly values</summary><table><thead><tr><th>Month</th><th>Excess premium · bp</th><th>12M risk</th></tr></thead><tbody><tr><td>Jan 2026</td><td>−25.7</td><td>12.1%</td></tr><tr><td>Feb 2026</td><td>−25.5</td><td>12.1%</td></tr><tr><td>Mar 2026</td><td>−26.1</td><td>12.0%</td></tr><tr><td>Apr 2026</td><td>−19.8</td><td>13.7%</td></tr><tr><td>May 2026</td><td>−37.2</td><td>9.4%</td></tr><tr><td>Jun 2026</td><td>−28.3</td><td>11.4%</td></tr><tr><td>Jul 2026</td><td>−30.8</td><td>10.9%</td></tr><tr><td>Aug 2026</td><td>−22.5</td><td>12.9%</td></tr><tr><td>Sep 2026</td><td>−38.5</td><td>9.2%</td></tr><tr><td>Oct 2026</td><td>−25.8</td><td>12.1%</td></tr><tr><td>Nov 2026</td><td>−7.2</td><td>17.4%</td></tr></tbody></table></details></figure></div>
+<p><b>What the video skips at <a id="s12" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=373s">06:13</a> matters.</b> A CCC spread includes compensation for expected defaults. The Fed researchers estimate that component across a broader group of nonfinancial companies and remove it. What remains, the excess bond premium, helps measure how reluctant investors are to take risk. That premium rose from −38.5 bp in September to −7.2 bp in November, still below its historical mean of zero. <a id="s13" href="https://www.federalreserve.gov/publications/2026-november-financial-stability-report-asset-valuations.htm">Fed definition</a></p>
+<div class="aside"><b>Why strong GDP can coexist with struggling borrowers.</b> US real output grew at a 4.3% annualised pace in Q3, up from 2.2% in Q2. Those figures cover production through September. A bond investor in December cares whether the issuer can refinance next year. Both observations can be true. <a id="s14" href="https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf">BEA third estimate</a></div></section><section class="section" id="banks"><div class="k">02 &nbsp; Bank lending and private credit</div><h2>Who actually had a harder time borrowing?</h2>
+<div class="two"><figure id="survey" data-mih-visual><div class="k" id="surveyinstrument">US domestic banks</div><h3 id="surveytitle">Banks that tightened lending standards</h3><small><span id="surveydate">October 2026 survey · prior quarter</span> · <span id="surveyunits">banks and %</span></small>
+<table><thead><tr><th>Borrower</th><th>Tighter</th><th>Easier</th><th>Net</th></tr></thead><tbody>
+<tr><td>Large &amp; midsize</td><td>4 / 60</td><td>3 / 60</td><td>1.7%</td></tr>
+<tr><td>Small firms</td><td>4 / 59</td><td>1 / 59</td><td>5.1%</td></tr>
+<tr><td>Business credit<br>intermediaries</td><td>12 / 50</td><td>1 / 50</td><td>22%</td></tr></tbody></table>
+<p class="note" id="surveyhow">Net tightening = (tighter − easier) ÷ respondents. Each bank counts once regardless of loan volume.</p>
+<p id="surveyfinding"><b>24% tightened for intermediaries.</b> Only 6.7% tightened for larger companies. Of the other 56 banks in that question, 53 held standards steady and three eased.</p>
+<figcaption id="surveylimitations">Questions 1A, 1B and 29B use different groups. Business credit intermediaries are a broader category than private credit funds alone.</figcaption><div class="source"><a id="surveysource" href="https://www.federalreserve.gov/data/sloos/sloos-202610-table-1.htm">Fed loan survey · Table 1</a><a id="s16" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=647s">10:47</a></div></figure>
+<div class="panel"><div class="k">KBRA &nbsp; / &nbsp; November 2026</div><h3>The denominator changes the story</h3>
+<p><b>Smaller borrowers deteriorated.</b> By count, KBRA’s lower-middle-market default monitor rose from 5.8% to 6.6%, an 80 bp move using the published rounded figures. By debt amount it rose from 5.9% to 6.8%.</p>
+<p><b>The entire group looked different.</b> KBRA assessed 3,335 sponsor-backed borrowers globally, covering roughly US$1.6T of debt. The count rose from 126 to 131. Yet the proportion was broadly flat at 3.9%, and the debt-weighted measure fell from 2.4% to 2.2%.</p>
+<p><b>Why this matters.</b> The 6.6% measure tracks a subset over 12 months. It cannot tell a fund investor how many dollars they will lose. Recovery values, exposure sizes and leverage matter. The release alone does not establish the video’s all-time record claim.</p>
+<div class="source"><a id="s17" href="https://www.privatecredit.kbra.com/publications/RvSbvBhv/kbra-releases-research-private-credit-middle-market-monthly-pulse-november-2026-relief-exhausted-in-the-lower-middle-market?format=web">KBRA monthly release</a><a id="s18" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=625s">10:25</a></div></div></div>
+<p><b>How tighter credit can spread.</b> If a bank cuts a lender’s credit line, the lender may preserve cash by turning down its weakest applicants first. A company unable to roll its debt may then postpone hiring or cancel an order. This is one possible chain of events. The survey establishes the change in standards, while the later effects remain uncertain. <a id="s19" href="https://www.nber.org/papers/w4789">Bernanke, Gertler &amp; Gilchrist</a></p></section>
+<section class="section" id="cost"><div class="k">03 &nbsp; Debt service</div><h2>When does an expensive bond hurt the borrower?</h2>
+<div class="two"><div class="case" id="calc" data-mih-card><small id="calcdate">Illustration · 28 Dec 2026 video</small><h3 id="calctitle">Extra annual interest</h3><small id="calcunits">US$1B fixed-rate debt · 7% old coupon · US$ millions</small>
+<label for="portion">Share refinanced &nbsp; <b id="fraction">100%</b></label><input id="portion" type="range" min="0" max="100" step="5" value="100">
+<label for="rate">New borrowing rate &nbsp; <b id="newrate">18%</b></label><input id="rate" type="range" min="7" max="24" step=".25" value="18">
+<output id="extra" for="portion rate">+US$110M</output>
+<div id="calcfinding" aria-live="polite">Annual interest rises from US$70M to US$180M.</div>
+<small class="note" id="calclimitations">Assumes debt is refinanced at par for a full year. Excludes fees, hedges and changes in principal.</small><div class="source"><a id="calcsource" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=265s">Video example · 04:25</a></div></div>
+<div class="panel"><h3>The existing coupon stays put</h3><p><b>Start with US$1B at 7%.</b> That costs US$70M a year. Reprice all of it at 18% and the bill jumps to US$180M. The extra US$110M is a 157.1% increase in interest expense.</p>
+<p><b>Now refinance only a quarter.</b> US$250M × 11 percentage points = US$27.5M more each year. The other US$750M stays at 7%. Total annual interest becomes US$97.5M.</p>
+<p><b>The market yield is a clue.</b> The CCC-and-lower index effective yield on 24 December was 15 bp above the example’s 18%. A distressed bond trading at a deep discount can show a very high yield even when the company cannot raise new money at all.</p><div class="source"><a id="s21" href="https://fred.stlouisfed.org/data/BAMLH0A3HYCEY">Effective yield · FRED</a><a id="s22" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=109s">01:49</a></div></div></div></section>
+<section class="section" id="past"><div class="k">04 &nbsp; Historical test</div><h2>Two warnings and a false alarm</h2>
+<div class="two"><figure id="history" data-mih-visual><div id="historyinstrument" class="k">Fed staff model · selected months</div><h3 id="historytitle">What the model shows in hindsight</h3>
+<small><span id="historydate">2001–2026</span> · <span id="historyunits">basis points and probabilities</span></small><table><thead><tr><th>Month</th><th>Excess premium · bp</th><th>12M risk</th></tr></thead><tbody><tr><td>Jan 2001</td><td>+117.1</td><td>73.4%</td></tr><tr><td>Oct 2002</td><td>+148.2</td><td>84.5%</td></tr><tr><td>Apr 2007</td><td>−31.9</td><td>10.6%</td></tr><tr><td>Nov 2007</td><td>+37.1</td><td>35.2%</td></tr><tr><td>Nov 2026</td><td>−7.2</td><td>17.4%</td></tr></tbody></table>
+<p class="note" id="historyhow">Read across to compare the excess bond premium with the probability of entering <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="event.recession_hard_landing" class="mih-colour-term" style="--tag-text:#B91C1C;--tag-bg:#FEF2F2;--tag-dark-text:#FCA5A5;--tag-dark-bg:#450A0A" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Recession%20%2F%20hard%20landing%22">recession</a> within a year.</p>
+<p id="historyfinding"><b>October 2002 was a much louder signal than November 2007.</b> The stronger reading was the false alarm.</p>
+<figcaption id="historylimitations">Selected months from the current revised file. These values can differ from what was observable at the time. They cannot measure forecasting accuracy on their own.</figcaption><div class="source"><a id="historysource" href="https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv">Fed monthly series</a><a id="s24" href="https://www.nber.org/research/business-cycle-dating/business-cycle-dating-committee-announcements">NBER cycle dates</a></div></figure>
+<div class="panel"><h3>What changed in each episode?</h3>
+<p><b>2001 · corporate borrowers.</b> Nearly 60% of domestic banks reported tightening for larger companies in January. The US expansion peaked in March. Today’s 4 out of 60 is a much smaller share. <a id="s25" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=453s">07:33</a></p>
+<p><b>2002 · accounting scandals.</b> The Fed staff memo identifies a false positive as corporate failures rattled lenders. A serious problem for a group of issuers can stop short of an economy-wide contraction.</p>
+<p><b>2007 · mortgages.</b> In April, more than half of the 16 surveyed subprime originators tightened on net. That was a small group. By November the credit model showed much greater risk. The expansion peaked in December. <a id="s26" href="https://www.youtube.com/watch?v=Py1wm4mjdkM&amp;t=517s">08:37</a></p>
+<p class="note">The surveys cover different borrowers. Comparing how pressure spread is more useful than treating the dates as a countdown.</p></div></div></section>
+<section class="section" id="sg"><div class="k">05 &nbsp; Singapore portfolio review</div><h2>Check the next maturity before the headline yield</h2>
+<div class="three"><div class="panel"><h3>Direct bonds</h3><p id="action"><b>Map the next 24 months.</b> Compare maturities with unrestricted cash, committed facilities and cash flow after capital spending. Test a partial refinancing before assuming all debt reprices.</p></div>
+<div class="panel"><h3>Income funds</h3><p><b>Ask what sits below B.</b> Check the latest CCC and unrated weights, top issuers, leverage and redemptions. A stable monthly distribution can coexist with a falling NAV.</p></div>
+<div class="panel"><h3>SGD investors</h3><p><b>Separate currency risk.</b> Check whether the actual share class hedges USD exposure. An SGD hedge can reduce currency swings while credit losses and spread-driven price declines remain.</p></div></div>
+<div class="aside"><b>What would change the assessment?</b> Concern rises if B and BB spreads widen persistently, more banks tighten for larger companies and the excess premium turns positive together. A narrowing CCC–BB gap would be reassuring only if CCC improves. The same gap can shrink when BB gets worse.</div></section><section class="section" id="evidence"><div class="k">06 &nbsp; Primary evidence</div><h2>Read the original passages</h2><p>Tap any screenshot to enlarge it. Yellow highlights mark the relevant lines. Each link opens the full source at the cited PDF page.</p><div class="gallery"><section id="ex1" data-mih-visual><small><span id="ex1instrument">Fed · Chair’s press conference</span> · <span id="ex1date">9 Dec 2026</span></small><h3 id="ex1title">01 &nbsp; The weakest borrowers</h3><p id="ex1finding">Warsh flagged rising spreads for the lowest ratings.</p><button type="button" class="shot" aria-label="Enlarge screenshot 1 – The weakest borrowers"><img width="840" height="236" alt="Warsh flagged rising spreads for the lowest ratings." src="stress.webp" loading="eager"></button><div class="note"><span id="ex1units">PDF p. 4</span> · <span id="ex1limitations">Extract</span> · <span id="ex1how">Highlighted</span> &nbsp; <a id="ex1source" href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=4">Original</a></div></section><section id="ex2" data-mih-visual><small><span id="ex2instrument">Fed · Chair’s press conference</span> · <span id="ex2date">9 Dec 2026</span></small><h3 id="ex2title">02 &nbsp; The qualification</h3><p id="ex2finding">Warsh still considered broad financial conditions short of tight.</p><button type="button" class="shot" aria-label="Enlarge screenshot 2 – The qualification"><img width="840" height="150" alt="Warsh still considered broad financial conditions short of tight." src="broad.webp" loading="eager"></button><div class="note"><span id="ex2units">PDF p. 5</span> · <span id="ex2limitations">Extract</span> · <span id="ex2how">Highlighted</span> &nbsp; <a id="ex2source" href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=5">Original</a></div></section><section id="ex3" data-mih-visual><small><span id="ex3instrument">Fed · Chair’s press conference</span> · <span id="ex3date">9 Dec 2026</span></small><h3 id="ex3title">03 &nbsp; Output was expanding</h3><p id="ex3finding">The opening statement paired strong growth with uncertainty.</p><button type="button" class="shot" aria-label="Enlarge screenshot 3 – Output was expanding"><img width="840" height="95" alt="The opening statement paired strong growth with uncertainty." src="pace.webp" loading="eager"></button><div class="note"><span id="ex3units">PDF p. 1</span> · <span id="ex3limitations">Extract</span> · <span id="ex3how">Highlighted</span> &nbsp; <a id="ex3source" href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=1">Original</a></div></section><section id="ex4" data-mih-visual><small><span id="ex4instrument">BEA · Q3 GDP, third estimate</span> · <span id="ex4date">23 Dec 2026</span></small><h3 id="ex4title">04 &nbsp; The growth figure</h3><p id="ex4finding">The third estimate puts Q3 growth at 4.3% annualised.</p><button type="button" class="shot" aria-label="Enlarge screenshot 4 – The growth figure"><img width="840" height="181" alt="The third estimate puts Q3 growth at 4.3% annualised." src="growth.webp" loading="eager"></button><div class="note"><span id="ex4units">PDF p. 1</span> · <span id="ex4limitations">Extract</span> · <span id="ex4how">Highlighted</span> &nbsp; <a id="ex4source" href="https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1">Original</a></div></section><section id="ex5" data-mih-visual><small><span id="ex5instrument">Fed · Loan officer survey</span> · <span id="ex5date">Oct 2026</span></small><h3 id="ex5title">05 &nbsp; Business lending split</h3><p id="ex5finding">Small firms faced tighter standards on balance.</p><button type="button" class="shot" aria-label="Enlarge screenshot 5 – Business lending split"><img width="840" height="103" alt="Small firms faced tighter standards on balance." src="loans.webp" loading="eager"></button><div class="note"><span id="ex5units">PDF p. 2</span> · <span id="ex5limitations">Extract</span> · <span id="ex5how">Highlighted</span> &nbsp; <a id="ex5source" href="https://www.federalreserve.gov/data/documents/sloos-202610.pdf#page=2">Original</a></div></section><section id="ex6" data-mih-visual><small><span id="ex6instrument">Fed · Loan officer survey, Table 1</span> · <span id="ex6date">Oct 2026</span></small><h3 id="ex6title">06 &nbsp; The bank count</h3><p id="ex6finding">Four of 60 tightened for large and midsize companies.</p><button type="button" class="shot" aria-label="Enlarge screenshot 6 – The bank count"><img width="840" height="244" alt="Four of 60 tightened for large and midsize companies." src="banks.webp" loading="eager"></button><div class="note"><span id="ex6units">PDF p. 9</span> · <span id="ex6limitations">Extract</span> · <span id="ex6how">Highlighted</span> &nbsp; <a id="ex6source" href="https://www.federalreserve.gov/data/documents/sloos-202610.pdf#page=9">Original</a></div></section><section id="ex7" data-mih-visual><small><span id="ex7instrument">Fed · Loan officer survey</span> · <span id="ex7date">Oct 2026</span></small><h3 id="ex7title">07 &nbsp; Loans to nonbanks</h3><p id="ex7finding">Banks tightened across the surveyed categories of nonbank institutions.</p><button type="button" class="shot" aria-label="Enlarge screenshot 7 – Loans to nonbanks"><img width="840" height="276" alt="Banks tightened across the surveyed categories of nonbank institutions." src="nonbank.webp" loading="eager"></button><div class="note"><span id="ex7units">PDF p. 4</span> · <span id="ex7limitations">Extract</span> · <span id="ex7how">Highlighted</span> &nbsp; <a id="ex7source" href="https://www.federalreserve.gov/data/documents/sloos-202610.pdf#page=4">Original</a></div></section><section id="ex8" data-mih-visual><small><span id="ex8instrument">Fed · Financial Stability Report</span> · <span id="ex8date">Nov 2026</span></small><h3 id="ex8title">08 &nbsp; A broader check</h3><p id="ex8finding">The report described a below-median excess premium. Its chart ends in September. The monthly file above extends through November.</p><button type="button" class="shot" aria-label="Enlarge screenshot 8 – A broader check"><img width="840" height="119" alt="The report described a below-median excess premium. Its chart ends in September. The monthly file above extends through November." src="risk.webp" loading="eager"></button><div class="note"><span id="ex8units">PDF p. 16</span> · <span id="ex8limitations">Extract</span> · <span id="ex8how">Highlighted</span> &nbsp; <a id="ex8source" href="https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf#page=16">Original</a></div></section><section id="ex9" data-mih-visual><small><span id="ex9instrument">Fed · Credit market sentiment memo</span> · <span id="ex9date">4 Mar 2016</span></small><h3 id="ex9title">09 &nbsp; Separating credit risks</h3><p id="ex9finding">Researchers separate expected losses from the extra premium investors demand.</p><button type="button" class="shot" aria-label="Enlarge screenshot 9 – Separating credit risks"><img width="840" height="302" alt="Researchers separate expected losses from the extra premium investors demand." src="premium.webp" loading="eager"></button><div class="note"><span id="ex9units">PDF p. 2</span> · <span id="ex9limitations">Extract</span> · <span id="ex9how">Highlighted</span> &nbsp; <a id="ex9source" href="https://www.federalreserve.gov/monetarypolicy/files/FOMC20160304memo05.pdf#page=2">Original</a></div></section><section id="ex10" data-mih-visual><small><span id="ex10instrument">Fed · Credit market sentiment memo</span> · <span id="ex10date">4 Mar 2016</span></small><h3 id="ex10title">10 &nbsp; The 2002 false alarm</h3><p id="ex10finding">The memo links the misleading signal to corporate accounting scandals.</p><button type="button" class="shot" aria-label="Enlarge screenshot 10 – The 2002 false alarm"><img width="840" height="202" alt="The memo links the misleading signal to corporate accounting scandals." src="false.webp" loading="eager"></button><div class="note"><span id="ex10units">PDF p. 4</span> · <span id="ex10limitations">Extract</span> · <span id="ex10how">Highlighted</span> &nbsp; <a id="ex10source" href="https://www.federalreserve.gov/monetarypolicy/files/FOMC20160304memo05.pdf#page=4">Original</a></div></section><section id="ex11" data-mih-visual><small><span id="ex11instrument">Fed · Loan officer survey</span> · <span id="ex11date">Jan 2001</span></small><h3 id="ex11title">11 &nbsp; The 2001 lending squeeze</h3><p id="ex11finding">Tightening was already widespread before the March peak.</p><button type="button" class="shot" aria-label="Enlarge screenshot 11 – The 2001 lending squeeze"><img width="840" height="230" alt="Tightening was already widespread before the March peak." src="tech.webp" loading="eager"></button><div class="note"><span id="ex11units">PDF p. 1</span> · <span id="ex11limitations">Extract</span> · <span id="ex11how">Highlighted</span> &nbsp; <a id="ex11source" href="https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200102/fullreport.pdf#page=1">Original</a></div></section><section id="ex12" data-mih-visual><small><span id="ex12instrument">Fed · Loan officer survey</span> · <span id="ex12date">Apr 2007</span></small><h3 id="ex12title">12 &nbsp; The 2007 sample</h3><p id="ex12finding">The subprime observation covered only 16 originators.</p><button type="button" class="shot" aria-label="Enlarge screenshot 12 – The 2007 sample"><img width="840" height="132" alt="The subprime observation covered only 16 originators." src="subprime.webp" loading="eager"></button><div class="note"><span id="ex12units">PDF p. 6</span> · <span id="ex12limitations">Extract</span> · <span id="ex12how">Highlighted</span> &nbsp; <a id="ex12source" href="https://www.federalreserve.gov/boarddocs/SnLoanSurvey/200705/fullreport.pdf#page=6">Original</a></div></section></div></section><footer class="foot"><b>Scope and sources</b><p class="note" id="limits">Independent review of the video’s published transcript. The screenshots show primary documents. We checked the principal claims about the rating split, lending standards, private borrowers and recession risk. The 2021 refinancing rate is a scenario input. Historical CCC returns and the precise 2000 spread changes were outside the available FRED window. Daily closes, quarterly surveys and model months have different cutoffs. The full model history can change with revisions. This report offers general research and makes no recommendation on any security.</p><p class="note">Research cutoff · Singapore &nbsp; <time id="date">2026-12-29T11:55:00+08:00</time></p><div class="source"><a href="#title">Back to top ↑</a><a href="https://notwins.github.io/market-intelligence-hub/">Market Intel home</a></div></footer>
+<dialog aria-labelledby="caption" id="viewer"><div><b id="caption">Source</b><button type="button" id="close">Close ×</button></div><div class="wide"></div><small>Scroll sideways if needed to read the enlarged source.</small></dialog></main>
+<script>
+const by=id=>document.getElementById(id),money=n=>Number(n.toFixed(3)).toLocaleString('en-US',{maximumFractionDigits:3})
+function compute(){
+ const share=+by('portion').value, rate=+by('rate').value, added=10*(rate-7)*share/100;
+ by('fraction').textContent=share+'%';by('newrate').textContent=rate+'%';
+ by('extra').textContent=(added?'+':'')+'US$'+money(added)+'M';
+ by('calcfinding').textContent=added?'Annual interest rises from US$70M to US$'+money(70+added)+'M.':'Annual interest stays at US$70M.';
+}
+for(const id of ['portion','rate'])by(id).addEventListener('input',compute);compute();
+const box=by('viewer');
+document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{by('caption').textContent=b.parentElement.querySelector('h3').textContent;const im=b.querySelector('img').cloneNode();im.loading='eager';box.querySelector('.wide').replaceChildren(im);box.showModal();box.querySelector('.wide').scrollLeft=0});
+by('close').onclick=()=>box.close();
+</script><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "theme": "05",
+  "route": "route-010",
+  "route_rationale": "High-yield credit and refinancing risk across rating tiers",
+  "presentation_tokens": {
+    "canvas": "#FDFCFA",
+    "card": "#FFFFFF",
+    "panel": "#F9F7F3",
+    "focusPanel": "#F5F7F0",
+    "border": "#DBE0E4",
+    "ink": "#0C2233",
+    "secondaryInk": "#4A5C67",
+    "chartOriginal": "#12354E",
+    "chartRecommended": "#12354E"
+  },
+  "cutoff": "2026-12-29T11:55:00+08:00",
+  "cutoff_id": "date",
+  "title_id": "title",
+  "takeaways": [
+    "lead",
+    "finding",
+    "action"
+  ],
+  "limitations_id": "limits",
+  "source_ids": [
+    "gapsource",
+    "oddssource",
+    "middlesource",
+    "s3",
+    "s4",
+    "ratingsource",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "modelsource",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "surveysource",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "calcsource",
+    "s21",
+    "s22",
+    "historysource",
+    "s24",
+    "s25",
+    "s26",
+    "ex1source",
+    "ex2source",
+    "ex3source",
+    "ex4source",
+    "ex5source",
+    "ex6source",
+    "ex7source",
+    "ex8source",
+    "ex9source",
+    "ex10source",
+    "ex11source",
+    "ex12source"
+  ],
+  "semantic_tags": [
+    {
+      "id": "macro.ig_hy_credit_spreads",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "asset.high_yield_credit",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "asset.private_credit",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#92400E",
+      "dark": "#FCD34D",
+      "lightChip": "#FFFBEB",
+      "darkChip": "#451A03"
+    },
+    {
+      "id": "institution.federal_reserve",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#4338CA",
+      "dark": "#A5B4FC",
+      "lightChip": "#EEF2FF",
+      "darkChip": "#1E1B4B"
+    },
+    {
+      "id": "event.recession_hard_landing",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    },
+    {
+      "id": "event.recession_hard_landing",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#B91C1C",
+      "dark": "#FCA5A5",
+      "lightChip": "#FEF2F2",
+      "darkChip": "#450A0A"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "rating",
+      "title_id": "ratingtitle",
+      "date_id": "ratingdate",
+      "units_id": "ratingunits",
+      "source_id": "ratingsource",
+      "finding_id": "ratingfinding",
+      "limitations_id": "ratinglimitations",
+      "kind": "chart",
+      "instrument_id": "ratinginstrument",
+      "how_to_read_id": "ratinghow"
+    },
+    {
+      "id": "model",
+      "title_id": "modeltitle",
+      "date_id": "modeldate",
+      "units_id": "modelunits",
+      "source_id": "modelsource",
+      "finding_id": "modelfinding",
+      "limitations_id": "modellimitations",
+      "kind": "chart",
+      "instrument_id": "modelinstrument",
+      "how_to_read_id": "modelhow"
+    },
+    {
+      "id": "survey",
+      "title_id": "surveytitle",
+      "date_id": "surveydate",
+      "units_id": "surveyunits",
+      "source_id": "surveysource",
+      "finding_id": "surveyfinding",
+      "limitations_id": "surveylimitations",
+      "kind": "table",
+      "instrument_id": "surveyinstrument",
+      "how_to_read_id": "surveyhow"
+    },
+    {
+      "id": "history",
+      "title_id": "historytitle",
+      "date_id": "historydate",
+      "units_id": "historyunits",
+      "source_id": "historysource",
+      "finding_id": "historyfinding",
+      "limitations_id": "historylimitations",
+      "kind": "table",
+      "instrument_id": "historyinstrument",
+      "how_to_read_id": "historyhow"
+    },
+    {
+      "id": "ex1",
+      "title_id": "ex1title",
+      "date_id": "ex1date",
+      "units_id": "ex1units",
+      "source_id": "ex1source",
+      "finding_id": "ex1finding",
+      "limitations_id": "ex1limitations",
+      "kind": "image",
+      "instrument_id": "ex1instrument",
+      "how_to_read_id": "ex1how"
+    },
+    {
+      "id": "ex2",
+      "title_id": "ex2title",
+      "date_id": "ex2date",
+      "units_id": "ex2units",
+      "source_id": "ex2source",
+      "finding_id": "ex2finding",
+      "limitations_id": "ex2limitations",
+      "kind": "image",
+      "instrument_id": "ex2instrument",
+      "how_to_read_id": "ex2how"
+    },
+    {
+      "id": "ex3",
+      "title_id": "ex3title",
+      "date_id": "ex3date",
+      "units_id": "ex3units",
+      "source_id": "ex3source",
+      "finding_id": "ex3finding",
+      "limitations_id": "ex3limitations",
+      "kind": "image",
+      "instrument_id": "ex3instrument",
+      "how_to_read_id": "ex3how"
+    },
+    {
+      "id": "ex4",
+      "title_id": "ex4title",
+      "date_id": "ex4date",
+      "units_id": "ex4units",
+      "source_id": "ex4source",
+      "finding_id": "ex4finding",
+      "limitations_id": "ex4limitations",
+      "kind": "image",
+      "instrument_id": "ex4instrument",
+      "how_to_read_id": "ex4how"
+    },
+    {
+      "id": "ex5",
+      "title_id": "ex5title",
+      "date_id": "ex5date",
+      "units_id": "ex5units",
+      "source_id": "ex5source",
+      "finding_id": "ex5finding",
+      "limitations_id": "ex5limitations",
+      "kind": "image",
+      "instrument_id": "ex5instrument",
+      "how_to_read_id": "ex5how"
+    },
+    {
+      "id": "ex6",
+      "title_id": "ex6title",
+      "date_id": "ex6date",
+      "units_id": "ex6units",
+      "source_id": "ex6source",
+      "finding_id": "ex6finding",
+      "limitations_id": "ex6limitations",
+      "kind": "image",
+      "instrument_id": "ex6instrument",
+      "how_to_read_id": "ex6how"
+    },
+    {
+      "id": "ex7",
+      "title_id": "ex7title",
+      "date_id": "ex7date",
+      "units_id": "ex7units",
+      "source_id": "ex7source",
+      "finding_id": "ex7finding",
+      "limitations_id": "ex7limitations",
+      "kind": "image",
+      "instrument_id": "ex7instrument",
+      "how_to_read_id": "ex7how"
+    },
+    {
+      "id": "ex8",
+      "title_id": "ex8title",
+      "date_id": "ex8date",
+      "units_id": "ex8units",
+      "source_id": "ex8source",
+      "finding_id": "ex8finding",
+      "limitations_id": "ex8limitations",
+      "kind": "image",
+      "instrument_id": "ex8instrument",
+      "how_to_read_id": "ex8how"
+    },
+    {
+      "id": "ex9",
+      "title_id": "ex9title",
+      "date_id": "ex9date",
+      "units_id": "ex9units",
+      "source_id": "ex9source",
+      "finding_id": "ex9finding",
+      "limitations_id": "ex9limitations",
+      "kind": "image",
+      "instrument_id": "ex9instrument",
+      "how_to_read_id": "ex9how"
+    },
+    {
+      "id": "ex10",
+      "title_id": "ex10title",
+      "date_id": "ex10date",
+      "units_id": "ex10units",
+      "source_id": "ex10source",
+      "finding_id": "ex10finding",
+      "limitations_id": "ex10limitations",
+      "kind": "image",
+      "instrument_id": "ex10instrument",
+      "how_to_read_id": "ex10how"
+    },
+    {
+      "id": "ex11",
+      "title_id": "ex11title",
+      "date_id": "ex11date",
+      "units_id": "ex11units",
+      "source_id": "ex11source",
+      "finding_id": "ex11finding",
+      "limitations_id": "ex11limitations",
+      "kind": "image",
+      "instrument_id": "ex11instrument",
+      "how_to_read_id": "ex11how"
+    },
+    {
+      "id": "ex12",
+      "title_id": "ex12title",
+      "date_id": "ex12date",
+      "units_id": "ex12units",
+      "source_id": "ex12source",
+      "finding_id": "ex12finding",
+      "limitations_id": "ex12limitations",
+      "kind": "image",
+      "instrument_id": "ex12instrument",
+      "how_to_read_id": "ex12how"
+    }
+  ],
+  "cards": [
+    {
+      "id": "gap",
+      "title_id": "gaptitle",
+      "date_id": "gapdate",
+      "units_id": "gapunits",
+      "source_id": "gapsource",
+      "finding_id": "gapfinding",
+      "limitations_id": "gaplimitations"
+    },
+    {
+      "id": "odds",
+      "title_id": "oddstitle",
+      "date_id": "oddsdate",
+      "units_id": "oddsunits",
+      "source_id": "oddssource",
+      "finding_id": "oddsfinding",
+      "limitations_id": "oddslimitations"
+    },
+    {
+      "id": "middle",
+      "title_id": "middletitle",
+      "date_id": "middledate",
+      "units_id": "middleunits",
+      "source_id": "middlesource",
+      "finding_id": "middlefinding",
+      "limitations_id": "middlelimitations"
+    },
+    {
+      "id": "calc",
+      "title_id": "calctitle",
+      "date_id": "calcdate",
+      "units_id": "calcunits",
+      "source_id": "calcsource",
+      "finding_id": "calcfinding",
+      "limitations_id": "calclimitations"
+    }
+  ],
+  "editorial_review": {
+    "reviewer": "OpenAI Codex research review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script></body></html>
