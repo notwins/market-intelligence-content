@@ -2,25 +2,473 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2026-12-30",
+      "cutoff": "2026-12-30T10:59:53.673+08:00",
+      "reports": {
+        "news": {
+          "summary": "The Nasdaq fell 0.61% as semiconductor shares lagged the wider US market. In Singapore, Seatrium traded 10.5% above Tuesday’s close after announcing its Mexican LNG contract.",
+          "coverage": "December 30 through 10:59 SGT. The December 29 New York session closed at 05:00 SGT. Asian prices use five-minute intervals ending at 10:35 SGT. The Hub hourly feed is paused. Oil coverage is limited to WTI because the Brent contract could not be matched.",
+          "happened": [
+            "The S&P 500 closed at 7,393.40, down 0.34%. The Nasdaq Composite ended at 24,936.33. The Philadelphia Semiconductor Index fell 1.94%.",
+            "Micron fell 4.54%, Broadcom 1.52% and Nvidia 1.23%. Nvidia finished at US$140.11. Reuters counted 175 new 52-week lows on the Nasdaq against 50 new highs.",
+            "At 10:35 SGT, Seatrium traded at S$1.58 against Tuesday’s S$1.43 close. The STI was at 4,879.85. Seatrium’s contract for Mexico’s Amigo LNG project exceeds S$3 billion.",
+            "At the same time in Hong Kong, CVA Innovation traded at HK$80.30 against a HK$38.88 offer price. XTX traded at HK$76.25 against HK$37.88.",
+            "US West Texas Intermediate crude futures traded at US$78.46 a barrel at 09:27 SGT, according to Reuters."
+          ],
+          "key_points": [
+            "The semiconductor index fell 1.60 percentage points more than the S&P 500. Weakness extended beyond chips, with more declining than advancing stocks on the Nasdaq.",
+            "Both Hong Kong listings traded at more than twice the offer price. Those gains compare with the IPO price. Seatrium’s gain compares with the previous close."
+          ],
+          "watch": [
+            "Check how much of Seatrium’s rise holds by the Singapore close. Compare the Hong Kong closing prices with the IPO prices and the 10:35 readings.",
+            "At the next US open, compare chip shares with the broader index and check whether the number of new Nasdaq lows falls."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via The Business Times · US close · Dec 30 SGT",
+              "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-equities-end-lower-ai-worries-rising-yields-stir-caution"
+            },
+            {
+              "title": "Yahoo Finance · S&P 500 · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Nasdaq Composite · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Philadelphia Semiconductor Index · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Nvidia · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Micron · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Broadcom · Dec 29 US",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?period1=1797782400&period2=1798578900&interval=1d"
+            },
+            {
+              "title": "The Business Times · Seatrium trading · Dec 30",
+              "url": "https://www.businesstimes.com.sg/companies-markets/seatriums-market-value-soars-s1-billion-major-lng-contract-win"
+            },
+            {
+              "title": "Seatrium · LNG contract · Dec 29",
+              "url": "https://investors.seatrium.com/newsroom/20261229_173010_5E2_0LVI6Z7WRGWJ2KW0.1.pdf"
+            },
+            {
+              "title": "Yahoo Finance · Seatrium close · Dec 29",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/5E2.SI?period1=1797868800&period2=1798540800&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · Seatrium intraday · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/5E2.SI?period1=1798592400&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · Straits Times Index · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1798553700&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Reuters via CNA · Hong Kong debuts · Dec 30",
+              "url": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276"
+            },
+            {
+              "title": "CVA Innovation via HKEX · Offer terms · Dec 29",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901445.pdf"
+            },
+            {
+              "title": "XTX via HKEX · Offer terms · Dec 29",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901603.pdf"
+            },
+            {
+              "title": "Yahoo Finance · CVA Innovation · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/6155.HK?period1=1798594200&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · XTX · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/6678.HK?period1=1798594200&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Reuters via CNA · Crude futures · Dec 30",
+              "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-6742266"
+            },
+            {
+              "title": "Yahoo Finance · WTI futures · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1798592400&period2=1798594200&interval=1m"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Nasdaq Composite",
+                "value": "−0.61%",
+                "as_of": "2026-12-30T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797782400&period2=1798578900&interval=1d"
+              },
+              {
+                "label": "Nvidia",
+                "value": "US$140.11",
+                "as_of": "2026-12-30T05:00:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797782400&period2=1798578900&interval=1d"
+              },
+              {
+                "label": "Seatrium",
+                "value": "S$1.58",
+                "as_of": "2026-12-30T10:35:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/5E2.SI?period1=1798592400&period2=1798599300&interval=5m"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Seatrium after the contract announcement",
+                "units": "S$ per share",
+                "as_of": "2026-12-30T10:35:00+08:00",
+                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/5E2.SI?period1=1798592400&period2=1798599300&interval=5m",
+                "points": [
+                  {
+                    "label": "09:05",
+                    "value": 1.63
+                  },
+                  {
+                    "label": "09:35",
+                    "value": 1.62
+                  },
+                  {
+                    "label": "10:05",
+                    "value": 1.61
+                  },
+                  {
+                    "label": "10:35",
+                    "value": 1.58
+                  }
+                ],
+                "note": "December 30 in Singapore. Each price is the last trade in the five-minute interval ending at the time shown. Tuesday’s close was S$1.43."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "The US sold US$44 billion of seven-year notes at 4.985%, up 27.7 basis points from November. Demand per dollar fell. The ten-year Treasury par yield rose three basis points to 5.07%.",
+          "coverage": "December 30 through 10:59 SGT. Seven-year bidding ended at 02:00 SGT, December 29 in New York. The par curve and auction are separate observations. FRED updated just after midnight SGT with December 28 spreads. No December 29 spread close was verified.",
+          "happened": [
+            "Bids at the seven-year sale totalled US$2.30 per dollar sold, down from US$2.43 in November. Both sales offered US$44 billion.",
+            "Primary dealers took US$6.79 billion, up from US$3.75 billion. Indirect bidders took US$22.18 billion, down from US$25.33 billion.",
+            "At the December 29 US close, the two-year Treasury par yield held at 4.85%. The five-year rose two basis points to 4.89%, the seven-year rose three to 4.97% and the 30-year rose two to 5.46%.",
+            "The latest ICE BofA readings put the US high-yield spread at 352 basis points on December 28, one point below December 24. The investment-grade spread held at 96 basis points.",
+            "China’s central bank allotted RMB 211.5 billion overnight at 1.25%, up from RMB 103 billion at the same rate on Tuesday. It met all bids."
+          ],
+          "key_points": [
+            "Dealers took roughly 15.4% of the offering, up from 8.5% in November. The higher auction yield came with a larger dealer share.",
+            "The ten-year yield exceeded the two-year by 22 basis points, up from 19. The credit data predate Tuesday’s yield move. China’s allotment is a gross amount before maturities."
+          ],
+          "watch": [
+            "Compare the next high-yield spread with 352 basis points to see whether credit risk also repriced. Watch whether the seven-year yield holds near the auction level as the notes settle on December 31."
+          ],
+          "sources": [
+            {
+              "title": "US Treasury · Seven-year auction · Dec 29 US",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261229_2.pdf"
+            },
+            {
+              "title": "US Treasury · Bidding deadline and settlement · Dec 23",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_6.pdf"
+            },
+            {
+              "title": "US Treasury · Prior seven-year auction · Nov 25",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261125_3.pdf"
+            },
+            {
+              "title": "US Treasury · December 28–29 par yields",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "ICE BofA via FRED · US high yield · Dec 28",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "ICE BofA via FRED · US investment grade · Dec 28",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "PBOC · Overnight operation · Dec 30",
+              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026123008500821779/index.html"
+            },
+            {
+              "title": "PBOC · Overnight operation · Dec 29",
+              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026122909001716759/index.html"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "7-year auction",
+                "value": "4.985%",
+                "as_of": "2026-12-29",
+                "source_url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261229_2.pdf"
+              },
+              {
+                "label": "10-year par yield",
+                "value": "5.07%",
+                "as_of": "2026-12-29",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "US high-yield spread",
+                "value": "352 bp",
+                "as_of": "2026-12-28",
+                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+              }
+            ],
+            "charts": [
+              {
+                "title": "US Treasury par yields",
+                "units": "Percent",
+                "as_of": "2026-12-29",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "2 years",
+                    "value": 4.85
+                  },
+                  {
+                    "label": "5 years",
+                    "value": 4.89
+                  },
+                  {
+                    "label": "7 years",
+                    "value": 4.97
+                  },
+                  {
+                    "label": "10 years",
+                    "value": 5.07
+                  },
+                  {
+                    "label": "30 years",
+                    "value": 5.46
+                  }
+                ],
+                "note": "US Treasury curve for December 29. The seven-year par yield is a market estimate. The separate auction cleared at 4.985%."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "Lufax expects a fourth-quarter net loss of RMB 14.8–17.5 billion as it scales back retail credit. Most of the estimated loss comes from non-cash charges. In the US, a tax benefit helped MN8 Energy return to profit.",
+          "coverage": "December 30 through 10:59 SGT. Lufax’s December-quarter figures are preliminary and unaudited. US filings reached the SEC between 05:01 and 06:29 SGT, dated December 29 in New York. MN8 reports nine months, GEE and Anavex one quarter, all to September 30.",
+          "happened": [
+            "Lufax estimates a full-year loss of RMB 16.99–19.69 billion, including a nine-month loss of RMB 2.19 billion. The 2025 loss was RMB 1.71 billion.",
+            "For the fourth quarter, Lufax expects RMB 9–10 billion of goodwill and intangible asset impairments and RMB 5–6 billion of extra tax expense from writing down deferred tax assets. It also expects an operating loss of RMB 0.8–1.5 billion, mainly from increased credit impairment losses.",
+            "MN8 Energy’s nine-month revenue rose 16% to US$447 million. A US$178 million tax benefit tied to solar tax credits turned a US$106.8 million pretax loss into US$71.2 million of net income, after a US$114.7 million loss a year earlier.",
+            "Staffing company GEE Group reported a US$14 million quarterly loss from continuing operations, including a US$13.3 million goodwill write-down. Anavex’s quarterly net loss widened to US$18.3 million from US$9.8 million."
+          ],
+          "key_points": [
+            "Lufax’s two non-cash charges total RMB 14–16 billion. Its operating loss is the part to track for deterioration in lending performance.",
+            "MN8’s operating cash flow rose to US$298.3 million from US$111.6 million. The nine-month figures exclude Greenbacker, which MN8 acquired on December 1."
+          ],
+          "watch": [
+            "Compare Lufax’s final impairments and operating loss with the separate ranges. Check how much credit exposure remains as the business contracts.",
+            "For MN8, compare recurring power revenue and pretax earnings with the first results that include Greenbacker."
+          ],
+          "sources": [
+            {
+              "title": "Lufax via HKEX · Profit warning and business changes · Dec 30",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000013.pdf"
+            },
+            {
+              "title": "MN8 Energy · Nine-month statements · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/mn8q32026pressrelease.htm"
+            },
+            {
+              "title": "SEC · MN8 filing time · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/0002136853-26-000017-index.html"
+            },
+            {
+              "title": "GEE Group · Fiscal Q4 · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/job_ex991.htm"
+            },
+            {
+              "title": "SEC · GEE filing time · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/40570/000147793226007799/0001477932-26-007799-index.html"
+            },
+            {
+              "title": "Anavex · Fiscal Q4 · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/e8146_ex99-1.htm"
+            },
+            {
+              "title": "SEC · Anavex filing time · Dec 29 US",
+              "url": "https://www.sec.gov/Archives/edgar/data/1314052/000173112226001574/0001731122-26-001574-index.html"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Lufax Q4 loss estimate",
+                "value": "RMB 14.8–17.5bn",
+                "as_of": "2026-12-30",
+                "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000013.pdf"
+              },
+              {
+                "label": "MN8 net income",
+                "value": "US$71.2m",
+                "as_of": "2026-09-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/mn8q32026pressrelease.htm"
+              },
+              {
+                "label": "MN8 operating cash flow",
+                "value": "US$298.3m",
+                "as_of": "2026-09-30",
+                "source_url": "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000017/mn8q32026pressrelease.htm"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Lufax’s estimated fourth-quarter loss",
+                "units": "RMB billion",
+                "as_of": "2026-12-30",
+                "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1230/2026123000013.pdf",
+                "points": [
+                  {
+                    "label": "Low estimate",
+                    "value": 14.8
+                  },
+                  {
+                    "label": "High estimate",
+                    "value": 17.5
+                  }
+                ],
+                "note": "Loss magnitudes for the quarter ending December 31. These are the two ends of one forecast range, including estimated non-cash charges."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "South Korea’s total output rose 0.6% in November as services and construction recovered. Industrial production fell 0.2%, with chips and cars among the weaker areas. Retail sales fell 1.8%.",
+          "coverage": "December 30 through 10:59 SGT. November is the preliminary Korean release, with an 08:00 Korean time embargo, 07:00 SGT. Monthly output changes use seasonally adjusted figures. Five-minute market readings ended at 10:35 SGT. They do not establish a reaction to the release.",
+          "happened": [
+            "The 0.6% monthly rise in all-industry production followed a 1.6% fall in October. Services rose 1.0% and construction grew 4.3%. Manufacturing slipped 0.5%.",
+            "Retail sales declined across durable, semi-durable and non-durable goods. Sales were 3.3% lower than a year earlier. Equipment investment fell 1.3% on the month but rose 20.1% over the year.",
+            "The cyclical component of the coincident index rose 0.3 points, while its forward-looking counterpart fell 0.4 points.",
+            "At 10:35 SGT the KOSPI stood at 5,161.19, down 1.47% from Tuesday’s close. Indicative FX quotes put the US dollar at 162.727 yen and S$1.3005."
+          ],
+          "key_points": [
+            "The overall output index reached 121.6, still below September’s 122.9. The rebound only partly reversed October’s decline.",
+            "Industrial output grew 8.6% year on year despite the monthly decline. The year-on-year comparison and the latest monthly change point in different directions."
+          ],
+          "watch": [
+            "Look for a recovery in chip and car production in December. Check whether retail sales stabilise as services output grows.",
+            "The Federal Reserve scheduled its December 8–9 meeting minutes for 03:00 SGT on December 31. Watch the discussion of inflation and the outlook for rates."
+          ],
+          "sources": [
+            {
+              "title": "Korea Ministry of Data and Statistics · November activity · Dec 30",
+              "url": "https://www.kostat.go.kr/board.es?mid=a20103030000&bid=11721&act=view&list_no=448742"
+            },
+            {
+              "title": "Korea Ministry of Data and Statistics · Data tables and embargo · Dec 30",
+              "url": "https://www.kostat.go.kr/boardDownload.es?bid=11721&list_no=448742&seq=1"
+            },
+            {
+              "title": "Korean government · Industry and sales briefing · Dec 30",
+              "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156795930"
+            },
+            {
+              "title": "Yahoo Finance · KOSPI intraday · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1798553700&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · KOSPI close · Dec 29",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797868800&period2=1798540800&interval=1d"
+            },
+            {
+              "title": "Yahoo Finance · USD/JPY · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?period1=1798553700&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Yahoo Finance · USD/SGD · Dec 30",
+              "url": "https://query1.finance.yahoo.com/v8/finance/chart/SGD%3DX?period1=1798553700&period2=1798599300&interval=5m"
+            },
+            {
+              "title": "Federal Reserve · December release calendar",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Total output · MoM",
+                "value": "+0.6%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.kostat.go.kr/boardDownload.es?bid=11721&list_no=448742&seq=1"
+              },
+              {
+                "label": "Industrial output · MoM",
+                "value": "−0.2%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.kostat.go.kr/boardDownload.es?bid=11721&list_no=448742&seq=1"
+              },
+              {
+                "label": "Retail sales · MoM",
+                "value": "−1.8%",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.kostat.go.kr/board.es?mid=a20103030000&bid=11721&act=view&list_no=448742"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Korean output by sector",
+                "units": "Monthly change (%)",
+                "as_of": "2026-11-30",
+                "source_url": "https://www.kostat.go.kr/boardDownload.es?bid=11721&list_no=448742&seq=1",
+                "points": [
+                  {
+                    "label": "Construction",
+                    "value": 4.3
+                  },
+                  {
+                    "label": "Services",
+                    "value": 1.0
+                  },
+                  {
+                    "label": "Manufacturing",
+                    "value": -0.5
+                  },
+                  {
+                    "label": "Public admin",
+                    "value": -1.5
+                  }
+                ],
+                "note": "November compared with October. These sectors carry different weights, so the bars do not sum to total growth."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "date": "2026-12-29",
-      "cutoff": "2026-12-29T18:41:24.385+08:00",
+      "cutoff": "2026-12-29T23:59:59.999999+08:00",
       "reports": {
         "news": {
           "summary": "Seatrium won a contract worth more than S$3 billion to build a floating LNG facility in Mexico. Singapore’s STI rose 1.28% to 4,889.53. All three local banks advanced.",
-          "coverage": "December 29 through 18:41 SGT. Asian figures are local closes. The US session was dated December 28 in New York. The Hub hourly feed remains paused, so the reporting uses direct releases and publisher coverage.",
+          "coverage": "December 29 through 23:59 SGT. The US close was December 28 in New York. Google’s assessment is dated December 29. The Hub hourly feed was paused. Direct sources cover the day.",
           "happened": [
             "Seatrium will build two processing barges for the Amigo LNG project in Guaymas. The planned facility can produce six million tonnes a year. Work is expected to begin in the first quarter of 2027, with delivery targeted for the fourth quarter of 2029.",
+            "Google disclosed that an intruder copied code from two Gemini models on December 24–25. Google said it had found no evidence of access to customer, user or training data.",
             "Seatrium closed at S$1.43, up 2.14%. DBS gained 1.40% to S$62.17, OCBC 1.29% to S$25.17 and UOB 1.20% to S$34.57.",
             "Japan’s Nikkei 225 gained 1.35% to 60,755.81 and Korea’s KOSPI rose 1.93% to 5,238.44. Both recovered ground after Monday’s declines.",
             "The US session that ended at 05:00 SGT closed lower. The S&P 500 fell 0.16% to 7,418.97 and the Nasdaq Composite lost 0.38% to 25,090.63.",
-            "Singapore’s foreign ministry called for restraint and dialogue after the US strikes on Cuba. AFP reported that the UN Security Council scheduled an emergency meeting for 23:00 SGT."
+            "Singapore’s foreign ministry called for restraint after the US strikes on Cuba. AFP reported a Security Council meeting was scheduled for 23:00 SGT. No meeting outcome is assumed here."
           ],
           "key_points": [
             "Seatrium’s first large floating LNG construction order expands its work beyond conversions. Its contract value covers several years. The announcement gives no project margin.",
-            "The closing prices and contract disclosure are separate observations. The announcement alone cannot explain the day’s share price move."
+            "Seatrium announced the contract after the Singapore close. Tuesday’s gain preceded the disclosure."
           ],
           "watch": [
-            "Watch for the construction start and any margin or cash-flow guidance from Seatrium. Check for concrete changes to transport or trade after the UN meeting."
+            "Watch for the construction start and any margin or cash-flow guidance from Seatrium. Check Google’s next update for changes in the scope of the incident."
           ],
           "sources": [
             {
@@ -78,6 +526,10 @@
             {
               "title": "AFP via CNA · Security Council meeting · Dec 29",
               "url": "https://www.channelnewsasia.com/world/un-security-council-emergency-meeting-cuba-6740361"
+            },
+            {
+              "title": "Google · Incident statement · Dec 29",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
             }
           ],
           "dashboard": {
@@ -135,12 +587,12 @@
           }
         },
         "bonds": {
-          "summary": "US Treasury sold US$139 billion in notes at higher yields than in November. In Hong Kong, banks drew HK$35.3 billion overnight as payment delays affected interbank transfers.",
-          "coverage": "December 29 through 18:41 SGT. US bids closed at 00:30 and 02:00 SGT, December 28 in New York. The spread series updated after midnight Singapore time and still refer to December 24. No later spread close was verified.",
+          "summary": "The US sold US$139 billion in two- and five-year notes at higher yields than in November. In Hong Kong, Monday’s HK$35.3 billion overnight draw reversed on Tuesday with no fresh borrowing at the discount window.",
+          "coverage": "December 29 through 23:59 SGT. US bidding closed at 00:30 and 02:00 SGT, December 28 in New York. The HKMA snapshot is from 18:30 HKT on December 29. December 24 was the last verified US spread close in this window.",
           "happened": [
             "The US$69 billion two-year auction cleared at 4.864%, up 16.4 basis points from November. The US$70 billion five-year sale cleared at 4.888%, up 16.9 basis points.",
             "Bids per dollar sold fell from 2.65 to 2.47 at two years and from 2.37 to 2.26 at five years. Both offerings were the same size as in November.",
-            "Hong Kong’s December 28 aggregate balance rose from HK$54.208 billion before the discount window to HK$89.516 billion after it. On Tuesday Bloomberg reported that the HKMA attributed disruption to delayed payments at a bank. Standard Chartered separately confirmed that digital banking had resumed on Monday night.",
+            "Hong Kong’s December 28 aggregate balance rose from HK$54.208 billion before the discount window to HK$89.516 billion after it. On Tuesday Bloomberg reported that the HKMA attributed disruption to delayed payments at a bank. Standard Chartered separately confirmed that digital banking had resumed on Monday night. On December 29, the HKMA recorded HK$54.208 billion both before and after the window. It reported zero new borrowing.",
             "The People’s Bank of China provided RMB 103 billion overnight at 1.25%, meeting all bids. Monday’s allotment was RMB 56 billion at the same rate.",
             "The US ten-year Treasury par yield was 5.04% on December 28. US high-yield spreads were 353 basis points and investment-grade spreads 96 basis points at the December 24 close."
           ],
@@ -149,7 +601,7 @@
             "Hong Kong’s HK$35.308 billion change measures short-term use of the facility. It does not identify a borrower or establish a credit loss. China’s operation is a gross allotment before maturities."
           ],
           "watch": [
-            "Watch the US$44 billion seven-year auction at 02:00 SGT on December 30. Compare demand with the shorter sales and check whether Hong Kong’s next daily balance shows another large draw."
+            "Compare demand at the US$44 billion seven-year sale at 02:00 SGT on December 30 with the shorter auctions. Check for further use of Hong Kong’s facility around year-end."
           ],
           "sources": [
             {
@@ -215,6 +667,14 @@
             {
               "title": "ICE BofA via FRED · Investment grade · Dec 24",
               "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "HKMA · Aggregate balance · Dec 29",
+              "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-monetary-base?segment=all&choose=end_of_date&from=2026-12-29&to=2026-12-29"
+            },
+            {
+              "title": "HKMA · Daily discount-window movements · Dec 29 at 18:30 HKT",
+              "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
             }
           ],
           "dashboard": {
@@ -269,7 +729,7 @@
         },
         "earnings": {
           "summary": "Mitsubishi UFJ Financial Group reported a 13.9% rise in half-year profit attributable to shareholders under US accounting rules. Net interest income grew sharply, but credit costs and trading losses also increased.",
-          "coverage": "December 29 releases through 18:41 SGT. MUFG uses US GAAP for April–September. Pickles uses Japanese accounting rules for March–November. No fresh US large-cap earnings result was verified.",
+          "coverage": "December 29 releases through 23:59 SGT. MUFG uses US GAAP for April–September. Pickles uses Japanese accounting rules for March–November. No fresh US large-cap earnings result was verified.",
           "happened": [
             "For the six months to September 30, MUFG reported JPY 1.324 trillion attributable to shareholders, up from JPY 1.163 trillion a year earlier. Revenue rose 5.3% to JPY 6.418 trillion.",
             "Net interest income rose 31.0% to JPY 2.229 trillion. Provisions for credit losses rose to JPY 146.5 billion from JPY 31.6 billion. Net trading losses widened to JPY 771.0 billion from JPY 263.0 billion.",
@@ -343,17 +803,20 @@
           }
         },
         "economy": {
-          "summary": "South Korean firms reported weaker confidence in December. In November, the average rate on new bank loans rose to 4.83%, with smaller companies facing the largest increase among the borrower groups shown.",
-          "coverage": "December 29 through 18:41 SGT. Korea’s November rate figures are preliminary. The December survey had 3,471 responses. Hong Kong’s release covers September wages and third-quarter payroll. FX uses five-minute intervals ending at 18:40 SGT.",
+          "summary": "South Korean businesses reported weaker confidence as borrowing costs rose. In the US, October house prices fell 0.6% from September and remained 1.5% above a year earlier.",
+          "coverage": "December 29 through 23:59 SGT. Korean rates are preliminary for November and sentiment is for December. Hong Kong wages cover September and payroll covers Q3. FX quotes are from 18:40 SGT. The Dallas Fed revised seasonal factors in this release.",
           "happened": [
             "The Bank of Korea’s business sentiment index fell 2.8 points to 100.7 in December. Manufacturing dropped 4.0 points to 100.8, while services and other non-manufacturing industries fell 1.9 points to 100.6.",
             "The average new loan rate rose 19 basis points in November. New deposit rates rose 11 basis points to 3.73%. The gap widened from 102 to 110 basis points.",
+            "The US Federal Housing Finance Agency revised September’s monthly house price change from flat to a 0.1% gain. In October, prices fell 0.6% after seasonal adjustment.",
             "In Hong Kong, September wages rose 3.3% year on year in cash terms and 2.0% after inflation. Third-quarter payroll per person rose 3.4% in cash terms and 1.7% after inflation.",
-            "At 18:40 SGT, indicative quotes put the US dollar at 162.753 Japanese yen and 1.3002 Singapore dollars."
+            "At 18:40 SGT, indicative quotes put the US dollar at 162.753 Japanese yen and 1.3002 Singapore dollars.",
+            "The Dallas Fed’s December survey showed slower growth in Texas service revenue. The revenue index slipped to 3.0, while the employment index rose to 8.4."
           ],
           "key_points": [
             "New Korean loans to small and medium-sized firms cost 4.94%, up 29 basis points. The rate for large companies rose 12 basis points to 4.57%. That left a 37 basis point difference. The survey does not establish that loan costs caused the fall in confidence.",
-            "Hong Kong’s payroll figures include overtime and discretionary bonuses. The wage series measures regular compensation and uses a different inflation index."
+            "Hong Kong’s payroll figures include overtime and discretionary bonuses. The wage series measures regular compensation and uses a different inflation index.",
+            "US housing varied by region. The West South Central division fell 2.2% in October, while East South Central gained 0.3%. The Texas survey measures the share of firms reporting increases minus the share reporting declines."
           ],
           "watch": [
             "Compare January’s Korean sentiment reading with the 97.7 outlook in this survey. Watch whether the small-business borrowing premium widens again.",
@@ -395,6 +858,18 @@
             {
               "title": "Federal Reserve · December 9 policy decision",
               "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+            },
+            {
+              "title": "FHFA · October house prices · Dec 29",
+              "url": "https://www.fhfa.gov/reports/house-price-index/2026/12"
+            },
+            {
+              "title": "Dallas Fed · December services survey · Dec 29",
+              "url": "https://www.dallasfed.org/research/surveys/tssos/2026/2612"
+            },
+            {
+              "title": "Dallas Fed · Release calendar · 09:30 CT",
+              "url": "https://www.dallasfed.org/research/surveys/tssos#tab-release"
             }
           ],
           "dashboard": {
@@ -439,438 +914,6 @@
                   }
                 ],
                 "note": "November averages for new loans at commercial and specialised banks. SMEs are small and medium-sized enterprises."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-28",
-      "cutoff": "2026-12-28T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "The US announced strikes on military targets in Havana. Cuba disputed Washington’s account of the threat. Earlier, President Donald Trump said he would allow the US chip export bill to proceed without his signature.",
-          "coverage": "Full Singapore day, December 28. The two governments gave different accounts of the threat. No independent assessment of damage is included. Monday’s US closing prices fall in the next Singapore edition.",
-          "happened": [
-            "At 15:08 SGT, Trump said the US had targeted military and naval facilities at the port of Havana. Cuban President Miguel Díaz-Canel disputed the claim that Cuba had offensive weapons intended for use against US territory. Reuters reported that he wanted to avoid escalation.",
-            "At 05:26 SGT, Trump said signing the Export Controls Modernization Act would damage ties with China. He said he would allow it to proceed. The statement leaves chip exporters awaiting details of how the rules will apply.",
-            "CNA reported at 09:02 SGT that MAS had alerted financial institutions to take precautions. Maybank had said on Sunday that 138 customers experienced S$227,000 in unauthorised transfers and that it would reimburse them.",
-            "In Tokyo, Nichirei said it would ask Oasis Management about its intentions. A December 25 shareholding filing indicated that Oasis was considering a tender offer. Nichirei’s notice gave no offer price.",
-            "Singapore’s STI gained 0.04% to 4,827.81. Japan’s Nikkei 225 fell 0.49% to 59,947.27 and the KOSPI dropped 2.05% to 5,139.09. SK hynix lost 3.74% and Samsung Electronics fell 2.72%."
-          ],
-          "key_points": [
-            "For Nvidia and its suppliers, the practical questions are which shipments will need licences and when. The president’s statement alone does not establish an effective date.",
-            "Korean chip shares fell more than the KOSPI. The closing data do not establish how much of that move came from export policy."
-          ],
-          "watch": [
-            "Look for official updates on Cuban airspace and any diplomatic response. For chip exporters, check for a confirmed timetable and licensing instructions.",
-            "Watch for a response from Oasis and a service update from Maybank."
-          ],
-          "sources": [
-            {
-              "title": "US president · Statement on Cuba · Dec 28",
-              "url": "https://truthsocial.com/@realDonaldTrump/117862674195337436"
-            },
-            {
-              "title": "US president · Original statement and publication time · Dec 28",
-              "url": "https://truthsocial.com/api/v1/statuses/117862674195337436"
-            },
-            {
-              "title": "Reuters via CNA · Cuba’s response · Dec 28",
-              "url": "https://www.channelnewsasia.com/world/cuba-rejects-united-states-military-strikes-respond-6739606"
-            },
-            {
-              "title": "The Business Times · Singapore close · Dec 28",
-              "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
-            },
-            {
-              "title": "Yahoo Finance · STI · Dec 28",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797868800&period2=1798473600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Nikkei 225 · Dec 28",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797868800&period2=1798473600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · KOSPI · Dec 28",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797868800&period2=1798473600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · SK hynix · Dec 28",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1797868800&period2=1798473600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Samsung Electronics · Dec 28",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1797868800&period2=1798473600&interval=1d"
-            },
-            {
-              "title": "US president · Original statement · Dec 28 SGT",
-              "url": "https://truthsocial.com/@realDonaldTrump/117860386332225859"
-            },
-            {
-              "title": "CNBC · AI chip export legislation · Dec 28 SGT",
-              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-            },
-            {
-              "title": "AFP via CNA · President’s decision · Dec 28",
-              "url": "https://www.channelnewsasia.com/world/us-trump-chip-export-control-bill-law-6738721"
-            },
-            {
-              "title": "CNA · MAS alert · Dec 28",
-              "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331"
-            },
-            {
-              "title": "Maybank Singapore · Service notice · Dec 27",
-              "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
-            },
-            {
-              "title": "Nichirei · Response to Oasis · Dec 28",
-              "url": "https://www.release.tdnet.info/inbs/140120261228504368.pdf"
-            },
-            {
-              "title": "TDnet · Tokyo filing times · Dec 28 JST",
-              "url": "https://www.release.tdnet.info/inbs/I_list_001_20261228.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "STI close",
-                "value": "4,827.81",
-                "as_of": "2026-12-28",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797868800&period2=1798473600&interval=1d"
-              },
-              {
-                "label": "Nikkei 225 close",
-                "value": "59,947.27",
-                "as_of": "2026-12-28",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=1797868800&period2=1798473600&interval=1d"
-              },
-              {
-                "label": "KOSPI close",
-                "value": "5,139.09",
-                "as_of": "2026-12-28",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797868800&period2=1798473600&interval=1d"
-              }
-            ],
-            "charts": [
-              {
-                "title": "KOSPI closes",
-                "units": "Index points",
-                "as_of": "2026-12-28",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?period1=1797868800&period2=1798473600&interval=1d",
-                "points": [
-                  {
-                    "label": "22 Dec",
-                    "value": 5173.41
-                  },
-                  {
-                    "label": "23 Dec",
-                    "value": 5223.44
-                  },
-                  {
-                    "label": "24 Dec",
-                    "value": 5246.43
-                  },
-                  {
-                    "label": "28 Dec",
-                    "value": 5139.09
-                  }
-                ],
-                "note": "Monday’s close was 2.05% below the previous session on December 24."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "India’s gross bad-loan ratio fell to 1.5%. Fidelity Private Credit Fund reported a lower November asset value despite earning enough income to cover its monthly distribution.",
-          "coverage": "Full Singapore day, December 28. The RBI release covers conditions through September. The SEC accepted Fidelity’s filing at 23:42 SGT. The US note auctions were still ahead at midnight.",
-          "happened": [
-            "The Reserve Bank of India said gross non-performing loans at scheduled commercial banks fell from 1.7% of loans in March to 1.5% in September. The capital ratio edged down from 17.7% to 17.6%.",
-            "Fidelity reported November net investment income of US$0.20 per share against a US$0.19 distribution. Unrealised losses on loans and interest rate swaps totalled US$0.21 per share. Net asset value fell US$0.20 per share.",
-            "The fund declared a December Class I distribution of US$0.175 per share and a separate US$0.016 supplement. The record date is December 31.",
-            "The Bank of Japan published the debate behind its December 18 decision to raise the overnight rate target to around 1.5%. One view highlighted inflation risk from a weaker yen. Another favoured waiting for more evidence on wages and consumption.",
-            "At 09:20 SGT the People’s Bank of China reported an overnight reverse repo of RMB 56 billion at 1.25%. It met all bids. Friday’s operation was RMB 18 billion at the same rate."
-          ],
-          "key_points": [
-            "The Indian figures are banking-system ratios. Fidelity’s numbers describe a single fund. Its zero non-accrual figure covers directly originated loans and excludes collective holdings.",
-            "Interest income covered the November distribution, but valuation losses still reduced the value per share. The fund reported US$1.4 billion of total net assets and US$1.3 billion of principal debt at November 30."
-          ],
-          "watch": [
-            "US Treasury competitive bids close at 00:30 SGT on December 29 for US$69 billion in two-year notes and at 02:00 for US$70 billion in five-year notes. Compare demand across both sales.",
-            "Check December marks and non-accruals in Fidelity’s next update. For Japan, watch the January 21–22 policy meeting."
-          ],
-          "sources": [
-            {
-              "title": "Reserve Bank of India · Banking report · Dec 28",
-              "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
-            },
-            {
-              "title": "Fidelity Private Credit Fund · Form 8-K · Dec 28",
-              "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/ck0001920453-20261228.htm"
-            },
-            {
-              "title": "SEC · Filing acceptance time · Dec 28 US",
-              "url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/0001193125-26-509687-index.html"
-            },
-            {
-              "title": "Bank of Japan · Meeting opinions · Dec 28",
-              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
-            },
-            {
-              "title": "Bank of Japan · Policy vote and effective date · Dec 18",
-              "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-            },
-            {
-              "title": "Bank of Japan · 2027 meeting dates",
-              "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
-            },
-            {
-              "title": "Reuters via CNA · Yen and inflation debate · Dec 28",
-              "url": "https://www.channelnewsasia.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-6738791"
-            },
-            {
-              "title": "PBOC · Overnight operation 253 · Dec 28",
-              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026122808504323131/index.html"
-            },
-            {
-              "title": "PBOC · Overnight operation 252 · Dec 25",
-              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026122508495332864/index.html"
-            },
-            {
-              "title": "US Treasury · Two-year note announcement · Dec 23",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_4.pdf"
-            },
-            {
-              "title": "US Treasury · Five-year note announcement · Dec 23",
-              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261223_5.pdf"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "India · Gross bad loans",
-                "value": "1.5%",
-                "as_of": "2026-09-30",
-                "source_url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
-              },
-              {
-                "label": "Fidelity · Class I NAV",
-                "value": "US$24.27",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/ck0001920453-20261228.htm"
-              },
-              {
-                "label": "Fidelity · Debt to equity",
-                "value": "0.96×",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/ck0001920453-20261228.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Fidelity’s November NAV change",
-                "units": "US$ per share",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526509687/ck0001920453-20261228.htm",
-                "points": [
-                  {
-                    "label": "Income",
-                    "value": 0.2
-                  },
-                  {
-                    "label": "Distribution",
-                    "value": -0.19
-                  },
-                  {
-                    "label": "Revaluation",
-                    "value": -0.21
-                  },
-                  {
-                    "label": "Net change",
-                    "value": -0.2
-                  }
-                ],
-                "note": "Net investment income less the distribution and unrealised losses. The last bar is the total change. Figures are rounded in the filing."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "Zuiko raised its annual sales forecast but cut expected operating profit by 60.7%. The Japanese machinery maker cited higher input costs and expected delays on some projects.",
-          "coverage": "Full Singapore day, December 28. Zuiko published its results and forecast at 18:15 JST. The licensing agreement was signed December 25. Inuneko’s December 28 Q&A concerned earlier results.",
-          "happened": [
-            "Zuiko raised its sales forecast from JPY 27 billion to JPY 28 billion for the year ending February 20, 2027. It cut projected operating profit from JPY 1.78 billion to JPY 700 million.",
-            "For the nine months to November 20, sales rose 10.7% to JPY 17.638 billion. Zuiko posted an operating loss of JPY 18 million after a JPY 660 million operating profit a year earlier.",
-            "A Sinocelltech subsidiary signed a Greater China licensing agreement with Everest Medicines on December 25. The upfront payment is non-refundable. Up to RMB 810 million more depends on registration and reimbursement milestones, and up to RMB 3.35 billion depends on sales.",
-            "Inuneko Seikatsu’s December 28 investor Q&A left its annual operating profit forecast at JPY 716 million. For the six months to October 31 it had reported sales of JPY 2.595 billion, operating profit of JPY 346 million and net profit attributable to shareholders of JPY 217 million."
-          ],
-          "key_points": [
-            "Zuiko said stronger Chinese sales and a weaker yen lifted its sales outlook. Steel and electrical parts cost more than expected. On the revised figures the operating margin would be 2.5%, down from 6.6% under the original forecast.",
-            "The licensing payment is separate from reported profit. The company said the timing and amount recorded in its accounts remain subject to audit. The contingent payments depend on future events."
-          ],
-          "watch": [
-            "Zuiko needs roughly JPY 718 million of fourth-quarter operating profit to reach its revised forecast. Check deliveries and component costs against that requirement.",
-            "Watch Sinocelltech’s disclosures for the accounting period in which it recognises the licensing income."
-          ],
-          "sources": [
-            {
-              "title": "Zuiko · Nine-month results · Dec 28",
-              "url": "https://www.release.tdnet.info/inbs/140120261228504272.pdf"
-            },
-            {
-              "title": "Zuiko · Annual forecast revision · Dec 28",
-              "url": "https://www.release.tdnet.info/inbs/140120261228504281.pdf"
-            },
-            {
-              "title": "Sinocelltech · Licence agreement and accounting risks · Dec 28",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-12-28/1225748014.PDF"
-            },
-            {
-              "title": "Inuneko Seikatsu · Investor Q&A · Dec 28",
-              "url": "https://www.release.tdnet.info/inbs/140120261224502937.pdf"
-            },
-            {
-              "title": "Inuneko Seikatsu · Half-year statements · Dec 14",
-              "url": "https://www.release.tdnet.info/inbs/140120261207592787.pdf"
-            },
-            {
-              "title": "TDnet · Disclosure times · Dec 28 JST",
-              "url": "https://www.release.tdnet.info/inbs/I_list_001_20261228.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Sales forecast",
-                "value": "JPY 28bn",
-                "as_of": "2026-12-28",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261228504281.pdf"
-              },
-              {
-                "label": "Profit forecast cut",
-                "value": "60.7%",
-                "as_of": "2026-12-28",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261228504281.pdf"
-              },
-              {
-                "label": "Operating loss",
-                "value": "JPY 18m",
-                "as_of": "2026-11-20",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261228504272.pdf"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Zuiko operating profit forecast",
-                "units": "JPY million",
-                "as_of": "2026-12-28",
-                "source_url": "https://www.release.tdnet.info/inbs/140120261228504281.pdf",
-                "points": [
-                  {
-                    "label": "Original",
-                    "value": 1780
-                  },
-                  {
-                    "label": "Revised",
-                    "value": 700
-                  }
-                ],
-                "note": "Two forecasts for the same year ending February 20, 2027. The December revision lowered expected profit by JPY 1.08 billion."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "Hong Kong exports rose 43.3% year on year in November. Japanese factory output edged up while shipments fell. In Texas, factory activity strengthened even as executives grew more cautious about the wider economy.",
-          "coverage": "Full Singapore day, December 28. METI’s November data are preliminary. Hong Kong released its trade figures at 16:30 SGT. The Dallas Fed scheduled publication for 23:30 SGT, based on responses collected December 14–22.",
-          "happened": [
-            "Hong Kong exported HK$672.1 billion of goods and imported HK$708.5 billion in November, leaving a HK$36.4 billion deficit. Annual export growth slowed from 65.6% in October. Imports rose 36.9% in November.",
-            "Japan’s preliminary release put the seasonally adjusted production index at 102.6, with 2020 equal to 100. Output grew 0.2% on the month, below the 1.2% median forecast reported by Reuters. Unadjusted production rose 4.8% year on year.",
-            "Production machinery made the largest positive contribution to monthly output. Motor vehicles led the fall in shipments. The inventory ratio index rose 5.3%.",
-            "The Dallas Fed’s December survey put the Texas production index at 20.2. New orders improved to 5.1 from −1.0, while the general business activity index fell to −1.9."
-          ],
-          "key_points": [
-            "Hong Kong reports the value of goods traded. Japan’s seasonally adjusted production figures measure changes in activity. The growth rates use different bases and periods.",
-            "The Texas survey measures the balance of firms reporting expansion over contraction. Its production reading is an index, and the results cover one state. The Dallas Fed received 62 responses."
-          ],
-          "watch": [
-            "Japanese manufacturers planned a 2.4% monthly output increase in December. Compare that plan with shipments and stocks when the next figures arrive.",
-            "Check whether stronger Texas orders translate into higher shipments and whether Hong Kong’s import and export growth rates move closer together."
-          ],
-          "sources": [
-            {
-              "title": "Hong Kong Census and Statistics Department · Merchandise trade · Dec 28",
-              "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800307.htm"
-            },
-            {
-              "title": "Dallas Fed · December survey · Dec 28",
-              "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
-            },
-            {
-              "title": "Dallas Fed · Release dates and Central time",
-              "url": "https://www.dallasfed.org/research/surveys/tmos"
-            },
-            {
-              "title": "Japan METI · November preliminary production and survey · Dec 28",
-              "url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html"
-            },
-            {
-              "title": "Japan METI · November statistical bulletin · Dec 28",
-              "url": "https://www.meti.go.jp/statistics/tyo/iip/result/pdf/press/b2020_202611sj.pdf"
-            },
-            {
-              "title": "Reuters via CNA · Consensus comparison · Dec 28",
-              "url": "https://www.channelnewsasia.com/business/japan-november-factory-output-edges-up-02-month-month-6738776"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Hong Kong exports",
-                "value": "+43.3%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800307.htm"
-              },
-              {
-                "label": "Japan output",
-                "value": "+0.2%",
-                "as_of": "2026-11-30",
-                "source_url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html"
-              },
-              {
-                "label": "Texas production index",
-                "value": "20.2",
-                "as_of": "2026-12-28",
-                "source_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Texas manufacturing survey",
-                "units": "Index points",
-                "as_of": "2026-12-28",
-                "source_url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
-                "points": [
-                  {
-                    "label": "Output",
-                    "value": 20.2
-                  },
-                  {
-                    "label": "Shipments",
-                    "value": 16.2
-                  },
-                  {
-                    "label": "New orders",
-                    "value": 5.1
-                  },
-                  {
-                    "label": "Business activity",
-                    "value": -1.9
-                  }
-                ],
-                "note": "December readings. Positive values mean more firms reported an increase than a decrease. Negative values mean the opposite."
               }
             ]
           }
