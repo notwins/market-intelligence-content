@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112f46">
+<title>Singapore • The dollar and the Budget | Market Intel</title>
+<meta name="description" content="Ten years of Singapore tax revenue, reserve income, official reserves, MAS results and the exchange rate, with monthly comparisons across seven economies.">
+<style>
+:root{--paper:#faf9f4;--ink:#102e46;--green:#07695c;--sage:#e5f0eb;--line:#d6dedb;--muted:#4a6070;--blue:#1c6196;--red:#963d38;--gold:#935a22;color-scheme:light;font:16px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body,h1,h2,h3,p,ul,figure,dl,dd{margin:0}body{background:var(--paper);color:var(--ink)}[hidden]{display:none!important}a{color:inherit;text-decoration:none}button,a,select{touch-action:manipulation;cursor:pointer}button,select{color:inherit;font:inherit;background:none;border:none;padding:0}select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23102e46' stroke-width='2'%3E%3Cpath d='M2 5l6 6 6-6'/%3E%3C/svg%3E") right 12px center / 14px no-repeat;border-radius:6px;border:1px solid var(--line);padding:8px 39px 8px 13px;max-width:100%;text-overflow:ellipsis}
+:focus-visible{outline:3px solid #b57226;outline-offset:3px}button:hover,a:hover,select:hover{color:var(--green)}button:disabled{opacity:.35;cursor:default}
+.wrap{width:min(1520px,93vw);margin-inline:auto}.bar{border-top:4px solid var(--ink);border-bottom:1px solid #ccd6d7;background:#fffefa}.top,.mark,nav,.row,.tools,.numbers,.byline,.brandbox{display:flex;align-items:center}.top{justify-content:space-between;gap:18px;padding:0;min-height:70px}.mark{gap:12px;font-size:.9rem;letter-spacing:.115em;font-weight:790}.mark:before{content:"";display:block;width:28px;height:26px;background:linear-gradient(var(--green),var(--green)) 0 100%/5px 45% no-repeat,linear-gradient(var(--blue),var(--blue)) 8px 100%/5px 75% no-repeat,linear-gradient(var(--ink),var(--ink)) 16px 100%/5px 100% no-repeat,linear-gradient(var(--green),var(--green)) 24px 100%/5px 58% no-repeat}.brandbox{gap:17px}.country{border-left:1px solid #bfccce;font-size:.875rem;font-weight:600;padding-left:17px;color:var(--muted)}
+nav{gap:clamp(8px,2.2vw,37px);font-weight:600;font-size:.92rem;white-space:nowrap}nav a{display:flex;align-items:center;color:var(--muted);height:70px;border-bottom:3px solid transparent;padding-top:3px}nav a[aria-current]{color:var(--green);border-bottom-color:currentColor}.stamp{font-size:.84rem;font-weight:550;color:var(--muted)}
+.row{justify-content:space-between;gap:12px;flex-wrap:wrap}.tools{gap:10px;flex-wrap:wrap}.btn,.plain{display:inline-flex;justify-content:center;align-items:center;padding:10px 16px;font-size:.91rem;line-height:1.35;font-weight:650;border-radius:6px;border:1px solid #bccbcc;background:#fff}.btn{background:var(--ink);color:white;border-color:var(--ink)}.btn:hover{background:var(--green);color:white;border-color:var(--green)}.plain:hover{background:var(--sage);border-color:#84afa6}.textlink{color:var(--green);font-weight:650;text-decoration:underline;text-decoration-color:#9fb9b3;text-underline-offset:4px}
+.eyebrow{color:var(--green);font-size:.775rem;letter-spacing:.14em;line-height:1.45;font-weight:740;text-transform:uppercase}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.032em;line-height:1.1}h1{font-size:clamp(2.5rem,4.6vw,4.7rem)}h2{font-size:clamp(1.75rem,2.65vw,2.7rem)}h3{font-size:1.1rem;line-height:1.35}
+.hero{display:grid;grid-template-columns:0.85fr 1.45fr;gap:clamp(28px,4.4vw,75px);padding:clamp(35px,4.3vw,70px) 0 40px;align-items:center}.hero em{color:var(--green)}.hero h1{margin:14px 0 20px}.lead{font:1.125rem/1.55 Georgia,serif;color:#314a5c}.budget{border-block:1px solid #c5d3d1;margin:24px 0;padding:17px 0 18px}.caption,small{font-size:.855rem;color:var(--muted);line-height:1.5}.budget .caption{font-weight:600}.big{display:block;font-size:clamp(2rem,2.9vw,3rem);font-weight:650;letter-spacing:-.034em;line-height:1.25}.stack{display:flex;gap:3px;height:12px;margin:15px 0 12px;overflow:hidden;border-radius:3px}.stack i{transition:width .1s}.numbers{gap:14px;justify-content:space-between}.numbers strong{display:block;font-weight:650;font-size:1.08rem}.numbers span{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;color:#3a5364}.key{background:var(--tone);display:inline-block;height:10px;width:10px;border-radius:2px}
+.board{min-width:0;padding:24px 29px 21px;border:1px solid #d2dedb;border-radius:15px;background:#fff;box-shadow:0 4px 24px #1d3c4710}.board .row{margin-bottom:13px}.board h2{font-size:clamp(1.65rem,2.1vw,2.28rem);margin:5px 0 3px}.board .row select{font-weight:600;color:var(--ink);font-size:.93rem}.track{display:grid;grid-template-columns:142px minmax(0,1fr) minmax(104px,130px);column-gap:8px;align-items:center;position:relative}.track+.track:not(.axis){border-top:1px solid #edf0f0}.tracename{font-size:.95rem;font-weight:650;line-height:1.3;color:var(--tone)}.tracename small,.tracenum small{display:block;font-weight:450;font-size:.785rem;color:var(--muted)}.tracenum{text-align:right;line-height:1.35}.tracenum strong{font-size:1.2rem;letter-spacing:-.02em;color:var(--tone)}.tracenum small{color:#405466}.trend{display:block;width:100%;height:68px;touch-action:pan-y;cursor:crosshair;overflow:visible}.trend .seek{transition:transform .07s}.axis{padding:2px 0 12px;border-bottom:1px solid var(--line);margin-bottom:9px}.axis div{display:grid;grid-template-columns:repeat(10,1fr);align-items:center;grid-column:2}.axis button{font-size:.78rem;color:#4c6575;line-height:2.1;border-radius:4px}.axis button.active{background:#15374e;color:white;font-weight:700}.hint{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.hint a{white-space:nowrap}
+.explainer{padding:31px 0 39px;border-top:1px solid #b6c8c6}.explainer h2{margin:7px 0 17px}.episodes{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.episode{padding:17px 7px 11px 0;border-top:3px solid var(--tone);text-align:left}.episode h3{margin:6px 0 7px;font-size:1.2rem}.episode p{font-size:.985rem;color:#3b5464}.episode .eyebrow{color:var(--tone)}.episode:hover{background:#eef3ef}.scope{background:#122f46;color:white;padding:28px 30px;border-radius:12px;margin:5px 0 32px;display:flex;align-items:center;justify-content:space-between;gap:26px}.scope h3{margin-bottom:6px;font-size:1.3rem}.scope p{color:#dae6ee;max-width:805px}.scope .tools{min-width:210px}.scope a{color:#102e46}.scope a:hover{background:#d3eee6}
+.chapters{display:grid;grid-template-columns:280px minmax(0,1fr);align-items:start;gap:40px;padding:35px 0 52px}.chapters aside{position:sticky;top:22px;max-height:calc(100dvh - 55px);overflow:auto;scrollbar-width:thin}.chapters aside h2{font-size:1.9rem;margin-bottom:18px}.chapterlink{display:grid;grid-template-columns:23px 1fr;gap:10px;font-size:.9rem;padding:12px 12px 12px 6px;line-height:1.35;font-weight:550;border-block-start:1px solid #d8e1df}.chapterlink b{font-weight:650;color:#607788}.chapterlink[aria-current]{background:#e0eee9;color:#095f51;box-shadow:inset 3px 0 currentColor}.chapterlink:hover{background:#ebf1ed}.ch-select{display:none}.chapters article{min-width:0}.chapters h1,.library h1{font-size:clamp(2rem,3.4vw,3.6rem);margin:15px 0 14px;max-width:1100px}.feature{margin:20px 0 22px}.openpage{display:block;width:100%;cursor:zoom-in;line-height:0;border:1px solid #cbdbda;box-shadow:0 5px 24px #122f460e;background:#fff}.openpage img{width:100%;height:auto}.feature figcaption{padding-top:12px}.note{padding:15px 19px 18px;margin-bottom:23px;background:var(--sage);border-left:4px solid var(--green);color:#234c4a}.note h3{margin-bottom:6px}.note p+p{margin-top:8px}.refs{list-style:none;padding:0;border-top:1px solid var(--line);margin:12px 0 22px}.refs li{display:grid;grid-template-columns:minmax(180px,34%) 1fr;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.93rem}.refs a{font-weight:620;color:var(--blue);overflow-wrap:anywhere}.refs a:hover{text-decoration:underline}.refs p{color:#39505c}.refs small{display:block}
+.viewer{border:0;background:#e8eeec;padding:0;max-width:none;width:100vw;height:100dvh;max-height:none;overflow:hidden;color:var(--ink)}.viewer::backdrop{background:#102e46cf}.viewer[open]{display:flex;flex-direction:column}.viewer header{background:white;flex:0 0 auto;padding:9px 16px;border-bottom:1px solid var(--line);gap:8px}.viewer header .tools{gap:6px}.viewer .plain{padding:8px 12px}.viewer h3{font-size:1rem;max-width:min(58vw,700px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viewer output{min-width:55px;text-align:center;font-size:.89rem}.viewport{flex:1 1 auto;overflow:auto;min-height:0;cursor:grab;overscroll-behavior:contain;touch-action:pan-x pan-y pinch-zoom}.viewport.dragging{cursor:grabbing;user-select:none}.viewport img{display:block;margin:auto;max-width:none;user-select:none}.dataframe{border:0;display:block;width:100%;height:calc(100vh - var(--nav-height,75px));height:calc(100dvh - var(--nav-height,75px));min-height:350px;background:var(--paper)}.library{padding:44px 0}.library .lead{max-width:850px}.books{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:27px 0}.books article{padding:22px;background:white;border:1px solid var(--line);border-radius:11px}.books h2{font-size:2rem;margin:9px 0}.books p{margin:9px 0 18px;color:#435b6a}.books .tools{margin-top:auto}.books article{display:flex;flex-direction:column}.outline{padding:0;list-style:none}.outline li{display:grid;grid-template-columns:110px 1fr;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}.outline strong{font-weight:640}.footer{padding:18px 0 23px;border-top:1px solid var(--line);margin-top:10px}.footer a{font-weight:600;color:var(--green)}
+@media(max-width:1160px){.hero{grid-template-columns:0.85fr 1.3fr;gap:28px}.board{padding:19px}.track{grid-template-columns:117px minmax(0,1fr) 101px}.tracename{font-size:.89rem}.tracenum strong{font-size:1.075rem}.tracenum small{font-size:.75rem}.axis button{font-size:.75rem}.country{display:none}.stamp{font-size:.8rem}.chapters{gap:25px;grid-template-columns:230px minmax(0,1fr)}.scope{align-items:flex-start;flex-direction:column}.numbers{gap:7px}.numbers span{font-size:.8rem}.numbers strong{font-size:1rem}}
+@media(max-width:950px){.hero{display:block}.hero .board{margin-top:24px}.hero h1{font-size:clamp(2.5rem,6vw,4rem)}.hero .lead{max-width:815px}.stamp{display:none}.chapters{display:block}.ch-select{display:block;margin-bottom:14px}.chapters aside{display:none}.chapters{padding-top:20px}.episodes{gap:16px}.track{grid-template-columns:135px minmax(0,1fr) 120px}.library{padding-top:30px}.viewer header{justify-content:center}.viewer h3{max-width:90vw}.axis button{font-size:.8rem}.numbers{justify-content:flex-start;gap:28px}}
+@media(max-width:720px){.top{display:grid;grid-template-columns:1fr auto;gap:7px;padding-top:12px}.country,.stamp{display:block}.mark{font-size:.83rem}.country{font-size:.8rem}.top nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px}.top nav a{height:40px;font-size:.84rem}.stamp{font-size:.75rem}.hero{padding:25px 0}.hero h1{font-size:2.65rem}.budget{margin:18px 0}.board{padding:15px}.track{grid-template-columns:111px minmax(0,1fr) 98px}.trend{height:63px}.axis button{font-size:.74rem}.hint{flex-wrap:wrap;gap:5px}.episodes,.books{grid-template-columns:1fr}.episode{padding-top:13px}.episode h3{margin:4px 0}.scope{padding:19px}.chapters h1,.library h1{font-size:2.2rem}.refs li{display:block}.refs p{margin-top:6px}.tools{gap:7px}.plain,.btn{font-size:.87rem;padding:9px 13px}.viewer header{padding:9px 7px}.viewer header h3{font-size:.89rem}.viewer .plain{padding:7px 10px}.books article{padding:17px}.caption,small{font-size:.8rem}.outline li{grid-template-columns:82px 1fr;gap:10px}.numbers{justify-content:space-between;gap:6px}}
+@media(max-width:520px){.country{display:none}.wrap{width:92vw}.top nav a{font-size:.8rem}.lead{font-size:1.055rem}.hero h1{font-size:2.3rem}.board h2{font-size:1.54rem}.track{grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;padding-top:8px}.track svg{grid-column:1/-1;grid-row:2}.tracename small{display:inline-block;padding-left:6px;font-size:.73rem}.tracenum small{font-size:.74rem}.tracenum strong{font-size:1rem}.axis div{grid-column:1/-1}.axis button{font-size:.75rem}.trend{height:50px}.board .row{gap:6px;margin-bottom:4px}.board .row select{width:100%}.big{font-size:2rem}.numbers span{font-size:.77rem}.numbers strong{font-size:.92rem}.eyebrow{font-size:.75rem}.viewer .tools{justify-content:center}.books h2{font-size:1.7rem}.dataframe{min-height:240px}}
+@media(max-width:365px){.stamp{display:none}.top nav{overflow:auto;justify-content:flex-start;gap:11px}.numbers{flex-wrap:wrap}.numbers span{white-space:nowrap}.numbers strong{font-size:.88rem}.tools a{padding:8px 10px}.viewer .plain{padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+[data-mih-auto-row]{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0;font-size:.86rem}.hero h1{font-size:clamp(2.35rem,4.3vw,4.7rem)}.hero .lead{font-size:clamp(1.08rem,1.25vw,1.23rem);line-height:1.48}.hero .lead,.hero .budget{margin:16px 0}.hero{padding-top:36px;gap:3.2vw}.top nav a,.tools button,.plain,.btn,summary{min-height:42px}.compare-block{display:grid;grid-template-columns:1.3fr 1fr;gap:25px;align-items:center}.fxplot,.proofcard,.fxdetails,.pay{min-width:0}.fxplot,.proofcard{background:#fff;border:1px solid #d6dedb;border-radius:16px;padding:20px}.fxplot svg{display:block;overflow:visible;font:16px 'Segoe UI',sans-serif;fill:#435b68;margin:12px 0}.choice{font-size:.92rem}.choice label{display:flex;align-items:center;gap:10px}.shortcuts{margin-top:12px;gap:8px}.shortcuts .plain{font-size:.89rem;padding:6px 12px;min-height:38px}.sg-blue{color:#145e9b}.us-jade,.gain{color:#07695c}.loss{color:#933c3a}.pay p,.fxdetails p{line-height:1.61;margin:12px 0}.fxdetails,.pay{font-size:1.05rem}summary{cursor:pointer;padding:10px 0;font-weight:650;color:var(--blue)}#r-break,.sourcebar,.proofcard figcaption{line-height:1.6;font-size:.91rem;color:#435b68}.sourcebar{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 20px;margin-top:14px}#r-pair,.twoflows,.timeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#r-pair>div,.twoflows>div{display:grid;align-content:start;gap:5px;border-top:3px solid #145e9b;background:#f0f5fa;padding:16px;border-radius:3px 3px 10px 10px}#r-pair>div+div,.twoflows>div+div{border-color:#07695c;background:#eaf3ee}#r-pair strong,.twoflows strong{font-size:clamp(1.5rem,2.15vw,2.3rem);letter-spacing:-.03em}#r-pair span,.twoflows span{font-size:.93rem;line-height:1.5}.timeline{grid-template-columns:repeat(3,1fr);gap:3px;margin-top:20px}.timeline div{background:#e6f1ee;border-bottom:3px solid #0d7361;padding:14px 5px;color:#194e4b;text-align:center;font-size:.91rem}.timeline b{display:block;color:var(--ink);font-size:clamp(1rem,1.7vw,1.55rem);margin-top:5px}.cash{grid-template-columns:1fr 1.08fr;gap:32px}.crop{display:block;position:relative;overflow:hidden;aspect-ratio:1.6}.crop img{width:116%;height:auto;left:-8%;position:absolute;top:-64.65%;filter:grayscale(1)}.crop i{position:absolute;left:73.5%;width:6.6%;height:4.5%;background:#ffdb44a8;mix-blend-mode:multiply;top:46.8%}.crop i+i{top:52.9%}.crop i:last-child{left:9%;width:27%;height:4.6%;top:92.7%}.proofcard figcaption{margin-top:10px}.proofcard b{display:block;margin-bottom:6px}.cash .pay .caption,.fxdetails .caption{font-size:.93rem}.auditlinks{padding:12px 0 22px;gap:9px}.auditlinks a{font-size:.93rem}.auditlinks a:first-child{background:#e9f3f0;color:#14594e}.editor-note{font-size:.85rem;color:#4a6070;line-height:1.65;padding:10px 0;overflow-wrap:anywhere}
+@media(max-width:1080px){.cash,.compare-block{grid-template-columns:1fr 1fr;gap:18px}.fxplot{padding:14px}.choice{font-size:.85rem}.choice label{gap:5px}}
+@media(max-width:900px){.cash,.compare-block{grid-template-columns:1fr}.fxplot{padding:20px}.proofcard{width:100%;max-width:750px}.hero .lead{max-width:60ch}}
+@media(max-width:550px){.hero{padding-top:23px}.fxplot,.proofcard{padding:12px}.choice{gap:4px}.choice label{display:grid;font-size:.83rem}.choice select{font-size:1rem}.fxplot svg{font-size:20px}.small-legend{font-size:.86rem}.shortcuts .plain{padding:5px 8px}.twoflows{grid-template-columns:1fr}#r-pair>div{padding:10px}#r-pair span{font-size:.8rem}.timeline div{font-size:.72rem}.timeline b{font-size:.89rem}.fxdetails,.pay{font-size:1rem}.auditlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.auditlinks a{padding:7px;font-size:.8rem}.auditlinks a:last-child{grid-column:1/-1}.top nav{min-width:0}.hero h1{font-size:clamp(2.15rem,9.8vw,3rem)}.top .stamp{font-size:.72rem}.hero [data-mih-auto-row]{font-size:.8rem}.top nav a{min-height:38px}}
+@media(max-width:365px){.timeline b{font-size:.79rem}.fxplot .choice select{max-width:120px}.fxplot .choice{flex-wrap:wrap}.auditlinks{display:flex}.fxplot .row{font-size:.8rem}}
+
+</style>
+<script defer src="reserves.js"></script><style id="mih-auto-style" data-mih-auto="style">/* Colour is limited to semantic chips and selected words. No article layout overrides. */
+article:is(.mu-writeup,.report-card,.archive-card,.news-card)[data-mih-primary-tag]{border-top-color:var(--mih-card-accent)}
+.mih-colour-chip,.mih-colour-term{color:var(--tag-text)!important}
+.mih-colour-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 9px;border:1px solid currentColor;border-radius:999px;background:var(--tag-bg)!important;font-size:.85em;line-height:1.5;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mih-colour-term{text-decoration:underline;text-underline-offset:.18em;background:transparent!important}
+.mih-colour-chip:hover,.mih-colour-term:hover{text-decoration:underline}
+.mih-colour-chip:focus-visible,.mih-colour-term:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+[data-mih-auto-row],.mih-colour-tags{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mih-more-tags{display:inline-block;font-size:.85em}.mih-more-tags>summary{cursor:pointer}.mih-more-tags[open]{display:block;flex-basis:100%}
+[data-theme="dark"] .mih-colour-chip,[data-theme="dark"] .mih-colour-term{color:var(--tag-dark-text)!important}
+[data-theme="dark"] .mih-colour-chip{background:var(--tag-dark-bg)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip,.daily-grid>.report-card:first-child .mih-colour-term{color:var(--tag-dark-text)!important}
+.daily-grid>.report-card:first-child .mih-colour-chip{background:var(--tag-dark-bg)!important}
+@media print{.mih-colour-chip{border-color:currentColor}.mih-more-tags{display:none}}
+</style></head><body>
+<header class="bar" id="mast"><div class="wrap top">
+<div class="brandbox"><a class="mark" href="https://notwins.github.io/market-intelligence-hub/quick-access.html">MARKET INTEL</a><span class="country">Singapore</span></div>
+<nav aria-label="Research sections"><a href="#overview">Overview</a><a href="#chapter-1">10 chapters</a><a href="#data-rates">Data</a><a href="#reader">Reader</a><a href="#reports">PDFs</a></nav>
+<span class="stamp">30 Dec 2026 · SGT</span></div></header>
+<main id="home" class="wrap"><div class="hero">
+<section>
+<div class="eyebrow">Singapore public finances &nbsp; / &nbsp; 2017–2026</div>
+<h1 id="headline">The Singapore dollar <em>and the Budget</em></h1><div data-mih-auto="row" data-mih-auto-row="1" aria-label="Article topics"><a id="mih-auto-tag-1" data-mih-semantic="geo.singapore" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a><a id="mih-auto-tag-2" data-mih-semantic="asset.usd_sgd" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22USD%2FSGD%22">USD/SGD</a><a id="mih-auto-tag-3" data-mih-semantic="macro.fx_reserves" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22FX%20reserves%22">FX reserves</a><a id="mih-auto-tag-4" data-mih-semantic="institution.gic" class="mih-colour-chip" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22GIC%22">GIC</a><a id="mih-auto-tag-5" data-mih-semantic="asset.foreign_exchange" class="mih-colour-chip" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Foreign%20exchange%22">Foreign exchange</a></div>
+<p id="opening" class="lead">A stronger <a data-mih-auto="term" id="mih-auto-term-1" data-mih-semantic="geo.singapore" class="mih-colour-term" style="--tag-text:#047857;--tag-bg:#ECFDF5;--tag-dark-text:#6EE7B7;--tag-dark-bg:#064E3B" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Singapore%22">Singapore</a> dollar caused a S$16.4bn currency translation loss at MAS in FY2025/26. Yet tax receipts and the reserves contribution both grew. How can all three be true?</p>
+<div id="income" class="budget"></div>
+<div class="tools"><a class="btn" href="#chapter-1">Read the analysis</a><a class="plain" href="#data-fiscal">Compare the figures</a></div>
+</section>
+<section class="board" data-mih-visual id="year-board" aria-label="Linked historical charts"><div class="row">
+<div><div class="eyebrow" id="y-dates">Financial years ending in March</div><h2 id="y-title">Six measures, one timeline</h2></div>
+<select id="year" aria-label="Select financial year end"></select></div>
+<div id="lines"></div><div class="track axis"><div id="ticks"></div></div>
+<div class="hint"><p class="caption"><span id="y-how">Select a year or click any line.</span> <span id="y-limit">Each series uses its own scale.</span> <span id="y-units">The SGD change uses US dollars per S$1.</span></p><a class="textlink caption" href="#chapter-1">See the sources</a></div><div class="caption" style="margin-top:9px"><span id="y-inst">MAS · FY2025/26</span> &nbsp; <span id="y-finding">Investment gains outweighed the currency loss.</span> <a id="y-source" class="textlink" href="https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=8" target="_blank" rel="noopener">Accounts ↗</a></div>
+</section></div>
+<div class="tools auditlinks"><a class="plain" href="#reserves">Reserves in S$ &amp; US$ ↓</a><a class="plain" href="#payout">MAS payments ↓</a><a class="plain" href="#data-tax">IRAS breakdown</a><a class="plain" href="#data-macro">CPI &amp; employment</a><a class="plain" href="#data-audit">Check missing data</a></div><section id="reserves" data-mih-visual class="explainer">
+<div class="row"><div><div class="eyebrow" id="r-inst">Official foreign reserves &nbsp; / &nbsp; MAS</div><h2 id="r-title">One reserve portfolio, two currencies</h2></div><a class="plain" href="#data-monthly">Reserve components ↗</a></div>
+<div class="compare-block">
+<div class="fxplot">
+<div class="row"><strong id="r-units">Index · starting month = 100</strong><div class="tools small-legend"><b class="sg-blue">━ SGD</b><b class="us-jade">┄ USD</b></div></div>
+<div id="ofrPlot"></div>
+<div class="row choice" id="r-dates"><label>From <select id="rStart"></select></label><label>To <select id="rEnd"></select></label></div>
+<div class="tools shortcuts"><button class="plain" id="rDecade">All 120 months</button><button class="plain" id="rFY">FY2025/26</button><button class="plain" id="rMonth">Last month</button><button class="plain" id="rExport">CSV ↓</button></div>
+</div>
+<div class="fxdetails"><div id="r-pair"></div>
+<p id="r-finding">Over the year to March 2026, the reserves rose by 5.35% in SGD and 9.74% in USD. MAS still recognised a currency loss on its holdings.</p>
+<p id="r-how" class="caption">Compare changes in the same portfolio. The two values use different reporting <a data-mih-auto="term" id="mih-auto-term-2" data-mih-semantic="asset.foreign_exchange" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22Foreign%20exchange%22">currencies</a>. A wider gap reflects the change in their conversion ratio.</p>
+<details><summary>Show the calculation in S$bn</summary><div id="r-break"></div></details>
+</div></div>
+<div class="sourcebar"><span id="r-limit">The implied ratio is a month-end accounting conversion. These balance changes include flows and valuation effects. They cannot isolate intervention or MAS profit.</span><div><a id="r-source" class="textlink" target="_blank" rel="noopener" href="https://data.gov.sg/datasets/d_92afecf58ad03196ff6a7abb7a03d631/view">SingStat · SGD</a> &nbsp; <a id="r-us" class="textlink" target="_blank" rel="noopener" href="https://tablebuilder.singstat.gov.sg/table/TS/M701211">SingStat · USD</a> &nbsp; <a class="textlink" href="#chapter-3">Reserve evidence</a></div><span>Paired monthly series · Screenshot unavailable for the full SGD history.</span></div>
+</section>
+<section id="payout" class="explainer" data-mih-visual>
+<div class="eyebrow" id="c-inst">MAS &nbsp; / &nbsp; Note 20 &nbsp; / &nbsp; March 2026</div><h2 id="c-title">When does MAS profit reach the Government?</h2>
+<div class="compare-block cash">
+<div class="pay">
+<p id="c-finding"><strong>S$1.001bn enters the accounts now. Cash follows in three instalments.</strong> MAS applies 17% to the Authority’s adjusted profit after qualifying exclusions and past losses. Applying 17% directly to the published group profit would overstate the charge.</p>
+<div class="timeline" id="c-dates"><div>FY2026/27<b>S$333.7m</b></div><div>FY2027/28<b>S$333.7m</b></div><div>FY2028/29<b>S$333.7m</b></div></div>
+<p class="caption" id="c-units">S$1,001m ÷ 3 ≈ S$333.7m a year. The figures show this charge alone, rounded individually.</p>
+<div class="twoflows"><div><strong>S$2.466bn</strong><b>Return of profit</b><span>MAS reports this distribution separately from the charge in its income statement.</span></div><div><strong>S$27.52bn</strong><b>FY2025 NIRC</b><span>The Budget uses a long-term returns framework across the reserves. <a class="textlink" href="#chapter-8">See the Budget figures</a></span></div></div>
+<p class="caption" id="c-limit">Adding the profit distribution to the NIRC would double count resources. Future instalments from other years can overlap.</p>
+</div>
+<figure class="proofcard"><a href="mas-note-20.png" target="_blank" rel="noopener" aria-label="Enlarge original page 28"><span class="crop"><img src="mas-note-20.png" width="1191" height="1684" loading="lazy" alt="MAS financial statements, note 20. Amounts due to the Government and the three-year payment rule."><i></i><i></i><i></i></span></a>
+<figcaption><b id="c-how">Read the two highlighted amounts, then the payment rule in note 20.2.</b> <a class="textlink" href="mas-note-20.png" target="_blank" rel="noopener">Full page ↗</a> &nbsp; <a id="c-source" class="textlink" target="_blank" rel="noopener" href="https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=28">MAS statements · p. 28 ↗</a></figcaption></figure>
+</div></section>
+<section class="explainer"><div class="eyebrow">Three years worth comparing</div><h2>When a currency loss reaches the bottom line</h2><div class="episodes">
+<button class="episode" data-year="6" style="--tone:#9b483c"><span class="eyebrow">March 2023 &nbsp; / &nbsp; Net loss</span><h3>S$0.6bn of gains offered little protection</h3><p>A S$21.4bn translation loss and other costs took MAS to a S$30.8bn loss. The Budget still received S$22.38bn from investment returns.</p></button>
+<button class="episode" data-year="7" style="--tone:#1c6196"><span class="eyebrow">March 2024 &nbsp; / &nbsp; Reversal</span><h3>Currency translation added S$1.7bn</h3><p>The exchange-rate effect turned positive and MAS earned S$3.8bn after costs. The investment contribution rose by about S$0.6bn.</p></button>
+<button class="episode" data-year="9" style="--tone:#07695c"><span class="eyebrow">March 2026 &nbsp; / &nbsp; Net profit</span><h3>Investment gains absorbed the hit</h3><p>A S$16.4bn currency loss used up 41% of S$39.8bn in gains. MAS earned S$20bn, while the Budget received S$27.52bn under a separate rule.</p></button>
+</div></section>
+<section class="scope"><div><h3>What the dollar can and cannot explain</h3><p>MAS holds many currencies. <a data-mih-auto="term" id="mih-auto-term-3" data-mih-semantic="asset.usd_sgd" class="mih-colour-term" style="--tag-text:#6D28D9;--tag-bg:#F5F3FF;--tag-dark-text:#C4B5FD;--tag-dark-bg:#2E1065" href="https://notwins.github.io/market-intelligence-hub/search.html?q=tag%3A%22USD%2FSGD%22">USD/SGD</a> is one exchange rate. The Budget’s Net Investment Returns Contribution (NIRC) also reflects long-term returns. Adding MAS profit to the NIRC would overstate fiscal resources.</p></div><div class="tools"><a class="plain" href="#data-fx">Six FX pairs</a><a class="plain" href="#data-monthly">Monthly reserves</a><a class="plain" href="#data-audit">Data coverage</a></div></section>
+</main>
+<main hidden class="wrap chapters" id="study"><aside aria-label="Report chapters"><h2>Ten chapters</h2><div id="contents"></div></aside><article id="article"></article></main>
+<main hidden id="data"><iframe title="Singapore interactive data tables and reader" class="dataframe" id="frame"></iframe></main>
+<main hidden id="books" class="wrap library">
+<div class="eyebrow">Singapore research library</div>
+<h1>Two ways to read the research</h1><p class="lead">Use the wide-format pages for the financial connections. The complete volume adds the historical tables and the full explanation of Singapore’s reserve system.</p>
+<div class="books">
+<article><div class="eyebrow">10 pages · Large format</div><h2>The dollar and the Budget</h2><p>Read each claim beside evidence from the accounts, reserve tables and exchange-rate data. Zoom in to inspect the highlighted cells.</p><div class="tools"><a class="btn" data-pdf="0" href="Singapore-Dollar-and-the-Budget.pdf" download>Download PDF · 8.5 MB</a><a class="plain" href="#chapter-1">Read online</a></div></article>
+<article><div class="eyebrow">72 pages · Complete edition</div><h2>Singapore finance</h2><p>The ten chapters, ten-year atlas, monthly comparisons and 50-page reader together. Use the PDF bookmarks to move between sections.</p><div class="tools"><button class="btn" data-volume="0">Download full PDF · 23.5 MB</button><a class="plain" href="#reader">Open reader</a></div></article>
+</div><section><h2>Inside the 72-page PDF</h2><ul id="librarylist" class="outline"></ul></section>
+</main>
+<footer id="foot" class="wrap footer row"><span class="caption">Market Intel &nbsp; / &nbsp; Singapore &nbsp; · &nbsp; Fiscal years end on 31 March. Monthly comparisons run through November 2026.</span><div class="tools"><a href="#data-audit">Coverage</a><a href="#reports">Download PDFs</a></div><span class="editor-note" id="cutoffLabel">Research cut-off · 2026-12-30T23:45:00+08:00</span><a class="textlink" href="https://notwins.github.io/market-intelligence-hub/quick-access.html">Market Intel · Quick Access ↗</a></footer>
+<dialog class="viewer" id="zoom"><header class="row"><h3 id="zoomtitle"></h3><div class="tools">
+<button class="plain" id="zoomout" aria-label="Zoom out">−</button><output id="magnification"></output><button class="plain" id="zoomin" aria-label="Zoom in">+</button><button class="plain" id="fit">Fit page</button><button class="plain" id="wide">Fit width</button><button class="btn" id="quit">Close</button>
+</div></header><div id="viewport" class="viewport" tabindex="0" aria-label="Drag to move or scroll to see the page"><img id="full" alt="" draggable="false"></div></dialog>
+<script id="payload" type="application/json">{"years":[{"year":2017,"tax":58.699,"other":10.265,"nirc":14.577,"total":83.541,"units":0.7117944337675279,"usd":1.4049,"res":259.6382,"earn":21.9,"profit":24.3,"translation":8.2},{"year":2018,"tax":66.363,"other":9.453000000000003,"nirc":14.724,"total":90.54,"units":0.7606876616461281,"usd":1.3146,"res":287.1485,"earn":22.3,"profit":5.3,"translation":-13.8},{"year":2019,"tax":66.20257287061,"other":7.535691185760001,"nirc":16.412732957,"total":90.15099701337,"units":0.7383888355608063,"usd":1.3543,"res":295.8295,"earn":25.2,"profit":19.2,"translation":1},{"year":2020,"tax":67.64505118054001,"other":6.628744206289994,"nirc":17.037543817000003,"total":91.31133920383,"units":0.7056665020111496,"usd":1.4171,"res":279.1467,"earn":2.1,"profit":10.6,"translation":14.2},{"year":2021,"tax":61.40845202791,"other":5.96803629355999,"nirc":18.244021828,"total":85.62051014947,"units":0.7449899426357743,"usd":1.3423,"res":379.7541,"earn":22.8,"profit":5.2,"translation":-14.6},{"year":2022,"tax":74.76090111423,"other":7.725634191129998,"nirc":20.364937602,"total":102.85147290735999,"units":0.736105999263894,"usd":1.3585,"res":379.6662,"earn":4,"profit":-7.4,"translation":-8.7},{"year":2023,"tax":82.70757436734999,"other":8.307420780930002,"nirc":22.376432829000002,"total":113.39142797727999,"units":0.7459903021260723,"usd":1.3405,"res":312.897,"earn":0.6,"profit":-30.8,"translation":-21.4},{"year":2024,"tax":94.32861741326,"other":9.112960469619992,"nirc":22.973523825380003,"total":126.41510170826,"units":0.7458790184232118,"usd":1.3407,"res":368.682,"earn":12.7,"profit":3.8,"translation":1.7},{"year":2025,"tax":103.87618164119,"other":11.644596117419994,"nirc":24.07307169524,"total":139.59384945385,"units":0.7487271638215035,"usd":1.3356,"res":382.6064,"earn":31.4,"profit":19.7,"translation":-3.4},{"year":2026,"tax":114.68913788433001,"other":15.360684211009996,"nirc":27.5228758645,"total":157.57269795984,"units":0.7814942169427945,"usd":1.2796,"res":419.88009999999997,"earn":39.8,"profit":20,"translation":-16.4}],"pages":[{"pg":1,"title":"A stronger dollar can coexist with a larger Budget","lead":"In the year to March 2026, MAS recorded a S$16.4bn currency loss. Tax revenue rose S$10.81bn and the Net Investment Returns Contribution rose S$3.45bn.","topic":"The big picture","section":"Fiscal years ending in March","evidence":[{"name":"Accountant-General    /    p. 17","label":"S$130.05bn in operating revenue","cap":"This is the starting amount. It already includes taxes, vehicle quotas and other operating receipts.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Accountant-General    /    p. 21","label":"S$114.69bn of tax revenue","cap":"Taxes supplied 88.2% of operating revenue. They include a broader set of receipts than IRAS collections.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=21"},{"name":"Accountant-General    /    p. 17","label":"S$27.52bn from reserves","cap":"The Budget includes NIRC as a separate line. It supplied 17.5% of the combined S$157.57bn.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Atlas    /    Reserve assets    /    A05","label":"US$419.88bn of official reserves","cap":"The reserve stock is measured at 31 March. It is an asset balance, so it cannot be added to annual receipts.","url":"https://www.mas.gov.sg/statistics/reserve-statistics/international-reserves-and-foreign-currency-liquidity/2026/international-reserves-and-foreign-currency-liquidity-march-2026"},{"name":"MAS • FY2025/26    /    p. 10","label":"S$16.4bn in adverse translation","cap":"A stronger SGD reduced the reported value of foreign holdings. This effect is already in MAS earnings.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf#page=10"},{"name":"Atlas    /    MAS earnings    /    A04","label":"MAS still earned S$20bn","cap":"Investment gains covered translation and costs. The last two loss years were March 2022 and March 2023.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf"}],"label":"The same dollar enters different accounts","body":"MAS translates overseas assets into SGD. The Government collects taxes on activity and draws on an investment-return rule. Adding MAS profit to tax revenue and NIRC would overstate what the Budget received.","extra":"S$130.05bn operating + S$27.52bn NIRC","foot":"March denotes the financial year end. FX uses March monthly averages against the previous March. OFR means official foreign reserves. Blue and teal deepen with column size. Green denotes gains and red denotes losses."},{"pg":2,"title":"One currency, six different results","lead":"From November 2016 to November 2026, S$1 bought 60.8% more yen and 8.5% fewer Swiss francs. A single USD quote misses both extremes.","topic":"SGD crosses","section":"Exchange rates   /   120 months","evidence":[{"name":"Atlas    /    FX scorecard    /    A06","label":"Yen    /    +60.8% over ten years","cap":"Japan was the largest gain in this six-currency set. S$1 rose from ¥76.88 to ¥123.59.","url":"https://www.federalreserve.gov/releases/g5/current/"},{"name":"Atlas    /    FX scorecard    /    A06","label":"Franc    /    −8.5% over ten years","cap":"A Singapore buyer needed more SGD for the same Swiss franc invoice, before any hedge.","url":"https://www.federalreserve.gov/releases/g5/current/"},{"name":"Atlas    /    FX scorecard    /    A06","label":"US dollar    /    +9.7% over ten years","cap":"The USD and SGD series use the same monthly convention throughout the comparison.","url":"https://www.federalreserve.gov/releases/g5/current/"},{"name":"MAS • Monetary policy    /    p. 11","label":"MAS manages a currency basket","cap":"Singapore’s nominal effective exchange rate, or S$NEER, is a weighted measure. An equal-weight average here would be misleading.","url":"https://www.mas.gov.sg/-/media/MAS/Monetary-Policy-and-Economics/Education-and-Research/Education/Explorer/Economics-Explorer-3--Monetary-Policy-and-the-Economy.pdf#page=11"},{"name":"MAS • Oct 2026    /    p. 10","label":"Bilateral moves diverge","cap":"The October 2026 review describes a shorter window in which SGD gained against some currencies and lost against others.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/macroeconomic-review/2026/oct/mroct26.pdf#page=10"},{"name":"MAS • Accounts 2026    /    p. 15","label":"Accounting uses a different clock","cap":"MAS applies its year-end exchange rate convention. March averages here show direction and cannot reproduce the accounts.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=15"}],"label":"Read USD/SGD in reverse","body":"USD/SGD is quoted in SGD per US dollar. Divide the initial rate by the final rate, then subtract one to get the gain in US dollars per S$1. The same calculation gives a 4.4% gain for the fiscal year to March 2026.","extra":"1.4105 ÷ 1.2861 − 1 ≈ 9.7%","foot":"Source for monthly averages and derived crosses • Federal Reserve G.5 via FRED. Fiscal-year column compares March 2026 and March 2025. Calculations retain unrounded rates. Green denotes appreciation and red depreciation."},{"pg":3,"title":"Reserves grew even as the Singapore dollar strengthened","lead":"Official reserves rose US$37.27bn in the year to March 2026. By November they reached US$424.26bn, below the September high of US$433.41bn.","topic":"MAS reserves","section":"MAS  /  monthly reserve balances","evidence":[{"name":"Atlas    /    Reserve assets    /    A05","label":"US$375.80bn in securities","cap":"This is the largest asset category. Securities increased by about US$32.43bn over the year.","url":"https://www.mas.gov.sg/statistics/reserve-statistics/international-reserves-and-foreign-currency-liquidity/2026/international-reserves-and-foreign-currency-liquidity-march-2026"},{"name":"Atlas    /    Reserve assets    /    A05","label":"US$31.43bn in currency and deposits","cap":"Together with securities, these balances make up US$407.22bn of foreign currency reserves.","url":"https://www.mas.gov.sg/statistics/reserve-statistics/international-reserves-and-foreign-currency-liquidity/2026/international-reserves-and-foreign-currency-liquidity-march-2026"},{"name":"Atlas    /    Reserve assets    /    A05","label":"A much smaller March 2023 balance","cap":"The US$312.90bn reserve stock was down US$66.77bn in one year. That drop cannot be equated to MAS’s loss in SGD.","url":"https://www.mas.gov.sg/statistics/reserve-statistics/international-reserves-and-foreign-currency-liquidity/2023/international-reserves-and-foreign-currency-liquidity-march-2023"},{"name":"MAS • Reserve management    /    p. 5","label":"Four currencies account for about 75%","cap":"MAS groups USD, EUR, JPY and GBP together. The figure does not identify individual weights or a hedge ratio.","url":"https://www.bis.org/speeches/20190313-how-singapore-manages-its-reserves.pdf#page=5"},{"name":"MAS • RMGS    /    p. 1","label":"Excess reserves can be transferred","cap":"MAS exchanges eligible foreign assets for Reserves Management Government Securities, or RMGS.","url":"https://www.mas.gov.sg/-/media/mas/news/media-releases/2022/faqs-on-reserves-management-government-securities.pdf#page=1"},{"name":"MAS • Accounts 2026    /    p. 9","label":"A separate S$567.49bn accounting line","cap":"MAS Group’s foreign financial assets are reported in SGD and follow a different definition from the US dollar reserve template.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=9"}],"label":"The balance sheet is a snapshot","body":"Securities plus deposits make up foreign currency reserves. Transactions, market prices, conversion rates and transfers can all change the stock. Reading its increase as an investment gain would confuse a balance with an annual flow.","extra":"Securities accounted for 89.5% in March","foot":"MAS and SingStat M701211. The monthly template combines securities and deposits. Dashes mean the split is unavailable in this monthly series. FY2025/26 change computed from unrounded values. The full book includes all 120 monthly rows."},{"pg":4,"title":"The S$16.4bn currency loss used up 41% of investment gains","lead":"MAS started with S$39.8bn of investment gains. Translation, net operating costs and a statutory contribution brought the rounded result to S$20bn.","topic":"MAS earnings","section":"MAS Group    /    year ended 31 March 2026","evidence":[{"name":"MAS • FY2025/26    /    p. 10","label":"The starting gain was S$39.8bn","cap":"MAS describes its valuation basis in the same paragraph. The headline figure precedes the currency and cost adjustments.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf#page=10"},{"name":"MAS • FY2025/26    /    p. 10","label":"Three deductions totalled S$19.8bn","cap":"S$16.4bn of translation, S$2.4bn of net costs and S$1bn of contribution account for the difference.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf#page=10"},{"name":"MAS • FY2024/25    /    p. 12","label":"Last year the FX drag was S$3.4bn","cap":"The adverse currency effect widened by S$13bn. Investment gains rose S$8.4bn, leaving costs to explain the rest.","url":"https://www.bis.org/speeches/20250805-remarks-mas-annual-report-20242025.pdf#page=12"},{"name":"MAS • Accounts 2026    /    p. 8","label":"Audited expenditure fell sharply","cap":"MAS Group expenditure fell to S$10,671m. Gross expenditure and the briefing’s net cost figure use different categories.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=8"},{"name":"MAS • Accounts 2026    /    p. 8","label":"Audited net profit was S$19,981m","cap":"The Group total rounds to S$20bn. Use the same entity and precision when comparing with the prior year.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=8"},{"name":"MAS • Accounts 2026    /    p. 28","label":"A distribution follows the profit line","cap":"The S$2,466m return of profit and S$1,001m statutory charge are separate. Only the charge reduces the reported net result.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=28"}],"label":"Why profit rose while income fell","body":"Expenditure fell S$9,691m, more than the S$8,415m fall in income. Deduct the S$1,001m contribution and the improvement was S$275m. The S$16.4bn currency effect was already included. Deducting it again would double count the loss.","extra":"S$19,981m − S$19,706m = +S$275m","foot":"Green or red in the change column denotes numerical direction. A fall in expenditure improves profit. MAS’s annual remarks use rounded S$bn. The audited Group accounts use S$ million."},{"pg":5,"title":"SGD against USD moved opposite to MAS’s currency effect in nine of ten years","lead":"The exception matters. In the year to March 2022, SGD weakened against USD but strengthened against JPY. MAS still recorded a negative currency effect of S$8.7bn.","topic":"The FX test","section":"Historical test    /    ten March observations","evidence":[{"name":"Atlas    /    MAS earnings    /    A04","label":"March 2022    /    −S$8.7bn","cap":"The sign differed from the simple USD explanation. The table also shows SGD gaining 7.8% against the yen.","url":"https://www.bis.org/speeches/20220719-remarks-mas-annual-report-20212022"},{"name":"MAS • FY2022/23    /    p. 5","label":"March 2023    /    S$21.4bn FX loss","cap":"MAS described a 6.5% rise in the trade-weighted SGD. The March-average gain against USD alone was only 1.3%.","url":"https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023.pdf#page=5"},{"name":"MAS • Accounts 2023    /    p. 8","label":"March 2023    /    S$30.77bn loss","cap":"The full loss included expenses and translation. It would be wrong to deduct the currency effect again.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2023/mas-financial-statement-2022_2023.pdf#page=8"},{"name":"MAS • FY2023/24    /    p. 11","label":"March 2024    /    S$1.7bn FX gain","cap":"The euro, sterling and US dollar supported the reported translation gain. The USD monthly comparison was almost flat.","url":"https://www.bis.org/speeches/20240723-remarks-mas-annual-report-20232024.pdf#page=11"},{"name":"MAS • FY2024/25    /    p. 12","label":"March 2025    /    S$3.4bn FX loss","cap":"The prior-year loss was smaller. The direction alone says little about the size of net profit.","url":"https://www.bis.org/speeches/20250805-remarks-mas-annual-report-20242025.pdf#page=12"},{"name":"MAS • FY2025/26    /    p. 10","label":"March 2026    /    two important currencies","cap":"MAS identified the US dollar and yen as major drivers. Their separate portfolio weights are unavailable.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf#page=10"}],"label":"One loss year, one profit year","body":"In March 2023, S$0.6bn of investment gains met a S$21.4bn FX loss. In March 2026, gains were S$39.8bn and the FX loss was S$16.4bn. A report about currency losses alone leaves out the main reason the two bottom lines differed.","extra":"Net results of −S$30.8bn and +S$20bn","foot":"Sign test uses unrounded March averages. Excluding the near-zero March 2024 change leaves eight opposite signs in nine observations. This small historical sample cannot establish causation, currency weights or a forecast."},{"pg":6,"title":"Taxes accounted for three quarters of the additional revenue","lead":"From FY2016 to FY2025, operating revenue plus NIRC grew by S$74.03bn. Taxes contributed S$55.99bn of that increase. Corporate income tax alone added S$20.83bn.","topic":"Tax receipts","section":"Public receipts    /    FY2016 to FY2025","evidence":[{"name":"Accountant-General    /    p. 17","label":"Companies paid S$34.43bn","cap":"Corporate income tax represented 30.0% of broad tax revenue and 21.9% of total operating revenue plus NIRC.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Accountant-General    /    p. 17","label":"GST supplied S$21.67bn","cap":"GST is sensitive to taxable spending, prices and the tax rate. A currency move is only one influence.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Atlas    /    IRAS collections    /    A02","label":"IRAS individual income tax reached S$20.9bn","cap":"IRAS reports collections rounded to S$0.1bn. The government accounts give a more precise S$20.87bn.","url":"https://www.iras.gov.sg/news-events/newsroom/iras-annual-report-fy2025-26"},{"name":"Atlas    /    IRAS collections    /    A02","label":"IRAS collected S$97.3bn","cap":"IRAS administers a subset of the Government’s receipts. Adding it to S$114.69bn would count many taxes twice.","url":"https://www.iras.gov.sg/news-events/newsroom/iras-annual-report-fy2025-26"},{"name":"Accountant-General    /    p. 22","label":"Fees and charges reached S$14.11bn","cap":"The S$3.06bn increase includes vehicle quotas. It is part of the growth in non-tax revenue.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=22"},{"name":"MAS • Monetary policy    /    p. 13","label":"The imported-input offset","cap":"MAS explains why the impact on an exporter depends in part on the materials and services bought from abroad.","url":"https://www.mas.gov.sg/-/media/MAS/Monetary-Policy-and-Economics/Education-and-Research/Education/Explorer/Economics-Explorer-3--Monetary-Policy-and-the-Economy.pdf#page=13"}],"label":"Look at profit margins first","body":"An exporter paid in USD may see its SGD sales fall. Imported materials can also get cheaper. Taxable profits depend on both sides, tax rules and timing. The rise in corporate tax cannot be attributed to SGD appreciation alone.","extra":"S$76.98bn from the three largest taxes","foot":"FY2016 began in April 2016. FY2025 ended in March 2026. The broad tax subtotal follows the government accounts, including statutory board contributions. IRAS figures follow its collection basis. The six bars use source precision."},{"pg":7,"title":"The same exchange rate affects three institutions differently","lead":"MAS reports annual earnings in SGD. GIC tracks long-term purchasing power. Temasek quantified a 2.4 percentage point currency drag on its latest one-year SGD return.","topic":"GIC & Temasek","section":"Investment horizons    /    March 2017–2026","evidence":[{"name":"MAS • RMGS    /    p. 1","label":"MAS retains liquidity for policy","cap":"Liquid foreign reserves help MAS conduct monetary policy. Excess assets can be invested for a longer period.","url":"https://www.mas.gov.sg/-/media/mas/news/media-releases/2022/faqs-on-reserves-management-government-securities.pdf#page=1"},{"name":"Accountant-General    /    p. 41","label":"S$10bn of RMGS issued","cap":"New issues alone give an incomplete picture. Redemptions may be larger than issuance.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=41"},{"name":"Accountant-General    /    p. 41","label":"S$47bn of RMGS redeemed","cap":"The net movement was negative S$37bn. This financing flow cannot measure GIC’s performance.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=41"},{"name":"GIC • 2026    /    p. 9","label":"GIC reported a 3.4% real return","cap":"The 20-year result measures growth above global inflation. This is a backward-looking performance figure.","url":"https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf#page=9"},{"name":"GIC • 2026    /    p. 12","label":"GIC earned 6.2% over ten years in USD","cap":"At the same endpoint, five-year and 20-year annualised nominal USD returns were 3.6% and 5.6%.","url":"https://www.gic.com.sg/uploads/2026/07/GIC_AR_2025-26_PRINT.pdf#page=12"},{"name":"Temasek • 2026    /    p. 1","label":"Temasek earned 10.5% in SGD","cap":"Temasek disclosed 12.9% at constant currency. The difference is specific to its holdings and reporting period.","url":"https://www.temasekreview.com.sg/downloads/Temasek-Review-2026-Media-Release.pdf#page=1"}],"label":"Where excess reserves go","body":"When MAS transfers excess reserves, the Government issues RMGS in exchange and can invest the assets through GIC over a longer horizon. The transfer changes who manages the assets. It does not create tax revenue or a gain.","extra":"RMGS outstanding fell S$37bn in FY2025","foot":"TSR means total shareholder return. GIC reports rolling multi-year rates. Temasek introduced mark-to-market reporting in 2026, with a historical adjustment in the longer series. Original releases are shown. No GIC currency loss is inferred."},{"pg":8,"title":"NIRC turned a S$16.39bn shortfall into an S$11.13bn Budget surplus","lead":"In FY2025, operating revenue exceeded expenditure by S$6.93bn. Special transfers more than absorbed that surplus. The reserves contribution covered the difference.","topic":"Budget rules","section":"Budget outturn   /   FY2025–26","evidence":[{"name":"Accountant-General    /    p. 17","label":"Expenditure was S$123.12bn","cap":"The Government spent less than operating revenue before the special transfers line.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Accountant-General    /    p. 17","label":"Special transfers were S$23.32bn","cap":"The full figure includes fund top-ups. Subtracting the entire amount gives the balance immediately before NIRC.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"Accountant-General    /    p. 17","label":"The Budget surplus was S$11.13bn","cap":"The two adjacent lines show the reserves contribution and the resulting Budget balance.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=17"},{"name":"MOF • Budget 2026    /    p. 37","label":"The two spending limits","cap":"MOF describes separate limits for the expected return and net income components. Neither is half of current MAS profit.","url":"https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf#page=37"},{"name":"Accountant-General    /    p. 15","label":"The expected rate looks forward","cap":"The relevant long-run assumption differs from GIC’s historical 20-year real return. Both are measured after inflation.","url":"https://isomer-user-content.by.gov.sg/368/ac862350-e852-46ab-a403-faac95e64f3d/FY2025%20Government%20Financial%20Statements.pdf#page=15"},{"name":"MOF • Budget debate    /    p. 32","label":"Smoothing changes the timing","cap":"MOF describes how the asset base is smoothed. A single exchange-rate movement need not feed through immediately.","url":"https://isomer-user-content.by.gov.sg/153/ed62e22f-862c-48eb-88dc-51a10cfef717/fy2015_budget_debate_round_up_speech.pdf#page=32"}],"label":"What the 50% limit applies to","body":"The Budget may use up to half of expected long-term real returns on relevant net assets invested by GIC, MAS and Temasek, plus up to half of actual net investment income on the remaining past reserves. Annual MAS profit is a different measure.","extra":"Expected returns and net investment income","foot":"The shortfall is operating revenue less expenditure and all special transfers. It is an analytical subtotal. The official overall fiscal position also includes infrastructure items. FY2025 covers April 2025 through March 2026."},{"pg":9,"title":"Who bears the cost if USD/SGD falls from 1.3000 to 1.2500?","lead":"A buyer saves S$5 per US$100. An exporter loses S$5 of sales on the same invoice. The effect on profit depends on input costs, hedges and the ability to change prices.","topic":"Stress test","section":"Illustrative scenarios    /    no forecast","evidence":[{"name":"MAS • Monetary policy    /    p. 12","label":"The importer’s saving","cap":"A cheaper foreign invoice creates room to reduce a local price. Contracts and retail margins determine who captures the benefit.","url":"https://www.mas.gov.sg/-/media/MAS/Monetary-Policy-and-Economics/Education-and-Research/Education/Explorer/Economics-Explorer-3--Monetary-Policy-and-the-Economy.pdf#page=12"},{"name":"MAS • Monetary policy    /    p. 13","label":"The exporter’s partial offset","cap":"The local-currency value of sales and imported inputs can fall together. The example uses the net US dollar exposure.","url":"https://www.mas.gov.sg/-/media/MAS/Monetary-Policy-and-Economics/Education-and-Research/Education/Explorer/Economics-Explorer-3--Monetary-Policy-and-the-Economy.pdf#page=13"},{"name":"IRAS • GST    /    p. 4","label":"GST follows conversion rules","cap":"IRAS specifies how foreign-currency invoices are translated for GST. A single spot rate does not determine national GST receipts.","url":"https://www.iras.gov.sg/media/docs/default-source/e-tax/etaxguides_gst_exchange-rates-for-gst-purpose.pdf#page=4"},{"name":"MAS • Accounts 2026    /    p. 15","label":"The reporting currency matters","cap":"An unchanged foreign asset can have a smaller value in SGD. This calculation does not require an asset sale.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/annual-report/2026/mas-financial-statements-2025_2026.pdf#page=15"},{"name":"MAS • FY2022/23    /    p. 9","label":"A longer-term fiscal channel","cap":"MAS explains why a sustained change in reserve values can eventually affect the spending contribution. Timing and magnitude remain uncertain.","url":"https://www.bis.org/speeches/20230706-remarks-mas-annual-report-and-mas-sustainability-report-20222023.pdf#page=9"},{"name":"MOF • Budget debate    /    p. 32","label":"The assumed return also matters","cap":"At S$100bn, lowering the expected rate from 4% to 3.5% reduces the illustrative ceiling by S$250m even with no change in the base.","url":"https://isomer-user-content.by.gov.sg/153/ed62e22f-862c-48eb-88dc-51a10cfef717/fy2015_budget_debate_round_up_speech.pdf#page=32"}],"label":"A small FX move can have a large effect","body":"The 3.85% drop in USD/SGD cuts the firm’s profit from S$7,000 to S$5,000, a 28.6% decline. For the Budget, the key questions are how much exposure remains after hedging and whether any change persists in the smoothed asset base.","extra":"S$5,000 less sales, S$3,000 less input cost","foot":"All scenario inputs are hypothetical. Neither S$100bn nor 4% estimates the Government’s actual inputs. The second NIRC component is excluded. The currency scenario and asset-base scenario are independent."},{"pg":10,"title":"Watch tax receipts and reserve income separately from the FX headline","lead":"The FY2026 Budget estimates NIRC at S$28.48bn. The test for the next outturn is whether the tax base, investment assumptions and spending evolve as expected.","topic":"What to watch","section":"Decision guide    /    Budget estimates","evidence":[{"name":"MOF • Budget 2026    /    p. 24","label":"Operating revenue estimate of S$134.75bn","cap":"Compare the next outturn with the estimate. Changes in corporate profits, consumption and tax rules can outweigh FX effects.","url":"https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf#page=24"},{"name":"MOF • Budget 2026    /    p. 24","label":"NIRC estimate of S$28.48bn","cap":"The estimate is about S$960m above the preceding audited result. The prior Budget column may still show a revised figure.","url":"https://isomer-user-content.by.gov.sg/153/b25a4bb9-db1b-428d-ab48-4528e0ee0d37/fy2026_analysis_of_revenue_and_expenditure_2026.pdf#page=24"},{"name":"MAS • Oct 2026    /    p. 11","label":"Rates help explain the context","cap":"MAS compares SORA and government yields. The November closing observations in the table come from the separate daily series.","url":"https://www.mas.gov.sg/-/media/mas-media-library/publications/macroeconomic-review/2026/oct/mroct26.pdf#page=11"},{"name":"SingStat • Import prices    /    p. 3","label":"Singapore import prices rose 16%","cap":"The year-on-year November figure illustrates how global costs can outweigh currency relief. Import prices and CPI use different baskets.","url":"https://www.singstat.gov.sg/files/129052a2-4a85-4680-ad13-5841313bce84.pdf#page=3"},{"name":"SingStat • Nov 2026    /    p. 2","label":"November consumer inflation was 2.3%","cap":"The country comparison above stops in September for inflation. The separate Singapore release adds two months of local information.","url":"https://www.singstat.gov.sg/files/a9f97e8d-97f7-4097-bbb9-64bfb5d03972.pdf#page=2"},{"name":"MAS • FY2025/26    /    p. 10","label":"Read the next MAS result in parts","cap":"Separate investment gains from currency translation and liquidity costs. Then check the Budget contribution independently.","url":"https://www.bis.org/speeches/20260817-remarks-mas-annual-report-20252026.pdf#page=10"}],"label":"What would change the conclusion?","body":"A persistent squeeze on taxable profits, a reduction in the smoothed net asset base or lower expected real returns would weaken future revenue. A single MAS currency loss provides insufficient evidence. Check the next Budget and audited statements.","extra":"US 10-year yield above Singapore by 276 bp","foot":"Basis points use unrounded yields. Market conventions, labour coverage and adjustment differ. Blue and amber deepen by column. The full book places monthly reserves and data checks on pp. 11–12, the atlas on pp. 13–22 and the reader on pp. 23–72."}],"files":["Singapore-Dollar-and-the-Budget.pdf","Singapore-Finance-Complete.pdf"],"views":["sheet-01.jpg","sheet-02.jpg","sheet-03.jpg","sheet-04.jpg","sheet-05.jpg","sheet-06.jpg","sheet-07.jpg","sheet-08.jpg","sheet-09.jpg","sheet-10.jpg"],"embedded":{}}</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),escapeTxt=s=>String(s??'').replace(/[&<>"']/g,t=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[t]))
+const {years,pages,files,views,embedded}=JSON.parse($('payload').textContent);$('payload').textContent=''
+const num=(v,n=2)=>Math.abs(v).toLocaleString('en-SG',{minimumFractionDigits:n,maximumFractionDigits:n}),signed=(x,n=2)=>(x<0?'−':x>0?'+':'')+num(x,n),fy=r=>'FY'+(r.year-1)+'/'+String(r.year).slice(-2),pad=k=>String(k).padStart(2,'0')
+const blobs={}
+function asset(name){
+ if(blobs[name])return blobs[name];if(!embedded[name])return name
+ if(!blobs[name]){
+  const mime=name.endsWith('.html')?'text/html;charset=utf-8':name.endsWith('.pdf')?'application/pdf':'image/jpeg'
+  const b=atob(embedded[name]),bytes=new Uint8Array(b.length)
+  for(let i=0;i<b.length;i++)bytes[i]=b.charCodeAt(i)
+  blobs[name]=URL.createObjectURL(new Blob([bytes],{type:mime}))
+  embedded[name]=''
+ }
+ return blobs[name]
+}
+function resource(file){return blobs[file]||asset(file)}
+const traces=[
+ ['usd','USD/SGD','March average','#1c6196'],
+ ['res','Official reserves','US$bn · 31 Mar','#087762'],
+ ['translation','MAS currency effect','S$bn','#94512e'],
+ ['profit','MAS net result','S$bn','#394e69'],
+ ['tax','Tax revenue','S$bn','#175e99'],
+ ['nirc','NIRC','S$bn','#08765d']
+]
+let picked=9
+function plot(){
+ $('year').innerHTML=years.map((r,i)=>'<option value="'+i+'">'+fy(r)+'</option>').join('')
+ $('ticks').innerHTML=years.map((r,i)=>'<button data-year="'+i+'" aria-label="'+fy(r)+'">’'+String(r.year).slice(-2)+'</button>').join('')
+ $('lines').innerHTML=traces.map(([key,label,unit,col])=>{
+  const vals=years.map(z=>z[key]),top=Math.max(...vals),low=Math.min(...vals),x=i=>25+50*i,y=v=>56-43*(v-low)/(top-low||1),coords=vals.map((v,i)=>x(i)+','+y(v)),bars=['profit','translation'].includes(key)
+  let ink=vals.map((v,i)=>'<line x1="'+x(i)+'" x2="'+x(i)+'" y1="3" y2="65" stroke="#e5ebed" vector-effect="non-scaling-stroke"/>').join('')
+  if(bars){
+   ink+='<path d="M0 '+y(0)+' H500" stroke="#aabcc2" vector-effect="non-scaling-stroke"/>'
+   ink+=vals.map((v,i)=>'<rect x="'+(x(i)-14)+'" y="'+Math.min(y(v),y(0))+'" width="28" height="'+Math.max(1,Math.abs(y(v)-y(0)))+'" fill="'+(v<0?'#ad5748':'#26806b')+'" rx="2"/>').join('')
+  }else{
+   ink+='<polygon points="25,63 '+coords.join(' ')+' 475,63" fill="'+col+'" opacity=".085"/><polyline points="'+coords.join(' ')+'" fill="none" stroke="'+col+'" stroke-linejoin="round" stroke-width="2.8" vector-effect="non-scaling-stroke"/>'
+   ink+=vals.map((v,i)=>'<circle cx="'+x(i)+'" cy="'+y(v)+'" r="3.6" fill="'+col+'"/>').join('')
+  }
+  return '<div class="track" style="--tone:'+col+'"><div class="tracename">'+label+'<small>'+unit+'</small></div><svg class="trend" viewBox="0 0 500 68" preserveAspectRatio="none" role="img" aria-label="'+label+', '+unit+'. '+vals.map((v,i)=>years[i].year+' '+v.toFixed(key==='usd'?4:2)).join(', ')+'">'+ink+'<g class="seek"><rect x="3" width="44" y="0" height="68" rx="5" fill="#264c70" opacity=".065"/><path d="M25,0 V68" stroke="#112f46" stroke-dasharray="3 3" opacity=".68"/></g></svg><div class="tracenum" id="metric-'+key+'"></div></div>'
+ }).join('')
+ for(const svg of document.querySelectorAll('.trend')){
+  function seek(e){const b=svg.getBoundingClientRect();choose(Math.min(9,Math.max(0,Math.floor((e.clientX-b.left)*10/b.width))))}
+  svg.onpointerdown=seek
+  svg.onpointermove=e=>{if(e.buttons===1)seek(e)}
+ }
+ $('year').onchange=e=>choose(+e.target.value)
+ choose(9)
+}
+function choose(i){
+ picked=i
+ const now=years[i],prev=years[i-1]
+ $('year').value=String(i)
+ document.querySelectorAll('.seek').forEach(g=>g.setAttribute('transform','translate('+50*i+' 0)'))
+ document.querySelectorAll('#ticks button').forEach((b,k)=>{b.classList.toggle('active',k===i);b.setAttribute('aria-pressed',String(k===i))})
+ const parts=[['tax','Taxes','#1c6196'],['other','Other receipts','#879cb0'],['nirc','NIRC','#08765d']]
+ $('income').innerHTML='<div class="caption">'+fy(now)+' &nbsp; / &nbsp; Operating revenue plus NIRC</div><strong class="big">S$'+num(now.total)+'bn</strong><div class="stack">'+parts.map(([k,label,c])=>'<i title="'+label+' · '+num(100*now[k]/now.total,1)+'%" style="background:'+c+';width:'+100*now[k]/now.total+'%"></i>').join('')+'</div><div class="numbers">'+parts.map(([k,label,c])=>'<div><span><i class="key" style="--tone:'+c+'"></i>'+label+'</span><strong>S$'+num(now[k])+'bn</strong></div>').join('')+'</div>'
+ for(const [key] of traces){
+  const v=now[key],n=key==='usd'?4:['profit','translation'].includes(key)?1:2
+  let delta=prev?key==='usd'?'SGD '+signed(100*(now.units/prev.units-1),1)+'%':signed(v-prev[key],n)+'bn YoY':'First year'
+  $('metric-'+key).innerHTML='<strong style="color:'+(v<0?'#9b413a':'var(--tone)')+'">'+(v<0?'−':'')+num(v,n)+'</strong><small>'+delta+'</small>'
+ }
+}
+
+const datasets=[['fiscal','Government revenue'],['tax','IRAS collections'],['invest','GIC and Temasek'],['mas','MAS results'],['ofr','Annual reserves'],['monthly','Monthly reserves'],['fx','SGD crosses'],['rates','Rates and yields'],['macro','Prices and jobs'],['audit','Coverage']]
+$('librarylist').innerHTML=[['1–10','The dollar and the Budget','chapter-1'],['11–12','Monthly reserves and data coverage','data-audit'],['13–22','Ten-year financial atlas','data-fiscal'],['23–72','Illustrated reader','reader']].map(([n,t,k])=>'<li><strong>pp. '+n+'</strong><a class="textlink" href="#'+k+'">'+t+'</a></li>').join('')
+$('contents').innerHTML=pages.map(p=>'<a id="section-'+p.pg+'" href="#chapter-'+p.pg+'" class="chapterlink"><b>'+pad(p.pg)+'</b>'+escapeTxt(p.topic)+'</a>').join('')
+let current=1,frameActive='',loaded=false
+function displayStudy(k){
+ current=k
+ const p=pages[k-1],url=resource(views[k-1]),e=escapeTxt
+ pages.forEach((a,i)=>{const el=$('section-'+(i+1));if(i===k-1)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')})
+ const opts=pages.map((a,i)=>'<option value="'+a.pg+'" '+(i===k-1?'selected':'')+'>'+pad(a.pg)+' · '+e(a.topic)+'</option>').join('')
+ const refs=p.evidence.map(r=>'<li><div><a target="_blank" rel="noreferrer noopener" href="'+e(r.url)+'">'+e(r.label)+'</a><small>'+e(r.name)+'</small></div><p>'+e(r.cap)+'</p></li>').join('')
+ const prev=k===1?'#overview':'#chapter-'+(k-1),next=k===10?'#reports':'#chapter-'+(k+1)
+ $('article').innerHTML='<select id="chapterChoice" aria-label="Select chapter" class="ch-select">'+opts+'</select><div class="row"><span class="eyebrow">'+pad(k)+' / 10 &nbsp; · &nbsp; '+e(p.section)+'</span><a class="textlink" data-pdf="0" href="Singapore-Dollar-and-the-Budget.pdf" download="'+files[0]+'" href="'+files[0]+'">10-page PDF</a></div><h1>'+e(p.title)+'</h1><p class="lead">'+e(p.lead)+'</p><figure class="feature"><button class="openpage" aria-label="Enlarge page '+k+'" data-zoom><img src="'+url+'" width="2640" height="1960" alt="'+e(p.title)+' · annotated tables and source extracts"></button><figcaption class="row"><div class="tools"><button class="btn" data-zoom>Enlarge page</button><a class="plain" href="#data-'+(['fiscal','fx','monthly','mas','mas','tax','invest','fiscal','fx','rates'][k-1])+'">Open data</a></div><span class="caption">'+p.evidence.length+' source excerpts · Click the page to zoom</span></figcaption></figure><section class="note"><h3>'+e(p.label)+'</h3><p>'+e(p.body)+'</p>'+(p.extra?'<p><strong>'+e(p.extra)+'</strong></p>':'')+'</section><h3>Evidence for this chapter</h3><ul class="refs">'+refs+'</ul><p class="caption">'+e(p.foot)+'</p><div class="row" style="margin-top:24px"><a class="plain" href="'+prev+'">'+(k===1?'Overview':'Previous chapter')+'</a><a class="btn" href="'+next+'">'+(k===10?'Download PDFs':'Next chapter')+'</a></div>'
+ $('chapterChoice').onchange=e=>location.hash='chapter-'+e.target.value
+}
+function setFrame(tab){
+ frameActive=tab
+ const f=$('frame')
+ if(!f.getAttribute('src')){f.onload=()=>{loaded=true;f.contentWindow.postMessage({sgExplorer:frameActive},'*')};f.src=resource('data.html')+'#'+tab}
+ else if(loaded)f.contentWindow.postMessage({sgExplorer:tab},'*')
+}
+function go(){
+ let section=location.hash.slice(1),chap=Number(section.split('-')[1]),mode='home',nav=0
+ if(section.startsWith('chapter-')&&Number.isInteger(chap)&&chap>0&&chap<=10){mode='study';nav=1}
+ else if(section.startsWith('data-')||section==='reader'){mode='data';nav=section==='reader'?3:2}
+ else if(section==='reports'){mode='books';nav=4}
+ if($('zoom').open)$('zoom').close()
+ for(let id of ['home','study','data','books'])$(id).hidden=id!==mode
+ $('foot').hidden=mode==='data'
+ document.querySelectorAll('nav a').forEach((a,i)=>{if(i===nav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ if(mode==='study')displayStudy(chap)
+ if(mode==='data'){let sub=section.slice(5);setFrame(nav===3?'read':datasets.some(d=>d[0]===sub)?sub:'rates')}
+ document.title=(mode==='study'?pages[chap-1].topic:mode==='books'?'Reports':mode==='data'?nav===3?'Reader':'Data explorer':'The Singapore dollar and the Budget')+' | Market Intel'
+ if(section==='reserves'||section==='payout')$(section).scrollIntoView({block:'start'})
+ else window.scrollTo(0,0)
+}
+const vp=$('viewport'),img=$('full'),zoom=$('zoom')
+let zoomW=0,clamp=(v,a,b)=>Math.min(b,Math.max(a,v))
+function adjust(newW,px=vp.clientWidth/2,py=vp.clientHeight/2){
+ const oldW=zoomW||newW,oldOffset=Math.max(0,(vp.clientWidth-oldW)/2),x=(vp.scrollLeft+px-oldOffset)/oldW,y=(vp.scrollTop+py)/oldW
+ zoomW=clamp(newW,Math.min(280,vp.clientWidth),Math.max(6600,vp.clientWidth*2))
+ img.style.width=zoomW+'px';img.style.height=zoomW*1960/2640+'px'
+ vp.scrollLeft=x*zoomW-px+Math.max(0,(vp.clientWidth-zoomW)/2)
+ vp.scrollTop=y*zoomW-py
+ $('magnification').textContent=Math.round(100*zoomW/2640)+'%'
+}
+function fit(wide=false){adjust(wide?vp.clientWidth-16:Math.min(vp.clientWidth-16,(vp.clientHeight-16)*2640/1960));vp.scrollLeft=vp.scrollTop=0}
+function showPage(){
+ const p=pages[current-1]
+ img.src=resource(views[current-1]);img.alt=p.title
+ $('zoomtitle').textContent=pad(current)+' / 10 · '+p.title
+ document.body.style.overflow='hidden';zoom.showModal();fit(true)
+ if(zoomW<1200){adjust(1250);vp.scrollLeft=vp.scrollTop=0}
+ vp.focus()
+}
+zoom.onclose=()=>{document.body.style.overflow=''}
+$('fit').onclick=()=>fit();$('wide').onclick=()=>fit(true);$('zoomin').onclick=()=>adjust(zoomW*1.3);$('zoomout').onclick=()=>adjust(zoomW/1.3);$('quit').onclick=()=>zoom.close()
+zoom.onkeydown=e=>{if(['+','=','-'].includes(e.key)){e.preventDefault();adjust(zoomW*(e.key==='-'?1/1.3:1.3))}}
+vp.onwheel=e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();const b=vp.getBoundingClientRect();adjust(zoomW*Math.exp(-e.deltaY*.002),e.clientX-b.left,e.clientY-b.top)}}
+vp.ondblclick=e=>{const b=vp.getBoundingClientRect();adjust(zoomW*1.5,e.clientX-b.left,e.clientY-b.top)}
+let drag
+vp.onpointerdown=e=>{if(e.pointerType==='touch'||e.button!==0)return;drag=[e.clientX+vp.scrollLeft,e.clientY+vp.scrollTop];vp.classList.add('dragging');vp.setPointerCapture(e.pointerId)}
+vp.onpointermove=e=>{if(drag){vp.scrollLeft=drag[0]-e.clientX;vp.scrollTop=drag[1]-e.clientY}}
+vp.onpointerup=vp.onpointercancel=vp.onlostpointercapture=()=>{drag=null;vp.classList.remove('dragging')}
+function size(){document.documentElement.style.setProperty('--nav-height',$('mast').getBoundingClientRect().height+'px')}
+$('librarylist').insertAdjacentHTML('afterend','<h3 style="margin:30px 0 15px">Open the data tables</h3><div class="tools">'+datasets.map(([id,n])=>'<a class="plain" href="#data-'+id+'">'+n+'</a>').join('')+'</div>')
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-zoom],[data-pdf],[data-year],nav a')
+ if(!a)return
+ if(a.hasAttribute('data-pdf')){const f=files[+a.dataset.pdf];a.href=resource(f);a.download=f}
+ if(a.hasAttribute('data-zoom'))showPage()
+ if(a.hasAttribute('data-year')){choose(+a.dataset.year);if(a.classList.contains('episode'))$('income').scrollIntoView({block:'start'})}
+ if(a.closest('nav')&&location.hash===a.getAttribute('href')){e.preventDefault();go()}
+})
+document.querySelectorAll('[data-pdf]').forEach(a=>{a.href=files[+a.dataset.pdf];a.download=files[+a.dataset.pdf]})
+window.addEventListener('hashchange',go)
+window.addEventListener('resize',size)
+window.addEventListener('message',e=>{
+ if(e.origin!==location.origin||e.source!==$('frame').contentWindow||$('data').hidden)return
+ const t=e.data?.sgSelected
+ if(t!=='read'&&!datasets.some(d=>d[0]===t))return
+ frameActive=t
+ history.replaceState(null,'',t==='read'?'#reader':'#data-'+t)
+ document.querySelectorAll('nav a').forEach((a,i)=>{if(i===(t==='read'?3:2))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+})
+plot();size();go()
+</script><div hidden><span id="chapter-1"></span><span id="chapter-3"></span><span id="chapter-8"></span><span id="data-audit"></span><span id="data-fiscal"></span><span id="data-fx"></span><span id="data-macro"></span><span id="data-monthly"></span><span id="data-rates"></span><span id="data-tax"></span><span id="overview"></span><span id="reader"></span><span id="reports"></span></div><script type="application/json" id="mih-research-contract">{
+  "version": 3,
+  "route": "route-057",
+  "theme": "06",
+  "route_rationale": "Singapore public finance and currency research with country and instrument colours.",
+  "presentation_tokens": {
+    "canvas": "#FFFEFD",
+    "card": "#FFFFFF",
+    "panel": "#F6F7F5",
+    "focusPanel": "#FEF9FA",
+    "border": "#EDF0EA",
+    "ink": "#26382F",
+    "secondaryInk": "#5A654E",
+    "chartOriginal": "#8A9B78",
+    "chartRecommended": "#5A654E"
+  },
+  "cutoff": "2026-12-30T23:45:00+08:00",
+  "cutoff_id": "cutoffLabel",
+  "title_id": "headline",
+  "takeaways": [
+    "opening",
+    "r-finding",
+    "c-finding"
+  ],
+  "source_ids": [
+    "r-source",
+    "r-us",
+    "c-source",
+    "y-source"
+  ],
+  "limitations_id": "r-limit",
+  "semantic_tags": [
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-tag-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.usd_sgd",
+      "element_id": "mih-auto-tag-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "macro.fx_reserves",
+      "element_id": "mih-auto-tag-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "institution.gic",
+      "element_id": "mih-auto-tag-4",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.foreign_exchange",
+      "element_id": "mih-auto-tag-5",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "geo.singapore",
+      "element_id": "mih-auto-term-1",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#047857",
+      "dark": "#6EE7B7",
+      "lightChip": "#ECFDF5",
+      "darkChip": "#064E3B"
+    },
+    {
+      "id": "asset.foreign_exchange",
+      "element_id": "mih-auto-term-2",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    },
+    {
+      "id": "asset.usd_sgd",
+      "element_id": "mih-auto-term-3",
+      "context": "Canonical tag selected by explicit metadata or conservative whole-phrase rule v2; final bundle requires review.",
+      "light": "#6D28D9",
+      "dark": "#C4B5FD",
+      "lightChip": "#F5F3FF",
+      "darkChip": "#2E1065"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "reserves",
+      "kind": "chart",
+      "title_id": "r-title",
+      "date_id": "r-dates",
+      "units_id": "r-units",
+      "source_id": "r-source",
+      "finding_id": "r-finding",
+      "limitations_id": "r-limit",
+      "instrument_id": "r-inst",
+      "how_to_read_id": "r-how"
+    },
+    {
+      "id": "payout",
+      "kind": "image",
+      "title_id": "c-title",
+      "date_id": "c-dates",
+      "units_id": "c-units",
+      "source_id": "c-source",
+      "finding_id": "c-finding",
+      "limitations_id": "c-limit",
+      "instrument_id": "c-inst",
+      "how_to_read_id": "c-how"
+    },
+    {
+      "id": "year-board",
+      "kind": "chart",
+      "title_id": "y-title",
+      "date_id": "y-dates",
+      "units_id": "y-units",
+      "source_id": "y-source",
+      "finding_id": "y-finding",
+      "limitations_id": "y-limit",
+      "instrument_id": "y-inst",
+      "how_to_read_id": "y-how"
+    }
+  ],
+  "cards": [],
+  "no_cards_reason": "Data, evidence and period controls are organised as interactive figures. Section links navigate the analysis.",
+  "editorial_review": {
+    "reviewer": "Codex · Market Intel research review",
+    "evidence_checked": true,
+    "semantic_context_checked": true,
+    "accessibility_checked": true
+  }
+}</script><script defer src="volume-loader.js"></script></body></html>
