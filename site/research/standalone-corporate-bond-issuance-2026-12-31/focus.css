@@ -1,0 +1,139 @@
+/* Report reading tools */
+#focusBar{display:flex;gap:16px;align-items:center;position:sticky;top:0;z-index:35;padding:8px 1px;background:#f7f6f0;border-bottom:1px solid #d8dfdf;margin:0 0 8px;box-shadow:0 3px 0 #f7f6f0}
+#guide{flex:1;display:flex;align-items:baseline;gap:12px;min-width:0;font-size:13px;color:#506575}
+#guideName{color:#193448;white-space:nowrap}
+#guideText{line-height:1.3}
+#focusBar button,.simOpen{border-radius:7px;display:inline-flex;gap:8px;align-items:center;justify-content:center;font-size:14px;line-height:1.3;min-height:39px;background:#fff;color:#193448;border:1px solid #bac9cf;font-weight:650;padding:7px 13px;white-space:nowrap}
+.focusLens{height:15px;width:15px;display:inline-block;flex-shrink:0;border-radius:100%;border:1.5px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+#focusState{background:#ecefed;padding:2px 7px;text-transform:uppercase;letter-spacing:.04em;color:#475569;border-radius:4px;font-size:11px}
+#focusBar #focusToggle[aria-pressed=true]{color:white;background:#193448;border-color:#193448}
+#focusToggle[aria-pressed=true] #focusState{background:#fce6a9;color:#63441b}
+#focusBar #simulate{color:#fff;background:#155d59;border-color:#155d59;padding-inline:18px}
+#focusBar #simulate:hover{background:#0d4843}
+#focusBar #simulate span,.simOpen span{line-height:1;font-size:17px}
+button.simOpen,.panel button.simOpen{background:#eef6f1;color:#15544d;border-color:#bad3ca;font-size:13px;min-height:36px;padding:6px 10px;gap:5px;font-weight:650}
+button.simOpen:hover,#focusBar #focusToggle:hover{box-shadow:0 0 0 2px #597973}
+.simActions{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+#curve .simActions{flex-wrap:nowrap}
+#curve .curvePick{grid-template-columns:minmax(165px,240px) 140px auto}
+#curve .simActions button{white-space:nowrap;min-height:38px}
+#curve .simActions #curveCsv{width:auto}
+#detailBody .simOpen{margin:7px 0}
+#miShade{position:fixed;inset:0;pointer-events:none;z-index:2147483000;-webkit-backdrop-filter:grayscale(100%);backdrop-filter:grayscale(100%);background:transparent}
+#miShade[hidden],#simDialog [hidden]{display:none!important}
+body.miFocus [data-spot]{color:#193448;background:#ffedb8;border-radius:3px;box-shadow:inset 0 -2px #b68430}
+body.miFocus [data-spot=line]{background:#fff2c8;color:#3b351f;box-shadow:inset 3px 0 #b68430}
+body.miFocus [data-spot=press]{background:#155d59;color:white;box-shadow:inset 0 0 0 1px #155d59}
+body.miFocus [data-spot=identity]{color:#193448;background:#e6eef6;box-shadow:inset 3px 0 #2a5680}
+body.miFocus :is(.yieldText,.rate) [data-spot],body.miFocus .yieldText[data-spot],body.miFocus #meanYield[data-spot]{color:#1e40af!important;background:#e4edff!important}
+body.miFocus .ustText[data-spot],body.miFocus .bond[data-spot]{color:#166534!important;background:#e2f5e7!important}
+body.miFocus :is(.heat,.spreadText,.credit)[data-spot]{color:#92400e!important;background:#ffedb8!important}
+body.miFocus .rawGrid td[data-spot]{background:#fff0bd!important;box-shadow:inset 0 -2px #b68430}
+body.miFocus .rawGrid td[data-spot=identity]{background:#e6eef6!important;box-shadow:inset 3px 0 #2a5680}
+body.miFocus [data-spot=source]{outline:2px solid #795314}
+#simDialog :focus-visible,.simOpen:focus-visible,#focusBar :focus-visible{outline:3px solid #317581;outline-offset:2px}
+main section[id],main #comparison,main #title,main #covSelection,main #archiveTable{scroll-margin-top:125px}
+#simDialog{width:min(904px,96vw);max-width:96vw;max-height:92dvh;margin:auto;padding:0;border:none;border-radius:14px;box-shadow:0 24px 80px #10283738;overflow-y:auto;overscroll-behavior:contain;background:white;color:#193448;text-align:left}
+#simDialog::backdrop{background:#101e2cb0}
+.simHeader{padding:15px 22px;display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:0;background:#f7f6f0;z-index:4;border-bottom:1px solid #d8e1e3}
+#simDialog .simHeader h2{font:600 23px/1.2 system-ui,sans-serif;letter-spacing:-.45px;color:#193448;margin:3px 0}
+#simDialog .over{font-size:11px;letter-spacing:1.6px;color:#15544d;font-weight:700}
+#simDialog button{padding:7px 11px;min-height:36px;white-space:nowrap;font-size:13px;font-weight:650;border-radius:6px}
+#simDialog .simPad{padding:14px 22px 18px}
+#simDialog .simTop{display:flex;gap:16px;align-items:end;justify-content:space-between}
+#simDialog .simTop label{flex:1;max-width:390px;display:grid;gap:3px}
+.simTop label,.simShifts label{font-weight:650;font-size:13px}
+#simDialog .simTop>div{text-align:right;display:grid;gap:2px;flex:1;font-size:13px;overflow-wrap:anywhere}
+#simCount{font-size:12px;color:#536575}
+.simShifts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 9px}
+#simDialog .bond{color:#166534}
+#simDialog .credit{color:#92400e}
+#simDialog .rate{color:#1e40af}
+#simDialog .simShifts label{display:flex;align-items:center;justify-content:space-between;margin:0 0 4px}
+.simEdit{display:grid;gap:4px;grid-template-columns:auto minmax(0,1fr) auto}
+#simDialog .simEdit input{text-align:center;font-size:17px;min-height:38px;padding:4px;font-weight:700;-moz-appearance:textfield;appearance:textfield}
+.simEdit input::-webkit-inner-spin-button,.simEdit input::-webkit-outer-spin-button{-webkit-appearance:none}
+#simDialog .simEdit button{font-size:14px;background:#f5f7f6}
+.simPresets{display:flex;gap:5px;flex-wrap:wrap}
+#simDialog .simPresets button{padding:6px 10px;font-size:12px;min-height:32px}
+#simDialog button[aria-pressed=true][data-case],#simDialog #simCSV{background:#155d59;color:#fff;border-color:#155d59}
+#simDialog .simPresets button:hover,#simDialog .simEdit button:hover{background:#e1eee9}
+#simRead,#simError{margin:13px 0;padding:13px 16px;border-radius:9px;background:#f0f5f6;border:1px solid #d9e4e5}
+#simError,.simWarn{color:#9a3412;background:#fff4ea;border-color:#ead7be}
+.simIdentity{font-weight:650;font-size:13px}
+.simIdentity small{margin-left:6px}
+.simChange{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0}
+.simChange strong{display:block;font-size:clamp(17px,2.3vw,24px);line-height:1.4}
+.simFormula{font-size:14px;border-top:1px solid #d3dcdb;padding-top:8px;font-weight:630}
+.simFormula>span:last-child{float:right;font-size:13px;color:#526374}
+.simFormula:after{content:'';display:block;clear:both}
+#simTools,.simPager{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#simTools label{flex:1;max-width:330px}
+#simDialog :is(#simDesc,.simMath,#simListNote,.simPager){font-size:12px;line-height:1.45;color:#485e6c}
+#simDialog p{margin:7px 0}
+#simFrame{overflow:auto;max-height:28dvh;min-height:86px;scrollbar-width:thin;border:1px solid #dce1e3;border-radius:6px;position:relative}
+#simDialog table{width:100%;min-width:630px;border-spacing:0;border-collapse:separate;line-height:1.35;font-size:13px;margin:0;background:#fff}
+#simDialog th,#simDialog td{font-variant-numeric:tabular-nums;padding:6px 10px;border:0;border-bottom:1px solid #dce1e3;white-space:nowrap;text-align:right;background:white;color:#193448}
+#simDialog th{font-size:12px;background:#f2f4f5;position:sticky;top:0;z-index:2}
+#simDialog :is(td,th):first-child{position:sticky;left:0;z-index:1;text-align:left}
+#simDialog th:first-child{z-index:3}
+#simDialog td b{display:block}
+#simTableBody tr{cursor:pointer}
+#simTableBody tr[aria-selected=true] td,#simTableBody tr:hover td{background:#f0f5f6}
+#simTableBody tr[aria-selected=true] td:first-child{box-shadow:inset 3px 0 #155d59}
+#simDialog #simTableBody button{padding:1px 0;border:none;min-height:34px;text-align:left;background:transparent;color:#193448}
+#simTableBody button small{font-size:11px;display:block}
+#simDialog .simPager{margin-top:6px}
+.simSr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+body.miFocus #simDialog :is(.simHeader,.simTop,.simShifts,.simPager,#simDesc,.simMath,#simListNote,#simTools label),body.miFocus #simTableBody tr[aria-selected=false],body.miFocus #detail dl,body.miFocus #detail p{filter:grayscale(1)}
+@media(max-width:960px){#guideText{display:none}#curve .curvePick{grid-template-columns:minmax(0,1fr) 145px auto;width:100%}}
+@media(max-width:740px){
+ #focusBar{gap:6px;justify-content:space-between;padding:6px 0}
+ #guide{display:none}
+ #focusBar #focusToggle,#focusBar #simulate{min-height:39px;font-size:13px;gap:5px;padding:7px 10px}
+ .simActions{gap:5px}
+ #curve .curvePick{grid-template-columns:minmax(0,1fr) 134px}
+ #curve .curvePick label:first-child{grid-column:1/-1}
+ #curve .curvePick .simActions{justify-content:flex-end}
+ #curve .curvePick .simOpen,#curve .simActions #curveCsv{font-size:12px;padding:5px 7px}
+ #simDialog .simPad{padding:11px 13px}
+ #simDialog .simHeader{padding:11px 13px}
+ #simDialog .simHeader h2{font-size:18px}
+ #simDialog .over{font-size:10px;letter-spacing:1px}
+ #simDialog .simTop{display:block}
+ #simDialog .simTop label{max-width:none}
+ #simDialog .simTop>div{text-align:left;display:flex;flex-wrap:wrap;justify-content:space-between;font-size:12px;gap:1px 8px;margin-top:6px}
+ #simDialog input,#simDialog select{font-size:16px}
+ .simShifts{gap:9px;margin:10px 0 8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #simDialog .simEdit button{font-size:13px;min-height:37px;padding:5px 7px}
+ #simDialog .simEdit input{font-size:16px}
+ .simShifts label,.simShifts small{font-size:12px}
+ #simDialog .simPresets button{padding:5px 7px;font-size:12px}
+ #simRead{padding:10px;margin:10px 0}
+ .simIdentity{font-size:12px}
+ .simIdentity small{display:none}
+ .simChange{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px}
+ .simChange>span{display:none}
+ .simChange strong{font-size:17px}
+ .simFormula{font-size:12px}
+ .simFormula>span:last-child{float:none;display:block;font-size:12px}
+ #simDialog th,#simDialog td{padding:5px 7px}
+ #simDialog #simCSV{font-size:12px;padding:6px 8px;min-height:39px}
+ #simDialog #simSearch{padding-inline:7px}
+}
+@media(max-width:385px){
+ #curve .curvePick{grid-template-columns:1fr}
+ #curve .curvePick .simActions{justify-content:flex-start}
+ #focusBar #focusToggle,#focusBar #simulate{font-size:12px;gap:4px;padding-inline:6px}
+ #focusState{padding-inline:4px;font-size:10px}
+ #simDialog .simEdit button{font-size:12px;padding:4px}
+ #simDialog .simShifts label{font-size:11px}
+ #simDialog .simChange strong{font-size:16px}
+}
+@media print{#focusBar,#miShade,button.simOpen,#simDialog{display:none!important}body.miFocus [data-spot]{box-shadow:none!important}}
+
+body.miFocus main [data-spot=press]{background:#e0f2ec!important;color:#124a40!important;box-shadow:inset 0 0 0 2px #287465;border-radius:5px}
+body.miFocus main :is(summary,span,b)[data-spot=press]{box-shadow:inset 0 -2px #287465}
+body.miFocus main [data-spot=line]{box-shadow:inset 0 -2px #c9923f}
+#simDialog .simPresets button[aria-pressed=true]:is(:hover,:focus){background:#104945;color:white}
+#simDialog .simPresets button[aria-pressed=false]:hover{color:#193448}
