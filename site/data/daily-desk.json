@@ -2,17 +2,356 @@
   "schema_version": 1,
   "editions": [
     {
+      "date": "2027-01-02",
+      "cutoff": "2027-01-02T09:30:00+08:00",
+      "reports": {
+        "news": {
+          "summary": "The US and Israel resumed strikes on Iran. Iran’s Revolutionary Guards said they were responding with missiles and drones. The last US stock close came before both announcements.",
+          "coverage": "January 2, 00:00–09:30 SGT. The hourly Hub feed was paused. This report uses direct reporting and the US military statement. Iran’s account remains attributed. The chip bill’s final status was unconfirmed.",
+          "happened": [
+            "US Central Command confirmed operations against Iran’s Revolutionary Guards. CNA reported the joint strikes at 06:48 SGT on January 2, the evening of January 1 in Washington.",
+            "At 09:21 SGT, AFP reported that the Guards said they were attacking US and Israeli targets. No assessment of damage from that response was verified by the cutoff.",
+            "Separately, Reuters reported that a bill passed by Congress in December would require chip tracking and tighten controls on exports of chipmaking equipment to China. The president had said he would allow it to take effect without signing it."
+          ],
+          "key_points": [
+            "The immediate question for energy markets is whether cargoes can move through the Strait of Hormuz. The announcements alone do not establish a change in oil shipments.",
+            "The NYSE was closed on January 1. The S&P 500 and chip stocks shown here are December 31 reference levels. They cannot measure the reaction to either development."
+          ],
+          "watch": [
+            "Check port and tanker movements against shipping advisories before estimating a supply loss.",
+            "Look for the final US legislative record and implementation dates before assessing which Nvidia or AMD products fall within the rules."
+          ],
+          "sources": [
+            {
+              "title": "CNA and agencies · Joint strikes · Jan 2, updated 09:12 SGT",
+              "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186"
+            },
+            {
+              "title": "US Central Command · Operations against the Guards · Jan 1 US",
+              "url": "https://www.centcom.mil/MEDIA/?videoid=1034784&dvpmoduleid=48793"
+            },
+            {
+              "title": "AFP via CNA · Statement from the Guards · Jan 2, 09:21 SGT",
+              "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311"
+            },
+            {
+              "title": "Reuters via CNA · US chip bill · Jan 2, updated 06:34 SGT",
+              "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901"
+            },
+            {
+              "title": "NYSE · 2027 holiday calendar",
+              "url": "https://www.nyse.com/markets/hours-calendars"
+            },
+            {
+              "title": "Market Intel · Dec 31 US closes · Checked Jan 2",
+              "url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/latest/2027/Shares_Latest_r02_02-Jan.json"
+            },
+            {
+              "title": "Market Intel · December daily closes · Updated Jan 2",
+              "url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_02-Jan.json"
+            },
+            {
+              "title": "Market Intel · Tickers and exchanges",
+              "url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/register/2026/Register_22-Dec.json"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "S&P 500 close",
+                "value": "7,265.61",
+                "as_of": "2026-12-31",
+                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/latest/2027/Shares_Latest_r02_02-Jan.json"
+              },
+              {
+                "label": "Nvidia close",
+                "value": "US$134.85",
+                "as_of": "2026-12-31",
+                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/latest/2027/Shares_Latest_r02_02-Jan.json"
+              },
+              {
+                "label": "AMD close",
+                "value": "US$466.37",
+                "as_of": "2026-12-31",
+                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/latest/2027/Shares_Latest_r02_02-Jan.json"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Nvidia before the new strikes",
+                "units": "US$ per share",
+                "as_of": "2026-12-31",
+                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_02-Jan.json",
+                "points": [
+                  {
+                    "label": "24 Dec",
+                    "value": 141.83
+                  },
+                  {
+                    "label": "28 Dec",
+                    "value": 141.85
+                  },
+                  {
+                    "label": "29 Dec",
+                    "value": 140.11
+                  },
+                  {
+                    "label": "30 Dec",
+                    "value": 136.67
+                  },
+                  {
+                    "label": "31 Dec",
+                    "value": 134.85
+                  }
+                ],
+                "note": "Final five Nasdaq sessions of 2026. All five closes preceded the January 2 news in Singapore."
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "summary": "No fresh US yield or credit spread was available after the strikes. The ten-year Treasury ended December at 5.21%. Monday’s US$183 billion bill auctions will give an early reading on demand for short-term debt.",
+          "coverage": "January 2 through 09:30 SGT. US holiday and weekend coverage. The December 31 auction notices give offering sizes and deadlines only. No new auction result or post-strike market quote was available.",
+          "happened": [
+            "The January 1 US holiday left the December 31 Treasury curve as the latest reference. The two-year stood at 4.98%, the ten-year at 5.21% and the 30-year at 5.59%.",
+            "The last confirmed ICE BofA option-adjusted spreads were 96 basis points for US investment-grade corporate debt and 356 for high yield. Both observations are from December 30.",
+            "The Treasury scheduled US$98 billion of 13-week bills and US$85 billion of 26-week bills for January 4. Competitive bids close at 11:30 a.m. New York time, or 00:30 SGT on January 5."
+          ],
+          "key_points": [
+            "The ten-year yielded 23 basis points more than the two-year at year-end. That gap helps distinguish changes in the shape of the curve from a move in all maturities together.",
+            "High yield offered 260 basis points more spread than investment grade on the same date. Those spreads predate the last Treasury session, so combining them with December 31 yields would mix dates."
+          ],
+          "watch": [
+            "When trading resumes, compare the change in Treasury yields with fresh corporate spreads. A fall in government yields can coincide with higher credit risk.",
+            "Compare demand at the two bill auctions separately. Their stated sizes are gross offerings, before allowing for maturing debt."
+          ],
+          "sources": [
+            {
+              "title": "SIFMA · US fixed-income holidays · Jan 1",
+              "url": "https://www.sifma.org/resources/guides-playbooks/holiday-schedule/"
+            },
+            {
+              "title": "US Treasury · December 2026 daily par yields",
+              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+            },
+            {
+              "title": "ICE BofA via FRED · US corporate spread · Dec 30",
+              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+            },
+            {
+              "title": "ICE BofA via FRED · US high-yield spread · Dec 30",
+              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+            },
+            {
+              "title": "US Treasury · 13-week auction notice · Dec 31",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261231_2.pdf"
+            },
+            {
+              "title": "US Treasury · 26-week auction notice · Dec 31",
+              "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/announcements/A_20261231_1.pdf"
+            },
+            {
+              "title": "US Central Command · Operations in Iran · Jan 1 US",
+              "url": "https://www.centcom.mil/MEDIA/?videoid=1034784&dvpmoduleid=48793"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "US ten-year par yield",
+                "value": "5.21%",
+                "as_of": "2026-12-31",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+              },
+              {
+                "label": "Investment grade",
+                "value": "96 bp",
+                "as_of": "2026-12-30",
+                "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
+              },
+              {
+                "label": "High yield",
+                "value": "356 bp",
+                "as_of": "2026-12-30",
+                "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+              }
+            ],
+            "charts": [
+              {
+                "title": "US ten-year Treasury par yield",
+                "units": "Percent",
+                "as_of": "2026-12-31",
+                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+                "points": [
+                  {
+                    "label": "24 Dec",
+                    "value": 5.04
+                  },
+                  {
+                    "label": "28 Dec",
+                    "value": 5.04
+                  },
+                  {
+                    "label": "29 Dec",
+                    "value": 5.07
+                  },
+                  {
+                    "label": "30 Dec",
+                    "value": 5.06
+                  },
+                  {
+                    "label": "31 Dec",
+                    "value": 5.21
+                  }
+                ],
+                "note": "The yield rose 15 basis points on December 31. No later US session is included."
+              }
+            ]
+          }
+        },
+        "earnings": {
+          "summary": "BYD said its Brazilian registrations more than doubled in 2026, lifting its market share to 8.4%. The figures show how many vehicles reached the market. Profit per vehicle remains unknown.",
+          "coverage": "January 2 through 09:30 SGT. Reuters reported BYD’s statement on January 1 in Brazil. This is a sales update. No new earnings release or Brazilian profit figure was verified in this window.",
+          "happened": [
+            "BYD reported 243,972 registrations in Brazil in 2026. Its figures put it fourth by sales, behind Fiat, Volkswagen and General Motors.",
+            "The company put its share of the Brazilian market at 8.4%, up from 4.6% in 2025. It reported 66,985 Dolphin Mini retail sales in 2026."
+          ],
+          "key_points": [
+            "BYD gained 3.8 percentage points of market share in one year. The increase says more about its competitive position than a comparison of unit sales alone.",
+            "The Dolphin Mini figure covers retail sales of one model. The wider registration count covers the brand. Adding the two would double count vehicles."
+          ],
+          "watch": [
+            "Check the registration figures against Brazil’s full industry release. In BYD’s next accounts, look for changes in selling prices, gross margin and the cost of local production."
+          ],
+          "sources": [
+            {
+              "title": "Reuters via CNA · BYD’s Brazil update · Jan 2, 00:38 SGT",
+              "url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Brazil registrations",
+                "value": "243,972",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+              },
+              {
+                "label": "BYD market share",
+                "value": "8.4%",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+              },
+              {
+                "label": "Dolphin Mini retail",
+                "value": "66,985",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021"
+              }
+            ],
+            "charts": [
+              {
+                "title": "BYD market share in Brazil",
+                "units": "Percent",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
+                "points": [
+                  {
+                    "label": "2025",
+                    "value": 4.6
+                  },
+                  {
+                    "label": "2026",
+                    "value": 8.4
+                  }
+                ],
+                "note": "Full-year share as reported by BYD. Share increased by 3.8 percentage points."
+              }
+            ]
+          }
+        },
+        "economy": {
+          "summary": "Southeast Asian deep-tech startups raised US$4.5 billion in 2026, up from US$670 million in 2025. Singapore accounted for 99% of the regional total, according to Tracxn figures reported by The Business Times.",
+          "coverage": "January 2 through 09:30 SGT. The funding data are annual estimates from Tracxn reported by The Business Times. The underlying deal list was unavailable. Singapore’s advance GDP figures were still pending.",
+          "happened": [
+            "The January 2 report put Singapore’s share at 99%, up from 98% in 2025. Vietnam ranked second with US$19 million in 2026.",
+            "The region raised about 6.7 times as much as in 2025. The increase in funding was far larger than the one percentage point change in Singapore’s share."
+          ],
+          "key_points": [
+            "These figures measure funding raised by startups. They cannot tell us how much was spent locally, how many jobs were created or how much economic output increased.",
+            "A handful of large transactions can lift the total. Deal counts and median round size would help establish whether smaller firms also found it easier to raise money."
+          ],
+          "watch": [
+            "Singapore’s advance GDP estimates for the fourth quarter and full year are due January 4 at 08:00 SGT. Check manufacturing and services separately for evidence of broader growth."
+          ],
+          "sources": [
+            {
+              "title": "The Business Times · Tracxn deep-tech funding data · Jan 2, 07:00 SGT",
+              "url": "https://www.businesstimes.com.sg/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction"
+            },
+            {
+              "title": "Singapore METI · GDP release notice · Dec 28",
+              "url": "https://www.mti.gov.sg/newsroom/release-of-advance-gdp-estimates-for-fourth-quarter-2026/"
+            }
+          ],
+          "dashboard": {
+            "metrics": [
+              {
+                "label": "Regional funding",
+                "value": "US$4.5 bn",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction"
+              },
+              {
+                "label": "Singapore share",
+                "value": "99%",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction"
+              },
+              {
+                "label": "Vietnam funding",
+                "value": "US$19 mil",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction"
+              }
+            ],
+            "charts": [
+              {
+                "title": "Southeast Asian deep-tech funding",
+                "units": "US$ million",
+                "as_of": "2026-12-31",
+                "source_url": "https://www.businesstimes.com.sg/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction",
+                "points": [
+                  {
+                    "label": "2025",
+                    "value": 670
+                  },
+                  {
+                    "label": "2026",
+                    "value": 4500
+                  }
+                ],
+                "note": "Annual totals in US dollars. The 2026 figure converts the reported US$4.5 billion to millions."
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
       "date": "2027-01-01",
-      "cutoff": "2027-01-01T09:30:03.215+08:00",
+      "cutoff": "2027-01-01T23:59:59.999999+08:00",
       "reports": {
         "news": {
           "summary": "The S&P 500 fell 0.90% in the final session of 2026, its fourth straight decline. It still gained 6.14% for the year. Oil prices rose sharply as US shares closed lower.",
-          "coverage": "January 1 through 09:30 SGT. The December 31 US stock session ended at 05:00 SGT. Market Intel updated its daily file at 08:05 SGT. The hourly news feed is paused. Reuters did not specify a separate quote time for oil.",
+          "coverage": "January 1 through 23:59 SGT. The December 31 US stock session ended at 05:00 SGT. Market Intel updated its daily file at 08:05 SGT. The hourly news feed is paused. Reuters did not specify a separate quote time for oil.",
           "happened": [
             "The S&P 500 ended at 7,265.61. The Dow fell 0.88% to 49,520.78 and the Nasdaq Composite lost 0.96% to 24,493.17.",
             "Among the Hub’s US shares, Nvidia fell 1.33% to US$134.85, AMD lost 1.41% to US$466.37 and Apple slipped 0.78% to US$337.33.",
             "For 2026, the Nasdaq Composite gained 5.38% and the Dow rose 3.03%. All three US indexes finished the year higher despite the final four sessions.",
-            "Reuters reported Brent futures up 7.1% to US$90.33 a barrel and West Texas Intermediate up 5.9% to US$80.87 in its account of December 31 trading."
+            "Reuters reported Brent futures up 7.1% to US$90.33 a barrel and West Texas Intermediate up 5.9% to US$80.87 in its account of December 31 trading.",
+            "The Business Times reported S$7.7 billion of retail buying in Singapore shares through December 29, compared with S$2.6 billion in 2025. The Singapore Exchange published the figures on December 30."
           ],
           "key_points": [
             "The S&P 500 lost 1.08% in December, its fourth consecutive monthly decline. The annual figures compare index closes and exclude dividends.",
@@ -61,6 +400,10 @@
             {
               "title": "NYSE · Core trading hours and 2027 holidays",
               "url": "https://www.nyse.com/markets/hours-calendars"
+            },
+            {
+              "title": "The Business Times · SGX retail flows through Dec 29 · Jan 1",
+              "url": "https://www.businesstimes.com.sg/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026"
             }
           ],
           "dashboard": {
@@ -119,7 +462,7 @@
         },
         "bonds": {
           "summary": "US Treasury yields jumped across the curve. The ten-year rose 15 basis points to 5.21%, while the five-year moved back above 5%. Year-end demand for the New York Fed’s reverse repo facility also rose.",
-          "coverage": "January 1 through 09:30 SGT. The Treasury curve is dated December 31 in New York. Reverse repo and afternoon repo bidding ended at 02:15 and 02:45 SGT. A December 31 US credit spread close was unavailable.",
+          "coverage": "January 1 through 23:59 SGT. The Treasury curve is dated December 31 in New York. Reverse repo and afternoon repo bidding ended at 02:15 and 02:45 SGT. A December 31 US credit spread close was unavailable.",
           "happened": [
             "The December 31 US par curve showed two years at 4.98%, five years at 5.04% and seven years at 5.12%. Those yields rose 15, 17 and 17 basis points respectively from December 30.",
             "The 30-year yield reached 5.59%, up 12 basis points. The gap between ten and two years held at 23 basis points.",
@@ -216,7 +559,7 @@
         },
         "earnings": {
           "summary": "Tungray, Anbio and Oriental Rise all reported higher first-half revenue. Tungray and Anbio moved from profit to loss, while Oriental Rise reported an operating loss despite higher gross profit.",
-          "coverage": "January 1 through 09:30 SGT. Three unaudited filings cover January–June 2026. The SEC accepted them between 00:00 and 05:30 SGT, December 31 in New York. No fourth-quarter results for the Hub’s US megacaps were verified.",
+          "coverage": "January 1 through 23:59 SGT. Three unaudited filings cover January–June 2026. The SEC accepted them between 00:00 and 05:30 SGT, December 31 in New York. No fourth-quarter results for the Hub’s US megacaps were verified.",
           "happened": [
             "Tungray Technologies raised revenue 7.2% to US$7.98 million. Gross margin fell from 48.6% to 32.1%. Its US$6.27 million net loss compared with a US$472,370 profit a year earlier.",
             "Tungray recorded US$3.27 million in credit loss provisions on related-party balances and a US$2.22 million impairment of equity investments.",
@@ -299,23 +642,34 @@
           }
         },
         "economy": {
-          "summary": "CPF contribution rates rose for Singapore employees above 55 through 65. The US Federal Reserve reported lower bank reserves, and two African countries lost preferential access under a US trade programme.",
-          "coverage": "January 1 through 09:30 SGT. CPF and trade changes took effect today. The Fed published its December 30 balance sheet at 05:30 SGT on January 1, December 31 in Washington. No new Singapore GDP figure was available at cutoff.",
+          "summary": "South Korea reported record December exports, with chips accounting for more than half the total. Singapore raised CPF rates for workers above 55 through 65. US bank reserves fell in the final week of December.",
+          "coverage": "January 1 through 23:59 SGT. The Korean trade release was scheduled for 10:00 SGT, after the morning edition. CPF and trade changes took effect today. The Fed published December 30 balances at 05:30 SGT on January 1.",
           "happened": [
+            "South Korean exports rose 103.3% year on year to US$141.30 billion in December. Imports rose 39.0% to US$79.72 billion, leaving a US$61.58 billion trade surplus.",
             "For employees on full CPF rates earning more than S$750 a month, the total rate rose from 34% to 35.5% for those above 55 through 60. Employers now contribute 16.5% and employees 19%.",
             "For those above 60 through 65, the combined rate rose from 25% to 26%, split equally between employers and employees. The changes apply to wages earned from January 1.",
             "US bank reserves fell by US$51.784 billion to US$2.954 trillion between December 23 and 30. The Treasury General Account rose by US$52.664 billion to US$925.189 billion. Total Fed assets fell by US$7.426 billion to US$6.751 trillion.",
             "South Africa and Rwanda lost beneficiary status under the US African Growth and Opportunity Act effective January 1. The US proclamation changes eligibility for trade preferences under that programme."
           ],
           "key_points": [
+            "Semiconductor exports rose 258.5% to US$74.45 billion, or 52.7% of December exports. The ministry cited demand for AI infrastructure and a concentration of shipments at year-end.",
             "For every S$1,000 of wages subject to full CPF rates, the combined increase is S$15 for the younger group and S$10 for the older group. In each age band, the employer contributes an extra S$5. Increases go to the Retirement Account up to the Full Retirement Sum.",
             "The Fed reserve figures compare two Wednesday balances. Weekly averages moved differently, rising by US$11.649 billion. The two measures answer different questions."
           ],
           "watch": [
             "Check the first January payroll against the new age bands. Singapore’s advance fourth-quarter and full-year GDP estimates are due January 4 at 08:00 SGT.",
-            "Compare reserve balances after year-end with the December 30 reading to see whether the drop persists."
+            "Compare reserve balances after year-end with the December 30 reading to see whether the drop persists.",
+            "Check whether the chip share holds in the next Korean trade release after the year-end rush."
           ],
           "sources": [
+            {
+              "title": "South Korean trade ministry · December trade · Jan 1",
+              "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295"
+            },
+            {
+              "title": "South Korean trade ministry · Export and import tables · Jan 1",
+              "url": "https://www.korea.kr/common/download.do?fileId=198622799&tblKey=GMN"
+            },
             {
               "title": "CPF Board · Senior worker contributions · Jan 1",
               "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers"
@@ -403,459 +757,6 @@
                   }
                 ],
                 "note": "Full rates for monthly wages above S$750 from January 1. Each age band includes its upper limit. Totals include employer and employee contributions."
-              }
-            ]
-          }
-        }
-      }
-    },
-    {
-      "date": "2026-12-31",
-      "cutoff": "2026-12-31T23:59:59.999999+08:00",
-      "reports": {
-        "news": {
-          "summary": "US shares fell broadly in the session that took the Dow below 50,000. Singapore’s STI ended the year at 4,846.56, down 0.24% on the day. Hong Kong and Shanghai both rose.",
-          "coverage": "December 31 through 23:59 SGT. The US session ended at 05:00 SGT on December 31, December 30 in New York. Asian figures are December 31 closes. No January 1 US closing figures enter this edition.",
-          "happened": [
-            "The Dow fell 0.98% to 49,962.51. The S&P 500 lost 0.84% to 7,331.44 and the Nasdaq Composite fell 0.83% to 24,729.82.",
-            "Nvidia lost 2.46% to US$136.67, Meta fell 2.34% and Micron dropped 1.98%. Reuters counted 254 new 52-week lows on the Nasdaq against 57 new highs.",
-            "Singapore’s STI slipped 11.46 points to 4,846.56 in a half-day session. DBS fell S$0.09 to S$61.63 and UOB fell S$0.12 to S$34.17. OCBC rose S$0.03 to S$24.89.",
-            "Hong Kong’s Hang Seng rose 0.22% to 22,773.48. The Shanghai Composite gained 0.76% to 3,610.97.",
-            "Singapore’s Prime Minister Lawrence Wong said in his New Year message that the economy had grown at least 5% for three straight years. He warned against assuming that pace would continue."
-          ],
-          "key_points": [
-            "The US decline went beyond technology. Reuters reported about three falling shares per rising share on the New York Stock Exchange.",
-            "Singapore’s preliminary assessment preceded the advance GDP release. The ministry scheduled the fourth-quarter and full-year estimates for January 4 at 08:00 SGT."
-          ],
-          "watch": [
-            "Watch the December 31 US close for a recovery in market breadth. In Singapore, compare the forthcoming fourth-quarter growth figure with the full-year estimate."
-          ],
-          "sources": [
-            {
-              "title": "Reuters via The Business Times · US close · Dec 31 SGT",
-              "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
-            },
-            {
-              "title": "Yahoo Finance · Dow Jones Industrial Average · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · S&P 500 · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Nasdaq Composite · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Nvidia · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Micron · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Meta · Dec 30 US",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/META?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "The Business Times · Singapore close · Dec 31",
-              "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2"
-            },
-            {
-              "title": "Yahoo Finance · STI · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · DBS · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/D05.SI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · OCBC · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/O39.SI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · UOB · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/U11.SI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Hang Seng · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Yahoo Finance · Shanghai Composite · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "Singapore PMO · New Year message · Dec 31",
-              "url": "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/"
-            },
-            {
-              "title": "Singapore METI · Advance GDP release schedule · Dec 28",
-              "url": "https://www.mti.gov.sg/newsroom/release-of-advance-gdp-estimates-for-fourth-quarter-2026/"
-            },
-            {
-              "title": "Market Intel · Dec 31 STI and Singapore bank closing prices",
-              "url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_r02_01-Jan.json"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Dow Jones",
-                "value": "49,962.51",
-                "as_of": "2026-12-31T05:00:00+08:00",
-                "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1797782400&period2=1798710600&interval=1d"
-              },
-              {
-                "label": "STI close",
-                "value": "4,846.56",
-                "as_of": "2026-12-31",
-                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_r02_01-Jan.json"
-              },
-              {
-                "label": "DBS close",
-                "value": "S$61.63",
-                "as_of": "2026-12-31",
-                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_r02_01-Jan.json"
-              }
-            ],
-            "charts": [
-              {
-                "title": "Singapore’s last five sessions",
-                "units": "STI points",
-                "as_of": "2026-12-31",
-                "source_url": "https://raw.githubusercontent.com/notwins/market-intelligence-hub/market-prices/updates/2026-12/2027/Prices_r02_01-Jan.json",
-                "points": [
-                  {
-                    "label": "24 Dec",
-                    "value": 4825.7
-                  },
-                  {
-                    "label": "28 Dec",
-                    "value": 4827.81
-                  },
-                  {
-                    "label": "29 Dec",
-                    "value": 4889.53
-                  },
-                  {
-                    "label": "30 Dec",
-                    "value": 4858.02
-                  },
-                  {
-                    "label": "31 Dec",
-                    "value": 4846.56
-                  }
-                ],
-                "note": "The index lost 42.97 points over the two sessions after December 29. December 31 was a half-day session."
-              }
-            ]
-          }
-        },
-        "bonds": {
-          "summary": "The US ten-year par yield slipped to 5.06% while the 30-year rose to 5.47%. China’s central bank supplied RMB 993.5 billion overnight at an unchanged 1.25%.",
-          "coverage": "December 31 through 23:59 SGT. The Treasury curve is dated December 30 in New York. New York’s morning repo closed at 21:30 SGT. December 30 spreads appeared on FRED at 23:11–23:15 SGT.",
-          "happened": [
-            "The US two-year yield fell two basis points to 4.83%. Five- and seven-year yields each fell two basis points to 4.87% and 4.95%. The ten-year fell one basis point and the 30-year rose one.",
-            "The New York Fed supplied US$20.5 billion at 4.25% in its morning repo operation. Of that amount, US$20 billion was against Treasuries and US$500 million against mortgage-backed securities.",
-            "The People’s Bank of China met all overnight bids. Its allotment rose by RMB 782 billion from Wednesday’s RMB 211.5 billion.",
-            "Hong Kong’s November loans and deposits each increased 0.2% from October. Loans for local use fell 0.4%, while loans for use outside Hong Kong rose 1.9%. The Hong Kong dollar loan-to-deposit ratio was 70.3%.",
-            "The US high-yield spread widened five basis points to 356 basis points on December 30. Investment grade held at 96 basis points. FRED released both readings late on December 31 in Singapore."
-          ],
-          "key_points": [
-            "The ten-year yield was 23 basis points above the two-year, up from 22. The 30-year premium over the ten-year widened from 39 to 41 basis points.",
-            "China’s figure is the amount allotted before maturities. The Hong Kong data describe November lending, so they cannot measure the effect of late-December payment disruptions.",
-            "Hong Kong’s December 31 aggregate balance increased by HK$4.579 billion across the discount window, from HK$54.257 billion to HK$58.836 billion. The change does not identify individual borrowers."
-          ],
-          "watch": [
-            "Check the next US credit spreads against 356 and 96 basis points. Watch whether the year-end repo demand continues after the holiday."
-          ],
-          "sources": [
-            {
-              "title": "US Treasury · December 29–30 par yields",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "US Treasury · Daily curve methodology and quote time",
-              "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-            },
-            {
-              "title": "PBOC · Overnight allotment · Dec 31",
-              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026123108481993380/index.html"
-            },
-            {
-              "title": "PBOC · Overnight allotment · Dec 30",
-              "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026123008500821779/index.html"
-            },
-            {
-              "title": "HKMA · November monetary statistics · Dec 31",
-              "url": "https://www.info.gov.hk/gia/general/202612/31/P2026123100487.htm"
-            },
-            {
-              "title": "ICE BofA via FRED · US high yield · Dec 30",
-              "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
-            },
-            {
-              "title": "ICE BofA via FRED · US investment grade · Dec 30",
-              "url": "https://fred.stlouisfed.org/series/BAMLC0A0CM"
-            },
-            {
-              "title": "New York Fed · Morning repo operation · Dec 31 US",
-              "url": "https://markets.newyorkfed.org/api/rp/repo/all/results/last/5.json"
-            },
-            {
-              "title": "HKMA · Aggregate balance · Dec 31",
-              "url": "https://api.hkma.gov.hk/public/market-data-and-statistics/daily-monetary-statistics/daily-figures-monetary-base?segment=all&choose=end_of_date&from=2026-12-31&to=2026-12-31"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "US 2-year yield",
-                "value": "4.83%",
-                "as_of": "2026-12-30",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "US 10-year yield",
-                "value": "5.06%",
-                "as_of": "2026-12-30",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
-              },
-              {
-                "label": "Overnight allotment",
-                "value": "RMB 993.5bn",
-                "as_of": "2026-12-31",
-                "source_url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125431/125475/2026123108481993380/index.html"
-              }
-            ],
-            "charts": [
-              {
-                "title": "US Treasury par yields",
-                "units": "Percent",
-                "as_of": "2026-12-30",
-                "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
-                "points": [
-                  {
-                    "label": "2 years",
-                    "value": 4.83
-                  },
-                  {
-                    "label": "5 years",
-                    "value": 4.87
-                  },
-                  {
-                    "label": "7 years",
-                    "value": 4.95
-                  },
-                  {
-                    "label": "10 years",
-                    "value": 5.06
-                  },
-                  {
-                    "label": "30 years",
-                    "value": 5.47
-                  }
-                ],
-                "note": "December 30 US reference curve. These are indicative market yields for fixed maturities."
-              }
-            ]
-          }
-        },
-        "earnings": {
-          "summary": "Woolworths put lost sales from December’s disruptions at about A$1 billion. Battery maker EVE Energy forecast a 46–56% rise in 2026 profit attributable to shareholders.",
-          "coverage": "December 31 through 23:59 SGT. Woolworths gave a sales update and EVE an unaudited forecast. NIP and Concorde cover January–June. The SEC accepted the filings at 05:30 and 23:02 SGT, respectively.",
-          "happened": [
-            "Woolworths said its Australian food business accounted for about A$860 million of lost sales between December 8 and 30. The impact at BIG W was A$80 million and at New Zealand Food it was NZ$90 million.",
-            "Woolworths expects Australian online shopping to resume before the end of January. Its shares closed at A$36.89, down 1.23%.",
-            "EVE Energy estimated 2026 profit attributable to shareholders at RMB 6.04–6.45 billion, against RMB 4.13 billion in 2025. The company expects sales above RMB 100 billion.",
-            "NIP Group reported first-half revenue of US$44.9 million, down from US$61.2 million. Its net loss narrowed from US$136.3 million to US$43.1 million, mainly because the previous year’s impairments did not recur.",
-            "Concorde International reported first-half revenue of US$6.05 million, up 1.3%. Its net loss narrowed to US$520,000 from US$2.69 million and gross margin rose to 32.0% from 31.5%."
-          ],
-          "key_points": [
-            "Woolworths estimated lost sales. The effect on profit is still unknown, and the country figures use different currencies.",
-            "Excluding non-recurring items, EVE expects profit growth of 40–60%. NIP’s smaller loss came alongside lower revenue, so it gives limited evidence of a sales recovery."
-          ],
-          "watch": [
-            "Woolworths plans to quantify the first-half impact by its February results. Check the cost of restoring services alongside sales recovery.",
-            "Compare EVE’s final results with the forecast range and review the contributions from recurring and one-off items."
-          ],
-          "sources": [
-            {
-              "title": "Woolworths Group via ASX · Trading update · Dec 31",
-              "url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf"
-            },
-            {
-              "title": "Reuters via CNA · Woolworths recovery · Dec 31",
-              "url": "https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896"
-            },
-            {
-              "title": "Yahoo Finance · Woolworths close · Dec 31",
-              "url": "https://query1.finance.yahoo.com/v8/finance/chart/WOW.AX?period1=1797782400&period2=1798710600&interval=1d"
-            },
-            {
-              "title": "EVE Energy via CNInfo · 2026 profit forecast · Dec 31",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225763531.PDF"
-            },
-            {
-              "title": "NIP Group via SEC · First-half results · Dec 30 US",
-              "url": "https://www.sec.gov/Archives/edgar/data/1966233/000149315226058870/ex99-1.htm"
-            },
-            {
-              "title": "SEC · NIP Group filing time · Dec 30 US",
-              "url": "https://www.sec.gov/Archives/edgar/data/1966233/000149315226058870/0001493152-26-058870-index.html"
-            },
-            {
-              "title": "Concorde International · First-half results · Dec 31",
-              "url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026134297/ea031710801ex99-3.htm"
-            },
-            {
-              "title": "SEC · Concorde filing time · Dec 31",
-              "url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026134297/0001213900-26-134297-index.html"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Estimated lost sales",
-                "value": "A$1bn",
-                "as_of": "2026-12-30",
-                "source_url": "https://announcements.asx.com.au/asxpdf/20261231/pdf/078ch9sbwxfsw7.pdf"
-              },
-              {
-                "label": "EVE profit growth",
-                "value": "+46–56%",
-                "as_of": "2026-12-31",
-                "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225763531.PDF"
-              },
-              {
-                "label": "NIP first-half loss",
-                "value": "US$43.1m",
-                "as_of": "2026-06-30",
-                "source_url": "https://www.sec.gov/Archives/edgar/data/1966233/000149315226058870/ex99-1.htm"
-              }
-            ],
-            "charts": [
-              {
-                "title": "EVE Energy shareholder profit",
-                "units": "RMB billion",
-                "as_of": "2026-12-31",
-                "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225763531.PDF",
-                "points": [
-                  {
-                    "label": "2025 actual",
-                    "value": 4.1343037
-                  },
-                  {
-                    "label": "2026 low",
-                    "value": 6.0360834
-                  },
-                  {
-                    "label": "2026 high",
-                    "value": 6.4495137
-                  }
-                ],
-                "note": "The last two bars show the lower and upper ends of one forecast. Values are converted from ten thousand yuan to billions of yuan."
-              }
-            ]
-          }
-        },
-        "economy": {
-          "summary": "The December Fed minutes showed that nearly all participants expected further rate increases. China’s factory survey stayed below 50, while Korean consumer prices rose 2.9% from a year earlier.",
-          "coverage": "December 31 through 23:59 SGT. Fed minutes appeared at 03:00 SGT, December 30 in Washington. China and Korea released December data. The weekly US claims release was at 21:30 SGT.",
-          "happened": [
-            "At the December 8–9 meeting, all 12 Fed voters backed a quarter-point increase to 4.00–4.25%. The minutes released today showed that two participants saw a case for a larger move but supported the quarter-point increase.",
-            "Nearly all participants expected more increases under their central forecasts. Two said moves larger than a quarter point could become appropriate if inflation failed to move convincingly toward 2%.",
-            "China’s December manufacturing purchasing managers’ index rose 0.1 point to 49.5. Production climbed to 51.2, while new orders slipped to 49.3. Non-manufacturing activity reached 50.0 and the composite output index rose to 50.4.",
-            "South Korea’s December CPI rose 0.4% from November and 2.9% from a year earlier. Prices excluding food and energy rose 3.0% year on year. Average inflation for 2026 was 2.7%.",
-            "The US Labor Department reported 188,000 new jobless claims for the week ended December 26, up 6,000. It raised the previous week’s estimate from 181,000 to 182,000. The four-week average rose to 186,250."
-          ],
-          "key_points": [
-            "The minutes describe the December discussion. The committee took no new rate decision with their publication. The size and timing of any next move remain open.",
-            "China’s factory survey showed a gap between larger and smaller firms. Large manufacturers scored 50.8, medium-sized firms 48.1 and small firms 47.0. Readings above 50 indicate expansion versus the prior month.",
-            "Continuing claims cover an earlier week. They fell by 1,000 to 1.637 million in the week ended December 19. Both series are seasonally adjusted."
-          ],
-          "watch": [
-            "Ahead of the January 26–27 Fed meeting, watch whether incoming inflation data change the case for further increases. In China, check whether new orders catch up with production."
-          ],
-          "sources": [
-            {
-              "title": "Federal Reserve · Minutes release · Dec 30 US",
-              "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
-            },
-            {
-              "title": "Federal Reserve · December 8–9 minutes and vote",
-              "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-            },
-            {
-              "title": "Federal Reserve · 2027 meeting calendar",
-              "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-            },
-            {
-              "title": "China NBS · December purchasing managers’ survey · Dec 31",
-              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
-            },
-            {
-              "title": "Korea Ministry of Data and Statistics · December CPI · Dec 31",
-              "url": "https://www.mods.go.kr/board.es?mid=a20101000000&bid=11751&list_no=448763&act=view&mainXml=Y"
-            },
-            {
-              "title": "Korea Ministry of Data and Statistics · CPI tables · Dec 31",
-              "url": "https://www.mods.go.kr/boardDownload.es?bid=11751&list_no=448763&seq=1"
-            },
-            {
-              "title": "US Department of Labor · Weekly claims and revisions · Dec 31",
-              "url": "https://www.dol.gov/newsroom/releases/eta/eta20261231"
-            }
-          ],
-          "dashboard": {
-            "metrics": [
-              {
-                "label": "Fed target range",
-                "value": "4.00–4.25%",
-                "as_of": "2026-12-09",
-                "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-              },
-              {
-                "label": "China factory PMI",
-                "value": "49.5",
-                "as_of": "2026-12-31",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
-              },
-              {
-                "label": "Korea CPI · YoY",
-                "value": "+2.9%",
-                "as_of": "2026-12-31",
-                "source_url": "https://www.mods.go.kr/board.es?mid=a20101000000&bid=11751&list_no=448763&act=view&mainXml=Y"
-              }
-            ],
-            "charts": [
-              {
-                "title": "China’s December manufacturing survey",
-                "units": "Index level",
-                "as_of": "2026-12-31",
-                "source_url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-                "points": [
-                  {
-                    "label": "Production",
-                    "value": 51.2
-                  },
-                  {
-                    "label": "Factory PMI",
-                    "value": 49.5
-                  },
-                  {
-                    "label": "New orders",
-                    "value": 49.3
-                  },
-                  {
-                    "label": "Employment",
-                    "value": 48.2
-                  }
-                ],
-                "note": "Seasonally adjusted. A reading of 50 indicates no change from the previous month. The factory PMI combines several measures."
               }
             ]
           }
